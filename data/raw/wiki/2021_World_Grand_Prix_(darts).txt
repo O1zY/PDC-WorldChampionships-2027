@@ -1,0 +1,528 @@
+{{Infobox individual darts tournament
+\|tournament\_name = 2021 BoyleSports World Grand Prix
+\|image =
+\|dates = 3–9 October 2021
+\|venue = \[\[Leicester Arena\]\]
+\|location = \[\[Leicester\]\], England
+\|country =
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Set (darts)\|Sets\]\]
+
+"Double in, Double out"
+\|prize\_fund = \[\[Pound sterling\|£\]\]450,000
+\|winners\_share = £110,000
+\|nine\_dart =
+\|high\_checkout = {{ubl\|'''170'''\|\[\[Jonny Clayton\]\] (x2)\|\[\[Ryan Searle (darts player)\|Ryan Searle\]\]}}
+\|winner = '''{{flagathlete\|\[\[Jonny Clayton\]\]\|WAL}}'''
+\|prev=\[\[2020 World Grand Prix (darts)\|2020\]\]
+\|next=\[\[2022 World Grand Prix (darts)\|2022\]\]
+}}
+The '''2021 \[\[BoyleSports\]\] World Grand Prix''' was a darts tournament and the 24th staging of the \[\[World Grand Prix (darts)\|World Grand Prix\]\]. It was held from 3 to 9 October 2021 at the \[\[Leicester Arena\]\] in \[\[Leicester\]\], England. Due to the \[\[COVID-19 pandemic\]\], the tournament was held away from the \[\[Citywest\|Citywest Hotel\]\] in \[\[Dublin\]\] for the second consecutive year.{{cite web \|last=Allen \|first=Dave \|date=5 July 2021 \|title=BoyleSports World Grand Prix heading to Leicester in October \|url=https://www.pdc.tv/news/2021/07/05/boylesports-world-grand-prix-heading-leicester-october \|archive-url=https://web.archive.org/web/20210705101324/https://www.pdc.tv/news/2021/07/05/boylesports-world-grand-prix-heading-leicester-october \|url-status=dead \|archive-date=July 5, 2021 \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=5 July 2021}}
+
+\[\[Gerwyn Price\]\] was the defending champion, after defeating \[\[Dirk van Duijvenbode\]\] 5–2 in \[\[2020 World Grand Prix (darts)\|the 2020 final\]\],{{cite web \|date=12 October 2020 \|title=Price defeats Van Duijvenbode to win World Grand Prix \|url=https://www.pdc.tv/news/2020/10/12/price-defeats-van-duijvenbode-win-world-grand-prix \|archive-url=https://web.archive.org/web/20201019000722/https://www.pdc.tv/news/2020/10/12/price-defeats-van-duijvenbode-win-world-grand-prix \|url-status=dead \|archive-date=October 19, 2020 \|work=\[\[Professional Darts Corporation\]\] \|access-date=12 October 2020}} but lost to \[\[Jonny Clayton\]\] 5–1 in the first all-\[\[Wales\|Welsh\]\] major ranking final in \[\[Professional Darts Corporation\]\] (PDC) history. It was also Clayton's first PDC ranking major title win, as his previous three wins (the \[\[2020 PDC World Cup of Darts\]\] (alongside Price), the \[\[2021 Masters (darts)\|2021 Masters\]\] and the \[\[2021 Premier League Darts\]\]) were all in non-ranking events.{{cite web \|date=9 October 2021 \|url=https://www.pdc.tv/news/2021/10/09/clinical-clayton-claims-boylesports-world-grand-prix-glory \|archive-url=https://web.archive.org/web/20211009220116/https://www.pdc.tv/news/2021/10/09/clinical-clayton-claims-boylesports-world-grand-prix-glory \|url-status=dead \|archive-date=October 9, 2021 \|title=Clinical Clayton claims BoyleSports World Grand Prix glory \|work=\[\[Professional Darts Corporation\]\] \|access-date=9 October 2021}}
+
+==Format==
+All matches were played as double in, double out; requiring the players to score 501 points to win a \[\[Leg (darts)\|leg\]\], beginning with as well as finishing on either a double or the \[\[bullseye (target)\|bullseye\]\]. Matches were played to \[\[Set (darts)\|set\]\] format, with each set being the best of five legs (first to three).
+
+This is the only "double in" tournament on the PDC circuit, and along with the \[\[PDC World Darts Championship\|World Championship\]\] the only tournament which uses the set format.
+
+The matches got longer as the tournament progressed:
+{\|class="wikitable" style="text-align:center"
+!Round
+!Best of (sets)
+!First to (sets)
+\|-
+\|First\|\| 3 \|\| 2
+\|-
+\|Second \|\| 5 \|\| 3
+\|-
+\|Quarter-finals \|\| 5 \|\| 3
+\|-
+\|Semi-finals \|\| 7 \|\| 4
+\|-
+\|Final \|\| 9 \|\| 5
+\|}
+
+==Prize money==
+The prize fund will remain at £450,000, with the winner's earnings being £110,000.{{cite web \|title=PDC Order of Merit Rules \|url=https://www.pdc.tv/pdc-order-merit-rules \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|accessdate=6 June 2020}}
+
+The following is the breakdown of the fund:
+
+{\| class="wikitable"
+! colspan=2 \| Position (num. of players)
+! Prize money
+
+(Total: £450,000)
+\|-
+\|'''Winner'''
+\| align=center \| (1)
+\| align=center \| £110,000
+\|-
+\|'''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £50,000
+\|-
+\|'''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £25,000
+\|-
+\|'''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £16,000
+\|-
+\|'''Second round losers'''
+\| align=center \| (8)
+\| align=center \| £10,000
+\|-
+\|'''First round losers'''
+\| align=center \| (16)
+\| align=center \| £6,000
+\|-
+\|}
+
+==Qualification==
+The field of 32 players consists of the top 16 on the \[\[PDC Order of Merit\]\] and the top 16 non-qualified players from the \[\[2021 PDC Pro Tour\|ProTour Order of Merit\]\] as of 26 September 2021. Only the top eight players on the Order of Merit are seeded for the tournament.{{cite web \|last1=Allen \|first1=Dave \|title=Rankings update ahead of BoyleSports World Grand Prix \|url=https://www.pdc.tv/news/2020/09/11/rankings-update-ahead-boylesports-world-grand-prix \|archive-url=https://web.archive.org/web/20200928191348/https://www.pdc.tv/news/2020/09/11/rankings-update-ahead-boylesports-world-grand-prix \|url-status=dead \|archive-date=September 28, 2020 \|publisher=\[\[Professional Darts Corporation\]\] \|accessdate=12 September 2020}}
+
+The following players have qualified for the tournament:
+{{col-begin}}
+{{col-2}}
+
+===PDC Order of Merit===
+\# {{PDCFlag\|Gerwyn Price\|}} ''(runner-up)''
+\# {{PDCFlag\|Peter Wright}} ''(first round)''
+\# {{PDCFlag\|Michael van Gerwen}} ''(first round)''
+\# {{PDCFlag\|James Wade}} ''(second round)''
+\# {{PDCFlag\|Dimitri Van den Bergh}} ''(first round)''
+\# {{PDCFlag\|Gary Anderson}} ''(first round)''
+\# {{PDCFlag\|Jose de Sousa}} ''(second round)''
+\# {{PDCFlag\|Dave Chisnall}} ''(quarter-finals)''
+\# {{PDCFlag\|Michael Smith}} ''(first round)''
+\# {{PDCFlag\|Nathan Aspinall}} ''(first round)''
+\# {{PDCFlag\|Rob Cross}} ''(second round)''
+\# {{PDCFlag\|Krzysztof Ratajski}} ''(quarter-finals)''
+\# {{PDCFlag\|Joe Cullen}} ''(first round)''
+\# {{PDCFlag\|Jonny Clayton\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Glen Durrant}} ''(first round)''
+\# {{PDCFlag\|Stephen Bunting}} ''(semi-finals)''
+{{col-2}}
+
+===PDC ProTour Qualifiers===
+\# {{PDCFlag\|Brendan Dolan}} ''(first round)''
+\# {{PDCFlag\|Damon Heta}} ''(first round)''
+\# {{PDCFlag\|Dirk van Duijvenbode}} ''(first round)''
+\# {{PDCFlag\|Luke Humphries}} ''(second round)''
+\# {{PDCFlag\|Ryan Searle}} ''(quarter-finals)''
+\# {{PDCFlag\|Danny Noppert}} ''(semi-finals)''
+\# {{PDCFlag\|Ross Smith}} ''(second round)''
+\# {{PDCFlag\|Gabriel Clemens}} ''(first round)''
+\# {{PDCFlag\|Mensur Suljovic}} ''(first round)''
+\# {{PDCFlag\|Vincent van der Voort}} ''(second round)''
+\# {{PDCFlag\|Callan Rydz}} ''(first round)''
+\# {{PDCFlag\|Martijn Kleermaker}} ''(first round)''
+\# {{PDCFlag\|Ian White}} ''(quarter-finals)''
+\# {{PDCFlag\|Daryl Gurney}} ''(first round)''
+\# {{PDCFlag\|Mervyn King}} ''(second round)''
+\# {{PDCFlag\|Darius Labanauskas}} ''(second round)''
+
+{{col end}}
+
+==Schedule==
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Sunday, 3 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+\|\- style=text-align:center;
+\| 01 \|\| rowspan=8\|1 \|\| {{PDCFlag\|Martijn Kleermaker}} \|\| {{dart score\|0\|2}} \|\| '''{{PDCFlagR\|Mervyn King}}''' \|\| {{dart score\|2\|3}} \|\| {{dart score\|1\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 02 \|\| {{PDCFlag\|Dirk van Duijvenbode}} \|\| {{dart score\|0\|2}} \|\| '''{{PDCFlagR\|Luke Humphries}}''' \|\| {{dart score\|1\|3}} \|\| {{dart score\|2\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 03 \|\| '''{{PDCFlag\|Stephen Bunting}}''' \|\| {{dart score\|2\|0}} \|\| {{PDCFlagR\|Daryl Gurney}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|1}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 04 \|\| {{PDCFlag\|Joe Cullen}} \|\| {{dart score\|0\|2}} \|\| '''{{PDCFlagR\|Ross Smith}}''' \|\| {{dart score\|0\|3}} \|\| {{dart score\|1\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 05 \|\| '''{{PDCFlag\|Dave Chisnall}}''' \|\| {{dart score\|2\|1}} \|\| {{PDCFlagR\|Mensur Suljovic}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|1}}
+\|\- style=text-align:center;
+\| 06 \|\| '''{{PDCFlag\|James Wade}}''' \|\| {{dart score\|2\|1}} \|\| {{PDCFlagR\|Damon Heta}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|2}}
+\|\- style=text-align:center;
+\| 07 \|\| '''{{PDCFlag\|Gerwyn Price}}''' \|\| {{dart score\|2\|0}} \|\| {{PDCFlagR\|Michael Smith}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|2}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 08 \|\| {{PDCFlag\|Dimitri Van den Bergh}} \|\| {{dart score\|1\|2}} \|\| '''{{PDCFlagR\|Ryan Searle}}''' \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|2\|3}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Monday, 4 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+\|\- style=text-align:center;
+\| 09 \|\| rowspan=8\|1 \|\| '''{{PDCFlag\|Darius Labanauskas}}''' \|\| {{dart score\|2\|1}} \|\| {{PDCFlagR\|Brendan Dolan}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|3\|0}}
+\|\- style=text-align:center;
+\| 10\|\| {{PDCFlag\|Callan Rydz}} \|\| {{dart score\|0\|2}} \|\| '''{{PDCFlagR\|Jonny Clayton}}''' \|\| {{dart score\|1\|3}} \|\| {{dart score\|0\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 11 \|\| '''{{PDCFlag\|Vincent van der Voort}}''' \|\| {{dart score\|2\|0}} \|\| {{PDCFlagR\|Gabriel Clemens}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|2}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 12 \|\| {{PDCFlag\|Nathan Aspinall}} \|\| {{dart score\|1\|2}} \|\| '''{{PDCFlagR\|Krzysztof Ratajski}}''' \|\| {{dart score\|3\|2}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|1\|3}}
+\|\- style=text-align:center;
+\| 13 \|\| {{PDCFlag\|Gary Anderson}} \|\| {{dart score\|1\|2}} \|\| '''{{PDCFlagR\|Ian White}}''' \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|2\|3}}
+\|\- style=text-align:center;
+\| 14 \|\| {{PDCFlag\|Peter Wright}} \|\| {{dart score\|0\|2}} \|\| '''{{PDCFlagR\|Rob Cross}}''' \|\| {{dart score\|1\|3}} \|\| {{dart score\|2\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 15 \|\| {{PDCFlag\|Michael van Gerwen}} \|\| {{dart score\|0\|2}} \|\| '''{{PDCFlagR\|Danny Noppert}}''' \|\| {{dart score\|2\|3}} \|\| {{dart score\|2\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 16 \|\| '''{{PDCFlag\|Jose de Sousa}}''' \|\| {{dart score\|2\|0}} \|\| {{PDCFlagR\|Glen Durrant}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|1}} \|\| {{n/a}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Tuesday, 5 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;
+\| 17 \|\| rowspan=4\|2 \|\| '''{{PDCFlag\|Ryan Searle}}''' \|\| {{dart score\|3\|1}} \|\| {{PDCFlagR\|Luke Humphries}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|2}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 18 \|\| {{PDCFlag\|James Wade}} \|\| {{dart score\|1\|3}} \|\| '''{{PDCFlagR\|Stephen Bunting}}''' \|\| {{dart score\|0\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|1\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 19 \|\| '''{{PDCFlag\|Gerwyn Price}}''' \|\| {{dart score\|3\|1}} \|\| {{PDCFlagR\|Mervyn King}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|1}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 20 \|\| '''{{PDCFlag\|Dave Chisnall}}''' \|\| {{dart score\|3\|2}} \|\| {{PDCFlagR\|Ross Smith}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|1}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Wednesday, 6 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;
+\| 21 \|\| rowspan=4\|2 \|\| '''{{PDCFlag\|Ian White}}''' \|\| {{dart score\|3\|2}} \|\| {{PDCFlagR\|Darius Labanauskas}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|2}}
+\|\- style=text-align:center;
+\| 22 \|\| {{PDCFlag\|Rob Cross}} \|\| {{dart score\|1\|3}} \|\| '''{{PDCFlagR\|Krzysztof Ratajski}}''' \|\| {{dart score\|0\|3}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|1\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 23 \|\| '''{{PDCFlag\|Danny Noppert}}''' \|\| {{dart score\|3\|0}} \|\| {{PDCFlagR\|Vincent van der Voort}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|2}} \|\| colspan=2{{n/a}}
+\|\- style=text-align:center;
+\| 24 \|\| {{PDCFlag\|Jose de Sousa}} \|\| {{dart score\|1\|3}} \|\| '''{{PDCFlagR\|Jonny Clayton}}''' \|\| {{dart score\|3\|2}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|1\|3}} \|\| {{n/a}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Thursday, 7 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;
+\| 25 \|\| rowspan=4\|QF \|\| '''{{PDCFlag\|Danny Noppert}}''' \|\| {{dart score\|3\|1}} \|\| {{PDCFlagR\|Ian White}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|1}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 26 \|\| {{PDCFlag\|Krzysztof Ratajski}} \|\| {{dart score\|2\|3}} \|\| '''{{PDCFlagR\|Jonny Clayton}}''' \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|1\|3}}
+\|\- style=text-align:center;
+\| 27 \|\| '''{{PDCFlag\|Gerwyn price}}''' \|\| {{dart score\|3\|0}} \|\| {{PDCFlagR\|Dave Chisnall}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|1}} \|\| colspan=2{{n/a}}
+\|\- style=text-align:center;
+\| 28 \|\| '''{{PDCFlag\|Stephen Bunting}}''' \|\| {{dart score\|3\|1}} \|\| {{PDCFlagR\|Ryan Searle}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|2}} \|\| {{n/a}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Friday, 8 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+! width="3%" \| Set 6
+! width="3%" \| Set 7
+\|\- style=text-align:center;
+\| 29 \|\| rowspan=2\|SF \|\| '''{{PDCFlag\|Jonny Clayton}}''' \|\| {{dart score\|4\|1}} \|\| {{PDCFlagR\|Danny Noppert}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|0}} \|\| colspan=2{{n/a}}
+\|\- style=text-align:center;
+\| 30 \|\| '''{{PDCFlag\|Gerwyn Price}}''' \|\| {{dart score\|4\|2}} \|\| {{PDCFlagR\|Stephen Bunting}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|1}} \|\|{{dart score\|3\|2}} \|\| {{dart score\|3\|0}} \|\| {{n/a}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Saturday, 9 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+! width="3%" \| Set 6
+! width="3%" \| Set 7
+! width="3%" \| Set 8
+! width="3%" \| Set 9
+\|\- style=text-align:center;
+\| 31 \|\| F \|\| {{PDCFlag\|Gerwyn Price}} \|\| {{dart score\|1\|5}} \|\| '''{{PDCFlagR\|Jonny Clayton}}''' \|\| {{dart score\|1\|3}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|1\|3}} \|\| colspan=3{{n/a}}
+\|}{{hidden end}}
+
+==Draw==
+{{32TeamBracket
+\| RD1 = {{nowrap\|1='''First round'''
+
+ ''(best of 3 sets)''
+
+ 3–4 October}}
+\| RD2 = {{nowrap\|1='''Second round'''
+
+ ''(best of 5 sets)''
+
+ 5–6 October}}
+\| RD3 = {{nowrap\|1='''Quarter-finals'''
+
+ ''(best of 5 sets)''
+
+ 7 October}}
+\| RD4 = {{nowrap\|1='''Semi-finals'''
+
+ ''(best of 7 sets)''
+
+ 8 October}}
+\| RD5 = {{nowrap\|1='''Final'''
+
+ ''(best of 9 sets)''
+
+ 9 October}}
+\| score-width=20
+\| team-width=220
+\| boldwinner=high
+
+\| RD1-seed01 = 1
+\| RD1-team01 = {{PDCFlag\|Gerwyn Price\|avg=100.82}}
+\| RD1-score01= 2
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Michael Smith\|avg=88.38}}
+\| RD1-score02= 0
+\| RD1-seed03 =
+\| RD1-team03 = {{PDCFlag\|Martijn Kleermaker\|avg=76.45}}
+\| RD1-score03= 0
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Mervyn King\|avg=75.62}}
+\| RD1-score04= 2
+\| RD1-seed05 = 8
+\| RD1-team05 = {{PDCFlag\|Dave Chisnall\|avg=84.37}}
+\| RD1-score05= 2
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Mensur Suljovic\|avg=83.76}}
+\| RD1-score06= 1
+\| RD1-seed07 =
+\| RD1-team07 = {{PDCFlag\|Joe Cullen\|avg=73.54}}
+\| RD1-score07= 0
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|Ross Smith\|avg=91.45}}
+\| RD1-score08= 2
+\| RD1-seed09 = 4
+\| RD1-team09 = {{PDCFlag\|James Wade\|avg=87.12}}
+\| RD1-score09= 2
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Damon Heta\|avg=89.49}}
+\| RD1-score10= 1
+\| RD1-seed11 =
+\| RD1-team11 = {{PDCFlag\|Stephen Bunting\|avg=99.05}}
+\| RD1-score11= 2
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|Daryl Gurney\|avg=77.14}}
+\| RD1-score12= 0
+\| RD1-seed13 = 5
+\| RD1-team13 = {{PDCFlag\|Dimitri Van den Bergh\|avg=94.14}}
+\| RD1-score13= 1
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Ryan Searle\|avg=90.73}}
+\| RD1-score14= 2
+\| RD1-seed15 =
+\| RD1-team15 = {{PDCFlag\|Dirk van Duijvenbode\|avg=80.69}}
+\| RD1-score15= 0
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Luke Humphries\|avg=82.51}}
+\| RD1-score16= 2
+\| RD1-seed17 = 2
+\| RD1-team17 = {{PDCFlag\|Peter Wright\|avg=84.69}}
+\| RD1-score17= 0
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Rob Cross\|avg=85.62}}
+\| RD1-score18= 2
+\| RD1-seed19 =
+\| RD1-team19 = {{PDCFlag\|Nathan Aspinall\|avg=88.72}}
+\| RD1-score19= 1
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Krzysztof Ratajski\|avg=94.26}}
+\| RD1-score20= 2
+\| RD1-seed21 = 7
+\| RD1-team21 = {{PDCFlag\|Jose de Sousa\|avg=78.07}}
+\| RD1-score21= 2
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Glen Durrant\|avg=58.02}}
+\| RD1-score22= 0
+\| RD1-seed23 =
+\| RD1-team23 = {{PDCFlag\|Callan Rydz\|avg=72.72}}
+\| RD1-score23= 0
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Jonny Clayton\|avg=95.10}}
+\| RD1-score24= 2
+\| RD1-seed25 = 3
+\| RD1-team25 = {{PDCFlag\|Michael van Gerwen\|avg=90.55}}
+\| RD1-score25= 0
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Danny Noppert\|avg=96.72}}
+\| RD1-score26= 2
+\| RD1-seed27 =
+\| RD1-team27 = {{PDCFlag\|Vincent van der Voort\|avg=90.47}}
+\| RD1-score27= 2
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Gabriel Clemens\|avg=84.53}}
+\| RD1-score28= 0
+\| RD1-seed29 = 6
+\| RD1-team29 = {{PDCFlag\|Gary Anderson\|avg=77.73}}
+\| RD1-score29= 1
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Ian White\|avg=78.12}}
+\| RD1-score30= 2
+\| RD1-seed31 =
+\| RD1-team31 = {{PDCFlag\|Darius Labanauskas\|avg=85.85}}
+\| RD1-score31= 2
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Brendan Dolan\|avg=90.03}}
+\| RD1-score32= 1
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Gerwyn Price\|avg=93.19}}
+\| RD2-score01= 3
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Mervyn King\|avg=82.65}}
+\| RD2-score02= 1
+\| RD2-seed03 = 8
+\| RD2-team03 = {{PDCFlag\|Dave Chisnall\|avg=91.79}}
+\| RD2-score03= 3
+\| RD2-seed04 =
+\| RD2-team04 = {{PDCFlag\|Ross Smith\|avg=85.47}}
+\| RD2-score04= 2
+\| RD2-seed05 = 4
+\| RD2-team05 = {{PDCFlag\|James Wade\|avg=85.77}}
+\| RD2-score05= 1
+\| RD2-seed06 =
+\| RD2-team06 = {{PDCFlag\|Stephen Bunting\|avg=86.63}}
+\| RD2-score06= 3
+\| RD2-seed07 =
+\| RD2-team07 = {{PDCFlag\|Ryan Searle\|avg=92.87}}
+\| RD2-score07= 3
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Luke Humphries\|avg=87.55}}
+\| RD2-score08= 1
+\| RD2-seed09 =
+\| RD2-team09 = {{PDCFlag\|Rob Cross\|avg=86.86}}
+\| RD2-score09= 1
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Krzysztof Ratajski\|avg=88.04}}
+\| RD2-score10= 3
+\| RD2-seed11 = 7
+\| RD2-team11 = {{PDCFlag\|Jose de Sousa\|avg=92.55}}
+\| RD2-score11= 1
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|Jonny Clayton\|avg=94.95}}
+\| RD2-score12= 3
+\| RD2-seed13 =
+\| RD2-team13 = {{PDCFlag\|Danny Noppert\|avg=91.24}}
+\| RD2-score13= 3
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Vincent van der Voort\|avg=87.14}}
+\| RD2-score14= 0
+\| RD2-seed15 =
+\| RD2-team15 = {{PDCFlag\|Ian White\|avg=88.29}}
+\| RD2-score15= '''3'''
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Darius Labanauskas\|avg=87.53}}
+\| RD2-score16= 2
+\| RD3-seed01 = 1
+\| RD3-team01 = {{PDCFlag\|Gerwyn Price\|avg=87.58}}
+\| RD3-score01= 3
+\| RD3-seed02 = 8
+\| RD3-team02 = {{PDCFlag\|Dave Chisnall\|avg=87.23}}
+\| RD3-score02= 0
+\| RD3-seed03 =
+\| RD3-team03 = {{PDCFlag\|Stephen Bunting\|avg=87.08}}
+\| RD3-score03= 3
+\| RD3-seed04 =
+\| RD3-team04 = {{PDCFlag\|Ryan Searle\|avg=82.54}}
+\| RD3-score04= 1
+\| RD3-seed05 =
+\| RD3-team05 = {{PDCFlag\|Krzysztof Ratajski\|avg=88.28}}
+\| RD3-score05= 2
+\| RD3-seed06 =
+\| RD3-team06 = {{PDCFlag\|Jonny Clayton\|avg=91.44}}
+\| RD3-score06= 3
+\| RD3-seed07 =
+\| RD3-team07 = {{PDCFlag\|Danny Noppert\|avg=95.57}}
+\| RD3-score07= 3
+\| RD3-seed08 =
+\| RD3-team08 = {{PDCFlag\|Ian White\|avg=91.94}}
+\| RD3-score08= 1
+\| RD4-seed01 = 1
+\| RD4-team01 = {{PDCFlag\|Gerwyn Price\|avg=88.99}}
+\| RD4-score01= 4
+\| RD4-seed02 =
+\| RD4-team02 = {{PDCFlag\|Stephen Bunting\|avg=88.18}}
+\| RD4-score02= 2
+\| RD4-seed03 =
+\| RD4-team03 = {{PDCFlag\|Jonny Clayton\|avg=94.82}}
+\| RD4-score03= 4
+\| RD4-seed04 =
+\| RD4-team04 = {{PDCFlag\|Danny Noppert\|avg=89.47}}
+\| RD4-score04= 1
+\| RD5-seed01 = 1
+\| RD5-team01 = {{PDCFlag\|Gerwyn Price\|avg=92.47}}
+\| RD5-score01= 1
+\| RD5-seed02 =
+\| RD5-team02 = {{PDCFlag\|Jonny Clayton\|avg=94.44}}
+\| RD5-score02= 5
+}}
+
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+==External links==
+\*\[https://www.pdc.tv/tournament/boylesports-world-grand-prix Tournament website\]
+
+{{World Grand Prix Darts}}
+{{2021 in PDC darts}}
+
+\[\[Category:World Grand Prix (darts)\]\]
+\[\[Category:2020s in Leicester\]\]
+\[\[Category:Sport in Leicester\]\]
+\[\[Category:2021 in darts\|World Grand Prix\]\]
+\[\[Category:2021 in English sport\|World Grand Prix (darts)\]\]
+\[\[Category:October 2021 sports events in the United Kingdom\|World Grand Prix\]\]

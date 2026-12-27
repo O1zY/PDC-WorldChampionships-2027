@@ -1,0 +1,528 @@
+{{infobox individual darts tournament
+\|tournament\_name = 2023 Blåkläder Belgian Darts Open
+\|image =
+\|dates = 5–7 May 2023
+\|venue = Oktoberhallen
+\|location = \[\[Wieze\]\], Belgium
+\|country =
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+\|prize\_fund = £175,000
+\|winners\_share = £30,000
+\|nine\_dart =
+\|high\_checkout = {{ubl\|'''167'''\|\[\[Matt Campbell (darts player)\|Matt Campbell\]\]}}
+\|winner = {{PDCFlag\|Michael van Gerwen\|b=1}}
+\|prev = \[\[2023 Dutch Darts Championship\|Event 6\]\]
+\|next = \[\[2023 Czech Darts Open\|Event 8\]\]
+}}
+The '''2023 Belgian Darts Open''', known as the '''2023 Blåkläder Belgian Darts Open''' for sponsorship reasons, was a professional \[\[darts\]\] tournament that took place at the Oktoberhallen in \[\[Wieze\]\], Belgium from 5–7 May 2023. It was the seventh of thirteen \[\[PDC European Tour\|European Tour\]\] events on the \[\[2023 PDC Pro Tour\]\]. It featured a field of 48 players and £175,000 in prize money, with £30,000 going to the winner.
+
+\[\[Dave Chisnall\]\] was the defending champion, defeating \[\[Andrew Gilding\]\] 8–6 in the \[\[2022 Belgian Darts Open\|2022 final\]\], {{cite web\|url=https://www.pdc.tv/news/2022/09/25/nine-dart-chisnall-ends-title-drought-belgian-darts-open\|archive-url=https://web.archive.org/web/20220925224241/https://www.pdc.tv/news/2022/09/25/nine-dart-chisnall-ends-title-drought-belgian-darts-open\|url-status=dead\|archive-date=September 25, 2022\|title=Nine-dart Chisnall ends title drought at Belgian Darts Open\|publisher=\[\[Professional Darts Corporation\]\]\|last=Phillips\|first=Josh\|date=25 September 2022\|accessdate=6 August 2025}} but he was defeated 6–4 to \[\[Josh Rock\]\] in the third round.
+
+\[\[Michael van Gerwen\]\] won his first European Tour title of 2023 by defeating \[\[Luke Humphries\]\] 8–6 in the final. {{cite web\|url=https://www.pdc.tv/news/2023/05/07/van-gerwen-ends-title-drought-blaklader-belgian-darts-open-success\|archive-url=https://web.archive.org/web/20230508025422/https://www.pdc.tv/news/2023/05/07/van-gerwen-ends-title-drought-blaklader-belgian-darts-open-success\|url-status=dead\|archive-date=May 8, 2023\|title=Van Gerwen ends title drought with Blåkläder Belgian Darts Open success\|publisher=\[\[Professional Darts Corporation\]\]\|last=Allen\|first=Dave\|date=7 May 2023\|accessdate=6 August 2025}}
+
+==Prize money==
+The prize money was increased for the first time in 4 years for all European Tours:{{Cite web \|last=Phillips \|first=Josh \|date=15 February 2023 \|title=Cazoo UK Open & European Tour prize fund increases announced \|url=https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|archive-url=https://web.archive.org/web/20230215182906/https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|url-status=dead \|archive-date=February 15, 2023 \|publisher=PDC}}
+
+{\| class="wikitable"
+! colspan=2 \| Stage (num. of players)
+!Prize money
+\|-
+\|'''Winner'''
+\| align=center \| (1)
+\| align=center \| £30,000
+\|-
+\|'''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £12,000
+\|-
+\|'''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £8,500
+\|-
+\|'''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £6,000
+\|-
+\|'''Third round losers'''
+\| align=center \| (8)
+\| align=center \| £4,000
+\|-
+\|'''Second round losers'''
+\| align=center \| (16)
+\| align=center \| £2,500\*
+\|-
+\|'''First round losers'''
+\| align=center \| (16)
+\| align=center \| £1,250
+\|-
+! colspan=3 \|
+\|-
+\|'''Total'''
+\| align=center colspan=2 \| £175,000
+\|}
+
+\\* Seeded players who lost in the second round of the event were not credited with prize money on any Order of Merit. A player who qualified as a qualifier, but later became a seed due to the withdrawal of one or more other players was credited with their prize money on all Orders of Merit regardless of how far they progressed in the event.{{cite web \| url=https://www.pdc.tv/pdc-order-merit-rules \| title=PDC Order of Merit Rules \| PDC }}
+
+==Qualification and format==
+The top 16 entrants from the \[\[PDC Order of Merit#Secondary Orders of Merit\|PDC Pro Tour Order of Merit\]\] on 9 March 2023 automatically qualified for the event and were seeded into the second round. {{cite web\|url=https://www.pdc.tv/news/2023/03/09/players-championships-7-8-entries-and-et7-8-seeds-confirmed\|archive-url=https://web.archive.org/web/20230310104941/https://www.pdc.tv/news/2023/03/09/players-championships-7-8-entries-and-et7-8-seeds-confirmed\|url-status=dead\|archive-date=March 10, 2023\|title=Players Championships 7-8 entries and & ET7-8 seeds confirmed\|publisher=\[\[Professional Darts Corporation\]\]\|last=Gorton\|first=Josh\|date=9 March 2023\|accessdate=6 August 2025}}
+
+The remaining 32 places went to players from six qualifying events – 24 from the Tour Card Holder Qualifier (held on 21 March), two from the Associate Member Qualifier, the two highest-ranked Belgians automatically qualified, alongside two from the Host Nation Qualifier, one from the Nordic & Baltic Associate Member Qualifier, and one from the East European Associate Member Qualifier.
+
+On 4 May, it was announced that Cameron Menzies had withdrawn due to injury, and was replaced by Gabriel Clemens, who was top of the Reserve List Qualifiers. {{cite web\|url=https://www.pdc.tv/news/2023/05/04/2023-blaklader-belgian-darts-open-draw-schedule\|archive-url=https://web.archive.org/web/20230504115142/https://www.pdc.tv/news/2023/05/04/2023-blaklader-belgian-darts-open-draw-schedule\|url-status=dead\|archive-date=May 4, 2023\|title=2023 Blåkläder Belgian Darts Open draw & schedule\|publisher=\[\[Professional Darts Corporation\]\]\|last=Gorton\|first=Josh\|date=4 May 2023\|accessdate=6 August 2025}}
+
+The following players took part in the tournament:
+{{col-begin}}
+{{col-break}}
+:'''Top 16'''
+\# {{PDCFlag\|Luke Humphries}} ''(runner-up)''
+\# {{PDCFlag\|Dave Chisnall}} ''(third round)''
+\# {{PDCFlag\|Michael van Gerwen\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Damon Heta}} ''(third round)''
+\# {{PDCFlag\|Dirk van Duijvenbode}} ''(semi-finals)''
+\# {{PDCFlag\|Rob Cross}} ''(third round)''
+\# {{PDCFlag\|Michael Smith}} ''(quarter-finals)''
+\# {{PDCFlag\|Nathan Aspinall}} ''(quarter-finals)''
+\# {{PDCFlag\|Danny Noppert}} ''(third round)''
+\# {{PDCFlag\|Peter Wright}} ''(second round)''
+\# {{PDCFlag\|Ryan Searle}} ''(second round)''
+\# {{PDCFlag\|Joe Cullen}} ''(second round)''
+\# {{PDCFlag\|Jonny Clayton}} ''(quarter-finals)''
+\# {{PDCFlag\|Martin Schindler}} ''(third round)''
+\# {{PDCFlag\|Josh Rock}} ''(semi-finals)''
+\# {{PDCFlag\|Andrew Gilding}} ''(second round)''
+{{col-break}}
+:'''Tour Card Qualifier'''
+:\\* {{PDCFlag\|Krzysztof Ratajski}} ''(first round)''
+:\\* {{PDCFlag\|Bradley Brooks}} ''(second round)''
+:\\* {{PDCFlag\|Jose de Sousa}} ''(second round)''
+:\\* {{PDCFlag\|Jeff Smith}} ''(first round)''
+:\\* {{PDCFlag\|Daryl Gurney}} ''(second round)''
+:\\* {{PDCFlag\|Ricky Evans}} ''(second round)''
+:\\* {{PDCFlag\|Jermaine Wattimena}} ''(first round)''
+:\\* {{PDCFlag\|Ross Smith}} ''(first round)''
+:\\* {{PDCFlag\|Gary Anderson}} ''(quarter-finals)''
+:\\* {{PDCFlag\|Robert Owen}} ''(first round)''
+:\\* {{PDCFlag\|Dylan Slevin}} ''(first round)''
+:\\* {{PDCFlag\|Graham Usher}} ''(first round)''
+:\\* {{PDCFlag\|Richard Veenstra}} ''(first round)''
+:\\* {{PDCFlag\|James Wade}} ''(first round)''
+:\\* {{PDCFlag\|Keane Barry}} ''(second round)''
+:\\* {{PDCFlag\|Ian White}} ''(first round)''
+:\\* {{PDCFlag\|Damian Mol}} ''(second round)''
+:\\* {{PDCFlag\|Callan Rydz}} ''(first round)''
+:\\* {{PDCFlag\|Raymond van Barneveld}} ''(second round)''
+:\\* {{PDCFlag\|Chris Dobey}} ''(second round)''
+:\\* {{PDCFlag\|Matt Campbell}} ''(third round)''
+:\\* {{PDCFlag\|Martijn Kleermaker}} ''(second round)''
+:\\* {{PDCFlag\|Ted Evetts}} ''(second round)''
+
+{{col-break}}
+:'''Associate Member Qualifier'''
+:\\* {{PDCFlag\|Stefan Bellmont}} ''(second round)''
+:\\* {{PDCFlag\|Sven Hilling}} ''(first round)''
+
+:'''Highest ranking Belgians'''
+:\\* {{PDCFlag\|Dimitri van den Bergh}} ''(second round)''
+:\\* {{PDCFlag\|Kim Huybrechts}} ''(first round)''
+
+:'''Host Nation Qualifier'''
+:\\* {{PDCFlag\|Francois Schweyen}} ''(first round)''
+:\\* {{PDCFlag\|Andy Baetens}} ''(third round)''
+
+:'''Nordic & Baltic Qualifier'''
+:\\* {{PDCFlag\|Dennis Nilsson}} ''(first round)''
+
+:'''East European Qualifier'''
+:\\* {{PDCFlag\|Dalibor Smolik}} ''(first round)''
+
+:'''Reserve List Qualifier'''
+:\\* {{PDCFlag\|Gabriel Clemens}} ''(third round)''
+
+{{col-end}}
+
+==Draw==
+The draw was confirmed on 4 May.
+
+{{48TeamBracket
+\| RD1-shift = -1
+\| RD1='''First round'''
+
+''(best of 11 legs)''
+
+21 April
+\| RD2='''Second round'''
+
+''(best of 11 legs)''
+
+22 April
+\| RD3='''Third round'''
+
+''(best of 11 legs)''
+
+23 April
+\| RD4='''Quarter-finals'''
+
+''(best of 11 legs)''
+
+23 April
+\| RD5='''Semi-finals'''
+
+''(best of 13 legs)''
+
+23 April
+\| RD6='''Final'''
+
+''(best of 15 legs)''
+
+23 April
+
+\| group1=
+\| group2=
+\| group3=
+\| group4=
+
+\| seed-width=
+\| team-width=220
+\| score-width=20
+\| boldwinner=high
+
+\| RD1-seed01 =
+\| RD1-team01 = {{PDCFlag\|Bradley Brooks\|avg=95.18}}
+\| RD1-score01= 6
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Richard Veenstra\|avg=93.11}}
+\| RD1-score02= 3
+
+\| RD1-seed03 =
+\| RD1-team03 = {{PDCFlag\|Jermaine Wattimena\|avg=93.90}}
+\| RD1-score03= 3
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Andy Baetens\|avg=92.88}}
+\| RD1-score04= 6
+
+\| RD1-seed05 =
+\| RD1-team05 = {{PDCFlag\|Martijn Kleermaker\|avg=85.95}}
+\| RD1-score05= 6
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Ross Smith\|avg=91.25}}
+\| RD1-score06= 4
+
+\| RD1-seed07 =
+\| RD1-team07 = {{PDCFlag\|Dennis Nilsson\|avg=83.11}}
+\| RD1-score07= 2
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|Ted Evetts\|avg=92.13}}
+\| RD1-score08= 6
+
+\| RD1-seed09 =
+\| RD1-team09 = {{PDCFlag\|Jeff Smith\|avg=86.52}}
+\| RD1-score09= 5
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Damian Mol\|avg=88.75}}
+\| RD1-score10= 6
+
+\| RD1-seed11 =
+\| RD1-team11 = {{PDCFlag\|Sven Hilling\|avg=75.72}}
+\| RD1-score11= 1
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|Keane Barry\|avg=88.11}}
+\| RD1-score12= 6
+
+\| RD1-seed13 =
+\| RD1-team13 = {{PDCFlag\|James Wade\|avg=88.33}}
+\| RD1-score13= 3
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Raymond van Barneveld\|avg=90.61}}
+\| RD1-score14= 6
+
+\| RD1-seed15 =
+\| RD1-team15 = {{PDCFlag\|Callan Rydz\|avg=86.61}}
+\| RD1-score15= 3
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Matt Campbell\|avg=92.85}}
+\| RD1-score16= 6
+
+\| RD1-seed17 =
+\| RD1-team17 = {{PDCFlag\|Kim Huybrechts\|avg=87.86}}
+\| RD1-score17= 0
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Ricky Evans\|avg=99.10}}
+\| RD1-score18= 6
+
+\| RD1-seed19 =
+\| RD1-team19 = {{PDCFlag\|Dalibor Smolik\|avg=80.34}}
+\| RD1-score19= 3
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Chris Dobey\|avg=89.18}}
+\| RD1-score20= 6
+
+\| RD1-seed21 =
+\| RD1-team21 = {{PDCFlag\|Dimitri van den Bergh\|avg=94.54}}
+\| RD1-score21= 6
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Ian White\|avg=95.79}}
+\| RD1-score22= 1
+
+\| RD1-seed23 = Alt
+\| RD1-team23 = {{PDCFlag\|Gabriel Clemens\|avg=95.94}}
+\| RD1-score23= 6
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Graham Usher\|avg=93.34}}
+\| RD1-score24= 0
+
+\| RD1-seed25 =
+\| RD1-team25 = {{PDCFlag\|Francois Schweyen\|avg=82.31}}
+\| RD1-score25= 3
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Jose de Sousa\|avg=90.55}}
+\| RD1-score26= 6
+
+\| RD1-seed27 =
+\| RD1-team27 = {{PDCFlag\|Daryl Gurney\|avg=94.73}}
+\| RD1-score27= 6
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Dylan Slevin\|avg=90.96}}
+\| RD1-score28= 3
+
+\| RD1-seed29 =
+\| RD1-team29 = {{PDCFlag\|Robert Owen\|avg=83.35}}
+\| RD1-score29= 4
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Stefan Bellmont\|avg=91.88}}
+\| RD1-score30= 6
+
+\| RD1-seed31 =
+\| RD1-team31 = {{PDCFlag\|Gary Anderson\|avg=98.41}}
+\| RD1-score31= 6
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Krzysztof Ratajski\|avg=86.69}}
+\| RD1-score32= 1
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Luke Humphries\|avg=100.96}}
+\| RD2-score01= 6
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Bradley Brooks\|avg=98.23}}
+\| RD2-score02= 5
+
+\| RD2-seed03 = 16
+\| RD2-team03 = {{PDCFlag\|Andrew Gilding\|avg=94.50}}
+\| RD2-score03= 2
+\| RD2-seed04 =
+\| RD2-team04 = {{PDCFlag\|Andy Baetens\|avg=98.85}}
+\| RD2-score04= 6
+
+\| RD2-seed05 = 8
+\| RD2-team05 = {{PDCFlag\|Nathan Aspinall\|avg=100.82}}
+\| RD2-score05= 6
+\| RD2-seed06 =
+\| RD2-team06 = {{PDCFlag\|Martijn Kleermaker\|avg=92.00}}
+\| RD2-score06= 1
+
+\| RD2-seed07 = 9
+\| RD2-team07 = {{PDCFlag\|Danny Noppert\|avg=95.32}}
+\| RD2-score07= 6
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Ted Evetts\|avg=91.47}}
+\| RD2-score08= 4
+
+\| RD2-seed09 = 4
+\| RD2-team09 = {{PDCFlag\|Damon Heta\|avg=88.35}}
+\| RD2-score09= 6
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Damian Mol\|avg=83.78}}
+\| RD2-score10= 3
+
+\| RD2-seed11 = 13
+\| RD2-team11 = {{PDCFlag\|Jonny Clayton\|avg=100.05}}
+\| RD2-score11= 6
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|Keane Barry\|avg=94.64}}
+\| RD2-score12= 3
+
+\| RD2-seed13 = 5
+\| RD2-team13 = {{PDCFlag\|Dirk van Duijvenbode\|avg=91.63}}
+\| RD2-score13= 6
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Raymond van Barneveld\|avg=91.76}}
+\| RD2-score14= 3
+
+\| RD2-seed15 = 12
+\| RD2-team15 = {{PDCFlag\|Joe Cullen\|avg=94.32}}
+\| RD2-score15= 3
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Matt Campbell\|avg=103.49}}
+\| RD2-score16= 6
+
+\| RD2-seed17 = 2
+\| RD2-team17 = {{PDCFlag\|Dave Chisnall\|avg=100.01}}
+\| RD2-score17= 6
+\| RD2-seed18 =
+\| RD2-team18 = {{PDCFlag\|Ricky Evans\|avg=92.50}}
+\| RD2-score18= 2
+
+\| RD2-seed19 = 15
+\| RD2-team19 = {{PDCFlag\|Josh Rock\|avg=107.11}}
+\| RD2-score19= 6
+\| RD2-seed20 =
+\| RD2-team20 = {{PDCFlag\|Chris Dobey\|avg=104.39}}
+\| RD2-score20= 2
+
+\| RD2-seed21 = 7
+\| RD2-team21 = {{PDCFlag\|Michael Smith\|avg=102.03}}
+\| RD2-score21= 6
+\| RD2-seed22 =
+\| RD2-team22 = {{PDCFlag\|Dimitri van den Bergh\|avg=94.68}}
+\| RD2-score22= 2
+
+\| RD2-seed23 = 10
+\| RD2-team23 = {{PDCFlag\|Peter Wright\|avg=95.83}}
+\| RD2-score23= 5
+\| RD2-seed24 = Alt
+\| RD2-team24 = {{PDCFlag\|Gabriel Clemens\|avg=103.27}}
+\| RD2-score24= 6
+
+\| RD2-seed25 = 3
+\| RD2-team25 = {{PDCFlag\|Michael van Gerwen\|avg=100.61}}
+\| RD2-score25= 6
+\| RD2-seed26 =
+\| RD2-team26 = {{PDCFlag\|Jose de Sousa\|avg=90.95}}
+\| RD2-score26= 5
+
+\| RD2-seed27 = 14
+\| RD2-team27 = {{PDCFlag\|Martin Schindler\|avg=90.83}}
+\| RD2-score27= 6
+\| RD2-seed28 =
+\| RD2-team28 = {{PDCFlag\|Daryl Gurney\|avg=88.68}}
+\| RD2-score28= 1
+
+\| RD2-seed29 = 6
+\| RD2-team29 = {{PDCFlag\|Rob Cross\|avg=90.64}}
+\| RD2-score29= 6
+\| RD2-seed30 =
+\| RD2-team30 = {{PDCFlag\|Stefan Bellmont\|avg=89.90}}
+\| RD2-score30= 4
+
+\| RD2-seed31 = 11
+\| RD2-team31 = {{PDCFlag\|Ryan Searle\|avg=98.06}}
+\| RD2-score31= 2
+\| RD2-seed32 =
+\| RD2-team32 = {{PDCFlag\|Gary Anderson\|avg=104.86}}
+\| RD2-score32= 6
+
+\| RD3-seed01 = 1
+\| RD3-team01 = {{PDCFlag\|Luke Humphries\|avg=99.06\|surname=1}}
+\| RD3-score01= 6
+\| RD3-seed02 =
+\| RD3-team02 = {{PDCFlag\|Andy Baetens\|avg=102.35\|surname=1}}
+\| RD3-score02= 5
+
+\| RD3-seed03 = 8
+\| RD3-team03 = {{PDCFlag\|Nathan Aspinall\|avg=91.57\|surname=1}}
+\| RD3-score03= 6
+\| RD3-seed04 = 9
+\| RD3-team04 = {{PDCFlag\|Danny Noppert\|avg=94.85\|surname=1}}
+\| RD3-score04= 4
+
+\| RD3-seed05 = 4
+\| RD3-team05 = {{PDCFlag\|Damon Heta\|avg=99.35\|surname=1}}
+\| RD3-score05= 3
+\| RD3-seed06 = 13
+\| RD3-team06 = {{PDCFlag\|Jonny Clayton\|avg=100.72\|surname=1}}
+\| RD3-score06= 6
+
+\| RD3-seed07 = 5
+\| RD3-team07 = {{PDCFlag\|Dirk van Duijvenbode\|avg=93.40\|surname=van Duijvenbode}}
+\| RD3-score07= 6
+\| RD3-seed08 =
+\| RD3-team08 = {{PDCFlag\|Matt Campbell\|avg=88.18\|surname=1}}
+\| RD3-score08= 3
+
+\| RD3-seed09 = 2
+\| RD3-team09 = {{PDCFlag\|Dave Chisnall\|avg=93.56\|surname=1}}
+\| RD3-score09= 4
+\| RD3-seed10 = 15
+\| RD3-team10 = {{PDCFlag\|Josh Rock\|avg=103.64\|surname=1}}
+\| RD3-score10= 6
+
+\| RD3-seed11 = 7
+\| RD3-team11 = {{PDCFlag\|Michael Smith\|avg=93.34\|surname=1}}
+\| RD3-score11= 6
+\| RD3-seed12 = Alt
+\| RD3-team12 = {{PDCFlag\|Gabriel Clemens\|avg=96.20\|surname=1}}
+\| RD3-score12= 4
+
+\| RD3-seed13 = 3
+\| RD3-team13 = {{PDCFlag\|Michael van Gerwen\|avg=97.06\|surname=van Gerwen}}
+\| RD3-score13= 6
+\| RD3-seed14 = 14
+\| RD3-team14 = {{PDCFlag\|Martin Schindler\|avg=94.30\|surname=1}}
+\| RD3-score14= 5
+
+\| RD3-seed15 = 6
+\| RD3-team15 = {{PDCFlag\|Rob Cross\|avg=85.27\|surname=1}}
+\| RD3-score15= 2
+\| RD3-seed16 =
+\| RD3-team16 = {{PDCFlag\|Gary Anderson\|avg=94.08\|surname=1}}
+\| RD3-score16= 6
+
+\| RD4-seed01 = 1
+\| RD4-team01 = {{PDCFlag\|Luke Humphries\|avg=96.73\|surname=1}}
+\| RD4-score01= 6
+\| RD4-seed02 = 8
+\| RD4-team02 = {{PDCFlag\|Nathan Aspinall\|avg=93.42\|surname=1}}
+\| RD4-score02= 2
+
+\| RD4-seed03 = 13
+\| RD4-team03 = {{PDCFlag\|Jonny Clayton\|avg=99.98\|surname=1}}
+\| RD4-score03= 4
+\| RD4-seed04 = 5
+\| RD4-team04 = {{PDCFlag\|Dirk van Duijvenbode\|avg=93.64\|surname=van Duijvenbode}}
+\| RD4-score04= 6
+
+\| RD4-seed05 = 15
+\| RD4-team05 = {{PDCFlag\|Josh Rock\|avg=95.83\|surname=1}}
+\| RD4-score05= 6
+\| RD4-seed06 = 7
+\| RD4-team06 = {{PDCFlag\|Michael Smith\|avg=93.26\|surname=1}}
+\| RD4-score06= 1
+
+\| RD4-seed07 = 3
+\| RD4-team07 = {{PDCFlag\|Michael van Gerwen\|avg=101.02\|surname=van Gerwen}}
+\| RD4-score07= 6
+\| RD4-seed08 =
+\| RD4-team08 = {{PDCFlag\|Gary Anderson\|avg=81.84\|surname=1}}
+\| RD4-score08= 1
+
+\| RD5-seed01 = 1
+\| RD5-team01 = {{PDCFlag\|Luke Humphries\|avg=90.23\|surname=1}}
+\| RD5-score01= 7
+\| RD5-seed02 = 5
+\| RD5-team02 = {{PDCFlag\|Dirk van Duijvenbode\|avg=84.88\|surname=van Duijvenbode}}
+\| RD5-score02= 6
+
+\| RD5-seed03 = 15
+\| RD5-team03 = {{PDCFlag\|Josh Rock\|avg=95.32\|surname=1}}
+\| RD5-score03= 3
+\| RD5-seed04 = 3
+\| RD5-team04 = {{PDCFlag\|Michael van Gerwen\|avg=102.98\|surname=van Gerwen}}
+\| RD5-score04= 7
+
+\| RD6-seed01 = 1
+\| RD6-team01 = {{PDCFlag\|Luke Humphries\|avg=101.03\|surname=1}}
+\| RD6-score01= 6
+\| RD6-seed02 = 3
+\| RD6-team02 = {{PDCFlag\|Michael van Gerwen\|avg=99.69\|surname=van Gerwen}}
+\| RD6-score02= 8
+}}
+
+==References==
+{{reflist}}
+
+{{2023 in PDC darts}}
+
+{{DEFAULTSORT:Belgian Darts Open 2023}}
+\[\[Category:2023 PDC European Tour\]\]
+\[\[Category:May 2023 sports events in Belgium\]\]
+\[\[Category:Belgian Darts Open\]\]

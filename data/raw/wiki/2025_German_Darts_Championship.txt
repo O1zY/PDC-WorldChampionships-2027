@@ -1,0 +1,532 @@
+{{infobox individual darts tournament
+\|tournament\_name = 2025 Elten Safety Shoes German Darts Championship
+\|image =
+\|dates = 17–19 October 2025
+\|venue = Halle 39
+\|location= \[\[Hildesheim\]\], Germany
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+\|prize\_fund = £175,000
+\|winners\_share = £30,000
+\|nine\_dart = \[\[Dirk van Duijvenbode\]\]
+\|high\_checkout = '''170''' \[\[Gian van Veen\]\]
+\|winner = '''{{flagathlete\|\[\[Nathan Aspinall\]\]\|ENG}}'''
+\|prev = \[\[2025 Swiss Darts Trophy\|Event 13\]\]
+}}
+
+The '''2025 German Darts Championship''' (known for sponsorship reasons as the '''2025 Elten Safety Shoes German Darts Championship''') was the fourteenth of fourteen \[\[PDC European Tour\]\] events on the \[\[2025 PDC Pro Tour\]\]. The tournament was held at the Halle 39, \[\[Hildesheim\]\], Germany, from 17 to 19 October 2025.{{cite web \|title=Elten Safety Shoes German Darts Championship 2025 \|url=https://www.pdc-europe.tv/tournaments/et-2025-en/german-darts-championship-2025/ \|access-date=6 September 2025 \|website=PDC Europe}}{{Cite web \|title=German Darts Championship 2025 - PDPA \|url=https://pdpa.co.uk/event/german-darts-championship-2025/ \|access-date=6 September 2025 \|website=\[\[Professional Darts Players Association\]\]}} It featured a field of 48 players and £175,000 in prize money, with £30,000 going to the winner.
+
+\[\[Peter Wright (darts player)\|Peter Wright\]\] was the defending champion after defeating \[\[Luke Littler\]\] 8–5 in \[\[2024 German Darts Championship\|the 2024 final\]\].{{cite web \|date=1 September 2024 \|title=Peter Wright stuns Luke Littler with emotional German Darts Championship comeback\|url=https://www.skysports.com/darts/news/12288/13208226/peter-wright-stuns-luke-littler-with-emotional-german-darts-championship-comeback \|access-date=5 September 2025 \|website=\[\[Sky Sports\]\]}} However, he lost 6–5 to \[\[Dirk van Duijvenbode\]\] in the quarter-finals.
+
+\[\[Nathan Aspinall\]\] won the tournament, his third European Tour title, by defeating Van Duijvenbode 8–6 in the final. Van Duijvenbode hit a \[\[nine-dart finish\]\] in his first-round win against \[\[Karel Sedláček\]\].
+
+==Prize money==
+The prize fund remained at £175,000, with £30,000 to the winner:{{cite web \|title=German Darts Championship 2025 \|url=https://mastercaller.com/tournaments/german-darts-championship/2025 \|website=Mastercaller}}
+
+{\| class="wikitable"
+! colspan="2" \|Stage (num. of players)
+!Prize money
+\|-
+\|'''Winner'''
+\| align="center" \|(1)
+\| align="center" \|£30,000
+\|-
+\|'''Runner-up'''
+\| align="center" \|(1)
+\| align="center" \|£12,000
+\|-
+\|'''Semi-finalists'''
+\| align="center" \|(2)
+\| align="center" \|£8,500
+\|-
+\|'''Quarter-finalists'''
+\| align="center" \|(4)
+\| align="center" \|£6,000
+\|-
+\|'''Third round losers'''
+\| align="center" \|(8)
+\| align="center" \|£4,000
+\|-
+\|'''Second round losers'''
+\| align="center" \|(16)
+\| align="center" \|£2,500\*
+\|-
+\|'''First round losers'''
+\| align="center" \|(16)
+\| align="center" \|£1,250\*
+\|-
+! colspan="3" \|
+\|-
+\|'''Total'''
+\| colspan="2" align="center" \|£175,000
+\|}
+
+\\* Pre-qualified players from the Orders of Merit who lose in their first match of the event shall not be credited with prize money on any Order of Merit. A player who qualifies as a qualifier, but later becomes a seed due to the withdrawal of one or more other players shall be credited with their prize money on all Orders of Merit regardless of how far they progress in the event.{{cite web \|title=PDC Order of Merit Rules {{!}} 2025 PDC Order of Merit Rules, as at January 13 2025. \|url=https://www.pdc.tv/pdc-order-merit-rules-1 \|publisher=PDC}}
+
+==Qualification and format==
+In a change from the previous year, the top 16 on the two-year main \[\[PDC Order of Merit\]\] ranking were \[\[seeding (sports)\|seeded\]\] and entered the tournament in the second round, while the 16 qualifiers from the one-year \[\[PDC Pro Tour Order of Merit\]\] ranking entered in the first round.{{cite web \|last=Shaw \|first=Jamie \|date=13 January 2025 \|title=PDC confirm further controversial changes to European Tour criteria in 2025 \|url=https://www.live-darts.com/pdc-darts-news/european-tour/pdc-confirm-further-changes-to-euro-tour-criteria/ \|website=Live Darts \|access-date=5 February 2025}}{{cite web \|last=Gill \|first=Samuel \|date=13 January 2025 \|title=PDC European Tour rules change again in controversial move seeming to protect big names \|url=https://dartsnews.com/pdc/pdc-european-tour-rules-change-again-in-controversial-move-seeming-to-protect-big-names \|website=Darts News \|access-date=5 February 2025 \|archive-url=https://web.archive.org/web/20250115135120/https://dartsnews.com/pdc/pdc-european-tour-rules-change-again-in-controversial-move-seeming-to-protect-big-names \|archive-date=15 January 2025 \|url-status=dead}}{{Cite web \|date=13 January 2025 \|title=2025 PDC Order of Merit Rules confirmed \|url=https://www.pdc.tv/news/2025/january/13/2025-pdc-order-merit-rules-confirmed \|publisher=\[\[Professional Darts Corporation\]\]}} In another change, the 16 Pro Tour Order of Merit qualifiers were drawn against one of the 16 other qualifiers in the first round.
+
+The seedings were confirmed on 5 September.{{cite web \|last=Gorton \|first=Josh \|date=5 September 2025 \|title=2025 ET13-14 Seeds & Tour Card Holder qualifier entries confirmed \|url=https://www.pdc.tv/news/2025/september/05/2025-et13-14-seeds-tour-card-holder-qualifier-entries-confirmed \|website=Professional Darts Corporation}} The remaining 16 places went to players from four qualifying events – 10 from the Tour Card Holder Qualifier (held on 11 September),{{cite web \|date=11 September 2025 \|title=PDC ET14 Tour Card Holder Qualifier \|url=https://tv.dartconnect.com/event/pdceutcq25et14/matches \|website=DartConnect}} four from the Host Nation Qualifier (held on 18 May),{{cite web \|date=18 May 2025 \|title=PDC ET14 Host Nation Qualifier \|url=https://tv.dartconnect.com/event/pdc25et14hnq/matches \|website=DartConnect}} one from the Nordic & Baltic Associate Member Qualifier (held on 2 August),{{cite web \|date=2 August 2025 \|title=PDCNB 2025 Tour ET14 Qualifier Final \|url=https://recap.dartconnect.com/matches/688e74fdf4fc02e124e765ab \|website=DartConnect}} and one from the East European Associate Member Qualifier (held on 10 August).{{cite web \|date=10 August 2025 \|title=PDC ET14 E. Europe Qualifier \|url=https://tv.dartconnect.com/event/pdceeu25et14q/matches \|website=DartConnect}}
+
+\[\[Luke Littler\]\] withdrew before the Tour Card Qualifier and was replaced by \[\[Krzysztof Ratajski\]\] from the Pro Tour Order of Merit. \[\[Luke Humphries\]\], \[\[Michael van Gerwen\]\], \[\[Gary Anderson (darts player)\|Gary Anderson\]\] and \[\[Callan Rydz\]\] withdrew at a later date and were replaced by \[\[Gabriel Clemens\]\], \[\[Ricky Evans (darts player)\|Ricky Evans\]\], \[\[Jeffrey de Graaf\]\] and \[\[Keane Barry\]\] from the reserve list. \[\[Martin Schindler\]\], \[\[Gian van Veen\]\], \[\[Mike De Decker\]\] and \[\[Ryan Searle (darts player)\|Ryan Searle\]\] moved up into the seeded positions as 13th, 14th, 15th and 16th seeds respectively.{{Cite web \|last=Gorton \|first=Josh \|date=16 October 2025 \|title=2025 Elten Safety Shoes German Darts Championship draw & schedule \|url=https://www.pdc.tv/news/2025/october/16/2025-elten-safety-shoes-german-darts-championship-draw-schedule \|website=Professional Darts Corporation \|access-date=16 October 2025}}
+
+The following players are taking part in the tournament:
+{{col-begin}}
+{{col-break}}
+:'''Seeded Players'''
+\# {{PDCFlag\|Stephen Bunting}} ''(second round)''
+\# {{PDCFlag\|James Wade}} ''(second round)''
+\# {{PDCFlag\|Jonny Clayton}} ''(third round)''
+\# {{PDCFlag\|Chris Dobey}} ''(second round)''
+\# {{PDCFlag\|Rob Cross}} ''(second round)''
+\# {{PDCFlag\|Gerwyn Price}} ''(third round)''
+\# {{PDCFlag\|Damon Heta}} ''(second round)''
+\# {{PDCFlag\|Josh Rock}} ''(second round)''
+\# {{PDCFlag\|Dave Chisnall}} ''(quarter-finals)''
+\# {{PDCFlag\|Ross Smith}} ''(second round)''
+\# {{PDCFlag\|Danny Noppert}} ''(quarter-finals)''
+\# {{PDCFlag\|Peter Wright}} ''(quarter-finals)''
+\# {{PDCFlag\|Martin Schindler}} ''(third round)''
+\# {{PDCFlag\|Gian Van Veen}} ''(semi-finals)''
+\# {{PDCFlag\|Mike De Decker}} ''(second round)''
+\# {{PDCFlag\|Ryan Searle}} ''(second round)''
+{{col-break}}
+:'''Pro Tour Order of Merit Qualifiers'''
+:\\* {{PDCFlag\|Wessel Nijman}} ''(third round)''
+:\\* {{PDCFlag\|Cameron Menzies}} ''(third round)''
+:\\* {{PDCFlag\|Nathan Aspinall\|b=1}} '''(champion)'''
+:\\* {{PDCFlag\|Jermaine Wattimena}} ''(quarter-finals)''
+:\\* {{PDCFlag\|Dirk van Duijvenbode}} ''(runner-up)''
+:\\* {{PDCFlag\|Daryl Gurney}} ''(first round)''
+:\\* {{PDCFlag\|Luke Woodhouse}} ''(second round)''
+:\\* {{PDCFlag\|Andrew Gilding}} ''(first round)''
+:\\* {{PDCFlag\|Ryan Joyce}} ''(third round)''
+:\\* {{PDCFlag\|Raymond van Barneveld}} ''(second round)''
+:\\* {{PDCFlag\|Ricardo Pietreczko}} ''(second round)''
+:\\* {{PDCFlag\|Niels Zonneveld}} ''(second round)''
+:\\* {{PDCFlag\|Krzysztof Ratajski}} ''(semi-finals)''
+{{col-break}}
+:'''Tour Card Qualifier'''
+:\\* {{PDCFlag\|Karel Sedlacek}} ''(first round)''
+:\\* {{PDCFlag\|Joe Cullen}} ''(first round)''
+:\\* {{PDCFlag\|Tom Bissell}} ''(first round)''
+:\\* {{PDCFlag\|Christian Kist}} ''(second round)''
+:\\* {{PDCFlag\|Wesley Plaisier}} ''(first round)''
+:\\* {{PDCFlag\|Radek Szaganski}} ''(first round)''
+:\\* {{PDCFlag\|Steve Lennon}} ''(third round)''
+:\\* {{PDCFlag\|Justin Hood}} ''(first round)''
+:\\* {{PDCFlag\|William O'Connor}} ''(second round)''
+:'''Host Nation Qualifier'''
+:\*{{PDCFlag\|Felix Springer}} ''(first round)''
+:\*{{PDCFlag\|Kevin Troppmann}} ''(first round)''
+:\*{{PDCFlag\|Martin Kramer}} ''(first round)''
+:\*{{PDCFlag\|Maximilian Czerwinski}} ''(first round)''
+:'''Nordic & Baltic Qualifier'''
+:\*{{PDCFlag\|Darius Labanauskas}} ''(first round)''
+:'''East European Qualifier'''
+:\*{{PDCFlag\|Tomislav Rosandic}} ''(first round)''
+:'''Reserve List'''
+:\*{{PDCFlag\|Gabriel Clemens}} ''(second round)''
+:\*{{PDCFlag\|Ricky Evans}} ''(third round)''
+:\*{{PDCFlag\|Jeffrey de Graaf}} ''(first round)''
+:\*{{PDCFlag\|Keane Barry}} ''(first round)''
+{{col-end}}
+
+==Summary==
+===First round===
+\[\[File:Adrian Lewis 6-2 Dirk van Duijvenbode - Dirk van Duijvenbode - 2019250143215 2019-09-07 PDC European Darts Matchplay - 0282 - B70I6652.jpg\|thumb\|\[\[Dirk van Duijvenbode\]\] ''(pictured in 2019)'' hit a \[\[nine-dart finish\]\] during his first-round match against \[\[Karel Sedláček\]\].\]\]
+The first round was played on 17 October.{{cite web \|last=Gorton \|first=Josh \|date=17 October 2025 \|title=Nine-dart Van Duijvenbode delivers on Day One in Hildesheim \|url=https://www.pdc.tv/news/2025/october/17/nine-dart-van-duijvenbode-delivers-day-one-hildesheim \|website=Professional Darts Corporation \|access-date=18 October 2025}} \[\[Dirk van Duijvenbode\]\] produced his first \[\[nine-dart finish\]\] on stage in the fourth leg of his match against \[\[Karel Sedláček\]\], completing a 141 \[\[Glossary of darts#Checkout\|checkout\]\] with \[\[Glossary of darts#Treble\|treble\]\] 17, treble 18 and \[\[Glossary of darts#Double\|double\]\] 18 to seal the leg. Van Duijvenbode went on to win 6–4 with a 135 checkout on the \[\[Bullseye (target)\|bullseye\]\]. "I have hit three nine-darters this year, but I've always wanted to hit one on a stage, because those really count," Van Duijvenbode commented after the match.{{cite web \|last=Shaw \|first=Jamie \|date=17 October 2025 \|title=Nine-dart Dirk van Duijvenbode storms into German Darts Championship second round \|url=https://www.live-darts.com/pdc-darts-news/european-tour/nine-dart-van-duijvenbode-storms-into-second-round/ \|website=Live Darts \|access-date=18 October 2025}} \[\[Nathan Aspinall\]\] defeated European Tour debutant Maximilian Czerwinski 6–3 with finishes of 84, 85, 90, 99, 116 and 160.{{cite web \|date=18 October 2025 \|title=German Darts Championship: Nathan Aspinall, Raymond van Barneveld progress to second round \|url=https://www.skysports.com/darts/news/33694/13451757/german-darts-championship-nathan-aspinall-raymond-van-barneveld-progress-to-second-round \|website=Sky Sports \|access-date=18 October 2025}} Along with Czerwinski, all Host Nation Qualifiers were eliminated in the first round: Kevin Troppmann lost 6–3 to \[\[Raymond van Barneveld\]\], Martin Kramer lost 6–2 to \[\[Wessel Nijman\]\] and Felix Springer—younger brother of \[\[Niko Springer\]\]—lost 6–1 to \[\[Krzysztof Ratajski\]\].{{cite web \|last=Utz \|first=Luca \|date=17 October 2025 \|title=Pietreczko souverän eine Runde weiter \|trans-title=Pietreczko confidently advances to the next round \|url=https://www.sport1.de/news/darts-sport/2025/10/german-darts-championship-pietreczko-souveran-in-runde-zwei \|website=Sport1 \|access-date=18 October 2025 \|language=German}}
+
+\[\[Joe Cullen (darts player)\|Joe Cullen\]\] missed out on qualifying for the \[\[2025 European Championship (darts)\|European Championship\]\] for the first time in a decade by losing 6–2 to \[\[Ricky Evans (darts player)\|Ricky Evans\]\], while \[\[William O'Connor (darts player)\|William O'Connor\]\] increased his chances of qualifying by defeating \[\[Andrew Gilding\]\] 6–4. \[\[Ricardo Pietreczko\]\] beat \[\[Radek Szagański\]\] 6–3 to advance to a second-round meeting with defending champion \[\[Peter Wright (darts player)\|Peter Wright\]\]. \[\[Gabriel Clemens\]\] and \[\[Steve Lennon\]\] registered their first wins of the 2025 European Tour season by defeating Tomislav Rosandić and \[\[Jeffrey de Graaf\]\] respectively. \[\[2019 German Darts Championship\|2019\]\] champion \[\[Daryl Gurney\]\] was eliminated in a 6–2 loss to \[\[Christian Kist\]\], who won six consecutive legs. \[\[Jermaine Wattimena\]\] and \[\[Ryan Joyce\]\] both posted \[\[three-dart average\]\]s over 100 in their wins over \[\[Keane Barry\]\] and Justin Hood.
+
+===Second round===
+\[\[File:Michael van Gerwen 7-1 Dave Chisnall - Dave Chisnall - 2019251212308 2019-09-08 PDC European Darts Matchplay - 0745 - B70I7982.jpg\|thumb\|\[\[Dave Chisnall\]\] ''(pictured in 2019)'' defeated \[\[Gabriel Clemens\]\] in the second round to end a streak of nine consecutive losses on the European Tour.\]\]
+The second round was played on 18 October.{{cite web \|last=Allen \|first=Dave \|date=18 October 2025 \|title=On-song Van Duijvenbode continues German Darts Championship charge \|url=https://www.pdc.tv/news/2025/october/18/song-van-duijvenbode-continues-german-darts-championship-charge \|website=Professional Darts Corporation \|access-date=19 October 2025}} Top seed \[\[Stephen Bunting\]\] was eliminated in his opening match, losing 6–4 to Ryan Joyce.{{cite web \|date=18 October 2025 \|title=German Darts Championship: Gerwyn Price, Nathan Aspinall through to third round but Stephen Bunting, James Wade out \|url=https://www.skysports.com/darts/news/11061/13452471/german-darts-championship-gerwyn-price-nathan-aspinall-through-to-third-round-but-stephen-bunting-james-wade-out \|website=Sky Sports \|access-date=19 October 2025}} Defending champion Peter Wright came through a \[\[Glossary of darts#Decider\|deciding leg\]\] against Ricardo Pietreczko, with Wright winning all his six legs in 15 darts.{{cite web \|last=Vehren \|first=Johannes \|date=18 October 2025 \|title="Pikachu" verliert Krimi \|trans-title="Pikachu" loses thriller \|url=https://www.sport1.de/news/darts-sport/2025/10/german-darts-championship-pikachu-verliert-krimi-gegen-wright \|website=Sport1 \|access-date=19 October 2025 \|language=German}} Dirk van Duijvenbode averaged 117.74—his highest three-dart average on stage—on his way to beating \[\[Chris Dobey\]\] 6–2. Welsh pair \[\[Gerwyn Price\]\] and \[\[Jonny Clayton\]\] progressed to the third round with wins over Christian Kist and Raymond van Barneveld respectively, while Nathan Aspinall averaged 107.53 to defeat \[\[Ross Smith (darts player)\|Ross Smith\]\] 6–4. \[\[Damon Heta\]\] missed six \[\[Glossary of darts#Match dart\|match darts\]\] to advance, which allowed Steve Lennon to take a 6–5 win.{{cite web \|date=18 October 2025 \|title=Steve Lennon survives six match darts to advance in Germany \|url=https://www.rte.ie/sport/darts/2025/1018/1539322-lennon-survives-six-match-darts-to-advance-in-germany/ \|website=RTÉ Sport \|access-date=19 October 2025}} \[\[Dave Chisnall\]\] ended a nine-match losing streak on the European Tour by defeating Gabriel Clemens 6–4, hitting ten \[\[Glossary of darts#Maximums\|maximums\]\] in the process.
+
+Dutch players \[\[Gian van Veen\]\], Jermaine Wattimena, \[\[Danny Noppert\]\] and Wessel Nijman all reached the third round: Van Veen beat compatriot \[\[Niels Zonneveld\]\] 6–4, Noppert defeated \[\[Luke Woodhouse\]\] 6–3, Wattimena and \[\[James Wade\]\] both averaged over 106 in a match that saw Wattimena win 6–3, and Nijman defeated \[\[Mike De Decker\]\] 6–2, with De Decker missing double 12 for a nine-dart finish during the match. Krzysztof Ratajski confirmed his qualification for the European Championship by beating \[\[Ryan Searle (darts player)\|Ryan Searle\]\], while \[\[Martin Schindler\]\] ended William O'Connor's hopes of qualifying. \[\[Cameron Menzies\]\] and Ricky Evans were victorious over seeds \[\[Rob Cross\]\] and \[\[Josh Rock\]\].
+
+===Final day===
+\[\[File:2025-04-03 Premier League Darts Berlin 2025 by Sandro Halank–022.jpg\|thumb\|\[\[Nathan Aspinall\]\] won his third European Tour title of 2025 and confirmed his place as the number one seed for the \[\[2025 European Championship (darts)\|European Championship\]\].\]\]
+The third round, quarter-finals, semi-finals and final were played on 19 October.{{cite web \|last=Gorton \|first=Josh \|date=19 October 2025 \|title=Aspinall completes European Tour hat-trick in Hildesheim \|url=https://www.pdc.tv/news/2025/october/19/aspinall-completes-european-tour-hat-trick-hildesheim \|website=Professional Darts Corporation \|access-date=20 October 2025}} The final day saw Dirk van Duijvenbode and Nathan Aspinall reach the final. Van Duijvenbode survived deciding legs against Martin Schindler and Peter Wright before defeating Krzysztof Ratajski 7–3 in the semi-finals to book his place in the final. Aspinall began the day with a 110.77 average in his third-round match against Steve Lennon, followed by a 6–4 win against Jermaine Wattimena.{{cite web \|date=19 October 2025 \|title=Nathan Aspinall wins German Darts Championship and third European Tour title after Dirk van Duijvenbode win \|url=https://www.skysports.com/darts/news/12288/13453093/nathan-aspinall-wins-german-darts-championship-and-third-european-tour-title-after-dirk-van-duijvenbode-win \|website=Sky Sports \|access-date=20 October 2025}} He faced Gian van Veen in the semi-finals, where Van Veen took a 6–3 lead with a \[\[Glossary of darts#Maximum check\|170 checkout\]\]. However, Aspinall won four consecutive legs to complete a 7–6 comeback victory.{{cite web \|last=Keogh \|first=Frank \|date=19 October 2025 \|title=Aspinall wins third European event of season \|url=https://www.bbc.com/sport/darts/articles/ckgky1zx8dko \|website=BBC Sport \|access-date=20 October 2025}}{{cite web \|last=Gill \|first=Samuel \|date=20 October 2025 \|title=Nathan Aspinall ends European Tour season with third title of 2025 in dazzling Van Duijvenbode win \|url=https://dartsnews.com/pdc/german-darts-championship-round-up-nathan-aspinall-ends-european-tour-season-with-third-title-of-2025-in-dazzling-van-duijvenbode-win \|website=dartsnews.com \|access-date=20 October 2025}} Van Duijvenbode was aiming to win his maiden European Tour title in his third final—his first European Tour final since June 2023, while Aspinall looked to win his third European Tour title of 2025.
+
+In the second leg of the final, Van Duijvenbode threatened to hit his second nine-dart finish of the tournament, but failed to hit the eighth dart of the sequence, eventually winning the leg in 10 darts.{{cite web \|last=Becker \|first=Claas \|date=20 October 2025 \|title=Nathan Aspinall wins German Darts Championship to capture third European Tour title \|url=https://www.flashscore.com/news/darts-european-tour-14-nathan-aspinall-wins-german-darts-championship-to-capture-third-european-tour-title/69Za7Bce/ \|website=flashscore.com \|access-date=20 October 2025}} With the two level at 2–2, Aspinall won three legs in a row before extending his lead to 6–2 through a 121 checkout. The Englishman missed two darts at double for 7–2, allowing Van Duijvenbode to halt Aspinall's momentum. From there, Van Duijvenbode tied the match at 6–6. Aspinall took the next leg with a 13-dart \[\[Glossary of darts#Hold\|hold of throw\]\] and converted a 74 checkout on double 20 for an 8–6 victory.
+
+Aspinall, who had not won a single European Tour title in the prior decade, won his third European Tour title of 2025, after triumphing at the \[\[2025 European Darts Trophy\|European Darts Trophy\]\] in March and the \[\[2025 European Darts Open\|European Darts Open\]\] in June; he also finished as runner-up at the \[\[2025 International Darts Open\|International Darts Open\]\] in April. The win also cemented his place as the number one seed for the European Championship the following weekend. He became the fifth player—after \[\[Michael van Gerwen\]\], Peter Wright, \[\[Luke Humphries\]\] and Dave Chisnall—to win three European Tour titles in the same year. "I'm in very good company," said Aspinall in response to the statistic, also stating that the tournament was "an amazing weekend of darts" and that it had given him "another huge confidence boost".
+
+==Draw==
+The draw was announced on 16 October.{{cite web \|last=Gorton \|first=Josh \|date=16 October 2025 \|title=2025 Elten Safety Shoes German Darts Championship draw & schedule \|url=https://www.pdc.tv/news/2025/october/16/2025-elten-safety-shoes-german-darts-championship-draw-schedule \|website=Professional Darts Corporation \|access-date=16 October 2025}} Numbers to the left of a player's name show the seedings for the top 16 in the tournament. The figures to the right of a player's name state their \[\[three-dart average\]\] in a match. Players in bold denote match winners.{{cite web \|title=Results of German Darts Championship 2025 \|url=https://mastercaller.com/tournaments/german-darts-championship/2025/results \|website=Mastercaller \|access-date=19 October 2025}}
+{{48TeamBracket
+\| RD1-shift = -1
+\| RD1='''First round'''
+
+''(best of 11 legs)''
+
+17 October
+\| RD2='''Second round'''
+
+''(best of 11 legs)''
+
+18 October
+\| RD3='''Third round'''
+
+''(best of 11 legs)''
+
+19 October
+\| RD4='''Quarter-finals'''
+
+''(best of 11 legs)''
+
+19 October
+\| RD5='''Semi-finals'''
+
+''(best of 13 legs)''
+
+19 October
+\| RD6='''Final'''
+
+''(best of 15 legs)''
+
+19 October
+\| team-width=220
+\| boldwinner=high
+
+\| RD1-seed01 =
+\| RD1-team01 = {{PDCFlag\|Ryan Joyce\|avg=104.24}}
+\| RD1-score01= 6
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Justin Hood\|avg=98.58}}
+\| RD1-score02= 2
+
+\| RD1-seed03 =
+\| RD1-team03 = {{PDCFlag\|Krzysztof Ratajski\|avg=96.23}}
+\| RD1-score03= 6
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Felix Springer\|avg=82.37}}
+\| RD1-score04= 1
+
+\| RD1-seed05 =
+\| RD1-team05 = {{PDCFlag\|Ricky Evans\|avg=92.74}}
+\| RD1-score05= 6
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Joe Cullen\|avg=82.40}}
+\| RD1-score06= 2
+
+\| RD1-seed07 =
+\| RD1-team07 = {{PDCFlag\|Gabriel Clemens\|avg=90.83}}
+\| RD1-score07= 6
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|Tomislav Rosandic\|avg=85.12}}
+\| RD1-score08= 2
+
+\| RD1-seed09 =
+\| RD1-team09 = {{PDCFlag\|Dirk van Duijvenbode\|avg=101.31}}
+\| RD1-score09= 6
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Karel Sedlacek\|avg=92.96}}
+\| RD1-score10= 4
+
+\| RD1-seed11 =
+\| RD1-team11 = {{PDCFlag\|Andrew Gilding\|avg=92.54}}
+\| RD1-score11= 4
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|William O'Connor\|avg=95.21}}
+\| RD1-score12= 6
+
+\| RD1-seed13 =
+\| RD1-team13 = {{PDCFlag\|Cameron Menzies\|avg=95.68}}
+\| RD1-score13= 6
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Wesley Plaisier\|avg=92.38}}
+\| RD1-score14= 4
+
+\| RD1-seed15 =
+\| RD1-team15 = {{PDCFlag\|Ricardo Pietreczko\|avg=92.40}}
+\| RD1-score15= 6
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Radek Szaganski\|avg=92.07}}
+\| RD1-score16= 3
+
+\| RD1-seed17 =
+\| RD1-team17 = {{PDCFlag\|Jermaine Wattimena\|avg=105.61}}
+\| RD1-score17= 6
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Keane Barry\|avg=96.38}}
+\| RD1-score18= 2
+
+\| RD1-seed19 =
+\| RD1-team19 = {{PDCFlag\|Wessel Nijman\|avg=95.76}}
+\| RD1-score19= 6
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Martin Kramer\|avg=78.63}}
+\| RD1-score20= 2
+
+\| RD1-seed21 =
+\| RD1-team21 = {{PDCFlag\|Jeffrey de Graaf\|avg=91.87}}
+\| RD1-score21= 2
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Steve Lennon\|avg=97.05}}
+\| RD1-score22= 6
+
+\| RD1-seed23 =
+\| RD1-team23 = {{PDCFlag\|Nathan Aspinall\|avg=103.78}}
+\| RD1-score23= 6
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Maximilian Czerwinski\|avg=84.35}}
+\| RD1-score24= 3
+
+\| RD1-seed25 =
+\| RD1-team25 = {{PDCFlag\|Raymond van Barneveld\|avg=85.70}}
+\| RD1-score25= 6
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Kevin Troppmann\|avg=78.58}}
+\| RD1-score26= 3
+
+\| RD1-seed27 =
+\| RD1-team27 = {{PDCFlag\|Niels Zonneveld\|avg=94.13}}
+\| RD1-score27= 6
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Darius Labanauskas\|avg=86.92}}
+\| RD1-score28= 2
+
+\| RD1-seed29 =
+\| RD1-team29 = {{PDCFlag\|Daryl Gurney\|avg=90.88}}
+\| RD1-score29= 2
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Christian Kist\|avg=92.43}}
+\| RD1-score30= 6
+
+\| RD1-seed31 =
+\| RD1-team31 = {{PDCFlag\|Luke Woodhouse\|avg=90.04}}
+\| RD1-score31=6
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Tom Bissell\|avg=95.76}}
+\| RD1-score32=4
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Stephen Bunting\|avg=100.64}}
+\| RD2-score01= 3
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Ryan Joyce\|avg=101.15}}
+\| RD2-score02= 6
+
+\| RD2-seed03 = 16
+\| RD2-team03 = {{PDCFlag\|Ryan Searle\|avg=92.34}}
+\| RD2-score03= 3
+\| RD2-seed04 =
+\| RD2-team04 = {{PDCFlag\|Krzysztof Ratajski\|avg=102.05}}
+\| RD2-score04= 6
+
+\| RD2-seed05 = 8
+\| RD2-team05 = {{PDCFlag\|Josh Rock\|avg=93.48}}
+\| RD2-score05= 2
+\| RD2-seed06 =
+\| RD2-team06 = {{PDCFlag\|Ricky Evans\|avg=95.90}}
+\| RD2-score06= 6
+
+\| RD2-seed07 = 9
+\| RD2-team07 = {{PDCFlag\|Dave Chisnall\|avg=99.90}}
+\| RD2-score07= 6
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Gabriel Clemens\|avg=97.87}}
+\| RD2-score08= 4
+
+\| RD2-seed09 = 4
+\| RD2-team09 = {{PDCFlag\|Chris Dobey\|avg=105.41}}
+\| RD2-score09= 2
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Dirk van Duijvenbode\|avg=117.74}}
+\| RD2-score10= 6
+
+\| RD2-seed11 = 13
+\| RD2-team11 = {{PDCFlag\|Martin Schindler\|avg=97.17}}
+\| RD2-score11= 6
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|William O'Connor\|avg=101.34}}
+\| RD2-score12= 4
+
+\| RD2-seed13 = 5
+\| RD2-team13 = {{PDCFlag\|Rob Cross\|avg=83.83}}
+\| RD2-score13= 1
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Cameron Menzies\|avg=96.86}}
+\| RD2-score14= 6
+
+\| RD2-seed15 = 12
+\| RD2-team15 = {{PDCFlag\|Peter Wright\|avg=92.94}}
+\| RD2-score15= 6
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Ricardo Pietreczko\|avg=97.43}}
+\| RD2-score16= 5
+
+\| RD2-seed17 = 2
+\| RD2-team17 = {{PDCFlag\|James Wade\|avg=106.19}}
+\| RD2-score17= 3
+\| RD2-seed18 =
+\| RD2-team18 = {{PDCFlag\|Jermaine Wattimena\|avg=107.47}}
+\| RD2-score18= 6
+
+\| RD2-seed19 = 15
+\| RD2-team19 = {{PDCFlag\|Mike De Decker\|avg=90.27}}
+\| RD2-score19= 2
+\| RD2-seed20 =
+\| RD2-team20 = {{PDCFlag\|Wessel Nijman\|avg=96.76}}
+\| RD2-score20= 6
+
+\| RD2-seed21 = 7
+\| RD2-team21 = {{PDCFlag\|Damon Heta\|avg=92.65}}
+\| RD2-score21= 5
+\| RD2-seed22 =
+\| RD2-team22 = {{PDCFlag\|Steve Lennon\|avg=92.85}}
+\| RD2-score22= 6
+
+\| RD2-seed23 = 10
+\| RD2-team23 = {{PDCFlag\|Ross Smith\|avg=95.18}}
+\| RD2-score23= 4
+\| RD2-seed24 =
+\| RD2-team24 = {{PDCFlag\|Nathan Aspinall\|avg=107.53}}
+\| RD2-score24= 6
+
+\| RD2-seed25 = 3
+\| RD2-team25 = {{PDCFlag\|Jonny Clayton\|avg=96.56}}
+\| RD2-score25= 6
+\| RD2-seed26 =
+\| RD2-team26 = {{PDCFlag\|Raymond van Barneveld\|avg=91.53}}
+\| RD2-score26= 3
+
+\| RD2-seed27 = 14
+\| RD2-team27 = {{PDCFlag\|Gian van Veen\|avg=98.91}}
+\| RD2-score27= 6
+\| RD2-seed28 =
+\| RD2-team28 = {{PDCFlag\|Niels Zonneveld\|avg=98.24}}
+\| RD2-score28= 4
+
+\| RD2-seed29 = 6
+\| RD2-team29 = {{PDCFlag\|Gerwyn Price\|avg=100.41}}
+\| RD2-score29= 6
+\| RD2-seed30 =
+\| RD2-team30 = {{PDCFlag\|Christian Kist\|avg=92.09}}
+\| RD2-score30= 1
+
+\| RD2-seed31 = 11
+\| RD2-team31 = {{PDCFlag\|Danny Noppert\|avg=88.56}}
+\| RD2-score31= 6
+\| RD2-seed32 =
+\| RD2-team32 = {{PDCFlag\|Luke Woodhouse\|avg=78.85}}
+\| RD2-score32= 3
+
+\| RD3-seed01 =
+\| RD3-team01 = {{PDCFlag\|Ryan Joyce\|surname=1\|avg=92.54}}
+\| RD3-score01= 2
+\| RD3-seed02 =
+\| RD3-team02 = {{PDCFlag\|Krzysztof Ratajski\|surname=1\|avg=94.19}}
+\| RD3-score02= 6
+
+\| RD3-seed03 =
+\| RD3-team03 = {{PDCFlag\|Ricky Evans\|surname=1\|avg=87.65}}
+\| RD3-score03= 2
+\| RD3-seed04 = 9
+\| RD3-team04 = {{PDCFlag\|Dave Chisnall\|surname=1\|avg=93.58}}
+\| RD3-score04= 6
+
+\| RD3-seed05 =
+\| RD3-team05 = {{PDCFlag\|Dirk van Duijvenbode\|surname=van Duijvenbode\|avg=92.13}}
+\| RD3-score05= 6
+\| RD3-seed06 = 13
+\| RD3-team06 = {{PDCFlag\|Martin Schindler\|surname=1\|avg=93.79}}
+\| RD3-score06= 5
+
+\| RD3-seed07 =
+\| RD3-team07 = {{PDCFlag\|Cameron Menzies\|surname=1\|avg=94.67}}
+\| RD3-score07= 4
+\| RD3-seed08 = 12
+\| RD3-team08 = {{PDCFlag\|Peter Wright\|surname=1\|avg=94.90}}
+\| RD3-score08= 6
+
+\| RD3-seed09 =
+\| RD3-team09 = {{PDCFlag\|Jermaine Wattimena\|surname=1\|avg=111.00}}
+\| RD3-score09= 6
+\| RD3-seed10 =
+\| RD3-team10 = {{PDCFlag\|Wessel Nijman\|surname=1\|avg=94.98}}
+\| RD3-score10= 2
+
+\| RD3-seed11 =
+\| RD3-team11 = {{PDCFlag\|Steve Lennon\|surname=1\|avg=94.24}}
+\| RD3-score11= 2
+\| RD3-seed12 =
+\| RD3-team12 = {{PDCFlag\|Nathan Aspinall\|surname=1\|avg=110.77}}
+\| RD3-score12= 6
+
+\| RD3-seed13 = 3
+\| RD3-team13 = {{PDCFlag\|Jonny Clayton\|surname=1\|avg=87.31}}
+\| RD3-score13= 1
+\| RD3-seed14 = 14
+\| RD3-team14 = {{PDCFlag\|Gian van Veen\|surname=van Veen\|avg=97.63}}
+\| RD3-score14= 6
+
+\| RD3-seed15 = 6
+\| RD3-team15 = {{PDCFlag\|Gerwyn Price\|surname=1\|avg=101.59}}
+\| RD3-score15= 5
+\| RD3-seed16 = 11
+\| RD3-team16 = {{PDCFlag\|Danny Noppert\|surname=1\|avg=99.39}}
+\| RD3-score16= 6
+
+\| RD4-seed01 =
+\| RD4-team01 = {{PDCFlag\|Krzysztof Ratajski\|surname=1\|avg=88.36}}
+\| RD4-score01= 6
+\| RD4-seed02 = 9
+\| RD4-team02 = {{PDCFlag\|Dave Chisnall\|surname=1\|avg=94.58}}
+\| RD4-score02= 5
+
+\| RD4-seed03 =
+\| RD4-team03 = {{PDCFlag\|Dirk van Duijvenbode\|surname=van Duijvenbode\|avg=97.77}}
+\| RD4-score03= 6
+\| RD4-seed04 = 12
+\| RD4-team04 = {{PDCFlag\|Peter Wright\|surname=1\|avg=96.87}}
+\| RD4-score04= 5
+
+\| RD4-seed05 =
+\| RD4-team05 = {{PDCFlag\|Jermaine Wattimena\|surname=1\|avg=85.41}}
+\| RD4-score05= 4
+\| RD4-seed06 =
+\| RD4-team06 = {{PDCFlag\|Nathan Aspinall\|surname=1\|avg=93.17}}
+\| RD4-score06= 6
+
+\| RD4-seed07 = 14
+\| RD4-team07 = {{PDCFlag\|Gian van Veen\|surname=van Veen\|avg=105.20}}
+\| RD4-score07= 6
+\| RD4-seed08 = 11
+\| RD4-team08 = {{PDCFlag\|Danny Noppert\|surname=1\|avg=101.53}}
+\| RD4-score08= 3
+
+\| RD5-seed01 =
+\| RD5-team01 = {{PDCFlag\|Krzysztof Ratajski\|surname=1\|avg=94.46}}
+\| RD5-score01= 3
+\| RD5-seed02 =
+\| RD5-team02 = {{PDCFlag\|Dirk van Duijvenbode\|surname=van Duijvenbode\|avg=96.08}}
+\| RD5-score02= 7
+
+\| RD5-seed03 =
+\| RD5-team03 = {{PDCFlag\|Nathan Aspinall\|surname=1\|avg=99.78}}
+\| RD5-score03= 7
+\| RD5-seed04 = 14
+\| RD5-team04 = {{PDCFlag\|Gian van Veen\|surname=van Veen\|avg=99.17}}
+\| RD5-score04= 6
+
+\| RD6-seed01 =
+\| RD6-team01 = {{PDCFlag\|Dirk van Duijvenbode\|surname=van Duijvenbode\|avg=92.91}}
+\| RD6-score01= 6
+\| RD6-seed02 =
+\| RD6-team02 = {{PDCFlag\|Nathan Aspinall\|surname=1\|avg=97.05}}
+\| RD6-score02= 8
+}}
+
+==References==
+{{reflist}}
+
+{{2025 in PDC darts}}
+
+{{DEFAULTSORT:German Darts Championship}}
+\[\[Category:2025 PDC Pro Tour\]\]
+\[\[Category:2025 PDC European Tour\]\]
+\[\[Category:German Darts Championship\]\]
+\[\[Category:October 2025 sports events in Germany\]\]

@@ -1,0 +1,380 @@
+{{short description\|Darts tournament}}
+{{Infobox individual darts tournament
+\|tournament\_name = 2025 Jack's Casino World Series of Darts Finals
+\|image = \[\[File:2025 WSoDF.jpg\|290px\]\]
+\|dates = 12–14 September 2025
+\|venue = \[\[AFAS Live\]\]
+\|location = \[\[Amsterdam\]\], Netherlands
+\|country =
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+\|prize\_fund = £400,000
+\|winners\_share = £80,000
+\|nine\_dart =
+\|high\_checkout = '''170''' \[\[Chris Dobey\]\]{{Cite tweet \|author=PDC Darts \|user=OfficialPDC \|number=1967231100515721510 \|title=DOBEY REELS IN THE BIG FISH!}}
+\|winner = '''{{flagathlete\|\[\[Michael van Gerwen\]\]\|NED}}'''
+\|prev = \[\[2024 World Series of Darts Finals\|2024\]\]
+\|next = \[\[2026 World Series of Darts Finals\|2026\]\]
+}}
+
+The '''2025 World Series of Darts Finals''' (known for sponsorship reasons as the '''2025 Jack's Casino World Series of Darts Finals'''){{cite web \|title=Jack's Casino World Series of Darts Finals \|url=https://www.pdc.tv/tournament/jacks-casino-world-series-darts-finals-0 \|website=Professional Darts Corporation \|access-date=21 August 2025 \|archive-url=https://web.archive.org/web/20250727091254/https://www.pdc.tv/tournament/jacks-casino-world-series-darts-finals-0 \|archive-date=27 July 2025}} was a professional \[\[darts\]\] tournament that was held at the \[\[AFAS Live\]\] in \[\[Amsterdam\]\], Netherlands, from 12 to 14 September 2025. It was the 11th staging of the \[\[World Series of Darts Finals\]\] by the \[\[Professional Darts Corporation\]\] (PDC). The total prize fund was £400,000, with the winner receiving £80,000.
+
+The tournament served as the culmination to the \[\[2025 World Series of Darts\]\], a collection of seven unranked events held by the PDC in seven different countries. It featured 32 players, comprising qualifiers from the World Series Order of Merit and the top four players from the \[\[PDC Order of Merit\]\] who had not already qualified, as well as six \[\[List of players with a 2025 PDC Tour Card\|Tour Card holder\]\] qualifiers.
+
+\[\[Luke Littler\]\] was the defending champion, having defeated \[\[Michael Smith (darts player)\|Michael Smith\]\] 11–4 in the \[\[2024 World Series of Darts Finals\|2024 final\]\]. \[\[Michael van Gerwen\]\] won the tournament and the sixth World Series Finals title of his career by defeating Littler 11–7 in the final.
+
+==Overview==
+===Background===
+\[\[File:AFAS Live voorgevel.jpg\|thumb\|The tournament was held at the \[\[AFAS Live\]\] ''(pictured in 2017)'' in \[\[Amsterdam\]\], Netherlands.\]\]
+The 2025 World Series of Darts Finals was the 11th edition of the tournament to be staged by the \[\[Professional Darts Corporation\]\] (PDC) since the \[\[2015 World Series of Darts Finals\|2015 event\]\]. The \[\[World Series of Darts\]\] was launched by the PDC in 2013 with the aim of growing the popularity of \[\[darts\]\] around the world.{{cite web \|date=23 January 2013 \|title=Dubai Duty Free Masters Launched \|url=https://www.pdc.tv/news/2013/01/23/dubai-duty-free-masters-launched \|archive-url=https://web.archive.org/web/20190331185310/https://www.pdc.tv/news/2013/01/23/dubai-duty-free-masters-launched \|url-status=dead \|archive-date=March 31, 2019 \|website=Professional Darts Corporation \|access-date=15 August 2025}} The \[\[2013 World Series of Darts\|inaugural year\]\] of the tour consisted of two events, the \[\[2013 Dubai Duty Free Darts Masters\|Dubai Masters\]\] and the \[\[2013 Sydney Darts Masters\|Sydney Masters\]\], which were won by \[\[Michael van Gerwen\]\] and \[\[Phil Taylor (darts player)\|Phil Taylor\]\] respectively.{{cite web \|date=24 May 2013 \|title=Mighty Mike Is First Dubai Master! \|url=https://www.pdc.tv/news/2013/05/24/mighty-mike-first-dubai-master \|website=Professional Darts Corporation \|access-date=15 August 2025}}{{dead link\|date=February 2026\|bot=medic}}{{cbignore\|bot=medic}}{{cite web \|last=Tomarchio \|first=Cameron \|date=1 September 2013 \|title=Phil Taylor defeats Michael van Gerwen to claim inaugural Sydney Darts Masters victory \|url=https://www.news.com.au/sport/more-sports/phil-taylor-defeats-michael-van-gerwen-to-claim-inaugural-sydney-darts-masters-victory/news-story/c3a1820dfc62a93c5dc9ff13e45ac810 \|website=news.com.au \|access-date=15 August 2025}} The format of World Series events pits invited PDC representatives against regional qualifiers in the opening round.{{cite web \|date=19 April 2025 \|title=What is the PDC's World Series of Darts \|url=https://www.sportingnews.com/uk/darts/news/what-pdcs-world-series-darts/bf3114c29d178737971870d3 \|website=The Sporting News \|access-date=15 August 2025}} As the tour expanded, the World Series of Darts Finals was introduced in 2015, where the top eight players on the World Series rankings and additional international qualifiers would compete to close out the year.{{cite web \|date=28 June 2015 \|title=World Series Finals Heads To Glasgow \|url=https://www.pdc.tv/news/2015/06/28/world-series-finals-heads-glasgow \|archive-url=https://web.archive.org/web/20250820224423/https://www.pdc.tv/news/2015/06/28/world-series-finals-heads-glasgow \|url-status=dead \|archive-date=August 20, 2025 \|website=Professional Darts Corporation \|access-date=15 August 2025}} The first edition of the tournament was won by Michael van Gerwen.{{cite web \|date=21 February 2017 \|title=World Series of Darts Finals 2015: MVG wins in Glasgow \|url=https://www.sportinglife.com/darts/news/mvg-wins-world-series-of-darts/36464 \|website=Sporting Life \|access-date=15 August 2025}} In 2024, the World Series of Darts Finals expanded from 24 to 32 players.{{cite web \|last=Phillips \|first=Josh \|date=13 March 2024 \|title=Expanded World Series of Darts Finals field & schedule confirmed \|url=https://www.pdc.tv/news/2024/03/13/expanded-world-series-darts-finals-field-schedule-confirmed \|archive-url=https://web.archive.org/web/20240314161406/https://www.pdc.tv/news/2024/03/13/expanded-world-series-darts-finals-field-schedule-confirmed \|url-status=dead \|archive-date=March 14, 2024 \|website=Professional Darts Corporation \|access-date=15 August 2025}}
+
+\[\[File:2025-04-03 Premier League Darts Berlin 2025 by Sandro Halank–125.jpg\|thumb\|\[\[Luke Littler\]\] ''(pictured)'' was the defending champion going into the tournament.\]\]
+The 2025 edition took place from 12 to 14 September 2025 at the \[\[AFAS Live\]\] in \[\[Amsterdam\]\], Netherlands. Dutch casino brand Jack's Casino continued its sponsorship of the event, having first acted as title sponsor for the \[\[2019 World Series of Darts Finals\|2019 edition\]\].{{cite web \|date=16 October 2019 \|title=Jack's Casino Title Sponsor World Series of Darts Finals \|url=https://matchroom.com/news/jacks-casino-title-sponsor-world-series-of-darts-finals/ \|website=Matchroom \|access-date=15 August 2025}} Reigning world champion \[\[Luke Littler\]\] entered the tournament as defending champion after winning the title for the first time by defeating \[\[Michael Smith (darts player)\|Michael Smith\]\] 11–4 in the \[\[2024 World Series of Darts Finals\|2024 final\]\].{{cite web \|date=15 September 2024 \|title=Littler wins maiden World Series of Darts Finals \|url=https://www.bbc.com/sport/darts/articles/cwy99gzqwnwo \|website=BBC Sport \|access-date=15 August 2025}}{{cite web \|last=Hodge \|first=Stuart \|date=16 September 2024 \|title=Luke Littler wins World Series of Darts Finals with victory over Michael Smith in Amsterdam \|url=https://www.skysports.com/darts/news/12288/13215946/luke-littler-wins-world-series-of-darts-finals-with-victory-over-michael-smith-in-amsterdam \|website=Sky Sports \|access-date=15 August 2025}} Littler, \[\[Luke Humphries\]\], two-time champion \[\[Gerwyn Price\]\] and \[\[Josh Rock\]\] were considered favourites to win the tournament.{{cite web \|last=Hammer \|first=Chris \|date=11 September 2025 \|title=World Series of Darts Finals 2025: Predictions, betting tips and preview for the ITV 4-televised event in Amsterdam \|url=https://www.sportinglife.com/darts/news/world-series-of-darts-finals-2025-predictions-betting-tips-and-preview-for-the-itv-4-televised-event-in-amsterdam/227375 \|website=Sporting Life \|access-date=12 September 2025}}
+
+===Format===
+The top eight players on the \[\[2025 World Series of Darts\]\] Order of Merit were \[\[Seeding (sport)\|seeded\]\] in the first round, while the other 24 players were drawn into the bracket at random.{{cite web \|last=Gorton \|first=Josh \|date=20 August 2025 \|title=Littler, Humphries & Bunting to headline Jack's Casino World Series Finals \|url= https://www.pdc.tv/news/2025/08/20/littler-humphries-bunting-headline-jacks-casino-world-series-finals \|archive-url= https://web.archive.org/web/20250820192631/https://www.pdc.tv/news/2025/08/20/littler-humphries-bunting-headline-jacks-casino-world-series-finals \|url-status= dead \|archive-date= August 20, 2025 \|website=Professional Darts Corporation \|access-date=20 August 2025}} All matches were in \[\[Leg (darts)\|leg\]\] play format, with the number of legs required to win increasing as the tournament progressed:{{cite web \|last=Gorton \|first=Josh \|date=12 September 2024 \|title=2024 Jack's World Series of Darts Finals preview \|url=https://www.pdc.tv/news/2024/september/12/2024-jacks-world-series-darts-finals-preview \|website=Professional Darts Corporation \|access-date=15 August 2025}}
+
+\*'''First and second round:''' Best of 11 legs
+\*'''Quarter-finals:''' Best of 19 legs
+\*'''Semi-finals and final:''' Best of 21 legs
+
+===Prize money===
+The prize fund remained at £400,000 after increasing the previous year. The winner received £80,000.{{cite web \|title=World Series of Darts Finals 2025 \|url=https://mastercaller.com/tournaments/world-series-of-darts-finals/2025 \|website=Mastercaller \|access-date=15 August 2025}}
+
+{\| class="wikitable"
+! colspan=2 \| Position (no. of players)
+! Prize money
+
+(Total: £400,000)
+\|-
+\|'''Winner'''
+\| align="center" \|(1)
+\| align="center" \|£80,000
+\|-
+\|'''Runner-up'''
+\| align="center" \|(1)
+\| align="center" \|£40,000
+\|-
+\|'''Semi-finalists'''
+\| align="center" \|(2)
+\| align="center" \|£25,000
+\|-
+\|'''Quarter-finalists'''
+\| align="center" \|(4)
+\| align="center" \|£17,500
+\|-
+\|'''Last 16 (second round)'''
+\| align="center" \|(8)
+\| align="center" \|£10,000
+\|-
+\|'''Last 32 (first round)'''
+\| align="center" \|(16)
+\| align="center" \|£5,000
+\|}
+
+===Broadcasts===
+The tournament was broadcast on \[\[ITV4\]\] in the United Kingdom. Other broadcasters included \[\[Viaplay\]\] in the Netherlands, Iceland, \[\[Scandinavia\]\] and the \[\[Baltic states\]\]; \[\[DAZN\]\] in Germany, Austria and Switzerland; \[\[FanDuel Sports Network\|FanDuel\]\] in the United States and Canada; \[\[Fox Sports (Australia)\|Fox Sports\]\] in Australia; \[\[Sky Sport (New Zealand)\|Sky Sport\]\] in New Zealand; \[\[VTM (TV channel)\|VTM\]\] in Belgium; \[\[Nova Sport (Czech Republic and Slovakia)\|Nova\]\] in Czechia and Slovakia; Pragosport in Hungary and Zonasport in Croatia. It was also available on the PDC's streaming service, PDCTV, to international subscribers.{{cite web \|last=Gorton \|first=Josh \|date=12 September 2025 \|title=Where to watch the 2025 Jack's Casino World Series of Darts Finals \|url=https://www.pdc.tv/news/2025/09/12/where-watch-2025-jacks-casino-world-series-darts-finals \|archive-url=https://web.archive.org/web/20250913214939/https://www.pdc.tv/news/2025/09/12/where-watch-2025-jacks-casino-world-series-darts-finals \|url-status=dead \|archive-date=September 13, 2025 \|website=Professional Darts Corporation \|access-date=13 September 2025}}
+
+==Qualification==
+The \[\[2025 World Series of Darts\]\] consisted of seven events:{{cite web \|last=Gorton \|first=Josh \|date=14 October 2024 \|title=2025 World Series of Darts schedule confirmed \|url=https://www.pdc.tv/news/2024/october/14/2025-world-series-darts-schedule-confirmed \|website=Professional Darts Corporation \|access-date=15 August 2025}}
+\*\[\[2025 Bahrain Darts Masters\]\]
+\*\[\[2025 Dutch Darts Masters\]\]
+\*\[\[2025 Nordic Darts Masters\]\]
+\*\[\[2025 US Darts Masters\]\]
+\*\[\[2025 Poland Darts Masters\]\]
+\*\[\[2025 Australian Darts Masters\]\]
+\*\[\[2025 New Zealand Darts Masters\]\]
+
+The top eight players on the 2025 World Series Order of Merit – a ranking of players based on points earned across the seven events – qualified for the tournament as \[\[Seeding (sport)\|seeds\]\], and were joined by additional qualifiers from the World Series Order of Merit and the top four players on the \[\[PDC Order of Merit\]\] who had not already qualified. \[\[Gary Anderson (darts player)\|Gary Anderson\]\] and \[\[Paolo Nebrida\]\] declined their invitation. The remaining places went to six \[\[List of players with a 2025 PDC Tour Card\|PDC Tour Card holders\]\] from a qualifying event held in \[\[Milton Keynes\]\] on 27 August.{{cite web \|last=Gorton \|first=Josh \|date=27 August 2025 \|title=Nijman headlines 2025 World Series Finals qualifiers \|url=https://www.pdc.tv/news/2025/august/27/nijman-headlines-2025-world-series-finals-qualifiers \|website=Professional Darts Corporation \|access-date=27 August 2025}}
+
+{\|
+\|\- style="vertical-align: top;"
+\|
+:'''Seeded players'''
+:# {{nowrap\|{{flagathlete\|\[\[Stephen Bunting\]\]\|ENG}}}} ''(first round)''
+:# {{flagathlete\|\[\[Luke Littler\]\]\|ENG}} ''(runner-up)''
+:# {{flagathlete\|\[\[Gerwyn Price\]\]\|WAL}} ''(semi-finals)''
+:# {{nowrap\|{{flagathlete\|\[\[Luke Humphries\]\]\|ENG}} ''(quarter-finals)''}}
+:# {{flagathlete\|\[\[Rob Cross\]\]\|ENG}} ''(second round)''
+:# {{flagathlete\|\[\[Chris Dobey\]\]\|ENG}} ''(quarter-finals)''
+:# {{flagathlete\|\[\[Nathan Aspinall\]\]\|ENG}} ''(first round)''
+:# {{nowrap\|{{flagathlete\|\[\[Mike De Decker\]\]\|BEL}} ''(quarter-finals)''}}
+\|
+:'''World Series Order of Merit qualifiers'''
+:\\* {{flagathlete\|\[\[Damon Heta\]\]\|AUS}} ''(second round)''
+:\\* '''{{nowrap\|{{flagathlete\|\[\[Michael van Gerwen\]\]\|NED}} (champion)}}'''
+:\\* {{flagathlete\|\[\[Josh Rock\]\]\|NIR}} ''(semi-finals)''
+:\\* {{nowrap\|{{flagathlete\|\[\[Peter Wright (darts player)\|Peter Wright\]\]\|SCO}} ''(first round)''}}
+:\\* {{flagathlete\|\[\[Jonny Clayton\]\]\|WAL}} ''(second round)''
+:\\* {{nowrap\|{{flagathlete\|\[\[Raymond van Barneveld\]\]\|NED}} ''(second round)''}}
+:\\* {{flagathlete\|\[\[Kevin Doets\]\]\|NED}} ''(second round)''
+:\\* {{nowrap\|{{flagathlete\|\[\[Jermaine Wattimena\]\]\|NED}} ''(first round)''}}
+:\\* {{flagathlete\|\[\[Danny Lauby\]\]\|USA}} ''(first round)''
+:\\* {{flagathlete\|\[\[Jason Brandon\]\]\|USA}} ''(first round)''
+:\\* {{flagathlete\|\[\[Krzysztof Ratajski\]\]\|POL}} ''(first round)''
+:\\* {{flagathlete\|\[\[Haupai Puha\]\]\|NZL}} ''(first round)''
+:\\* {{flagathlete\|\[\[Simon Whitlock\]\]\|AUS}} ''(first round)''
+:\\* {{flagathlete\|\[\[Jonny Tata\]\]\|NZL}} ''(first round)''
+\|
+:'''PDC Order of Merit qualifiers'''
+:\\* {{nowrap\|{{flagathlete\|\[\[James Wade\]\]\|ENG}} ''(first round)''}}
+:\\* {{flagathlete\|\[\[Dave Chisnall\]\]\|ENG}} ''(second round)''
+:\\* {{flagathlete\|\[\[Ross Smith (darts player)\|Ross Smith\]\]\|ENG}} ''(quarter-finals)''
+:\\* {{nowrap\|{{flagathlete\|\[\[Danny Noppert\]\]\|NED}} ''(second round)''}}
+\|
+:'''Tour Card Holder qualifiers'''
+:\\* {{nowrap\|{{flagathlete\|\[\[Gabriel Clemens\]\]\|GER}} ''(first round)''}}
+:\\* {{nowrap\|{{flagathlete\|\[\[Cameron Menzies\]\]\|SCO}} ''(second round)''}}
+:\\* {{nowrap\|{{flagathlete\|\[\[Wessel Nijman\]\]\|NED}} ''(first round)''}}
+:\\* {{nowrap\|{{flagathlete\|\[\[Luke Woodhouse\]\]\|ENG}} ''(first round)''}}
+:\\* {{flagathlete\|\[\[Joe Cullen (darts player)\|Joe Cullen\]\]\|ENG}} ''(first round)''
+:\\* {{flagathlete\|\[\[Cor Dekker\]\]\|NOR}} ''(first round)''
+\|}
+
+==Summary==
+===First round===
+\[\[File:2025-04-03 Premier League Darts Berlin 2025 by Sandro Halank–048.jpg\|thumb\|Top seed \[\[Stephen Bunting\]\] ''(pictured)'' was eliminated in the first round by \[\[Danny Noppert\]\].\]\]
+The first round was played on 12 September and in the afternoon session of 13 September.{{cite web \|last=Gorton \|first=Josh \|date=12 September 2025 \|title=Van Gerwen wins Nijman thriller to set up Cross clash in Amsterdam \|url=https://www.pdc.tv/news/2025/september/12/van-gerwen-wins-nijman-thriller-set-cross-clash-amsterdam \|website=Professional Darts Corporation \|access-date=14 September 2025}} Top seed \[\[Stephen Bunting\]\] was eliminated in his opening match, suffering a 6–4 defeat to \[\[Danny Noppert\]\].{{cite web \|date=13 September 2025 \|title=World Series of Darts Finals: Michael van Gerwen, Luke Humphries, Rob Cross into round two as Stephen Bunting exits \|url=https://www.skysports.com/darts/news/12040/13429703/world-series-of-darts-finals-michael-van-gerwen-luke-humphries-rob-cross-into-round-two-as-stephen-bunting-exits \|website=Sky Sports \|access-date=14 September 2025}} \[\[Wessel Nijman\]\] led his match against three-time world champion \[\[Michael van Gerwen\]\] 2–0, 3–1 and 5–4 but was unable to win despite having a \[\[Glossary of darts#Match dart\|match dart\]\]. Van Gerwen hit \[\[Glossary of darts#Double\|double\]\] 18 to prevail in a \[\[Glossary of darts#Decider\|deciding leg\]\]. He claimed the win was "one of \[his\] best performances in Holland for a long time". World number one \[\[Luke Humphries\]\] was also brought to a decider by \[\[James Wade\]\], who missed a dart at double 8 for the match to allow Humphries to win 6–5.{{cite web \|last=Veal \|first=Jonathan \|date=12 September 2025 \|title=Luke Humphries and Michael van Gerwen win last-leg deciders in Amsterdam \|url=https://www.independent.co.uk/sport/luke-humphries-michael-van-gerwen-james-wade-amsterdam-luke-littler-b2825715.html \|website=The Independent \|access-date=14 September 2025}} \[\[Kevin Doets\]\] opened the tournament with a 6–5 victory over compatriot \[\[Jermaine Wattimena\]\], surviving four missed match darts in the process. \[\[Gabriel Clemens\]\] missed double 12 for a \[\[nine-dart finish\]\] during his 6–3 loss to \[\[Mike De Decker\]\]. \[\[Josh Rock\]\], \[\[Damon Heta\]\] and \[\[Rob Cross\]\] progressed to the next round with wins against \[\[Krzysztof Ratajski\]\], \[\[Joe Cullen (darts player)\|Joe Cullen\]\] and \[\[Haupai Puha\]\] respectively.
+
+Defending champion and reigning world champion \[\[Luke Littler\]\] began his campaign by defeating \[\[Simon Whitlock\]\] 6–4, while five-time world champion \[\[Raymond van Barneveld\]\] overturned a 5–3 deficit and survived six missed match darts from \[\[Cor Dekker\]\] to win 6–5.{{cite web \|date=13 September 2025 \|title=World Series of Darts Finals: Luke Littler fights back to book quarter-final spot as Luke Humphries and Michael van Gerwen set up clash \|url=https://www.skysports.com/darts/news/12288/13429974/world-series-of-darts-finals-luke-littler-fights-back-to-book-quarter-final-spot-as-luke-humphries-and-michael-van-gerwen-set-up-clash \|website=Sky Sports \|access-date=14 September 2025}}{{cite web \|date=13 September 2025 \|title=Publiek wordt gek: Raymond van Barneveld na comeback door naar tweede ronde in meeslepend duel \|trans-title=Crowd goes crazy: Raymond van Barneveld advances to the second round after a comeback in a thrilling duel \|url=https://www.telegraaf.nl/sport/publiek-wordt-gek-raymond-van-barneveld-na-comeback-door-naar-tweede-ronde-in-meeslepend-duel/90188980.html \|website=De Telegraaf \|access-date=14 September 2025 \|language=Dutch}} American qualifiers \[\[Danny Lauby\]\] and Jason Brandon were beaten by \[\[Gerwyn Price\]\] and \[\[Jonny Clayton\]\] respectively. \[\[Chris Dobey\]\], \[\[Cameron Menzies\]\], \[\[Ross Smith (darts player)\|Ross Smith\]\] and \[\[Dave Chisnall\]\] were also victorious.
+
+===Second round===
+The second round was played in the evening session of 13 September.{{cite web \|last=Gorton \|first=Josh \|date=13 September 2025 \|title=Van Gerwen sets up blockbuster Humphries showdown in Amsterdam \|url=https://www.pdc.tv/news/2025/september/13/van-gerwen-sets-blockbuster-humphries-showdown-amsterdam \|website=Professional Darts Corporation \|access-date=14 September 2025}} Jonny Clayton took a 3–0 lead against Luke Littler but the defending champion proceeded to claim the next five legs, ultimately winning 6–4. "It was not easy and I can pull myself out of situations, I know I can do it," commented Littler after the match.{{cite web \|last=Battison \|first=Paul \|date=13 September 2025 \|title=Littler fights back to beat Clayton at World Series \|url=https://www.bbc.com/sport/darts/articles/c8jme9w8k83o \|website=BBC Sport \|access-date=14 September 2025}} Van Gerwen advanced to the quarter-finals through another deciding leg victory against Rob Cross, securing victory with a 111 \[\[Glossary of darts#Checkout\|checkout\]\]. Josh Rock produced a \[\[Whitewash (sport)\|whitewash\]\] victory against Danny Noppert in nine minutes, while Mike De Decker defeated Damon Heta 6–4 and Ross Smith beat Dave Chisnall by the same scoreline.{{cite web \|date=13 September 2025 \|title=Luke Littler and Josh Rock advance at World Series of Darts \|url=https://www.rte.ie/sport/darts/2025/0913/1533365-littler-and-rock-advance-at-world-series-of-darts/ \|website=RTÉ \|access-date=15 September 2025 \|agency=PA}} Cameron Menzies registered a \[\[three-dart average\]\] of 66.85, the lowest in the history of the World Series Finals, in his 6–1 loss to Chris Dobey.{{cite web \|last=Conrad \|first=Alex \|date=13 September 2025 \|title=Cameron Menzies makes unwanted history with staggering 10-year first at World Series of Darts Finals \|url=https://talksport.com/darts/3552018/cameron-menzies-average-chris-dobey-world-series-darts-finals/ \|website=talkSPORT \|access-date=15 September 2025}} Former world champions Luke Humphries and Gerwyn Price progressed by defeating their Dutch counterparts Kevin Doets and Raymond van Barneveld.
+
+===Quarter-finals, semi-finals and final===
+\[\[File:2022-06-13 Play-offs (2022 Premier League Darts) by Sandro Halank–095.jpg\|thumb\|\[\[Michael van Gerwen\]\] ''(pictured in 2022)'' won his sixth World Series of Darts Finals title.\]\]
+The quarter-finals, semi-finals and final were played on 14 September.{{cite web \|last=Gorton \|first=Josh \|date=14 September 2025 \|title=Inspired Van Gerwen ends title drought with sixth World Series Finals crown \|url=https://www.pdc.tv/news/2025/september/14/inspired-van-gerwen-ends-title-drought-sixth-world-series-finals-crown \|website=Professional Darts Corporation \|access-date=15 September 2025}} Michael van Gerwen continued his run on home soil by knocking out Luke Humphries, averaging 106.45 in a 10–5 victory over the world number one.{{cite web \|date=14 September 2025 \|title=Van Gerwen maakt indruk tegen Humphries en bereikt halve finales in Amsterdam \|trans-title=Van Gerwen impresses against Humphries and reaches semi-finals in Amsterdam \|url=https://www.nu.nl/sport-overig/6369000/van-gerwen-maakt-indruk-tegen-humphries-en-bereikt-halve-finales-in-amsterdam.html \|website=NU.nl \|access-date=15 September 2025 \|language=Dutch}} Luke Littler beat Ross Smith 10–8 in a high-level match, with Littler defying a 106 average from Smith to advance to the semi-finals. Gerwyn Price defeated Chris Dobey by the same scoreline, while Josh Rock won 10–6 against Mike De Decker to complete the final four.{{cite web \|last=Hodge \|first=Stuart \|date=14 September 2025 \|title=World Series of Darts Finals: Luke Littler dethroned by Michael van Gerwen in Amsterdam \|url=https://www.skysports.com/darts/news/12288/13431293/world-series-of-darts-finals-luke-littler-dethroned-by-michael-van-gerwen-in-amsterdam \|website=Sky Sports \|access-date=15 September 2025}}
+
+In the semi-finals, Rock faced Van Gerwen and Littler faced Price. Van Gerwen progressed to the final after defeating Josh Rock 11–6 as he looked the win the World Series Finals for a sixth time. In the other match, Price went two legs away from victory with a 9–5 lead over Littler, but the reigning world champion won the next five to go 10–9 ahead. Price was able to take the semi-final to a decider, but Littler sealed the win on double 5 after hitting back-to-back \[\[Glossary of darts#Maximum\|maximums\]\] (180s) earlier in the leg.
+
+Van Gerwen led the final 3–2 in the early stages, hitting three maximums in the opening five legs.{{cite web \|last=Mallows \|first=Tom \|date=14 September 2025 \|title=Van Gerwen beats Littler to win World Series title \|url=https://www.bbc.com/sport/darts/articles/cy50r2gex46o \|website=BBC Sport \|access-date=15 September 2025}} Littler levelled the match with a 10-dart leg after the first interval but Van Gerwen took command again by winning the next three, although he missed the opportunity to take a four-leg lead as Littler brought it back to 6–4.{{cite web \|date=14 September 2025 \|title=Michael van Gerwen beats Luke Littler in World Series of Darts final to end televised title drought \|url=https://www.rte.ie/sport/darts/2025/0914/1533473-van-gerwen-beats-littler-to-end-televised-title-drought/ \|website=RTÉ \|access-date=15 September 2025 \|agency=PA}} Littler missed darts to make it 7–7 as the Dutch crowd appeared to put him off, allowing Van Gerwen to stay ahead and eventually go 9–6 up. The pair exchanged \[\[Glossary of darts#Hold\|holds of throw\]\] before Van Gerwen won the match 11–7, securing the final leg with a 130 checkout. Van Gerwen ended the match with a three-dart average of 98.37. The victory marked the Dutchman's first major title since winning the same tournament in \[\[2023 World Series of Darts Finals\|2023\]\].{{cite web \|date=14 September 2025 \|title=Van Gerwen pakt eerste grote titel in twee jaar na zege op wereldkampioen Littler \|trans-title=Van Gerwen takes first major title in two years after beating world champion Littler \|url=https://www.nu.nl/darts/6369033/van-gerwen-pakt-eerste-grote-titel-in-twee-jaar-na-zege-op-wereldkampioen-littler.html \|website=NU.nl \|access-date=15 September 2025 \|language=Dutch}}{{efn\|Also reported as his first televised title in two years, despite winning the \[\[2024 Dutch Darts Masters\|Dutch Darts Masters\]\] televised on \[\[ITV4\]\] in January 2024{{cite web \|date=27 January 2024 \|title=Dutch Darts Masters: Michael van Gerwen beats Luke Littler 8-6 in final \|url=https://www.bbc.com/sport/darts/68119449 \|website=BBC Sport \|access-date=15 September 2025}}}} He also won a record-extending sixth World Series Finals. Van Gerwen celebrated on stage with his daughter and discussed his recent struggles, before adding, "To do this in front of your home crowd it means a lot to me." Littler welcomed his opponent's resurgence, saying, "If he keeps playing like that, there are going to be some good battles."
+
+==Draw==
+The draw was announced on 1 September.{{cite web \|last=Phillips \|first=Josh \|date=1 September 2025 \|title=Littler to begin World Series Finals title defence against Whitlock \|url=https://www.pdc.tv/news/2025/september/01/littler-begin-world-series-finals-title-defence-against-whitlock \|website=Professional Darts Corporation \|access-date=1 September 2025}}{{cite web \|date=9 September 2025 \|title=World Series of Darts Finals schedule and results: Luke Littler to begin title defence against Simon Whitlock in Amsterdam \|url=https://www.skysports.com/darts/news/12288/13427196/world-series-of-darts-finals-schedule-and-results-luke-littler-to-begin-title-defence-against-simon-whitlock-in-amsterdam \|website=Sky Sports \|access-date=12 September 2025}} Numbers to the left of a player's name show the seedings for the top 8 in the tournament. The figures to the right of a player's name state their \[\[three-dart average\]\] in a match. Players in bold denote match winners.{{cite web \|title=World Series of Darts Finals 2025 \|url=https://mastercaller.com/tournaments/world-series-of-darts-finals/2025/bracket \|website=Mastercaller \|access-date=12 September 2025}}
+{{32TeamBracket
+\| RD1='''First round''' ''(best of 11 legs)''
+
+12–13 September
+\| RD2='''Second round''' ''(best of 11 legs)''
+
+13 September
+\| RD3='''Quarter-finals''' ''(best of 19 legs)''
+
+14 September
+\| RD4='''Semi-finals''' ''(best of 21 legs)''
+
+14 September
+\| RD5='''Final''' ''(best of 21 legs)''
+
+14 September
+\| team-width = 250
+\| boldwinner = high
+
+\| RD1-seed01 = 1
+\| RD1-team01 = {{PDCFlag\|Stephen Bunting\|avg=94.31}}
+\| RD1-score01= 4
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Danny Noppert\|avg=92.59}}
+\| RD1-score02= 6
+\| RD1-seed03 =
+\| RD1-team03 = {{PDCFlag\|Krzysztof Ratajski\|avg=95.71}}
+\| RD1-score03= 3
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Josh Rock\|avg=96.50}}
+\| RD1-score04= 6
+\| RD1-seed05 = 8
+\| RD1-team05 = {{PDCFlag\|Mike De Decker\|avg=89.15}}
+\| RD1-score05= 6
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Gabriel Clemens\|avg=92.20}}
+\| RD1-score06= 3
+\| RD1-seed07 =
+\| RD1-team07 = {{PDCFlag\|Damon Heta\|avg=96.06}}
+\| RD1-score07= 6
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|Joe Cullen\|avg=80.79}}
+\| RD1-score08= 1
+\| RD1-seed09 = 4
+\| RD1-team09 = {{PDCFlag\|Luke Humphries\|avg=99.21}}
+\| RD1-score09= 6
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|James Wade\|avg=92.89}}
+\| RD1-score10= 5
+\| RD1-seed11 =
+\| RD1-team11 = {{PDCFlag\|Kevin Doets\|avg=85.11}}
+\| RD1-score11= 6
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|Jermaine Wattimena\|avg=86.83}}
+\| RD1-score12= 5
+\| RD1-seed13 = 5
+\| RD1-team13 = {{PDCFlag\|Rob Cross\|avg=98.14}}
+\| RD1-score13= 6
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Haupai Puha\|avg=98.93}}
+\| RD1-score14= 3
+\| RD1-seed15 =
+\| RD1-team15 = {{PDCFlag\|Wessel Nijman\|avg=101.45}}
+\| RD1-score15= 5
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Michael van Gerwen\|avg=104.75}}
+\| RD1-score16= 6
+\| RD1-seed17 = 2
+\| RD1-team17 = {{PDCFlag\|Luke Littler\|avg=94.17}}
+\| RD1-score17= 6
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Simon Whitlock\|avg=88.62}}
+\| RD1-score18= 4
+\| RD1-seed19 =
+\| RD1-team19 = {{PDCFlag\|Jonny Clayton\|avg=101.33}}
+\| RD1-score19= 6
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Jason Brandon\|org=CDC\|avg=82.03}}
+\| RD1-score20= 0
+\| RD1-seed21 = 7
+\| RD1-team21 = {{PDCFlag\|Nathan Aspinall\|avg=87.82}}
+\| RD1-score21= 2
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Dave Chisnall\|avg=92.05}}
+\| RD1-score22= 6
+\| RD1-seed23 =
+\| RD1-team23 = {{PDCFlag\|Jonny Tata\|avg=86.54}}
+\| RD1-score23= 4
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Ross Smith\|avg=93.79}}
+\| RD1-score24= 6
+\| RD1-seed25 = 3
+\| RD1-team25 = {{PDCFlag\|Gerwyn Price\|avg=94.68}}
+\| RD1-score25= 6
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Danny Lauby\|avg=82.43}}
+\| RD1-score26= 1
+\| RD1-seed27 =
+\| RD1-team27 = {{PDCFlag\|Cor Dekker\|avg=86.91}}
+\| RD1-score27= 5
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Raymond van Barneveld\|avg=91.76}}
+\| RD1-score28= 6
+\| RD1-seed29 = 6
+\| RD1-team29 = {{PDCFlag\|Chris Dobey\|avg=94.60}}
+\| RD1-score29= 6
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Luke Woodhouse\|avg=88.44}}
+\| RD1-score30= 2
+\| RD1-seed31 =
+\| RD1-team31 = {{PDCFlag\|Cameron Menzies\|avg=95.36}}
+\| RD1-score31= 6
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Peter Wright\|avg=98.59}}
+\| RD1-score32= 3
+
+\| RD2-seed01 =
+\| RD2-team01 = {{PDCFlag\|Danny Noppert\|avg=100.19}}
+\| RD2-score01= 0
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Josh Rock\|avg=107.36}}
+\| RD2-score02= 6
+\| RD2-seed03 = 8
+\| RD2-team03 = {{PDCFlag\|Mike De Decker\|avg=98.68}}
+\| RD2-score03= 6
+\| RD2-seed04 =
+\| RD2-team04 = {{PDCFlag\|Damon Heta\|avg=93.87}}
+\| RD2-score04= 4
+\| RD2-seed05 = 4
+\| RD2-team05 = {{PDCFlag\|Luke Humphries\|avg=101.87}}
+\| RD2-score05= 6
+\| RD2-seed06 =
+\| RD2-team06 = {{PDCFlag\|Kevin Doets\|avg=91.16}}
+\| RD2-score06= 4
+\| RD2-seed07 = 5
+\| RD2-team07 = {{PDCFlag\|Rob Cross\|avg=96.45}}
+\| RD2-score07= 5
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Michael van Gerwen\|avg=98.74}}
+\| RD2-score08= 6
+\| RD2-seed09 = 2
+\| RD2-team09 = {{PDCFlag\|Luke Littler\|avg=96.61}}
+\| RD2-score09= 6
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Jonny Clayton\|avg=98.81}}
+\| RD2-score10= 4
+\| RD2-seed11 =
+\| RD2-team11 = {{PDCFlag\|Dave Chisnall\|avg=94.27}}
+\| RD2-score11= 4
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|Ross Smith\|avg=99.29}}
+\| RD2-score12= 6
+\| RD2-seed13 = 3
+\| RD2-team13 = {{PDCFlag\|Gerwyn Price\|avg=102.97}}
+\| RD2-score13= 6
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Raymond van Barneveld\|avg=100.73}}
+\| RD2-score14= 4
+\| RD2-seed15 = 6
+\| RD2-team15 = {{PDCFlag\|Chris Dobey\|avg=82.15}}
+\| RD2-score15= 6
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Cameron Menzies\|avg=66.85}}
+\| RD2-score16= 1
+
+\| RD3-seed01 =
+\| RD3-team01 = {{PDCFlag\|Josh Rock\|avg=95.44}}
+\| RD3-score01= 10
+\| RD3-seed02 = 8
+\| RD3-team02 = {{PDCFlag\|Mike De Decker\|avg=92.75}}
+\| RD3-score02= 6
+\| RD3-seed03 = 4
+\| RD3-team03 = {{PDCFlag\|Luke Humphries\|avg=97.73}}
+\| RD3-score03= 5
+\| RD3-seed04 =
+\| RD3-team04 = {{PDCFlag\|Michael van Gerwen\|avg=106.45}}
+\| RD3-score04= 10
+\| RD3-seed05 = 2
+\| RD3-team05 = {{PDCFlag\|Luke Littler\|avg=107.31}}
+\| RD3-score05= 10
+\| RD3-seed06 =
+\| RD3-team06 = {{PDCFlag\|Ross Smith\|avg=106.12}}
+\| RD3-score06= 8
+\| RD3-seed07 = 3
+\| RD3-team07 = {{PDCFlag\|Gerwyn Price\|avg=100.29}}
+\| RD3-score07= 10
+\| RD3-seed08 = 6
+\| RD3-team08 = {{PDCFlag\|Chris Dobey\|avg=99.25}}
+\| RD3-score08= 8
+
+\| RD4-seed01 =
+\| RD4-team01 = {{PDCFlag\|Josh Rock\|avg=99.59}}
+\| RD4-score01= 6
+\| RD4-seed02 =
+\| RD4-team02 = {{PDCFlag\|Michael van Gerwen\|avg=102.09}}
+\| RD4-score02= 11
+\| RD4-seed03 = 2
+\| RD4-team03 = {{PDCFlag\|Luke Littler\|avg=100.08}}
+\| RD4-score03= 11
+\| RD4-seed04 = 3
+\| RD4-team04 = {{PDCFlag\|Gerwyn Price\|avg=99.53}}
+\| RD4-score04= 10
+
+\| RD5-seed01 =
+\| RD5-team01 = {{PDCFlag\|Michael van Gerwen\|avg=98.37}}
+\| RD5-score01= 11
+\| RD5-seed02 = 2
+\| RD5-team02 = {{PDCFlag\|Luke Littler\|avg=101.99}}
+\| RD5-score02= 7
+}}
+
+==Notes==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+{{World Series of Darts}}
+{{2025 in PDC darts}}
+
+\[\[Category:2025 in darts\|World Series of Darts\]\]
+\[\[Category:Darts in the Netherlands\|World Series of Darts\]\]
+\[\[Category:World Series of Darts\|+2025\]\]
+\[\[Category:September 2025 sports events in the Netherlands\|World Series of Darts Finals\]\]
+\[\[Category:International sports competitions hosted by the Netherlands\]\]
+\[\[Category:Sports competitions in Amsterdam\]\]
+\[\[Category:2020s in Amsterdam\]\]

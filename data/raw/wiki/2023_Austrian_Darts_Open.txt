@@ -1,0 +1,531 @@
+{{infobox individual darts tournament
+\|tournament\_name = 2023 Interwetten Austrian Darts Open
+\|image =
+\|dates = 21-23 April 2023
+\|venue = Premstättner Halle
+\|location = \[\[Graz\]\], Austria
+\|country =
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+\|prize\_fund = £175,000
+\|winners\_share = £30,000
+\|nine\_dart =
+\|high\_checkout = '''170''' \[\[Cameron Menzies\]\]
+\|winner = '''{{flagathlete\|\[\[Jonny Clayton\]\]\|WAL}}'''
+\|prev = \[\[2023 German Darts Grand Prix\|Event 4\]\]
+\|next = \[\[2023 Dutch Darts Championship\|Event 6\]\]
+}}
+The '''2023 Austrian Darts Open''', known as the '''2023 Interwetten Austrian Darts Open''' for sponsorship reasons, was a professional \[\[darts\]\] tournament that took place at the Premstättner Halle in \[\[Graz\]\], Austria, from 21 to 23 April 2023. It was the fifth of thirteen \[\[PDC European Tour\|European Tour\]\] events on the \[\[2023 PDC Pro Tour\]\]. It featured a field of 48 players and £175,000 in prize money, with £30,000 going to the winner.
+
+\[\[Michael van Gerwen\]\] was the defending champion after defeating \[\[Danny Noppert\]\] 8–5 in the \[\[2022 Austrian Darts Open\|2022 final\]\]. {{cite web\|url=https://www.pdc.tv/news/2022/05/01/van-gerwen-doubles-2022-euro-tour-title-tally-austrian-darts-open\|archive-url=https://web.archive.org/web/20220501213316/https://www.pdc.tv/news/2022/05/01/van-gerwen-doubles-2022-euro-tour-title-tally-austrian-darts-open\|url-status=dead\|archive-date=May 1, 2022\|title=Van Gerwen doubles 2022 Euro Tour title tally at Austrian Darts Open\|website=www.pdc.tv\|date=1 May 2022\|accessdate=24 June 2025}} Van Gerwen was defeated 7–0 by \[\[Josh Rock\]\] in the semi-finals.
+
+\[\[Jonny Clayton\]\] won his second European Tour title after defeating Josh Rock 8–6 in the final.{{cite web \|url=https://www.skysports.com/darts/news/12288/12864778/josh-rock-whitewashes-michael-van-gerwen-in-austrian-darts-open-before-jonny-clayton-wins-final \|title=Josh Rock whitewashes Michael Van Gerwen in Austrian Darts Open before Jonny Clayton wins final \|publisher=Sky Sports \|date=23 April 2023 \|access-date=24 June 2025}}{{cite web \|date=28 April 2023 \|title=Interwetten Austrian Darts Open 2023: Draw, schedule, results, odds & TV coverage details \|url=https://www.sportinglife.com/darts/news/interwetten-austrian-darts-open-2023-draw-schedule-results-odds-and-tv-coverage-details/208912 \|publisher=Sporting Life \|access-date=24 June 2025}}
+
+==Prize money==
+The prize money was increased for the first time in 4 years for all European Tours:{{Cite web \|last=Phillips \|first=Josh \|date=15 February 2023 \|title=Cazoo UK Open & European Tour prize fund increases announced \|url=https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|archive-url=https://web.archive.org/web/20230215182906/https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|url-status=dead \|archive-date=February 15, 2023 \|publisher=PDC}}
+
+{\| class="wikitable"
+! colspan=2 \| Stage (num. of players)
+!Prize money
+\|-
+\|'''Winner'''
+\| align=center \| (1)
+\| align=center \| £30,000
+\|-
+\|'''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £12,000
+\|-
+\|'''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £8,500
+\|-
+\|'''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £6,000
+\|-
+\|'''Third round losers'''
+\| align=center \| (8)
+\| align=center \| £4,000
+\|-
+\|'''Second round losers'''
+\| align=center \| (16)
+\| align=center \| £2,500\*
+\|-
+\|'''First round losers'''
+\| align=center \| (16)
+\| align=center \| £1,250
+\|-
+! colspan=3 \|
+\|-
+\|'''Total'''
+\| align=center colspan=2 \| £175,000
+\|}
+
+\\* Seeded players who lost in the second round of the event were not credited with prize money on any Order of Merit. A player who qualified as a qualifier, but later became a seed due to the withdrawal of one or more other players was credited with their prize money on all Orders of Merit regardless of how far they progressed in the event.{{cite web \| url=https://www.pdc.tv/pdc-order-merit-rules \| title=PDC Order of Merit Rules \| PDC }}
+
+==Qualification and format==
+The top 16 entrants from the \[\[PDC Pro Tour Order of Merit\]\] on 7 March 2023 automatically qualified for the event and were seeded into the second round.{{cite web \|last=Gorton \|first=Josh \|url=https://www.pdc.tv/news/2023/03/07/players-championships-5-6-entries-et5-6-seeds-confirmed\|archive-url=https://web.archive.org/web/20230307154107/https://www.pdc.tv/news/2023/03/07/players-championships-5-6-entries-et5-6-seeds-confirmed\|url-status=dead\|archive-date=March 7, 2023\|title=Players Championships 5-6 entries & ET5-6 seeds confirmed\|website=\[\[Professional Darts Corporation\]\] \|date=7 March 2023\|accessdate=24 June 2025}}
+
+The remaining 32 places went on to qualifiers from six qualifying events – 24 from the Tour Card Holder Qualifier (held on 13 March),{{cite web \|last=Gorton \|first=Josh \|url=https://www.pdc.tv/news/2023/03/13/anderson-seals-european-tour-return-following-seven-year-sabbatical\|archive-url=https://web.archive.org/web/20230315074154/https://www.pdc.tv/news/2023/03/13/anderson-seals-european-tour-return-following-seven-year-sabbatical\|url-status=dead\|archive-date=March 15, 2023\|title=Anderson seals European Tour return following seven-year sabbatical\|website=\[\[Professional Darts Corporation\]\] \|date=13 March 2023\|accessdate=24 June 2025}} from the Associate Member Qualifier (held on 12 February),{{cite web \|last=Gorton \|first=Josh \|date=13 February 2023 \|title=Henderson, Klaasen & Kurz confirm European Tour returns \|url=https://www.pdc.tv/news/2023/02/13/henderson-klaasen-kurz-confirm-european-tour-returns \|archive-url=https://web.archive.org/web/20230214153112/https://www.pdc.tv/news/2023/02/13/henderson-klaasen-kurz-confirm-european-tour-returns \|url-status=dead \|archive-date=February 14, 2023 \|website=Professional Darts Corporation}} the two highest ranked Austrians automatically qualified, alongside two from the Host Nation Qualifier (held on 20 April), one from the Nordic & Baltic Associate Member Qualifier (held on 10 March),{{cite web \|date=10 March 2023 \|title=PDCNB 2023 Tour - Sweden - Weekend 2 • ET05 Qualifier \|url=https://recap.dartconnect.com/matches/640bc941c83deed8a43a7a7f \|website=Dart Connect}} and one from the East European Associate Member Qualifier (held on 15 April).{{cite web \|date=15 April 2023 \|title=PDC ET05 E. Europe Qualifier \|url=https://tv.dartconnect.com/event/pdceeu23et05q\|website=Dart Connect}}
+
+\[\[Jim Williams (darts player)\|Jim Williams\]\] withdrew from the tournament for personal reasons, and was replaced by \[\[Stephen Bunting\]\], who was top of the reserve list.
+
+The following players took part in the tournament:
+
+{{col-begin}}
+{{col-break}}
+:'''Top 16'''
+\# {{PDCFlag\|Luke Humphries}} ''(second round)''
+\# {{PDCFlag\|Dave Chisnall}} ''(second round)''
+\# {{PDCFlag\|Michael van Gerwen}} ''(semi-finals)''
+\# {{PDCFlag\|Damon Heta}} ''(third round)''
+\# {{PDCFlag\|Dirk van Duijvenbode}} ''(third round)''
+\# {{PDCFlag\|Rob Cross}} ''(third round)''
+\# {{PDCFlag\|Michael Smith}} ''(third round)''
+\# {{PDCFlag\|Nathan Aspinall}} ''(third round)''
+\# {{PDCFlag\|Danny Noppert}} ''(quarter-finals)''
+\# {{PDCFlag\|Peter Wright}} ''(second round)''
+\# {{PDCFlag\|Ryan Searle}} ''(quarter-finals)''
+\# {{PDCFlag\|Joe Cullen}} ''(quarter-finals)''
+\# {{PDCFlag\|Jonny Clayton\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Martin Schindler}} ''(second round)''
+\# {{PDCFlag\|Josh Rock}} ''(runner-up)''
+\# {{PDCFlag\|Andrew Gilding}} ''(third round)''
+{{col-break}}
+:'''Tour Card Qualifier'''
+:\\* {{PDCFlag\|William O'Connor}} ''(first round)''
+:\\* {{PDCFlag\|Ian White}} ''(first round)''
+:\\* {{PDCFlag\|Cameron Menzies}} ''(first round)''
+:\\* {{PDCFlag\|Maik Kuivenhoven}} ''(second round)''
+:\\* {{PDCFlag\|Bradley Brooks}} ''(first round)''
+:\\* {{PDCFlag\|Ricky Evans}} ''(first round)''
+:\\* {{PDCFlag\|Daryl Gurney}} ''(semi-finals)''
+:\\* {{PDCFlag\|Owen Roelofs}} ''(first round)''
+:\\* {{PDCFlag\|Simon Whitlock}} ''(third round)''
+:\\* {{PDCFlag\|Madars Razma}} ''(first round)''
+:\\* {{PDCFlag\|Dylan Slevin}} ''(first round)''
+:\\* {{PDCFlag\|Ricardo Pietreczko}} ''(second round)''
+:\\* {{PDCFlag\|Nick Kenny}} ''(second round)''
+:\\* {{PDCFlag\|Krzysztof Ratajski}} ''(second round)''
+:\\* {{PDCFlag\|Jeffrey de Zwaan}} ''(first round)''
+:\\* {{PDCFlag\|Chris Dobey}} ''(second round)''
+:\\* {{PDCFlag\|Matt Campbell}} ''(second round)''
+:\\* {{PDCFlag\|Kim Huybrechts}} ''(first round)''
+:\\* {{PDCFlag\|Ryan Meikle}} ''(second round)''
+:\\* {{PDCFlag\|Luke Woodhouse}} ''(second round)''
+:\\* {{PDCFlag\|Raymond van Barneveld}} ''(second round)''
+:\\* {{PDCFlag\|Brendan Dolan}} ''(first round)''
+:\\* {{PDCFlag\|Mickey Mansell}} ''(third round)''
+
+{{col-break}}
+:'''Associate Member Qualifier'''
+:\\* {{PDCFlag\|Jelle Klaasen}} ''(second round)''
+:\\* {{PDCFlag\|John Henderson}} ''(second round)''
+
+:'''Highest ranking Austrians'''
+:\\* {{PDCFlag\|Rowby-John Rodriguez}} ''(first round)''
+:\\* {{PDCFlag\|Mensur Suljovic}} ''(quarter-finals)''
+
+:'''Host Nation Qualifier'''
+:\\* {{PDCFlag\|Marcus Haider}} ''(first round)''
+:\\* {{PDCFlag\|Hannes Schnier}} ''(second round)''
+
+:'''Nordic & Baltic Qualifier'''
+:\\* {{PDCFlag\|Dmitrijs Zukovs}} ''(first round)''
+
+:'''East European Qualifier'''
+:\\* {{PDCFlag\|Vitezslav Sedlak}} ''(first round)''
+
+:'''Reserve List Qualifier'''
+:\\* {{PDCFlag\|Stephen Bunting}} ''(first round)''
+
+{{col-end}}
+
+==Draw==
+The draw was confirmed on 20 April.{{cite web \|last=Gorton \|first=Josh \|url=https://www.pdc.tv/news/2023/04/20/2023-interwetten-austrian-darts-open-draw-schedule\|archive-url=https://web.archive.org/web/20230420110736/https://www.pdc.tv/news/2023/04/20/2023-interwetten-austrian-darts-open-draw-schedule\|url-status=dead\|archive-date=April 20, 2023\|title=2023 Interwetten Austrian Darts Open draw & schedule\|website=\[\[Professional Darts Corporation\]\] \|date=20 April 2023 \|access-date=24 June 2025}}
+
+{{48TeamBracket
+\| RD1-shift = -1
+\| RD1='''First round'''
+
+''(best of 11 legs)''
+
+21 April
+\| RD2='''Second round'''
+
+''(best of 11 legs)''
+
+22 April
+\| RD3='''Third round'''
+
+''(best of 11 legs)''
+
+23 April
+\| RD4='''Quarter-finals'''
+
+''(best of 11 legs)''
+
+23 April
+\| RD5='''Semi-finals'''
+
+''(best of 13 legs)''
+
+23 April
+\| RD6='''Final'''
+
+''(best of 15 legs)''
+
+23 April
+
+\| group1=
+\| group2=
+\| group3=
+\| group4=
+
+\| seed-width=
+\| team-width=220
+\| score-width=20
+\| boldwinner=high
+
+\| RD1-seed01 =
+\| RD1-team01 = {{PDCFlag\|Daryl Gurney\|avg=90.04}}
+\| RD1-score01= 6
+\| RD1-seed02 = Alt
+\| RD1-team02 = {{PDCFlag\|Stephen Bunting\|avg=95.80}}
+\| RD1-score02= 3
+
+\| RD1-seed03 =
+\| RD1-team03 = {{PDCFlag\|Matt Campbell\|avg=94.79}}
+\| RD1-score03= 6
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Ian White\|avg=91.12}}
+\| RD1-score04= 5
+
+\| RD1-seed05 =
+\| RD1-team05 = {{PDCFlag\|Jeffrey de Zwaan\|avg=87.82}}
+\| RD1-score05= 5
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Hannes Schnier\|avg=82.97}}
+\| RD1-score06= 6
+
+\| RD1-seed07 =
+\| RD1-team07 = {{PDCFlag\|Vitezslav Sedlak\|avg=90.84}}
+\| RD1-score07= 3
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|Chris Dobey\|avg=100.93}}
+\| RD1-score08= 6
+
+\| RD1-seed09 =
+\| RD1-team09 = {{PDCFlag\|Marcus Haider\|avg=81.75}}
+\| RD1-score09= 3
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Luke Woodhouse\|avg=82.74}}
+\| RD1-score10= 6
+
+\| RD1-seed11 =
+\| RD1-team11 = {{PDCFlag\|William O'Connor\|avg=93.11}}
+\| RD1-score11= 5
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|Jelle Klaasen\|avg=96.19}}
+\| RD1-score12= 6
+
+\| RD1-seed13 =
+\| RD1-team13 = {{PDCFlag\|Ryan Meikle\|avg=92.41}}
+\| RD1-score13= 6
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Rowby-John Rodriguez\|avg=89.94}}
+\| RD1-score14= 3
+
+\| RD1-seed15 =
+\| RD1-team15 = {{PDCFlag\|Nick Kenny\|avg=87.79}}
+\| RD1-score15= 6
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Madars Razma\|avg=90.16}}
+\| RD1-score16= 4
+
+\| RD1-seed17 =
+\| RD1-team17 = {{PDCFlag\|Dmitrijs Zukovs\|avg=82.47}}
+\| RD1-score17= 1
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Mickey Mansell\|avg=94.03}}
+\| RD1-score18= 6
+
+\| RD1-seed19 =
+\| RD1-team19 = {{PDCFlag\|Owen Roelofs\|avg=92.19}}
+\| RD1-score19= 2
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Krzysztof Ratajski\|avg=92.95}}
+\| RD1-score20= 6
+
+\| RD1-seed21 =
+\| RD1-team21 = {{PDCFlag\|Cameron Menzies\|avg=98.57}}
+\| RD1-score21= 4
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Ricardo Pietreczko\|avg=95.34}}
+\| RD1-score22= 6
+
+\| RD1-seed23 =
+\| RD1-team23 = {{PDCFlag\|Ricky Evans\|avg=88.08}}
+\| RD1-score23= 4
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Mensur Suljovic\|avg=85.34}}
+\| RD1-score24= 6
+
+\| RD1-seed25 =
+\| RD1-team25 = {{PDCFlag\|John Henderson\|avg=96.22}}
+\| RD1-score25= 6
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Dylan Slevin\|avg=92.06}}
+\| RD1-score26= 4
+
+\| RD1-seed27 =
+\| RD1-team27 = {{PDCFlag\|Kim Huybrechts\|avg=89.87}}
+\| RD1-score27= 4
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Simon Whitlock\|avg=87.35}}
+\| RD1-score28= 6
+
+\| RD1-seed29 =
+\| RD1-team29 = {{PDCFlag\|Maik Kuivenhoven\|avg=87.99}}
+\| RD1-score29= 6
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Bradley Brooks\|avg=88.41}}
+\| RD1-score30= 5
+
+\| RD1-seed31 =
+\| RD1-team31 = {{PDCFlag\|Brendan Dolan\|avg=86.65}}
+\| RD1-score31= 3
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Raymond van Barneveld\|avg=88.01}}
+\| RD1-score32= 6
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Luke Humphries\|avg=88.22}}
+\| RD2-score01= 1
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Daryl Gurney\|avg=87.29}}
+\| RD2-score02= 6
+
+\| RD2-seed03 = 16
+\| RD2-team03 = {{PDCFlag\|Andrew Gilding\|avg=93.12}}
+\| RD2-score03= 6
+\| RD2-seed04 =
+\| RD2-team04 = {{PDCFlag\|Matt Campbell\|avg=92.94}}
+\| RD2-score04= 4
+
+\| RD2-seed05 = 8
+\| RD2-team05 = {{PDCFlag\|Nathan Aspinall\|avg=84.09}}
+\| RD2-score05= 6
+\| RD2-seed06 =
+\| RD2-team06 = {{PDCFlag\|Hannes Schnier\|avg=73.32}}
+\| RD2-score06= 2
+
+\| RD2-seed07 = 9
+\| RD2-team07 = {{PDCFlag\|Danny Noppert\|avg=95.81}}
+\| RD2-score07= 6
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Chris Dobey\|avg=91.55}}
+\| RD2-score08= 4
+
+\| RD2-seed09 = 4
+\| RD2-team09 = {{PDCFlag\|Damon Heta\|avg=94.48}}
+\| RD2-score09= 6
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Luke Woodhouse\|avg=90.02}}
+\| RD2-score10= 4
+
+\| RD2-seed11 = 13
+\| RD2-team11 = {{PDCFlag\|Jonny Clayton\|avg=93.69}}
+\| RD2-score11= 6
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|Jelle Klaasen\|avg=88.19}}
+\| RD2-score12= 5
+
+\| RD2-seed13 = 5
+\| RD2-team13 = {{PDCFlag\|Dirk van Duijvenbode\|avg=98.96}}
+\| RD2-score13= 6
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Ryan Meikle\|avg=89.49}}
+\| RD2-score14= 4
+
+\| RD2-seed15 = 12
+\| RD2-team15 = {{PDCFlag\|Joe Cullen\|avg=102.81}}
+\| RD2-score15= 6
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Nick Kenny\|avg=91.73}}
+\| RD2-score16= 2
+
+\| RD2-seed17 = 2
+\| RD2-team17 = {{PDCFlag\|Dave Chisnall\|avg=94.93}}
+\| RD2-score17= 2
+\| RD2-seed18 =
+\| RD2-team18 = {{PDCFlag\|Mickey Mansell\|avg=100.38}}
+\| RD2-score18= 6
+
+\| RD2-seed19 = 15
+\| RD2-team19 = {{PDCFlag\|Josh Rock\|avg=100.11}}
+\| RD2-score19= 6
+\| RD2-seed20 =
+\| RD2-team20 = {{PDCFlag\|Krzysztof Ratajski\|avg=90.35}}
+\| RD2-score20= 2
+
+\| RD2-seed21 = 7
+\| RD2-team21 = {{PDCFlag\|Michael Smith\|avg=90.55}}
+\| RD2-score21= 6
+\| RD2-seed22 =
+\| RD2-team22 = {{PDCFlag\|Ricardo Pietreczko\|avg=88.85}}
+\| RD2-score22= 5
+
+\| RD2-seed23 = 10
+\| RD2-team23 = {{PDCFlag\|Peter Wright\|avg=78.00}}
+\| RD2-score23= 1
+\| RD2-seed24 =
+\| RD2-team24 = {{PDCFlag\|Mensur Suljovic\|avg=76.50}}
+\| RD2-score24= 6
+
+\| RD2-seed25 = 3
+\| RD2-team25 = {{PDCFlag\|Michael van Gerwen\|avg=96.64}}
+\| RD2-score25= 6
+\| RD2-seed26 =
+\| RD2-team26 = {{PDCFlag\|John Henderson\|avg=86.48}}
+\| RD2-score26= 4
+
+\| RD2-seed27 = 14
+\| RD2-team27 = {{PDCFlag\|Martin Schindler\|avg=93.70}}
+\| RD2-score27= 5
+\| RD2-seed28 =
+\| RD2-team28 = {{PDCFlag\|Simon Whitlock\|avg=97.92}}
+\| RD2-score28= 6
+
+\| RD2-seed29 = 6
+\| RD2-team29 = {{PDCFlag\|Rob Cross\|avg=95.70}}
+\| RD2-score29= 6
+\| RD2-seed30 =
+\| RD2-team30 = {{PDCFlag\|Maik Kuivenhoven\|avg=73.86}}
+\| RD2-score30= 2
+
+\| RD2-seed31 = 11
+\| RD2-team31 = {{PDCFlag\|Ryan Searle\|avg=88.27}}
+\| RD2-score31= 6
+\| RD2-seed32 =
+\| RD2-team32 = {{PDCFlag\|Raymond van Barneveld\|avg=89.19}}
+\| RD2-score32= 5
+
+\| RD3-seed01 =
+\| RD3-team01 = {{PDCFlag\|Daryl Gurney\|avg=93.91}}
+\| RD3-score01= 6
+\| RD3-seed02 = 16
+\| RD3-team02 = {{PDCFlag\|Andrew Gilding\|avg=92.76}}
+\| RD3-score02= 4
+
+\| RD3-seed03 = 8
+\| RD3-team03 = {{PDCFlag\|Nathan Aspinall\|avg=95.08}}
+\| RD3-score03= 5
+\| RD3-seed04 = 9
+\| RD3-team04 = {{PDCFlag\|Danny Noppert\|avg=85.51}}
+\| RD3-score04= 6
+
+\| RD3-seed05 = 4
+\| RD3-team05 = {{PDCFlag\|Damon Heta\|avg=98.19}}
+\| RD3-score05= 4
+\| RD3-seed06 = 13
+\| RD3-team06 = {{PDCFlag\|Jonny Clayton\|avg=105.89}}
+\| RD3-score06= 6
+
+\| RD3-seed07 = 5
+\| RD3-team07 = {{PDCFlag\|Dirk van Duijvenbode\|avg=107.44}}
+\| RD3-score07= 2
+\| RD3-seed08 = 12
+\| RD3-team08 = {{PDCFlag\|Joe Cullen\|avg=107.46}}
+\| RD3-score08= 6
+
+\| RD3-seed09 =
+\| RD3-team09 = {{PDCFlag\|Mickey Mansell\|avg=92.89}}
+\| RD3-score09= 5
+\| RD3-seed10 = 15
+\| RD3-team10 = {{PDCFlag\|Josh Rock\|avg=93.59}}
+\| RD3-score10= 6
+
+\| RD3-seed11 = 7
+\| RD3-team11 = {{PDCFlag\|Michael Smith\|avg=96.56}}
+\| RD3-score11= 2
+\| RD3-seed12 =
+\| RD3-team12 = {{PDCFlag\|Mensur Suljovic\|avg=97.18}}
+\| RD3-score12= 6
+
+\| RD3-seed13 = 3
+\| RD3-team13 = {{PDCFlag\|Michael van Gerwen\|avg=92.00}}
+\| RD3-score13= 6
+\| RD3-seed14 =
+\| RD3-team14 = {{PDCFlag\|Simon Whitlock\|avg=88.57}}
+\| RD3-score14= 2
+
+\| RD3-seed15 = 6
+\| RD3-team15 = {{PDCFlag\|Rob Cross\|avg=98.80}}
+\| RD3-score15= 3
+\| RD3-seed16 = 11
+\| RD3-team16 = {{PDCFlag\|Ryan Searle\|avg=103.35}}
+\| RD3-score16= 6
+
+\| RD4-seed01 =
+\| RD4-team01 = {{PDCFlag\|Daryl Gurney\|avg=95.47}}
+\| RD4-score01= 6
+\| RD4-seed02 = 9
+\| RD4-team02 = {{PDCFlag\|Danny Noppert\|avg=79.49}}
+\| RD4-score02= 1
+
+\| RD4-seed03 = 13
+\| RD4-team03 = {{PDCFlag\|Jonny Clayton\|avg=94.91}}
+\| RD4-score03= 6
+\| RD4-seed04 = 12
+\| RD4-team04 = {{PDCFlag\|Joe Cullen\|avg=96.02}}
+\| RD4-score04= 3
+
+\| RD4-seed05 = 15
+\| RD4-team05 = {{PDCFlag\|Josh Rock\|avg=90.94}}
+\| RD4-score05= 6
+\| RD4-seed06 =
+\| RD4-team06 = {{PDCFlag\|Mensur Suljovic\|avg=89.37}}
+\| RD4-score06= 4
+
+\| RD4-seed07 = 3
+\| RD4-team07 = {{PDCFlag\|Michael van Gerwen\|avg=100.98}}
+\| RD4-score07= 6
+\| RD4-seed08 = 11
+\| RD4-team08 = {{PDCFlag\|Ryan Searle\|avg=92.79}}
+\| RD4-score08= 1
+
+\| RD5-seed01 =
+\| RD5-team01 = {{PDCFlag\|Daryl Gurney\|avg=92.95}}
+\| RD5-score01= 6
+\| RD5-seed02 = 13
+\| RD5-team02 = {{PDCFlag\|Jonny Clayton\|avg=92.86}}
+\| RD5-score02 = 7
+
+\| RD5-seed03 = 15
+\| RD5-team03 = {{PDCFlag\|Josh Rock\|avg=95.65}}
+\| RD5-score03= 7
+\| RD5-seed04 = 3
+\| RD5-team04 = {{PDCFlag\|Michael van Gerwen\|avg=87.11}}
+\| RD5-score04= 0
+
+\| RD6-seed01 = 13
+\| RD6-team01 = {{PDCFlag\|Jonny Clayton\|avg=101.36}}
+\| RD6-score01= 8
+\| RD6-seed02 = 15
+\| RD6-team02 = {{PDCFlag\|Josh Rock\|avg=101.47}}
+\| RD6-score02= 6
+}}
+
+==References==
+{{reflist}}
+
+{{2023 in PDC darts}}
+
+{{DEFAULTSORT:Austrian Darts Open}}
+\[\[Category:2023 PDC European Tour\]\]
+\[\[Category:Austrian Darts Open\]\]
+\[\[Category:Sports competitions in Styria\]\]
+\[\[Category:April 2023 sports events in Austria\]\]
+\[\[Category:Sport in Graz\]\]

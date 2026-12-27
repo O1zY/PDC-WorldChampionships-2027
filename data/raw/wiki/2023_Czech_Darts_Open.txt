@@ -1,0 +1,533 @@
+{{Primary sources\|date=September 2025}}
+{{infobox individual darts tournament
+\|tournament\_name = 2023 Gambrinus Czech Darts Open
+\|image =
+\|dates = 12–14 May 2023
+\|venue = PVA Expo Praha
+\|location = \[\[Prague\]\], Czech Republic
+\|country =
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+\|prize\_fund = £175,000
+\|winners\_share = £30,000
+\|nine\_dart =
+\|high\_checkout = {{ubl\|'''170'''\|\[\[Matt Campbell (darts player)\|Matt Campbell\]\]\|\[\[Karel Sedláček\]\]\|\[\[Kim Huybrechts\]\]}}
+\|winner = {{PDCFlag\|Peter Wright\|b=1}}
+\|prev = \[\[2023 Belgian Darts Open\|Event 7\]\]
+\|next = \[\[2023 European Darts Grand Prix\|Event 9\]\]
+}}
+The '''2023 Czech Darts Open''', known as the '''2023 Gambrinus Czech Darts Open''' for sponsorship reasons, was a professional \[\[darts\]\] tournament that took place at the PVA Expo Praha in \[\[Prague\]\], Belgium from 12–14 May 2023. It was the eighth of thirteen \[\[PDC European Tour\|European Tour\]\] events on the \[\[2023 PDC Pro Tour\]\]. It featured a field of 48 players and £175,000 in prize money, with £30,000 going to the winner.
+
+\[\[Luke Humphries\]\] was the defending champion, defeating \[\[Rob Cross\]\] 8–5 in the \[\[2022 Czech Darts Open\|2022 final\]\], {{cite web\|url=https://www.pdc.tv/news/2022/05/15/humphries-doubles-european-tour-title-tally-czech-darts-open\|archive-url=https://web.archive.org/web/20220515214916/https://www.pdc.tv/news/2022/05/15/humphries-doubles-european-tour-title-tally-czech-darts-open\|url-status=dead\|archive-date=May 15, 2022\|title=Humphries doubles European Tour title tally at Czech Darts Open\|publisher=\[\[Professional Darts Corporation\]\]\|last=Phillips\|first=Josh\|date=15 May 2022\|accessdate=6 August 2025}} but he was defeated 6–3 by \[\[Peter Wright (darts player)\|Peter Wright\]\] in the quarter-finals.
+
+Peter Wright went on to win his eighth European Tour title by defeating \[\[Dave Chisnall\]\] 8–6 in the final. {{cite web\|url=https://www.pdc.tv/news/2023/05/14/wright-ends-title-drought-gambrinus-czech-darts-open-win\|archive-url=https://web.archive.org/web/20230514212913/https://www.pdc.tv/news/2023/05/14/wright-ends-title-drought-gambrinus-czech-darts-open-win\|url-status=dead\|archive-date=May 14, 2023\|title=Wright ends title drought with Gambrinus Czech Darts Open win\|publisher=\[\[Professional Darts Corporation\]\]\|last=Allen\|first=Dave\|date=14 May 2023\|accessdate=6 August 2025}}
+
+==Prize money==
+The prize money was increased for the first time in 4 years for all European Tours:{{Cite web \|last=Phillips \|first=Josh \|date=15 February 2023 \|title=Cazoo UK Open & European Tour prize fund increases announced \|url=https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|archive-url=https://web.archive.org/web/20230215182906/https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|url-status=dead \|archive-date=February 15, 2023 \|publisher=PDC}}
+
+{\| class="wikitable"
+! colspan=2 \| Stage (num. of players)
+!Prize money
+\|-
+\|'''Winner'''
+\| align=center \| (1)
+\| align=center \| £30,000
+\|-
+\|'''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £12,000
+\|-
+\|'''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £8,500
+\|-
+\|'''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £6,000
+\|-
+\|'''Third round losers'''
+\| align=center \| (8)
+\| align=center \| £4,000
+\|-
+\|'''Second round losers'''
+\| align=center \| (16)
+\| align=center \| £2,500\*
+\|-
+\|'''First round losers'''
+\| align=center \| (16)
+\| align=center \| £1,250
+\|-
+! colspan=3 \|
+\|-
+\|'''Total'''
+\| align=center colspan=2 \| £175,000
+\|}
+
+\\* Seeded players who lost in the second round of the event were not credited with prize money on any Order of Merit. A player who qualified as a qualifier, but later became a seed due to the withdrawal of one or more other players was credited with their prize money on all Orders of Merit regardless of how far they progressed in the event.{{cite web \| url=https://www.pdc.tv/pdc-order-merit-rules \| title=PDC Order of Merit Rules \| PDC }}
+
+==Qualification and format==
+The top 16 entrants from the \[\[PDC Order of Merit#Secondary Orders of Merit\|PDC Pro Tour Order of Merit\]\] on 9 March 2023 automatically qualified for the event and were seeded into the second round. {{cite web\|url=https://www.pdc.tv/news/2023/03/09/players-championships-7-8-entries-and-et7-8-seeds-confirmed\|archive-url=https://web.archive.org/web/20230310104941/https://www.pdc.tv/news/2023/03/09/players-championships-7-8-entries-and-et7-8-seeds-confirmed\|url-status=dead\|archive-date=March 10, 2023\|title=Players Championships 7-8 entries and & ET7-8 seeds confirmed\|publisher=\[\[Professional Darts Corporation\]\]\|last=Gorton\|first=Josh\|date=9 March 2023\|accessdate=6 August 2025}}
+
+The remaining 32 places went to players from six qualifying events – 24 from the Tour Card Holder Qualifier (held on 21 March), two from the Associate Member Qualifier, the two highest ranked Belgians automatically qualified, alongside two from the Host Nation Qualifier, one from the Nordic & Baltic Associate Member Qualifier, and one from the East European Associate Member Qualifier.
+
+On 11 May, it was announced that the 7 seed \[\[Michael Smith (darts player)\|Michael Smith\]\] and qualifier \[\[Gary Anderson (darts player)\|Gary Anderson\]\] had withdrawn for personal reasons. \[\[Dimitri Van den Bergh\]\] was elevated to 16 seed, and \[\[Rowby-John Rodriguez\]\] and \[\[Callan Rydz\]\] were included as Reserve List Qualifiers. {{cite web\|url=https://www.pdc.tv/news/2023/05/11/2023-gambrinus-czech-darts-open-draw-schedule\|archive-url=https://web.archive.org/web/20230511125454/https://www.pdc.tv/news/2023/05/11/2023-gambrinus-czech-darts-open-draw-schedule\|url-status=dead\|archive-date=May 11, 2023\|title=2023 Gambrinus Czech Darts Open draw & schedule\|publisher=\[\[Professional Darts Corporation\]\]\|last=Gorton\|first=Josh\|date=11 May 2023\|accessdate=6 August 2025}}
+
+The following players took part in the tournament:
+{{col-begin}}
+{{col-break}}
+:'''Top 16'''
+\# {{PDCFlag\|Luke Humphries}} ''(quarter-finals)''
+\# {{PDCFlag\|Dave Chisnall}} ''(runner-up)''
+\# {{PDCFlag\|Michael van Gerwen}} ''(quarter-finals)''
+\# {{PDCFlag\|Damon Heta}} ''(semi-finals)''
+\# {{PDCFlag\|Dirk van Duijvenbode}} ''(third round)''
+\# {{PDCFlag\|Rob Cross}} ''(semi-finals)''
+\# {{PDCFlag\|Nathan Aspinall}} ''(quarter-finals)''
+\# {{PDCFlag\|Danny Noppert}} ''(third round)''
+\# {{PDCFlag\|Peter Wright\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Ryan Searle}} ''(third round)''
+\# {{PDCFlag\|Joe Cullen}} ''(second round)''
+\# {{PDCFlag\|Jonny Clayton}} ''(quarter-finals)''
+\# {{PDCFlag\|Martin Schindler}} ''(second round)''
+\# {{PDCFlag\|Josh Rock}} ''(third round)''
+\# {{PDCFlag\|Andrew Gilding}} ''(third round)''
+\# {{PDCFlag\|Dimitri van den Bergh}} ''(third round)''
+{{col-break}}
+:'''Tour Card Qualifier'''
+:\\* {{PDCFlag\|Darius Labanauskas}} ''(first round)''
+:\\* {{PDCFlag\|Kim Huybrechts}} ''(third round)''
+:\\* {{PDCFlag\|Jose de Sousa}} ''(second round)''
+:\\* {{PDCFlag\|Martin Lukeman}} ''(second round)''
+:\\* {{PDCFlag\|Steve Beaton}} ''(second round)''
+:\\* {{PDCFlag\|Stephen Bunting}} ''(first round)''
+:\\* {{PDCFlag\|Martijn Kleermaker}} ''(second round)''
+:\\* {{PDCFlag\|Bradley Brooks}} ''(first round)''
+:\\* {{PDCFlag\|Dylan Slevin}} ''(second round)''
+:\\* {{PDCFlag\|Ross Smith}} ''(second round)''
+:\\* {{PDCFlag\|Matt Campbell}} ''(first round)''
+:\\* {{PDCFlag\|Madars Razma}} ''(second round)''
+:\\* {{PDCFlag\|Brendan Dolan}} ''(second round)''
+:\\* {{PDCFlag\|Ian White}} ''(first round)''
+:\\* {{PDCFlag\|Mario Vandenbogaerde}} ''(second round)''
+:\\* {{PDCFlag\|Jamie Hughes}} ''(first round)''
+:\\* {{PDCFlag\|Richard Veenstra}} ''(first round)''
+:\\* {{PDCFlag\|Mike De Decker}} ''(second round)''
+:\\* {{PDCFlag\|Geert Nentjes}} ''(second round)''
+:\\* {{PDCFlag\|Vincent van der Voort}} ''(second round)''
+:\\* {{PDCFlag\|Jeffrey Sparidaans}} ''(first round)''
+:\\* {{PDCFlag\|Karel Sedlacek}} ''(third round)''
+
+{{col-break}}
+:'''Associate Member Qualifier'''
+:\\* {{PDCFlag\|Jelle Klaasen}} ''(first round)''
+:\\* {{PDCFlag\|Stefan Bellmont}} ''(second round)''
+
+:'''Highest Ranking Czechs'''
+:\\* {{PDCFlag\|Adam Gawlas}} ''(first round)''
+:\\* {{PDCFlag\|Filip Sebesta}} ''(first round)''
+
+:'''Host Nation Qualifier'''
+:\\* {{PDCFlag\|Dalibor Smolik}} ''(second round)''
+:\\* {{PDCFlag\|David Pisek}} ''(first round)''
+
+:'''Nordic & Baltic Qualifier'''
+:\\* {{PDCFlag\|Jani Laurila}} ''(first round)''
+
+:'''East European Qualifier'''
+:\\* {{PDCFlag\|Patrik Kovacs}} ''(first round)''
+
+:'''Reserve List Qualifier'''
+:\\* {{PDCFlag\|Rowby-John Rodriguez}} ''(first round)''
+:\\* {{PDCFlag\|Callan Rydz}} ''(first round)''
+
+{{col-end}}
+
+==Draw==
+The draw was confirmed on 11 May.
+
+{{48TeamBracket
+\| RD1-shift = -1
+\| RD1='''First round'''
+
+''(best of 11 legs)''
+
+21 April
+\| RD2='''Second round'''
+
+''(best of 11 legs)''
+
+22 April
+\| RD3='''Third round'''
+
+''(best of 11 legs)''
+
+23 April
+\| RD4='''Quarter-finals'''
+
+''(best of 11 legs)''
+
+23 April
+\| RD5='''Semi-finals'''
+
+''(best of 13 legs)''
+
+23 April
+\| RD6='''Final'''
+
+''(best of 15 legs)''
+
+23 April
+
+\| group1=
+\| group2=
+\| group3=
+\| group4=
+
+\| seed-width=
+\| team-width=220
+\| score-width=20
+\| boldwinner=high
+
+\| RD1-seed01 =
+\| RD1-team01 = {{PDCFlag\|Ross Smith\|avg=99.32}}
+\| RD1-score01= 6
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Jani Laurila\|avg=87.95}}
+\| RD1-score02= 3
+
+\| RD1-seed03 =
+\| RD1-team03 = {{PDCFlag\|Stefan Bellmont\|avg=88.12}}
+\| RD1-score03= 6
+\| RD1-seed04 = Alt
+\| RD1-team04 = {{PDCFlag\|Rowby-John Rodriguez\|avg=82.63}}
+\| RD1-score04= 4
+
+\| RD1-seed05 =
+\| RD1-team05 = {{PDCFlag\|Jose de Sousa\|avg=98.15}}
+\| RD1-score05= 6
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Bradley Brooks\|avg=92.01}}
+\| RD1-score06= 4
+
+\| RD1-seed07 =
+\| RD1-team07 = {{PDCFlag\|Jelle Klaasen\|avg=96.36}}
+\| RD1-score07= 4
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|Brendan Dolan\|avg=93.47}}
+\| RD1-score08= 6
+
+\| RD1-seed09 =
+\| RD1-team09 = {{PDCFlag\|Dylan Slevin\|avg=88.63}}
+\| RD1-score09= 6
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Filip Sebesta\|avg=83.50}}
+\| RD1-score10= 3
+
+\| RD1-seed11 =
+\| RD1-team11 = {{PDCFlag\|Kim Huybrechts\|avg=95.97}}
+\| RD1-score11= 6
+\| RD1-seed12 = Alt
+\| RD1-team12 = {{PDCFlag\|Callan Rydz\|avg=75.24}}
+\| RD1-score12= 1
+
+\| RD1-seed13 =
+\| RD1-team13 = {{PDCFlag\|Mario Vandenbogaerde\|avg=96.99}}
+\| RD1-score13= 6
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Matt Campbell\|avg=97.69}}
+\| RD1-score14= 5
+
+\| RD1-seed15 =
+\| RD1-team15 = {{PDCFlag\|Martijn Kleermaker\|avg=95.67}}
+\| RD1-score15= 6
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Stephen Bunting\|avg=95.12}}
+\| RD1-score16= 3
+
+\| RD1-seed17 =
+\| RD1-team17 = {{PDCFlag\|Geert Nentjes\|avg=83.19}}
+\| RD1-score17= 6
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|David Pisek\|avg=82.06}}
+\| RD1-score18= 5
+
+\| RD1-seed19 =
+\| RD1-team19 = {{PDCFlag\|Jamie Hughes\|avg=88.84}}
+\| RD1-score19= 1
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Vincent van der Voort\|avg=93.22}}
+\| RD1-score20= 6
+
+\| RD1-seed21 =
+\| RD1-team21 = {{PDCFlag\|Martin Lukeman\|avg=85.89}}
+\| RD1-score21= 6
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Patrik Kovacs\|avg=85.14}}
+\| RD1-score22= 2
+
+\| RD1-seed23 =
+\| RD1-team23 = {{PDCFlag\|Steve Beaton\|avg=94.92}}
+\| RD1-score23= 6
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Darius Labanauskas\|avg=90.60}}
+\| RD1-score24= 4
+
+\| RD1-seed25 =
+\| RD1-team25 = {{PDCFlag\|Ian White\|avg=91.26}}
+\| RD1-score25= 4
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Mike De Decker\|avg=96.30}}
+\| RD1-score26= 6
+
+\| RD1-seed27 =
+\| RD1-team27 = {{PDCFlag\|Richard Veenstra\|avg=84.69}}
+\| RD1-score27= 4
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Dalibor Smolik\|avg=91.22}}
+\| RD1-score28= 6
+
+\| RD1-seed29 =
+\| RD1-team29 = {{PDCFlag\|Adam Gawlas\|avg=87.43}}
+\| RD1-score29= 3
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Madars Razma\|avg=95.25}}
+\| RD1-score30= 6
+
+\| RD1-seed31 =
+\| RD1-team31 = {{PDCFlag\|Karel Sedlacek\|avg=86.74}}
+\| RD1-score31= 6
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Jeffrey Sparidaans\|avg=83.92}}
+\| RD1-score32= 5
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Luke Humphries\|avg=93.87}}
+\| RD2-score01= 6
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Ross Smith\|avg=88.63}}
+\| RD2-score02= 4
+
+\| RD2-seed03 = 16
+\| RD2-team03 = {{PDCFlag\|Dimitri van den Bergh\|avg=102.40}}
+\| RD2-score03= 6
+\| RD2-seed04 =
+\| RD2-team04 = {{PDCFlag\|Stefan Bellmont\|avg=88.97}}
+\| RD2-score04= 2
+
+\| RD2-seed05 = 8
+\| RD2-team05 = {{PDCFlag\|Danny Noppert\|avg=101.51}}
+\| RD2-score05= 6
+\| RD2-seed06 =
+\| RD2-team06 = {{PDCFlag\|Jose de Sousa\|avg=98.93}}
+\| RD2-score06= 4
+
+\| RD2-seed07 = 9
+\| RD2-team07 = {{PDCFlag\|Peter Wright\|avg=90.67}}
+\| RD2-score07= 6
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Brendan Dolan\|avg=88.63}}
+\| RD2-score08= 5
+
+\| RD2-seed09 = 4
+\| RD2-team09 = {{PDCFlag\|Damon Heta\|avg=92.98}}
+\| RD2-score09= 6
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Dylan Slevin\|avg=88.62}}
+\| RD2-score10= 2
+
+\| RD2-seed11 = 13
+\| RD2-team11 = {{PDCFlag\|Martin Schindler\|avg=94.29}}
+\| RD2-score11= 3
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|Kim Huybrechts\|avg=100.29}}
+\| RD2-score12= 6
+
+\| RD2-seed13 = 5
+\| RD2-team13 = {{PDCFlag\|Dirk van Duijvenbode\|avg=94.87}}
+\| RD2-score13= 6
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Mario Vandenbogaerde\|avg=94.67}}
+\| RD2-score14= 5
+
+\| RD2-seed15 = 12
+\| RD2-team15 = {{PDCFlag\|Jonny Clayton\|avg=86.68}}
+\| RD2-score15= 6
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Martijn Kleermaker\|avg=80.82}}
+\| RD2-score16= 1
+
+\| RD2-seed17 = 2
+\| RD2-team17 = {{PDCFlag\|Dave Chisnall\|avg=100.56}}
+\| RD2-score17= 6
+\| RD2-seed18 =
+\| RD2-team18 = {{PDCFlag\|Geert Nentjes\|avg=88.30}}
+\| RD2-score18= 2
+
+\| RD2-seed19 = 15
+\| RD2-team19 = {{PDCFlag\|Andrew Gilding\|avg=91.38}}
+\| RD2-score19= 6
+\| RD2-seed20 =
+\| RD2-team20 = {{PDCFlag\|Vincent van der Voort\|avg=83.02}}
+\| RD2-score20= 2
+
+\| RD2-seed21 = 7
+\| RD2-team21 = {{PDCFlag\|Nathan Aspinall\|avg=103.65}}
+\| RD2-score21= 6
+\| RD2-seed22 =
+\| RD2-team22 = {{PDCFlag\|Martin Lukeman\|avg=94.87}}
+\| RD2-score22= 4
+
+\| RD2-seed23 = 10
+\| RD2-team23 = {{PDCFlag\|Ryan Searle\|avg=92.17}}
+\| RD2-score23= 6
+\| RD2-seed24 =
+\| RD2-team24 = {{PDCFlag\|Steve Beaton\|avg=88.11}}
+\| RD2-score24= 4
+
+\| RD2-seed25 = 3
+\| RD2-team25 = {{PDCFlag\|Michael van Gerwen\|avg=99.52}}
+\| RD2-score25= 6
+\| RD2-seed26 =
+\| RD2-team26 = {{PDCFlag\|Mike De Decker\|avg=94.26}}
+\| RD2-score26= 4
+
+\| RD2-seed27 = 14
+\| RD2-team27 = {{PDCFlag\|Josh Rock\|avg=97.27}}
+\| RD2-score27= 6
+\| RD2-seed28 =
+\| RD2-team28 = {{PDCFlag\|Dalibor Smolik\|avg=89.11}}
+\| RD2-score28= 3
+
+\| RD2-seed29 = 6
+\| RD2-team29 = {{PDCFlag\|Rob Cross\|avg=99.57}}
+\| RD2-score29= 6
+\| RD2-seed30 =
+\| RD2-team30 = {{PDCFlag\|Madars Razma\|avg=88.78}}
+\| RD2-score30= 3
+
+\| RD2-seed31 = 11
+\| RD2-team31 = {{PDCFlag\|Joe Cullen\|avg=103.53}}
+\| RD2-score31= 4
+\| RD2-seed32 =
+\| RD2-team32 = {{PDCFlag\|Karel Sedlacek\|avg=97.42}}
+\| RD2-score32= 6
+
+\| RD3-seed01 = 1
+\| RD3-team01 = {{PDCFlag\|Luke Humphries\|avg=97.77\|surname=1}}
+\| RD3-score01= 6
+\| RD3-seed02 = 16
+\| RD3-team02 = {{PDCFlag\|Dimitri Van den Bergh\|avg=82.40\|surname=Van den Bergh}}
+\| RD3-score02= 1
+
+\| RD3-seed03 = 8
+\| RD3-team03 = {{PDCFlag\|Danny Noppert\|avg=97.25\|surname=1}}
+\| RD3-score03= 3
+\| RD3-seed04 = 9
+\| RD3-team04 = {{PDCFlag\|Peter Wright\|avg=101.81\|surname=1}}
+\| RD3-score04= 6
+
+\| RD3-seed05 = 4
+\| RD3-team05 = {{PDCFlag\|Damon Heta\|avg=90.46\|surname=1}}
+\| RD3-score05= 6
+\| RD3-seed06 =
+\| RD3-team06 = {{PDCFlag\|Kim Huybrechts\|avg=95.26\|surname=1}}
+\| RD3-score06= 5
+
+\| RD3-seed07 = 5
+\| RD3-team07 = {{PDCFlag\|Dirk van Duijvenbode\|avg=95.28\|surname=van Duijvenbode}}
+\| RD3-score07= 3
+\| RD3-seed08 = 12
+\| RD3-team08 = {{PDCFlag\|Jonny Clayton\|avg=101.07\|surname=1}}
+\| RD3-score08= 6
+
+\| RD3-seed09 = 2
+\| RD3-team09 = {{PDCFlag\|Dave Chisnall\|avg=99.25\|surname=1}}
+\| RD3-score09= 6
+\| RD3-seed10 = 15
+\| RD3-team10 = {{PDCFlag\|Andrew Gilding\|avg=97.59\|surname=1}}
+\| RD3-score10= 4
+
+\| RD3-seed11 = 7
+\| RD3-team11 = {{PDCFlag\|Nathan Aspinall\|avg=105.85\|surname=1}}
+\| RD3-score11= 6
+\| RD3-seed12 = 10
+\| RD3-team12 = {{PDCFlag\|Ryan Searle\|avg=86.61\|surname=1}}
+\| RD3-score12= 1
+
+\| RD3-seed13 = 3
+\| RD3-team13 = {{PDCFlag\|Michael van Gerwen\|avg=102.91\|surname=van Gerwen}}
+\| RD3-score13= 6
+\| RD3-seed14 = 14
+\| RD3-team14 = {{PDCFlag\|Josh Rock\|avg=103.31\|surname=1}}
+\| RD3-score14= 5
+
+\| RD3-seed15 = 6
+\| RD3-team15 = {{PDCFlag\|Rob Cross\|avg=96.41\|surname=1}}
+\| RD3-score15= 6
+\| RD3-seed16 =
+\| RD3-team16 = {{PDCFlag\|Karel Sedlacek\|avg=98.31\|surname=1}}
+\| RD3-score16= 3
+
+\| RD4-seed01 = 1
+\| RD4-team01 = {{PDCFlag\|Luke Humphries\|avg=93.93\|surname=1}}
+\| RD4-score01= 3
+\| RD4-seed02 = 9
+\| RD4-team02 = {{PDCFlag\|Peter Wright\|avg=97.80\|surname=1}}
+\| RD4-score02= 6
+
+\| RD4-seed03 = 4
+\| RD4-team03 = {{PDCFlag\|Damon Heta\|avg=92.91\|surname=1}}
+\| RD4-score03= 6
+\| RD4-seed04 = 12
+\| RD4-team04 = {{PDCFlag\|Jonny Clayton\|avg=94.99\|surname=1}}
+\| RD4-score04= 5
+
+\| RD4-seed05 = 2
+\| RD4-team05 = {{PDCFlag\|Dave Chisnall\|avg=101.52\|surname=1}}
+\| RD4-score05= 6
+\| RD4-seed06 = 7
+\| RD4-team06 = {{PDCFlag\|Nathan Aspinall\|avg=98.96\|surname=1}}
+\| RD4-score06= 5
+
+\| RD4-seed07 = 3
+\| RD4-team07 = {{PDCFlag\|Michael van Gerwen\|avg=91.28\|surname=van Gerwen}}
+\| RD4-score07= 4
+\| RD4-seed08 = 6
+\| RD4-team08 = {{PDCFlag\|Rob Cross\|avg=94.91\|surname=1}}
+\| RD4-score08= 6
+
+\| RD5-seed01 = 9
+\| RD5-team01 = {{PDCFlag\|Peter Wright\|avg=104.01\|surname=1}}
+\| RD5-score01= 7
+\| RD5-seed02 = 4
+\| RD5-team02 = {{PDCFlag\|Damon Heta\|avg=101.77\|surname=1}}
+\| RD5-score02= 5
+
+\| RD5-seed03 = 2
+\| RD5-team03 = {{PDCFlag\|Dave Chisnall\|avg=98.43\|surname=1}}
+\| RD5-score03= 7
+\| RD5-seed04 = 6
+\| RD5-team04 = {{PDCFlag\|Rob Cross\|avg=93.55\|surname=1}}
+\| RD5-score04= 4
+
+\| RD6-seed01 = 9
+\| RD6-team01 = {{PDCFlag\|Peter Wright\|avg=95.68\|surname=1}}
+\| RD6-score01= 8
+\| RD6-seed02 = 2
+\| RD6-team02 = {{PDCFlag\|Dave Chisnall\|avg=97.40\|surname=1}}
+\| RD6-score02= 6
+}}
+
+==References==
+{{reflist}}
+
+{{2023 in PDC darts}}
+
+{{DEFAULTSORT:Czech Darts Open}}
+\[\[Category:2023 PDC Pro Tour\]\]
+\[\[Category:2023 PDC European Tour\]\]
+\[\[Category:May 2023 sports events in the Czech Republic\]\]
+\[\[Category:Darts in the Czech Republic\]\]
+\[\[Category:International sports competitions hosted by the Czech Republic\]\]
+\[\[Category:2020s in Prague\]\]
+\[\[Category:Sports competitions in Prague\]\]

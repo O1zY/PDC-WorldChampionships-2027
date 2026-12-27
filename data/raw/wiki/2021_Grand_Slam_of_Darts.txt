@@ -1,0 +1,1286 @@
+{{Use dmy dates\|date=April 2022}}
+{{Infobox individual darts tournament
+\|tournament\_name = 2021 Cazoo Grand Slam of Darts
+\|dates = 13–21 November 2021
+\|venue = Aldersley Leisure Village
+\|location = \[\[Aldersley\]\], \[\[Wolverhampton\]\]
+\|country = {{ENG}}
+\|organisation = \[\[Professional Darts Corporation\|PDC\]\]
+\|format = Legs
+\|prize\_fund = £550,000
+\|winners\_share = £125,000
+\|high\_checkout = {{nowrap\|1='''170''' {{PDCFlag\|Fallon Sherrock}}
+
+ {{0\|'''170''' }} {{PDCFlag\|Rowby-John Rodriguez}}
+
+ {{0\|'''170''' }} {{PDCFlag\|Michael van Gerwen}}}}
+
+ {{0\|'''170''' }} {{PDCFlag\|Michael Smith}}
+
+ {{0\|'''170''' }} {{PDCFlag\|Peter Wright}}
+\|nine\_dart =
+\|winner = {{flagicon\|WAL}} '''\[\[Gerwyn Price\]\]'''
+\|prev = \[\[2020 Grand Slam of Darts\|2020\]\]
+\|next = \[\[2022 Grand Slam of Darts\|2022\]\]
+\|image =
+}}
+The '''2021 \[\[Cazoo\]\] \[\[Grand Slam of Darts\]\]''' was the fifteenth staging of the \[\[Grand Slam of Darts\]\], organised by the \[\[Professional Darts Corporation\]\]. The event returned to the Aldersley Leisure Village, \[\[Wolverhampton\]\] between 13–21 November 2021, after being held \[\[behind closed doors (sport)\|behind closed doors\]\] at the \[\[Ricoh Arena\]\], \[\[Coventry\]\] in 2020.
+
+\[\[José de Sousa\]\] was the defending champion, after defeating \[\[James Wade\]\] 16–12 in the \[\[2020 Grand Slam of Darts\|2020 final\]\],{{cite web \|last1=Phillips \|first1=Josh \|title=History-maker De Sousa defeats Wade in BoyleSports Grand Slam final \|url=https://www.pdc.tv/news/2020/11/24/history-maker-de-sousa-defeats-wade-boylesports-grand-slam-final \|website=PDC \|access-date=24 November 2020 \|date=24 November 2020 \|archive-date=24 November 2020 \|archive-url=https://web.archive.org/web/20201124204421/https://www.pdc.tv/news/2020/11/24/history-maker-de-sousa-defeats-wade-boylesports-grand-slam-final \|url-status=dead }} but he was eliminated in the second round, losing 10–9 to \[\[Peter Wright (darts player)\|Peter Wright\]\].
+
+\[\[Gerwyn Price\]\] won the tournament for the third time in four years, defeating Peter Wright 16–8 in the final.{{cite web \|last1=Allen \|first1=Dave \|title=Peerless Price completes Cazoo Grand Slam of Darts treble \|url=https://www.pdc.tv/news/2021/11/21/peerless-price-completes-cazoo-grand-slam-darts-treble \|archive-url=https://web.archive.org/web/20211122091324/https://www.pdc.tv/news/2021/11/21/peerless-price-completes-cazoo-grand-slam-darts-treble \|url-status=dead \|archive-date=22 November 2021 \|website=PDC \|access-date=21 November 2021 \|date=21 November 2021 }}
+
+Due to the dissolution of the \[\[British Darts Organisation\]\] in 2020, there was no BDO/WDF representation for the first time in the event's history.{{cite web \|last1=Allen \|first1=Dave \|title=2021 Cazoo Grand Slam of Darts qualification criteria confirmed \|url=https://www.pdc.tv/news/2021/08/18/2021-cazoo-grand-slam-darts-qualification-criteria-confirmed \|website=PDC \|access-date=18 August 2021 \|date=18 August 2021 \|archive-date=18 August 2021 \|archive-url=https://web.archive.org/web/20210818111003/https://www.pdc.tv/news/2021/08/18/2021-cazoo-grand-slam-darts-qualification-criteria-confirmed \|url-status=dead }}
+
+During her 5–0 victory over \[\[Mike De Decker\]\] in the group stage, \[\[Fallon Sherrock\]\] averaged 101.55, setting a new record for the highest televised average by a woman.{{cite web \|title=Fallon Sherrock and Michael Van Gerwen set new record averages \|url=https://www.pdc.tv/news/2021/11/14/sherrock-van-gerwen-smash-records-historic-night \|website=PDC \|date=14 November 2021 \|access-date=15 November 2021 \|archive-date=15 November 2021 \|archive-url=https://web.archive.org/web/20211115162906/https://www.pdc.tv/news/2021/11/14/sherrock-van-gerwen-smash-records-historic-night \|url-status=dead }} She then went on to become the first woman to advance to the knockout stage, where she defeated \[\[Mensur Suljović\]\] in the second round, before losing to Peter Wright in the quarterfinals.
+
+\[\[Michael van Gerwen\]\] set a new Grand Slam record average of 115.19 during his 5–2 victory over \[\[Joe Cullen (darts player)\|Joe Cullen\]\], surpassing the record set by \[\[Dimitri Van den Bergh\]\] \[\[2020 Grand Slam of Darts\|the previous year\]\].
+
+==Prize money==
+The prize fund for the Grand Slam was the same as 2019 and 2020, with the winner receiving £125,000.{{cite web\|title=PDC Order of Merit Rules\|url=https://www.pdc.tv/pdc-order-merit-rules\|publisher=\[\[Professional Darts Corporation\|PDC\]\]\|access-date=15 January 2019\|archive-date=29 October 2017\|archive-url=https://web.archive.org/web/20171029174603/https://www.pdc.tv/pdc-order-merit-rules\|url-status=live}}
+
+{\| class="wikitable"
+! colspan=2 \| Position (num. of players)
+! Prize money
+
+(Total: £550,000)
+\|-
+\|'''Winner'''
+\| align=center \| (1)
+\| align=center \| £125,000
+\|-
+\|'''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £65,000
+\|-
+\|'''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £40,000
+\|-
+\|'''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £20,000
+\|-
+\|'''Last 16'''
+\| align=center \| (8)
+\| align=center \| £10,000
+\|-
+\|'''Third in group'''
+\| align=center \| (8)
+\| align=center \| £7,500
+\|-
+\|'''Fourth in group'''
+\| align=center \| (8)
+\| align=center \| £4,000
+\|-
+! colspan=3 \|
+\|-
+\|'''Group winner bonus'''
+\| align=center \| (8)
+\| align=center \| £3,500
+\|-
+\|}
+
+==Qualifying==
+The qualification criteria changed again for the 2021 tournament, as there were no Summer, Autumn or Winter Series events, as well as no Home Tour, and no events organized by the BDO, which dissolved in 2020. The addition of qualifiers from the PDC Challenge and Development Tours replaced BDO representation.
+
+On 11 November, it was announced that \[\[Dimitri Van den Bergh\]\] had tested positive for \[\[COVID-19\]\], ruling him out of the tournament. He was replaced by \[\[Chris Dobey\]\], who was next on the list of qualifying criteria.{{cite web \|last1=Allen \|first1=Dave \|title=Van den Bergh replaced by Dobey at Cazoo Grand Slam of Darts \|url=https://www.pdc.tv/news/2021/11/11/van-den-bergh-replaced-dobey-cazoo-grand-slam-darts \|website=PDC \|access-date=11 November 2021 \|date=11 November 2021 \|archive-date=11 November 2021 \|archive-url=https://web.archive.org/web/20211111123624/https://www.pdc.tv/news/2021/11/11/van-den-bergh-replaced-dobey-cazoo-grand-slam-darts \|url-status=dead }}
+
+The qualifiers were:
+
+===Qualifying Tournaments===
+{\| class="wikitable"
+\|-
+!colspan=6\|PDC Main Tournaments
+\|-
+!width=300\| Tournament
+!width=50\| Year
+!width=80\| Position
+!width=200\| Player
+!rowspan=31 width=5\|
+!width=200\| Qualifiers
+\|-
+\| style="background:#ffdead;" \| '''\[\[PDC World Darts Championship\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 PDC World Darts Championship\|2021\]\]
+\| Winner
+\| {{PDCFlag\|Gerwyn Price\|b=1}}
+\| rowspan=26 \| {{PDCFlag\|Gerwyn Price}}
+
+{{PDCFlag\|Jose de Sousa}}
+
+{{PDCFlag\|Jonny Clayton}}
+
+{{PDCFlag\|Peter Wright}}
+
+{{PDCFlag\|James Wade}}
+
+{{PDCFlag\|Rob Cross}}
+
+{{PDCFlag\|Michael van Gerwen}}
+
+{{PDCFlag\|John Henderson}}
+
+{{PDCFlag\|Gary Anderson}}
+
+~~{{PDCFlag\|Dimitri Van den Bergh}}~~
+
+{{PDCFlag\|Mervyn King}}
+
+{{PDCFlag\|Luke Humphries}}
+
+{{PDCFlag\|Mensur Suljovic\|}}
+
+{{PDCFlag\|Rowby-John Rodriguez\|}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[Grand Slam of Darts\]\]'''
+\| style="background:#ffdead;" \| \[\[2020 Grand Slam of Darts\|2020\]\]
+\| Winner
+\| {{PDCFlag\|Jose de Sousa\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[Premier League Darts\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 Premier League Darts\|2021\]\]
+\| Winner
+\| {{PDCFlag\|Jonny Clayton\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[World Matchplay (darts)\|World Matchplay\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 World Matchplay\|2021\]\]
+\| Winner
+\| {{PDCFlag\|Peter Wright\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[World Grand Prix (darts)\|World Grand Prix\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 World Grand Prix (darts)\|2021\]\]
+\| Winner
+\| ''{{PDCFlag\|Jonny Clayton\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[Masters (darts)\|Masters\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 Masters (darts)\|2021\]\]
+\| Winner
+\| ''{{PDCFlag\|Jonny Clayton\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[UK Open\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 UK Open\|2021\]\]
+\| Winner
+\| {{PDCFlag\|James Wade\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[European Championship (darts)\|European Championship\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 European Championship (darts)\|2021\]\]
+\| Winner
+\| {{PDCFlag\|Rob Cross\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[Players Championship Finals\]\]'''
+\| style="background:#ffdead;" \| \[\[2020 Players Championship Finals\|2020\]\]
+\| Winner
+\| {{PDCFlag\|Michael van Gerwen\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[World Series of Darts Finals\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 World Series of Darts Finals\|2021\]\]
+\| Winner
+\| ''{{PDCFlag\|Jonny Clayton\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[PDC World Cup of Darts\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 PDC World Cup of Darts\|2021\]\]
+\| Winners
+\| ''{{PDCFlag\|Peter Wright\|nolink=1}}''
+
+{{PDCFlag\|John Henderson\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[PDC World Darts Championship\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 PDC World Darts Championship\|2021\]\]
+\| Runner-up
+\| {{PDCFlag\|Gary Anderson\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[Grand Slam of Darts\]\]'''
+\| style="background:#ffdead;" \| \[\[2020 Grand Slam of Darts\|2020\]\]
+\| Runner-up
+\| ''{{PDCFlag\|James Wade\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[Premier League Darts\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 Premier League Darts\|2021\]\]
+\| Runner-up
+\| ''{{PDCFlag\|Jose de Sousa\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[World Matchplay (darts)\|World Matchplay\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 World Matchplay\|2021\]\]
+\| Runner-up
+\| ~~{{PDCFlag\|Dimitri Van den Bergh\|b=1}}~~
+\|-
+\| style="background:#ffdead;" \| '''\[\[World Grand Prix (darts)\|World Grand Prix\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 World Grand Prix (darts)\|2021\]\]
+\| Runner-up
+\| ''{{PDCFlag\|Gerwyn Price\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[Masters (darts)\|Masters\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 Masters (darts)\|2021\]\]
+\| Runner-up
+\| {{PDCFlag\|Mervyn King\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[UK Open\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 UK Open\|2021\]\]
+\| Runner-up
+\| {{PDCFlag\|Luke Humphries\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[European Championship (darts)\|European Championship\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 European Championship (darts)\|2021\]\]
+\| Runner-up
+\| ''{{PDCFlag\|Michael van Gerwen\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[Players Championship Finals\]\]'''
+\| style="background:#ffdead;" \| \[\[2020 Players Championship Finals\|2020\]\]
+\| Runner-up
+\| ''{{PDCFlag\|Mervyn King\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[World Series of Darts Finals\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 World Series of Darts Finals\|2021\]\]
+\| Runner-up
+\| ~~''{{PDCFlag\|Dimitri Van den Bergh\|nolink=1}}''~~
+\|-
+\| style="background:#ffdead;" \| '''\[\[PDC World Cup of Darts\]\]'''
+\| style="background:#ffdead;" \| \[\[2021 PDC World Cup of Darts\|2021\]\]
+\| Runners-Up
+\| {{PDCFlag\|Mensur Suljovic\|b=1}}
+
+{{PDCFlag\|Rowby-John Rodriguez\|b=1}}
+\|-
+\| colspan=4 align=center \| '''Note:''' Players in ''italics'' had already qualified for the tournament.
+\|-
+\|}
+
+Since the list of qualifiers from the main tournaments produced fewer than the required number of 16 players, the field was to be filled from the reserve lists. The first list consisted of the winners from 2021 European Tour events, with the winners ordered based on Order of Merit position at the cut-off date. However, Gerwyn Price, who had already qualified, won both European Tour events, and thus this list produced no new competitors.
+
+{\| class="wikitable"
+\|-
+!colspan=6\|PDC European Tour
+\|-
+!width=150\| Tournament
+!width=200\| Event
+!width=80\| Position
+!width=200\| Player
+!rowspan=16 width=6\|
+!width=200\| Qualifiers
+\|-
+\| rowspan=3 style="background:#ffdead;" \| '''\[\[2021 PDC Pro Tour\|2021 European Tour\]\]'''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''\[\[2021 Hungarian Darts Trophy\|Hungarian Darts Trophy\]\]'''}}
+\|Winner
+\| ''{{PDCFlag\|Gerwyn Price\|nolink=1}}''
+\| rowspan=4 \|
+\|-
+\| style="background:#ffdead;" \| '''\[\[2021 Gibraltar Darts Trophy\|Gibraltar Darts Trophy\]\]'''
+\|Winner
+\| ''{{PDCFlag\|Gerwyn Price\|nolink=1}}''
+\|-
+\| colspan=4 align=center \| '''Note:''' Players in ''italics'' had already qualified for the tournament.
+\|-
+\|}
+
+Since there were still fewer than 16 qualifiers after European Tour champions were included, the players with the most \[\[2021 PDC Pro Tour\|2021 Players Championship\]\] titles were added. Order of Merit position served as a tiebreaker.
+
+{\| class="wikitable"
+\|-
+!colspan=6\|PDC Pro Tour
+\|-
+!width=150\| Tournament
+!width=200\| Event
+!width=80\| Position
+!width=200\| Player
+!rowspan=33 width=5\|
+!width=200\| Qualifiers
+\|-
+\| rowspan=31 style="background:#ffdead;" \| '''\[\[2021 PDC Pro Tour\]\]'''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 1'''}}
+\|Winner
+\| {{PDCFlag\|Joe Cullen\|b=1}}
+\| rowspan=31\| {{PDCFlag\|Michael Smith}}
+
+{{PDCFlag\|Joe Cullen}}
+
+{{PDCFlag\|Chris Dobey}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 2'''}}
+\|Winner
+\| {{PDCFlag\|Callan Rydz\|b=}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 3'''}}
+\|Winner
+\| {{PDCFlag\|Raymond van Barneveld\|b=}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 4'''}}
+\|Winner
+\| ''{{PDCFlag\|Jonny Clayton\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 5'''}}
+\|Winner
+\| {{PDCFlag\|Brendan Dolan\|b=}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 6'''}}
+\|Winner
+\| ''{{PDCFlag\|Gerwyn Price\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 7'''}}
+\|Winner
+\| ''{{PDCFlag\|Jonny Clayton\|nolink=1}} (2)''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 8'''}}
+\|Winner
+\| ''{{PDCFlag\|Peter Wright\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 9'''}}
+\|Winner
+\| ''{{PDCFlag\|Jose de Sousa\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 10'''}}
+\|Winner
+\| {{PDCFlag\|Michael Smith\|b=1}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 11'''}}
+\|Winner
+\| {{PDCFlag\|Dirk van Duijvenbode\|b=}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 12'''}}
+\|Winner
+\| ''{{PDCFlag\|Dimitri Van den Bergh\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 13'''}}
+\|Winner
+\| {{PDCFlag\|Joe Cullen\|b=1\|nolink=1}} (2)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 14'''}}
+\|Winner
+\| ''{{PDCFlag\|Jose de Sousa\|nolink=1}} (2)''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 15'''}}
+\|Winner
+\| ''{{PDCFlag\|Jose de Sousa\|nolink=1}} (3)''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 16'''}}
+\|Winner
+\| ''{{PDCFlag\|Peter Wright\|nolink=1}} (2)''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 17'''}}
+\|Winner
+\| {{PDCFlag\|Stephen Bunting\|b=}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 18'''}}
+\|Winner
+\| {{PDCFlag\|Chris Dobey\|b=1}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 19'''}}
+\|Winner
+\| {{PDCFlag\|Ross Smith\|b=}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 20'''}}
+\|Winner
+\| ''{{PDCFlag\|Peter Wright\|nolink=1}} (3)''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 21'''}}
+\|Winner
+\| ''{{PDCFlag\|Gerwyn Price\|nolink=1}} (2)''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 22'''}}
+\|Winner
+\| {{PDCFlag\|Ryan Searle\|b=}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 23'''}}
+\|Winner
+\| ''{{PDCFlag\|Peter Wright\|nolink=1}} (4)''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 24'''}}
+\|Winner
+\| ''{{PDCFlag\|Dimitri Van den Bergh\|nolink=1}} (2)''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 25'''}}
+\|Winner
+\| {{PDCFlag\|Callan Rydz\|nolink=1}} (2)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 26'''}}
+\|Winner
+\| ''{{PDCFlag\|Rob Cross\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 27'''}}
+\|Winner
+\| {{PDCFlag\|Michael Smith\|b=1\|nolink=1}} (2)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 28'''}}
+\|Winner
+\| {{PDCFlag\|Chris Dobey\|b=1\|nolink=1}} (2)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 29'''}}
+\|Winner
+\| ''{{PDCFlag\|Michael van Gerwen\|b=\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 30'''}}
+\|Winner
+\| {{PDCFlag\|Krzysztof Ratajski\|b=}}
+\|-
+\| colspan=4 align=center \| '''Note:''' Players in ''italics'' had already qualified for the tournament.
+\|}
+{{notelist}}
+
+===PDC Qualifying Event===
+A further eight places in the Grand Slam of Darts were filled by winners of a qualifying event on 5 November.
+
+These are the qualifiers:
+
+\*{{PDCFlag\|Mike De Decker}}
+\*{{PDCFlag\|Gabriel Clemens}}
+\*{{PDCFlag\|Stephen Bunting}}
+\*{{PDCFlag\|Raymond van Barneveld}}
+\*{{PDCFlag\|Martin Schindler}}
+\*{{PDCFlag\|Ryan Joyce}}
+\*{{PDCFlag\|Krzysztof Ratajski}}
+\*{{PDCFlag\|Boris Krcmar}}
+
+===Additional qualifiers===
+The winners of these tournaments and tours also qualified for the tournament, in place of BDO/WDF representation.
+{\| class="wikitable"
+\|-
+!width=300\| Tournament
+!width=50\| Year
+!width=80\| Position
+!width=200\| Player
+\|-
+\| rowspan="2" style="background:#ffdead;" \| '''PDC World Youth Championship'''
+\| rowspan="2" style="background:#ffdead;" \| \[\[2020 PDC World Youth Championship\|2020\]\]
+\| Winner
+\| {{PDCFlag\|Bradley Brooks\|b=1}}
+\|-
+\| Runner-up
+\| {{PDCFlag\|Joe Davis\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''PDC UK Challenge Tour'''
+\| style="background:#ffdead;" \| 2021
+\| Winner
+\| {{PDCFlag\|Jim Williams\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''PDC European Challenge Tour'''
+\| style="background:#ffdead;" \| 2021
+\| Winner
+\| {{PDCFlag\|Matt Campbell\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''PDC UK Development Tour'''
+\| style="background:#ffdead;" \| 2021
+\| Winner
+\| {{PDCFlag\|Nathan Rafferty\|b=1}}{{Efn\|Rafferty qualified as 2nd of the Development Tour Order of Merit after Bradley Brooks was already qualified.}}
+\|-
+\| style="background:#ffdead;" \| '''PDC European Development Tour'''
+\| style="background:#ffdead;" \| 2021
+\| Winner
+\| {{PDCFlag\|Rusty-Jake Rodriguez\|b=1}}
+\|-
+\| rowspan="2" style="background:#ffdead;" \| '''PDC Women's Series'''
+\| rowspan="2" style="background:#ffdead;" \| 2021
+\| {{nowrap\|1=Events 1–6 Winner}}
+\| {{PDCFlag\|Fallon Sherrock\|b=1}}
+\|-
+\| {{nowrap\|1=Events 7–12 Winner}}
+\| {{PDCFlag\|Lisa Ashton\|b=1}}{{Efn\|Ashton qualified as 2nd of the Women's Series 7–12 Order of Merit after Fallon Sherrock was already qualified.}}
+\|-
+\|}
+{{notelist}}
+
+==Draw==
+The draw was made on 5 November, with the players split into 4 pools based on their current world ranking.{{cite web \|last1=Allen \|first1=Dave \|title=Wright faces Sherrock - Cazoo Grand Slam of Darts Draw confirmed \|url=https://www.pdc.tv/news/2021/11/05/wright-faces-sherrock-cazoo-grand-slam-darts-draw-confirmed \|website=PDC \|access-date=5 November 2021 \|archive-date=5 November 2021 \|archive-url=https://web.archive.org/web/20211105184738/https://www.pdc.tv/news/2021/11/05/wright-faces-sherrock-cazoo-grand-slam-darts-draw-confirmed \|url-status=dead }}
+
+===Pools===
+One player from each non-seeded pool was drawn into a group with a seeded player. The players are listed with their \[\[PDC Order of Merit\|world ranking\]\] at the time of the draw.{{cite web \|title=PDC Order of Merit \|url=https://www.pdpa.co.uk/pdc-tours/pdc-order-of-merit/ \|website=\[\[Professional Dart Players Association\|PDPA\]\] \|access-date=5 November 2021 \|archive-url=https://web.archive.org/web/20211105184428/https://www.pdpa.co.uk/pdc-tours/pdc-order-of-merit/ \|archive-date=5 November 2021}}
+{\| class="wikitable"
+\|-
+!width=220\|Pool A
+!width=220\|Pool B
+!width=220\|Pool C
+!width=220\|Pool D
+\|-
+!(PDC Seeded Players)
+!colspan=3\|(PDC Tournament Finalists & Qualifiers)
+\|-
+\| valign="top"\|
+{{PDCFlag\|Gerwyn Price}} '''(1)'''
+
+{{PDCFlag\|Peter Wright}} '''(2)'''
+
+{{PDCFlag\|Michael van Gerwen}} '''(3)'''
+
+{{PDCFlag\|James Wade}} '''(4)'''
+
+{{PDCFlag\|Chris Dobey}} '''(Alt)'''{{Efn\|Chris Dobey replaced \[\[Dimitri Van den Bergh\]\], who was previously the Number 5 seed.}}
+
+{{PDCFlag\|Gary Anderson}} '''(6)'''
+
+{{PDCFlag\|Jose de Sousa}} '''(7)'''
+
+{{PDCFlag\|Jonny Clayton}} '''(8)'''
+\| valign="top"\|
+{{PDCFlag\|Michael Smith}}
+
+{{PDCFlag\|Rob Cross}}
+
+{{nowrap\|{{PDCFlag\|Krzysztof Ratajski}}}}
+
+{{PDCFlag\|Joe Cullen}}
+
+{{PDCFlag\|Stephen Bunting}}
+
+{{PDCFlag\|Mervyn King}}
+
+{{PDCFlag\|Gabriel Clemens}}
+
+{{PDCFlag\|Luke Humphries}}
+\| valign= "top"\|
+{{PDCFlag\|Mensur Suljovic}}
+
+{{PDCFlag\|Ryan Joyce}}
+
+{{PDCFlag\|John Henderson}}
+
+{{PDCFlag\|Boris Krcmar}}
+
+{{PDCFlag\|Mike De Decker}}
+
+{{PDCFlag\|Martin Schindler}}
+
+{{nowrap\|{{PDCFlag\|Raymond van Barneveld}}}}
+
+{{PDCFlag\|Bradley Brooks}}
+\| valign="top"\|
+{{PDCFlag\|Lisa Ashton}}
+
+{{PDCFlag\|Rowby-John Rodriguez}}
+
+{{PDCFlag\|Jim Williams}}
+
+{{PDCFlag\|Matt Campbell}}
+
+{{PDCFlag\|Joe Davis}}
+
+{{PDCFlag\|Nathan Rafferty}}
+
+{{PDCFlag\|Fallon Sherrock}}
+
+{{nowrap\|{{PDCFlag\|Rusty-Jake Rodriguez}}{{Efn\|Rusty-Jake Rodriguez was not confirmed to qualify as the European Development Tour winner until after the group stage draw.}}}}
+\|}
+{{notelist}}
+
+===Group stage===
+''All group matches are best of nine legs''
+
+ ''After three games, the top two in each group qualify for the knock-out stage''
+
+NB: P = Played; W = Won; L = Lost; LF = Legs for; LA = Legs against; {{nowrap\|+/−}} = Plus/minus record, in relation to legs; Pts = Points; Status = Qualified to knockout stage
+
+{{col-begin}}
+{{col-2}}
+
+====Group A====
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|\+ Standings Table
+!width=25\|Pos.
+!width=200\|Player
+!width=25\|P
+!width=25\|W
+!width=25\|L
+!width=25\|LF
+!width=25\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=25\|Pts
+!width=75\|Status
+\|\-
+\|-style="background:#CCFFCC;"
+\| 1 \|\|align=left\| {{PDCFlag\|Gerwyn Price}} (1) \|\| 3 \|\| 2 \|\| 1 \|\| 14 \|\| 9 \|\| +5 \|\| '''4''' \|\|rowspan=2\|'''Q'''
+\|-style="background:#CCFFCC;"
+\| 2 \|\|align=left\| {{PDCFlag\|Nathan Rafferty}} \|\| 3 \|\| 2 \|\| 1 \|\| 14 \|\| 11 \|\| +3 \|\| '''4'''
+\|-style="background:#FFCCCC;"
+\| 3 \|\|align=left\| {{nowrap\|{{PDCFlag\|Krzysztof Ratajski}} (Q)}} \|\| 3 \|\| 1 \|\| 2 \|\| 9 \|\| 11 \|\| –2 \|\| '''2''' \|\|rowspan=2\|'''Eliminated'''
+\|-style="background:#FFCCCC;"
+\| 4 \|\|align=left\| {{PDCFlag\|Martin Schindler}}(Q) \|\| 3 \|\| 1 \|\| 2 \|\| 8 \|\| 14 \|\| –6 \|\| '''2'''
+\|}
+
+13 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Krzysztof Ratajski\|avg=94.91\|b=y}}
+\| {{dart score\|5\|1}}
+\|align=left\| {{PDCFlag\|Martin Schindler\|avg=81.49\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Gerwyn Price\|avg=99.05\|b=y}}
+\| {{dart score\|5\|4}}
+\|align=left\| {{PDCFlag\|Nathan Rafferty\|avg=95.18\|b=}}
+\|}
+
+14 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Martin Schindler\|avg=90.22\|b=}}
+\| {{dart score\|2\|5}}
+\|align=left\| {{PDCFlag\|Nathan Rafferty\|avg=89.32\|b=y}}
+\|-
+\|align=right\| {{PDCFlagR\|Gerwyn Price\|avg=96.35\|b=1}}
+\| {{dart score\|5\|0}}
+\|align=left\| {{PDCFlag\|Krzysztof Ratajski\|avg=93.78\|b=}}
+\|}
+
+15 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Gerwyn Price\|avg=95.39\|b=}}
+\| {{dart score\|4\|5}}
+\|align=left\| {{PDCFlag\|Martin Schindler\|avg=101.66\|b=y}}
+\|-
+\|align=right\| {{PDCFlagR\|Krzysztof Ratajski\|avg=88.12\|b=}}
+\| {{dart score\|4\|5}}
+\|align=left\| {{PDCFlag\|Nathan Rafferty\|avg=86.37\|b=y}}
+\|}
+
+{{col-2}}
+
+====Group B====
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|\+ Standings Table
+!width=25\|Pos.
+!width=200\|Player
+!width=25\|P
+!width=25\|W
+!width=25\|L
+!width=25\|LF
+!width=25\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=25\|Pts
+!width=75\|Status
+\|-style="background:#CCFFCC"
+\| 1 \|\|align=left\| {{PDCFlag\|Jonny Clayton}} (8) \|\| 3 \|\| 3 \|\| 0 \|\| 15 \|\| 10 \|\| +5 \|\| '''6''' \|\|rowspan=2\|'''Q'''
+\|-style="background:#CCFFCC"
+\| 2 \|\|align=left\| {{PDCFlag\|Bradley Brooks}} \|\| 3 \|\| 2 \|\| 1 \|\| 13 \|\| 9 \|\| +4 \|\| '''4'''
+\|-style="background:#FFCCCC;"
+\| 3 \|\|align=left\| {{PDCFlag\|Mervyn King}} \|\| 3 \|\| 1 \|\| 2 \|\| 10 \|\| 14 \|\| –4 \|\| '''2''' \|\|rowspan=2\| '''Eliminated'''
+\|-style="background:#FFCCCC;"
+\| 4 \|\|align=left\| {{PDCFlag\|Rusty-Jake Rodriguez}} \|\| 3 \|\| 0 \|\| 3 \|\| 10 \|\| 15 \|\| –5 \|\| '''0'''
+\|}
+
+13 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Mervyn King\|avg=82.76\|b=}}
+\| {{dart score\|1\|5}}
+\|align=left\| {{PDCFlag\|Bradley Brooks\|avg=88.98\|b=yes}}
+\|-
+\|align=right\| {{PDCFlagR\|Jonny Clayton\|avg=101.50\|b=y}}
+\| {{dart score\|5\|3}}
+\|align=left\| {{PDCFlag\|Rusty-Jake Rodriguez\|avg=94.38\|b=}}
+\|}
+
+14 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Mervyn King\|avg=99.95\|b=y}}
+\| {{dart score\|5\|4}}
+\|align=left\| {{PDCFlag\|Rusty Jake-Rodriguez\|avg=89.93\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Jonny Clayton\|avg=103.43\|b=y}}
+\| {{dart score\|5\|3}}
+\|align=left\| {{PDCFlag\|Bradley Brooks\|avg=95.72\|b=}}
+\|}
+
+15 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Bradley Brooks\|avg=89.32\|b=y}}
+\| {{dart score\|5\|3}}
+\|align=left\| {{PDCFlag\|Rusty Jake-Rodriguez\|avg=86.47\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Jonny Clayton\|avg=99.40\|b=y}}
+\| {{dart score\|5\|4}}
+\|align=left\| {{PDCFlag\|Mervyn King\|avg=101.73\|b=}}
+\|}
+
+{{col-end}}
+{{col-begin}}
+{{col-2}}
+
+====Group C====
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|\+ Standings Table
+!width=25\|Pos.
+!width=200\|Player
+!width=25\|P
+!width=25\|W
+!width=25\|L
+!width=25\|LF
+!width=25\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=25\|Pts
+!width=75\|Status
+\|-style="background:#CCFFCC"
+\| 1 \|\|align=left\| {{PDCFlag\|James Wade}}(4) \|\| 3 \|\| 2 \|\| 1 \|\| 14 \|\| 9 \|\| +5 \|\| '''4''' \|\|rowspan=2\|'''Q'''
+\|\- style="background:#CCFFCC"
+\| 2 \|\|align=left\| {{PDCFlag\|Rob Cross}} \|\| 3 \|\| 2 \|\| 1 \|\| 12 \|\| 8 \|\| +4 \|\| '''4'''
+\|\- style="background:#FFCCCC"
+\| 3 \|\|align=left\| {{PDCFlag\|Jim Williams}} \|\| 3 \|\| 2 \|\| 1 \|\| 13 \|\| 10 \|\| +3 \|\| '''4''' \|\|rowspan=2\|'''Eliminated'''
+\|-style="background:#FFCCCC;"
+\| 4 \|\|align=left\| {{PDCFlag\|Boris Krcmar}}(Q) \|\| 3 \|\| 0 \|\| 3 \|\| 3 \|\| 15 \|\| {{nowrap\|–12}} \|\| '''0'''
+\|}
+
+13 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|James Wade\|avg=90.02\|b=}}
+\| {{dart score\|4\|5}}
+\|align=left\| {{PDCFlag\|Jim Williams\|avg=90.97\|b=yes}}
+\|-
+\|align=right\| {{PDCFlagR\|Rob Cross\|avg=96.35\|b=y}}
+\| {{dart score\|5\|0}}
+\|align=left\| {{PDCFlag\|Boris Krcmar\|avg=87.27\|b=}}
+\|}
+
+14 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|James Wade\|avg=95.31\|b=y}}
+\| {{dart score\|5\|2}}
+\|align=left\| {{PDCFlag\|Boris Krcmar\|avg=90.81\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Rob Cross\|avg=97.10\|b=1}}
+\| {{dart score\|5\|3}}
+\|align=left\| {{PDCFlag\|Jim Williams\|avg=93.79\|b=}}
+\|}
+
+15 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Boris Krcmar\|avg=87.59\|b=}}
+\| {{dart score\|1\|5}}
+\|align=left\| {{PDCFlag\|Jim Williams\|avg=88.95\|b=y}}
+\|-
+\|align=right\| {{PDCFlagR\|James Wade\|avg=111.71\|b=y}}
+\| {{dart score\|5\|2}}
+\|align=left\| {{PDCFlag\|Rob Cross\|avg=101.00\|b=}}
+\|}
+
+{{col-2}}
+
+====Group D====
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|\+ Standings Table
+!width=25\|Pos.
+!width=200\|Player
+!width=25\|P
+!width=25\|W
+!width=25\|L
+!width=25\|LF
+!width=25\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=25\|Pts
+!width=75\|Status
+\|\- style="background:#CCFFCC;"
+\| 1 \|\|align=left\| {{PDCFlag\|Ryan Joyce}} (Q) \|\| 3 \|\| 2 \|\| 1 \|\| 13 \|\| 10 \|\| +3 \|\| '''4''' \|\|rowspan=2\|'''Q'''
+\|\- style="background:#CCFFCC;"
+\| 2 \|\|align=left\| {{PDCFlag\|Rowby-John Rodriguez}} \|\| 3 \|\| 2 \|\| 1 \|\| 11 \|\| 9 \|\| +2 \|\| '''4'''
+\|\- style="background:#FFCCCC;"
+\| 3 \|\|align=left\| {{PDCFlag\|Chris Dobey}} (Alt) \|\| 3 \|\| 1 \|\| 2 \|\| 11 \|\| 13 \|\| –2 \|\| '''2''' \|\|rowspan=2\|'''Eliminated'''
+\|\- style="background:#FFCCCC;"
+\| 4 \|\|align=left\| {{PDCFlag\|Stephen Bunting}} (Q) \|\| 3 \|\| 1 \|\| 2 \|\| 10 \|\| 13 \|\| –3 \|\| '''2'''
+\|}
+
+13 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Stephen Bunting\|avg=106.70\|b=}}
+\| {{dart score\|4\|5}}
+\|align=left\| {{PDCFlag\|Ryan Joyce\|avg=98.41\|b=y}}
+\|-
+\|align=right\| {{PDCFlagR\|Chris Dobey\|avg=90.05\|b=}}
+\| {{dart score\|3\|5}}
+\|align=left\| {{PDCFlag\|Rowby-John Rodriguez\|avg=93.63\|b=y}}
+\|}
+
+14 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Chris Dobey\|avg=87.72\|b=}}
+\| {{dart score\|3\|5}}
+\|align=left\| {{PDCFlag\|Stephen Bunting\|avg=92.40\|b=y}}
+\|-
+\|align=right\| {{PDCFlagR\|Ryan Joyce\|avg=108.11\|b=y}}
+\| {{dart score\|5\|1}}
+\|align=left\| {{PDCFlag\|Rowby John-Rodriguez\|avg=101.08\|b=}}
+\|}
+
+15 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Chris Dobey\|avg=97.89\|b=y}}
+\| {{dart score\|5\|3}}
+\|align=left\| {{PDCFlag\|Ryan Joyce\|avg=89.03\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Stephen Bunting\|avg=98.44\|b=}}
+\| {{dart score\|1\|5}}
+\|align=left\| {{PDCFlag\|Rowby-John Rodriguez\|avg=104.82\|b=y}}
+\|}
+
+{{col-end}}
+{{col-begin}}
+{{col-2}}
+
+====Group E====
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|\+ Standings Table
+!width=25\|Pos.
+!width=200\|Player
+!width=25\|P
+!width=25\|W
+!width=25\|L
+!width=25\|LF
+!width=25\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=25\|Pts
+!width=75\|Status
+\|\- style="background:#CCFFCC"
+\| 1 \|\|align=left\| {{PDCFlag\|Peter Wright}} (2) \|\| 3 \|\| 2 \|\| 1 \|\| 14 \|\| 6 \|\| +8 \|\| '''4'''\|\|rowspan=2\|'''Q'''
+\|\- style="background:#CCFFCC"
+\| 2 \|\|align=left\| {{PDCFlag\|Fallon Sherrock}} \|\| 3 \|\| 2 \|\| 1 \|\| 11 \|\| 8 \|\| +3 \|\| '''4'''
+\|\- style="background:#FFCCCC;"
+\| 3 \|\|align=left\| {{PDCFlag\|Gabriel Clemens}}(Q) \|\| 3 \|\| 2 \|\| 1 \|\| 13 \|\| 10 \|\| +3 \|\| '''4'''\|\|rowspan=2\|'''Eliminated'''
+\|\- style="background:#FFCCCC;"
+\| 4 \|\|align=left\| {{PDCFlag\|Mike De Decker}} (Q) \|\| 3 \|\| 0 \|\| 3 \|\| 1 \|\| 15 \|\| {{nowrap\|–14}} \|\| '''0'''
+\|}
+
+13 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Gabriel Clemens\|avg=96.45\|b=y}}
+\| {{dart score\|5\|1}}
+\|align=left\| {{PDCFlag\|Mike De Decker\|avg=94.09\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Peter Wright\|avg=96.45\|b=y}}
+\| {{dart score\|5\|1}}
+\|align=left\| {{PDCFlag\|Fallon Sherrock\|avg=90.55\|b=}}
+\|}
+
+14 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Mike De Decker\|avg=75.83\|b=}}
+\| {{dart score\|0\|5}}
+\|align=left\| {{PDCFlag\|Fallon Sherrock\|avg=101.55\|b=y}}
+\|-
+\|align=right\| {{PDCFlagR\|Peter Wright\|avg=91.62\|b=}}
+\| {{dart score\|4\|5}}
+\|align=left\| {{PDCFlag\|Gabriel Clemens\|avg=98.29\|b=y}}
+\|}
+
+16 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Peter Wright\|avg=88.41\|b=y}}
+\| {{dart score\|5\|0}}
+\|align=left\| {{PDCFlag\|Mike De Decker\|avg=78.07\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Gabriel Clemens\|avg=93.33\|b=}}
+\| {{dart score\|3\|5}}
+\|align=left\| {{PDCFlag\|Fallon Sherrock\|avg=93.53\|b=y}}
+\|}
+
+{{col-2}}
+
+====Group F====
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|\+ Standings Table
+!width=25\|Pos.
+!width=200\|Player
+!width=25\|P
+!width=25\|W
+!width=25\|L
+!width=25\|LF
+!width=25\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=25\|Pts
+!width=75\|Status
+\|\- style="background:#CCFFCC;"
+\| 1 \|\|align=left\| {{PDCFlag\|Mensur Suljovic}} \|\| 3 \|\| 2 \|\| 1 \|\| 14 \|\| 8 \|\| +6 \|\| '''4''' \|\|rowspan=2\|'''Q'''
+\|\- style="background:#CCFFCC;"
+\| 2 \|\|align=left\| {{PDCFlag\|Jose de Sousa}}(7) \|\| 3 \|\| 2 \|\| 1 \|\| 13 \|\| 10 \|\| +3 \|\| '''4'''
+\|\- style="background:#FFCCCC;"
+\| 3 \|\|align=left\| {{PDCFlag\|Luke Humphries}} \|\| 3 \|\| 2 \|\| 1 \|\| 13 \|\| 11 \|\| +2 \|\| '''4''' \|\|rowspan=2\|'''Eliminated'''
+\|\- style="background:#FFCCCC;"
+\| 4 \|\|align=left\| {{PDCFlag\|Matt Campbell}} \|\| 3 \|\| 0 \|\| 3 \|\| 4 \|\| 15 \|\| {{nowrap\|–11}} \|\| '''0'''
+\|}
+
+13 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Jose de Sousa\|avg=95.81\|b=y}}
+\| {{dart score\|5\|1}}
+\|align=left\| {{PDCFlag\|Matt Campbell\|avg=83.58\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Luke Humphries\|avg=101.25\|b=}}
+\| {{dart score\|3\|5}}
+\|align=left\| {{PDCFlag\|Mensur Suljovic\|avg=100.61\|b=y}}
+\|}
+
+14 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Luke Humphries\|avg=87.85\|b=y}}
+\| {{dart score\|5\|3}}
+\|align=left\| {{PDCFlag\|Matt Campbell\|avg=87.14\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Jose de Sousa\|avg=92.34\|b=y}}
+\| {{dart score\|5\|4}}
+\|align=left\| {{PDCFlag\|Mensur Suljovic\|avg=91.57\|b=}}
+\|}
+
+16 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Mensur Suljovic\|avg=105.85\|b=y}}
+\| {{dart score\|5\|0}}
+\|align=left\| {{PDCFlag\|Matt Campbell\|avg=85.39\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Jose de Sousa\|avg=90.02\|b=}}
+\| {{dart score\|3\|5}}
+\|align=left\| {{PDCFlag\|Luke Humphries\|avg=92.32\|b=y}}
+\|}
+
+{{col-end}}
+{{col-begin}}
+{{col-2}}
+
+====Group G====
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|\+ Standings Table
+!width=25\|Pos.
+!width=200\|Player
+!width=25\|P
+!width=25\|W
+!width=25\|L
+!width=25\|LF
+!width=25\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=25\|Pts
+!width=75\|Status
+\|\- style="background:#CCFFCC;"
+\| 1 \|\|align=left\| {{PDCFlag\|Michael van Gerwen}}(3) \|\| 3 \|\| 3 \|\| 0 \|\| 15 \|\| 3 \|\| +12 \|\| '''6''' \|\|rowspan=2\|'''Q'''
+\|\- style="background:#CCFFCC;"
+\| 2 \|\|align=left\| {{PDCFlag\|Joe Cullen}} \|\| 3 \|\| 2 \|\| 1 \|\| 12 \|\| 7 \|\| +5 \|\| '''4'''
+\|\- style="background:#FFCCCC;"
+\| 3 \|\|align=left\| {{PDCFlag\|John Henderson}} \|\| 3 \|\| 1 \|\| 2 \|\| 6 \|\| 12 \|\| –6 \|\| '''2''' \|\|rowspan=2\|'''Eliminated'''
+\|\- style="background:#FFCCCC;"
+\| 4 \|\|align=left\| {{PDCFlag\|Lisa Ashton}} \|\| 3 \|\| 0 \|\| 3 \|\| 4 \|\| 15 \|\| {{nowrap\|–11}} \|\| '''0'''
+\|}
+
+13 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Michael van Gerwen\|avg=105.85\|b=y}}
+\| {{dart score\|5\|0}}
+\|align=left\| {{PDCFlag\|Lisa Ashton\|avg=87.96\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Joe Cullen\|avg=98.88\|b=y}}
+\| {{dart score\|5\|0}}
+\|align=left\| {{PDCFlag\|John Henderson\|avg=87.88\|b=}}
+\|}
+
+14 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|John Henderson\|avg=91.59\|b=y}}
+\| {{dart score\|5\|2}}
+\|align=left\| {{PDCFlag\|Lisa Ashton\|avg=89.05\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Michael van Gerwen\|avg=115.19\|b=y}}
+\| {{dart score\|5\|2}}
+\|align=left\| {{PDCFlag\|Joe Cullen\|avg=98.33\|b=}}
+\|}
+
+16 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Joe Cullen\|avg=93.80\|b=y}}
+\| {{dart score\|5\|2}}
+\|align=left\| {{PDCFlag\|Lisa Ashton\|avg=89.29\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Michael van Gerwen\|avg=93.94\|b=y}}
+\| {{dart score\|5\|1}}
+\|align=left\| {{PDCFlag\|John Henderson\|avg=86.83\|b=}}
+\|}
+
+{{col-2}}
+
+====Group H====
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|\+ Standings Table
+!width=25\|Pos.
+!width=200\|Player
+!width=25\|P
+!width=25\|W
+!width=25\|L
+!width=25\|LF
+!width=25\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=25\|Pts
+!width=75\|Status
+\|\- style="background:#CCFFCC;"
+\| 1 \|\|align=left\| {{PDCFlag\|Michael Smith}} \|\| 3 \|\| 3 \|\| 0 \|\| 15 \|\| 9 \|\| +6 \|\| '''6''' \|\|rowspan=2\|'''Q'''
+\|\- style="background:#CCFFCC;"
+\| 2 \|\|align=left\| {{PDCFlag\|Gary Anderson}} (6) \|\| 3 \|\| 2 \|\| 1 \|\| 12 \|\| 8 \|\| +4 \|\| '''4'''
+\|\- style="background:#FFCCCC;"
+\| 3 \|\|align=left\| {{nowrap\|{{PDCFlag\|Raymond van Barneveld}} (Q)}} \|\| 3 \|\| 1 \|\| 2 \|\| 11 \|\| 10 \|\| +1 \|\| '''2''' \|\|rowspan=2\|'''Eliminated'''
+\|\- style="background:#FFCCCC;"
+\| 4 \|\|align=left\| {{PDCFlag\|Joe Davis}} \|\| 3 \|\| 0 \|\| 3 \|\| 4 \|\| 15 \|\| {{nowrap\|–11}} \|\| '''0'''
+\|}
+
+13 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Gary Anderson\|avg=82.39\|b=y}}
+\| {{dart score\|5\|1}}
+\|align=left\| {{PDCFlag\|Joe Davis\|avg=66.95\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Michael Smith\|avg=100.43\|b=y}}
+\| {{dart score\|5\|4}}
+\|align=left\| {{PDCFlag\|Raymond van Barneveld\|avg=96.48\|b=}}
+\|}
+
+14 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Raymond van Barneveld\|avg=93.94\|b=y}}
+\| {{dart score\|5\|0}}
+\|align=left\| {{PDCFlag\|Joe Davis\|avg=73.04\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Gary Anderson\|avg=94.49\|b=}}
+\| {{dart score\|2\|5}}
+\|align=left\| {{PDCFlag\|Michael Smith\|avg=98.30\|b=y}}
+\|}
+
+16 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|align=right\| {{PDCFlagR\|Michael Smith\|avg=87.38\|b=y}}
+\| {{dart score\|5\|3}}
+\|align=left\| {{PDCFlag\|Joe Davis\|avg=79.92\|b=}}
+\|-
+\|align=right\| {{PDCFlagR\|Gary Anderson\|avg=103.88\|b=y}}
+\| {{dart score\|5\|2}}
+\|align=left\| {{PDCFlag\|Raymond van Barneveld\|avg=98.31\|b=}}
+\|}
+
+{{col-end}}
+
+===Knockout stage===
+{{16TeamBracket
+\| RD1= {{nowrap\|1='''Second round''' ''(best of 19 legs)''
+
+ 17–18 November}}
+\| RD2= {{nowrap\|1= '''Quarter-finals''' ''(best of 31 legs)''
+
+ 19–20 November}}
+\| RD3={{nowrap\|1= '''Semi-finals''' ''(best of 31 legs)''
+
+ 21 November}}
+\| RD4= {{nowrap\|1= '''Final''' ''(best of 31 legs)''
+
+ 21 November}}
+
+\| score-width=20
+\| team-width=225
+\| boldwinner = high
+
+\| RD1-seed01 = A1
+\| RD1-team01 = {{PDCFlag\|Gerwyn Price\|txt=(1)\|avg=92.97}}
+\| RD1-score01= 10
+\| RD1-seed02 = B2
+\| RD1-team02 = {{PDCFlag\|Bradley Brooks\|avg=88.35}}
+\| RD1-score02= 8
+\| RD1-seed03 = B1
+\| RD1-team03 = {{PDCFlag\|Jonny Clayton\|txt=(8)\|avg=104.30}}
+\| RD1-score03= 10
+\| RD1-seed04 = A2
+\| RD1-team04 = {{PDCFlag\|Nathan Rafferty\|avg=91.93}}
+\| RD1-score04= 2
+\| RD1-seed05 = C1
+\| RD1-team05 = {{PDCFlag\|James Wade\|txt=(4)\|avg=98.09}}
+\| RD1-score05= 10
+\| RD1-seed06 = D2
+\| RD1-team06 = {{PDCFlag\|Rowby-John Rodriguez\|avg=90.37}}
+\| RD1-score06= 2
+\| RD1-seed07 = D1
+\| RD1-team07 = {{PDCFlag\|Ryan Joyce\|txt=(Q)\|avg=95.04}}
+\| RD1-score07= 4
+\| RD1-seed08 = C2
+\| RD1-team08 = {{PDCFlag\|Rob Cross\|avg=102.91}}
+\| RD1-score08= 10
+\| RD1-seed09 = E1
+\| RD1-team09 = {{PDCFlag\|Peter Wright\|txt=(2)\|avg=90.41}}
+\| RD1-score09= 10
+\| RD1-seed10 = F2
+\| RD1-team10 = {{PDCFlag\|José de Sousa\|txt=(7)\|avg=93.21}}
+\| RD1-score10= 9
+\| RD1-seed11 = F1
+\| RD1-team11 = {{PDCFlag\|Mensur Suljović\|avg=84.18}}
+\| RD1-score11= 5
+\| RD1-seed12 = E2
+\| RD1-team12 = {{PDCFlag\|Fallon Sherrock\|avg=90.58}}
+\| RD1-score12= 10
+\| RD1-seed13 = G1
+\| RD1-team13 = {{PDCFlag\|Michael van Gerwen\|txt=(3)\|avg=100.43}}
+\| RD1-score13= 10
+\| RD1-seed14 = H2
+\| RD1-team14 = {{PDCFlag\|Gary Anderson\|txt=(6)\|avg=100.68}}
+\| RD1-score14= 8
+\| RD1-seed15 = H1
+\| RD1-team15 = {{PDCFlag\|Michael Smith\|avg=95.13}}
+\| RD1-score15= 10
+\| RD1-seed16 = G2
+\| RD1-team16 = {{PDCFlag\|Joe Cullen\|avg=92.04}}
+\| RD1-score16= 5
+\| RD2-seed01 = A1
+\| RD2-team01 = {{PDCFlag\|Gerwyn Price\|txt=(1)\|avg=98.11}}
+\| RD2-score01= 16
+\| RD2-seed02 = B1
+\| RD2-team02 = {{PDCFlag\|Jonny Clayton\|txt=(8)\|avg=99.32}}
+\| RD2-score02= 12
+\| RD2-seed03 = C1
+\| RD2-team03 = {{PDCFlag\|James Wade\|txt=(4)\|avg=96.58}}
+\| RD2-score03= 16
+\| RD2-seed04 = C2
+\| RD2-team04 = {{PDCFlag\|Rob Cross\|avg=96.17}}
+\| RD2-score04= 14
+\| RD2-seed05 = E1
+\| RD2-team05 = {{PDCFlag\|Peter Wright\|txt=(2)\|avg=100.33}}
+\| RD2-score05= 16
+\| RD2-seed06 = E2
+\| RD2-team06 = {{PDCFlag\|Fallon Sherrock\|avg=98.90}}
+\| RD2-score06= 13
+\| RD2-seed07 = G1
+\| RD2-team07 = {{PDCFlag\|Michael van Gerwen\|txt=(3)\|avg=97.44}}
+\| RD2-score07= 13
+\| RD2-seed08 = H1
+\| RD2-team08 = {{PDCFlag\|Michael Smith\|avg=98.70}}
+\| RD2-score08= 16
+\| RD3-seed01 = A1
+\| RD3-team01 = {{PDCFlag\|Gerwyn Price\|txt=(1)\|avg=102.58}}
+\| RD3-score01= 16
+\| RD3-seed02 = C1
+\| RD3-team02 = {{PDCFlag\|James Wade\|txt=(4)\|avg=94.52}}
+\| RD3-score02= 9
+\| RD3-seed03 = E1
+\| RD3-team03 = {{PDCFlag\|Peter Wright\|txt=(2)\|avg=100.70}}
+\| RD3-score03= 16
+\| RD3-seed04 = H1
+\| RD3-team04 = {{PDCFlag\|Michael Smith\|avg=97.34}}
+\| RD3-score04= 12
+\| RD4-seed01 = A1
+\| RD4-team01 = {{PDCFlag\|Gerwyn Price\|txt=(1)\|avg=103.90}}
+\| RD4-score01= 16
+\| RD4-seed02 = E1
+\| RD4-team02 = {{PDCFlag\|Peter Wright\|txt=(2)\|avg=91.51}}
+\| RD4-score02= 8
+}}
+
+==References==
+{{Reflist\|30em}}
+
+{{Grand Slam of Darts}}
+{{2021 in PDC darts}}
+
+\[\[Category:Grand Slam of Darts\|2021\]\]
+\[\[Category:2020s in the West Midlands (county)\|2021\]\]
+\[\[Category:2021 in darts\|Grand Slam\]\]
+\[\[Category:2021 in English sport\|Grand Slam of Darts\]\]
+\[\[Category:November 2021 sports events in the United Kingdom\|Grand Slam of Darts\]\]

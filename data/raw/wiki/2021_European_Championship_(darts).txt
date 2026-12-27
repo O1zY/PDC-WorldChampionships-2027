@@ -1,0 +1,337 @@
+{{Infobox individual darts tournament
+\|tournament\_name = 2021 Cazoo European Championship
+\|image =
+\|dates = 14–17 October 2021
+\|venue = \[\[Salzburgarena\]\]
+\|location = \[\[Salzburg\]\]
+\|country = {{AUT}}
+\|organisation = \[\[Professional Darts Corporation\|PDC\]\]
+\|format = Legs
+\|prize\_fund = £500,000
+\|winners\_share = £120,000
+\|nine\_dart =
+\|high\_checkout = '''170''' {{PDCFlag\|Danny Noppert}}
+
+ ''(second round)''
+\|winner = '''{{PDCFlag\|Rob Cross}}'''
+\|prev=\[\[2020 European Championship (darts)\|2020\]\]
+\|next=\[\[2022 European Championship (darts)\|2022\]\]
+}}
+The '''2021 \[\[Cazoo\]\] European Championship''' was the fourteenth edition of the \[\[Professional Darts Corporation\]\]'s \[\[European Championship (darts)\|European Championship\]\] tournament, which saw the top players from the \[\[2021 PDC Pro Tour#European Tour\|two European tour events\]\] compete against each other. The tournament took place from 14 to 17 October 2021 at the \[\[Salzburgarena\]\] in \[\[Salzburg\]\], \[\[Austria\]\].{{cite web\|last1=Phillips\|first1=Josh\|title=Cazoo European Championship heading to Salzburg\|url=https://www.pdc.tv/news/2021/08/27/cazoo-european-championship-heading-salzburg\|archive-url=https://web.archive.org/web/20210827123733/https://www.pdc.tv/news/2021/08/27/cazoo-european-championship-heading-salzburg\|url-status=dead\|archive-date=August 27, 2021\|publisher=\[\[Professional Darts Corporation\]\]\|access-date=27 August 2021}}
+
+\[\[Peter Wright (darts player)\|Peter Wright\]\] was the defending champion, having won the tournament for the first time with an 11–4 win over \[\[James Wade\]\] in \[\[2020 European Championship (darts)\|the 2020 final\]\].{{cite web\|last1=Allen\|first1=Dave\|title=Terrific Wright wins Unibet European Championship\|url=https://www.pdc.tv/news/2020/11/01/terrific-wright-wins-unibet-european-championship\|archive-url=https://web.archive.org/web/20201205082052/https://www.pdc.tv/news/2020/11/01/terrific-wright-wins-unibet-european-championship\|url-status=dead\|archive-date=December 5, 2020\|publisher=\[\[Professional Darts Corporation\]\]\|access-date=1 November 2020}} However, he became the third consecutive defending champion to be eliminated in the first round after losing 6–3 to \[\[Florian Hempel\]\].{{cite web\|title=Hempel stuns Defending champion Wright \|url=https://www.pdc.tv/news/2021/10/14/hempel-stuns-wright-cazoo-european-championship-begins\|publisher=\[\[Professional Darts Corporation\]\]\|access-date=14 October 2021}}{{dead link\|date=February 2026\|bot=medic}}{{cbignore\|bot=medic}}
+
+\[\[Rob Cross (darts player)\|Rob Cross\]\] won his second European Championship title after defeating \[\[Michael van Gerwen\]\] 11–8 in a repeat of the \[\[2017 European Championship (darts)\|2017 final\]\].{{cite web\|last1=Phillips\|first1=Josh\|title=Cross denies Van Gerwen to end title drought at Cazoo European Championship\|url=https://www.pdc.tv/news/2021/10/17/cross-denies-van-gerwen-end-title-drought-cazoo-european-championship\|archive-url=https://web.archive.org/web/20211018055711/https://www.pdc.tv/news/2021/10/17/cross-denies-van-gerwen-end-title-drought-cazoo-european-championship\|url-status=dead\|archive-date=October 18, 2021\|publisher=\[\[Professional Darts Corporation\]\]\|access-date=17 October 2021}}
+
+In the quarter-finals, \[\[Gerwyn Price\]\]'s average of 107.56 against van Gerwen became the highest ever losing average at a European Championship.
+
+==Prize money==
+The 2021 European Championship had a total prize fund of £500,000, the same as its previous edition.{{cite web\|last1=Allen\|first1=Dave\|title=Prize Money Soars Above £14m In 2019\|url=https://www.pdc.tv/news/2019/01/09/prize-money-soars-above-ps14m-2019\|archive-url=https://web.archive.org/web/20190110133656/https://www.pdc.tv/news/2019/01/09/prize-money-soars-above-ps14m-2019\|url-status=dead\|archive-date=January 10, 2019\|publisher=\[\[Professional Darts Corporation\|PDC\]\]\|access-date=15 January 2019}}
+
+The following is the breakdown of the fund:
+
+{\| class="wikitable"
+! colspan=2 \| Position (no. of players)
+! Prize money
+
+(Total: £500,000)
+\|-
+\|'''Winner'''
+\| align=center \| (1)
+\| align=center \| £120,000
+\|-
+\|'''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £60,000
+\|-
+\|'''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £32,000
+\|-
+\|'''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £20,000
+\|-
+\|'''Last 16  (second round)'''
+\| align=center \| (8)
+\| align=center \| £10,000
+\|-
+\|'''Last 32  (first round)'''
+\| align=center \| (16)
+\| align=center \| £6,000
+\|}
+
+==Qualification==
+The 2021 tournament continued the new qualification system used in the three previous editions: the top 32 players from the European Tour Order of Merit qualified for the tournament.{{cite web \|title=2020 European Tour Order of Merit \|url=https://www.pdc.tv/2020-european-tour-order-merit \|website=PDC \|access-date=18 November 2020 \|archive-url=https://web.archive.org/web/20201118171739/https://www.pdc.tv/2020-european-tour-order-merit \|archive-date=18 November 2020}} The Order of Merit is solely based on prize money won in the \[\[2021 PDC Pro Tour#European Tour\|two European tour events\]\] during the season.
+
+As with the previous tournaments, players were drawn in a fixed bracket by their seeded order with the top qualifier playing the 32nd, the second playing the 31st, and so on.
+
+The following players qualified for the tournament:
+{{columns-list\|colwidth=30em\|
+\# {{PDCFlag\|Gerwyn Price}} ''(quarter-finals)''
+\# {{PDCFlag\|Mensur Suljovic}} ''(quarter-finals)''
+\# {{PDCFlag\|Brendan Dolan}} ''(second round)''
+\# {{PDCFlag\|Michael Smith}} ''(first round)''
+\# {{PDCFlag\|Nathan Aspinall}} ''(semi-finals)''
+\# {{PDCFlag\|José de Sousa}} ''(quarter-finals)''
+\# {{PDCFlag\|Simon Whitlock}} ''(first round)''
+\# {{PDCFlag\|Michael van Gerwen}} ''(runner-up)''
+\# {{PDCFlag\|James Wade}} ''(second round)''
+\# {{PDCFlag\|Joe Cullen}} ''(semi-finals)''
+\# {{PDCFlag\|Luke Humphries}} ''(second round)''
+\# {{PDCFlag\|Damon Heta}} ''(second round)''
+\# {{PDCFlag\|Krzysztof Ratajski}} ''(first round)''
+\# {{PDCFlag\|Rob Cross\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Peter Wright}} ''(first round)''
+\# {{PDCFlag\|Adam Gawlas}} ''(second round)''
+\# {{PDCFlag\|Joe Murnan}} ''(first round)''
+\# {{PDCFlag\|Florian Hempel}} ''(second round)''
+\# {{PDCFlag\|Keane Barry}} ''(first round)''
+\# {{PDCFlag\|Danny Noppert}} ''(quarter-finals)''
+\# {{PDCFlag\|Gabriel Clemens}} ''(first round)''
+\# {{PDCFlag\|Callan Rydz}} ''(first round)''
+\# {{PDCFlag\|Ted Evetts}} ''(first round)''
+\# {{PDCFlag\|Adam Smith-Neale}} ''(first round)''
+\# {{PDCFlag\|Boris Krcmar}} ''(first round)''
+\# {{PDCFlag\|William Borland}} ''(second round)''
+\# {{PDCFlag\|Lewis Williams}} ''(first round)''
+\# {{PDCFlag\|Mervyn King}} ''(first round)''
+\# {{PDCFlag\|Ryan Searle}} ''(second round)''
+\# {{PDCFlag\|Kim Huybrechts}} ''(first round)''
+\# {{PDCFlag\|Adam Hunt}} ''(first round)''
+\# {{PDCFlag\|Ritchie Edhouse}} ''(first round)''
+}}
+
+==Draw==
+{{32TeamBracket
+\| RD1 ='''First round'''
+
+''(best of 11 legs)''
+
+14–15 October
+\| RD2 ='''Second round'''
+
+''(best of 19 legs)''
+
+16 October
+\| RD3 ='''Quarter-finals'''
+
+''(best of 19 legs)''
+
+17 October
+\| RD4 ='''Semi-finals'''
+
+''(best of 21 legs)''
+
+17 October
+\| RD5 ='''Final'''
+
+''(best of 21 legs)''
+
+17 October
+\| score-width=20
+\| team-width=220
+\| boldwinner = high
+
+\| RD1-seed01 = 1
+\| RD1-team01 = {{PDCFlag\|Gerwyn Price\|avg=104.53}}
+\| RD1-score01= 6
+\| RD1-seed02 = 32
+\| RD1-team02 = {{PDCFlag\|Ritchie Edhouse\|avg=86.97}}
+\| RD1-score02= 2
+\| RD1-seed03 = 16
+\| RD1-team03 = {{PDCFlag\|Adam Gawlas\|avg=88.75}}
+\| RD1-score03= 6
+\| RD1-seed04 = 17
+\| RD1-team04 = {{PDCFlag\|Joe Murnan\|avg=87.21}}
+\| RD1-score04= 4
+\| RD1-seed05 = 8
+\| RD1-team05 = {{PDCFlag\|Michael van Gerwen\|avg=100.45}}
+\| RD1-score05= 6
+\| RD1-seed06 = 25
+\| RD1-team06 = {{PDCFlag\|Boris Krcmar\|avg=92.78}}
+\| RD1-score06= 2
+\| RD1-seed07 = 9
+\| RD1-team07 = {{PDCFlag\|James Wade\|avg=92.93}}
+\| RD1-score07= 6
+\| RD1-seed08 = 24
+\| RD1-team08 = {{PDCFlag\|Adam Smith-Neale\|avg=87.42}}
+\| RD1-score08= 5
+\| RD1-seed09 = 4
+\| RD1-team09 = {{PDCFlag\|Michael Smith\|avg=101.98}}
+\| RD1-score09= 5
+\| RD1-seed10 = 29
+\| RD1-team10 = {{PDCFlag\|Ryan Searle\|avg=101.90}}
+\| RD1-score10= 6
+\| RD1-seed11 = 13
+\| RD1-team11 = {{PDCFlag\|Krzysztof Ratajski\|avg=94.30}}
+\| RD1-score11= 2
+\| RD1-seed12 = 20
+\| RD1-team12 = {{PDCFlag\|Danny Noppert\|avg=102.31}}
+\| RD1-score12= 6
+\| RD1-seed13 = 5
+\| RD1-team13 = {{PDCFlag\|Nathan Aspinall\|avg=90.67}}
+\| RD1-score13= 6
+\| RD1-seed14 = 28
+\| RD1-team14 = {{PDCFlag\|Mervyn King\|avg=95.20}}
+\| RD1-score14= 4
+\| RD1-seed15 = 12
+\| RD1-team15 = {{PDCFlag\|Damon Heta\|avg=94.12}}
+\| RD1-score15= 6
+\| RD1-seed16 = 21
+\| RD1-team16 = {{PDCFlag\|Gabriel Clemens\|avg=96.07}}
+\| RD1-score16= 3
+\| RD1-seed17 = 2
+\| RD1-team17 = {{PDCFlag\|Mensur Suljović\|avg=90.76}}
+\| RD1-score17= 6
+\| RD1-seed18 = 31
+\| RD1-team18 = {{PDCFlag\|Adam Hunt\|avg=88.22}}
+\| RD1-score18= 2
+\| RD1-seed19 = 15
+\| RD1-team19 = {{PDCFlag\|Peter Wright\|avg=92.13}}
+\| RD1-score19= 3
+\| RD1-seed20 = 18
+\| RD1-team20 = {{PDCFlag\|Florian Hempel\|avg=86.94}}
+\| RD1-score20= 6
+\| RD1-seed21 = 7
+\| RD1-team21 = {{PDCFlag\|Simon Whitlock\|avg=87.77}}
+\| RD1-score21= 3
+\| RD1-seed22 = 26
+\| RD1-team22 = {{PDCFlag\|William Borland\|avg=87.78}}
+\| RD1-score22= 6
+\| RD1-seed23 = 10
+\| RD1-team23 = {{PDCFlag\|Joe Cullen\|avg=94.93}}
+\| RD1-score23= 6
+\| RD1-seed24 = 23
+\| RD1-team24 = {{PDCFlag\|Ted Evetts\|avg=85.84}}
+\| RD1-score24= 0
+\| RD1-seed25 = 3
+\| RD1-team25 = {{PDCFlag\|Brendan Dolan\|avg=95.95}}
+\| RD1-score25= 6
+\| RD1-seed26 = 30
+\| RD1-team26 = {{PDCFlag\|Kim Huybrechts\|avg=92.47}}
+\| RD1-score26= 2
+\| RD1-seed27 = 14
+\| RD1-team27 = {{PDCFlag\|Rob Cross\|avg=84.50}}
+\| RD1-score27= 6
+\| RD1-seed28 = 19
+\| RD1-team28 = {{PDCFlag\|Keane Barry\|avg=85.66}}
+\| RD1-score28= 3
+\| RD1-seed29 = 6
+\| RD1-team29 = {{PDCFlag\|José de Sousa\|avg=89.73}}
+\| RD1-score29= 6
+\| RD1-seed30 = 27
+\| RD1-team30 = {{PDCFlag\|Lewis Williams\|avg=94.51}}
+\| RD1-score30= 4
+\| RD1-seed31 = 11
+\| RD1-team31 = {{PDCFlag\|Luke Humphries\|avg=94.36}}
+\| RD1-score31= 6
+\| RD1-seed32 = 22
+\| RD1-team32 = {{PDCFlag\|Callan Rydz\|avg=87.73}}
+\| RD1-score32= 5
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Gerwyn Price\|avg=102.96}}
+\| RD2-score01= 10
+\| RD2-seed02 = 16
+\| RD2-team02 = {{PDCFlag\|Adam Gawlas\|avg=86.92}}
+\| RD2-score02= 3
+\| RD2-seed03 = 8
+\| RD2-team03 = {{PDCFlag\|Michael van Gerwen\|avg=98.15}}
+\| RD2-score03= 10
+\| RD2-seed04 = 9
+\| RD2-team04 = {{PDCFlag\|James Wade\|avg=97.02}}
+\| RD2-score04= 4
+\| RD2-seed05 = 29
+\| RD2-team05 = {{PDCFlag\|Ryan Searle\|avg=101.03}}
+\| RD2-score05= 4
+\| RD2-seed06 = 20
+\| RD2-team06 = {{PDCFlag\|Danny Noppert\|avg=101.21}}
+\| RD2-score06= 10
+\| RD2-seed07 = 5
+\| RD2-team07 = {{PDCFlag\|Nathan Aspinall\|avg=100.96}}
+\| RD2-score07= 10
+\| RD2-seed08 = 12
+\| RD2-team08 = {{PDCFlag\|Damon Heta\|avg=101.66}}
+\| RD2-score08= 6
+\| RD2-seed09 = 2
+\| RD2-team09 = {{PDCFlag\|Mensur Suljović\|avg=93.00}}
+\| RD2-score09= 10
+\| RD2-seed10 = 18
+\| RD2-team10 = {{PDCFlag\|Florian Hempel\|avg=91.26}}
+\| RD2-score10= 9
+\| RD2-seed11 = 26
+\| RD2-team11 = {{PDCFlag\|William Borland\|avg=87.89}}
+\| RD2-score11= 5
+\| RD2-seed12 = 10
+\| RD2-team12 = {{PDCFlag\|Joe Cullen\|avg=89.24}}
+\| RD2-score12= 10
+\| RD2-seed13 = 3
+\| RD2-team13 = {{PDCFlag\|Brendan Dolan\|avg=93.56}}
+\| RD2-score13= 4
+\| RD2-seed14 = 14
+\| RD2-team14 = {{PDCFlag\|Rob Cross\|avg=97.61}}
+\| RD2-score14= 10
+\| RD2-seed15 = 6
+\| RD2-team15 = {{PDCFlag\|José de Sousa\|avg=95.33}}
+\| RD2-score15= 10
+\| RD2-seed16 = 11
+\| RD2-team16 = {{PDCFlag\|Luke Humphries\|avg=99.08}}
+\| RD2-score16= 8
+\| RD3-seed01 = 1
+\| RD3-team01 = {{PDCFlag\|Gerwyn Price\|avg=107.56}}
+\| RD3-score01= 8
+\| RD3-seed02 = 8
+\| RD3-team02 = {{PDCFlag\|Michael van Gerwen\|avg=107.74}}
+\| RD3-score02= 10
+\| RD3-seed03 = 20
+\| RD3-team03 = {{PDCFlag\|Danny Noppert\|avg=99.97}}
+\| RD3-score03= 9
+\| RD3-seed04 = 5
+\| RD3-team04 = {{PDCFlag\|Nathan Aspinall\|avg=103.34}}
+\| RD3-score04= 10
+\| RD3-seed05 = 2
+\| RD3-team05 = {{PDCFlag\|Mensur Suljović\|avg=90.11}}
+\| RD3-score05= 7
+\| RD3-seed06 = 10
+\| RD3-team06 = {{PDCFlag\|Joe Cullen\|avg=95.39}}
+\| RD3-score06= 10
+\| RD3-seed07 = 14
+\| RD3-team07 = {{PDCFlag\|Rob Cross\|avg=93.91}}
+\| RD3-score07= 10
+\| RD3-seed08 = 6
+\| RD3-team08 = {{PDCFlag\|José de Sousa\|avg=94.70}}
+\| RD3-score08= 5
+\| RD4-seed01 = 8
+\| RD4-team01 = {{PDCFlag\|Michael van Gerwen\|avg=103.41}}
+\| RD4-score01= 11
+\| RD4-seed02 = 5
+\| RD4-team02 = {{PDCFlag\|Nathan Aspinall\|avg=102.29}}
+\| RD4-score02= 10
+\| RD4-seed03 = 10
+\| RD4-team03 = {{PDCFlag\|Joe Cullen\|avg=87.32}}
+\| RD4-score03= 3
+\| RD4-seed04 = 14
+\| RD4-team04 = {{PDCFlag\|Rob Cross\|avg=96.74}}
+\| RD4-score04= 11
+\| RD5-seed01 = 8
+\| RD5-team01 = {{PDCFlag\|Michael van Gerwen\|avg=93.66}}
+\| RD5-score01= 8
+\| RD5-seed02 = 14
+\| RD5-team02 = {{PDCFlag\|Rob Cross\|avg=92.91}}
+\| RD5-score02= 11
+}}
+
+==References==
+{{reflist}}
+
+{{European Championship Darts}}
+{{2021 in PDC darts}}
+{{European championships in 2021}}
+
+{{DEFAULTSORT:European Championship (darts)}}
+\[\[Category:European Championship (darts)\|2021\]\]
+\[\[Category:2021 in darts\]\]
+\[\[Category:October 2021 sports events in Austria\|European Championship\]\]
+\[\[Category:International sports competitions hosted by Austria\]\]
+\[\[Category:Sports competitions in Salzburg\]\]
+\[\[Category:Darts in Austria\]\]

@@ -1,0 +1,1435 @@
+{{Infobox individual darts tournament
+\|tournament\_name = 2023 Mr Vegas Grand Slam of Darts
+\|dates = 11–19 November 2023
+\|venue = Aldersley Leisure Village
+\|location = \[\[Wolverhampton\]\], England
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = Legs
+\|prize\_fund = £650,000
+\|winners\_share = £150,000
+\|high\_checkout = {{ubl\|'''170'''\|\[\[Krzysztof Ratajski\]\]\|\[\[Luke Humphries\]\]\|\[\[Rob Cross\]\]}}
+\|nine\_dart = \[\[Ryan Searle (darts player)\|Ryan Searle\]\]
+\|winner = {{PDCFlag\|Luke Humphries\|b=1}}
+\|prev = \[\[2022 Grand Slam of Darts\|2022\]\]
+\|next = \[\[2024 Grand Slam of Darts\|2024\]\]
+\|image =
+}}
+The '''2023 Grand Slam of Darts''' (known for sponsorship reasons as the Mr Vegas Grand Slam of Darts) was the seventeenth staging of the \[\[Grand Slam of Darts\]\], organised by the \[\[Professional Darts Corporation\]\]. The event took place at the Aldersley Leisure Village, \[\[Wolverhampton\]\], 11–19 November 2023.{{cite web \|last=Phillips \|first=Josh \|date=30 September 2022 \|title=2023 PDC calendar unveiled \|url=https://www.pdc.tv/news/2022/09/30/2023-pdc-calendar-unveiled \|access-date=19 October 2022 \|website=\[\[Professional Darts Corporation\]\] \|archive-date=6 October 2022 \|archive-url=https://web.archive.org/web/20221006210227/https://www.pdc.tv/news/2022/09/30/2023-pdc-calendar-unveiled \|url-status=dead }}
+
+\[\[Michael Smith (darts player)\|Michael Smith\]\] was the defending champion, after defeating \[\[Nathan Aspinall\]\] 16–5 in \[\[2022 Grand Slam of Darts\|the 2022 final\]\],{{cite web \|last=Gorton \|first=Josh \|title=Super Smith seals first TV ranking title with Cazoo Grand Slam glory \|url=https://www.pdc.tv/news/2022/11/20/super-smith-seals-first-tv-ranking-title-cazoo-grand-slam-glory \|website=\[\[Professional Darts Corporation\]\] \|access-date=21 November 2022 \|date=20 November 2022 \|archive-date=21 November 2022 \|archive-url=https://web.archive.org/web/20221121083508/https://www.pdc.tv/news/2022/11/20/super-smith-seals-first-tv-ranking-title-cazoo-grand-slam-glory \|url-status=dead }} however, he was eliminated during the group stage. \[\[Luke Humphries\]\] won his second major and first Grand Slam title by defeating \[\[Rob Cross\]\] 16–8 in the final. Humphries won every match he played in the tournament, hitting six 100+ averages in the process.{{cite web \|last=Allen \|first=Dave \|title=Unstoppable Humphries races to Mr Vegas Grand Slam of Darts title \|url=https://www.pdc.tv/news/2023/11/19/unstoppable-humphries-races-mr-vegas-grand-slam-darts-title \|website=\[\[Professional Darts Corporation\]\] \|access-date=20 November 2023 \|date=19 November 2023 \|archive-date=20 November 2023 \|archive-url=https://web.archive.org/web/20231120120531/https://www.pdc.tv/news/2023/11/19/unstoppable-humphries-races-mr-vegas-grand-slam-darts-title \|url-status=dead }}
+
+\[\[Ryan Searle (darts player)\|Ryan Searle\]\] hit a \[\[nine-dart finish\]\] during his group-stage win over \[\[Nathan Rafferty\]\].{{cite web \|last1=Gorton \|first1=Josh \|title=Searle Lands Sensational Nine-Darter Smith Crashes Out \|url=https://www.pdc.tv/news/2023/11/13/searle-lands-sensational-nine-darter-grand-slam-smith-crashes-out \|website=\[\[Professional Darts Corporation\]\] \|access-date=14 November 2023 \|date=13 November 2023 \|archive-date=14 November 2023 \|archive-url=https://web.archive.org/web/20231114155042/https://www.pdc.tv/news/2023/11/13/searle-lands-sensational-nine-darter-grand-slam-smith-crashes-out \|url-status=dead }}
+
+==Prize money==
+\[\[File:Grand\_Slam\_of\_Darts\_2022\_at\_WV\_Active\_Aldersley,\_Wolverhampton.jpg\|right\|thumb\|250px\|The quarter finals of the Grand Slam of Darts 2022 at Aldersley Leisure Village, Wolverhampton\]\]
+The prize fund for the Grand Slam remained the same as the year before at £650,000.
+
+{\| class="wikitable"
+! colspan=2 \| Position (num. of players)
+! Prize money
+
+(Total: £650,000)
+\|-
+\|'''Winner'''
+\| style="text-align:center" \| (1)
+\| style="text-align:center" \| £150,000
+\|-
+\|'''Runner-up'''
+\| style="text-align:center" \| (1)
+\| style="text-align:center" \| £70,000
+\|-
+\|'''Semi-finalists'''
+\| style="text-align:center" \| (2)
+\| style="text-align:center" \| £50,000
+\|-
+\|'''Quarter-finalists'''
+\| style="text-align:center" \| (4)
+\| style="text-align:center" \| £25,000
+\|-
+\|'''Last 16'''
+\| style="text-align:center" \| (8)
+\| style="text-align:center" \| £12,250
+\|-
+\|'''Third in group'''
+\| style="text-align:center" \| (8)
+\| style="text-align:center" \| £8,000
+\|-
+\|'''Fourth in group'''
+\| style="text-align:center" \| (8)
+\| style="text-align:center" \| £5,000
+\|-
+! colspan=3 \|
+\|-
+\|'''Group winner bonus'''
+\| style="text-align:center" \| (8)
+\| style="text-align:center" \| £3,500
+\|-
+\|'''Nine Dart Finish'''
+\| n/a
+\| style="text-align:center" \| £10,000
+\|}
+
+==Qualification==
+===PDC Qualifying Tournaments===
+{\| class="wikitable"
+\|-
+!colspan=6\|PDC Main Tournaments
+\|-
+!width=300\| Tournament
+!width=50\| Year
+!width=80\| Position
+!width=200\| Player
+!rowspan=28 width=5\|
+!width=200\| Qualifiers
+\|-
+\| style="background:#ffdead;" \| '''\[\[PDC World Darts Championship\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 PDC World Darts Championship\|2023\]\]
+\| Winner
+\| {{PDCFlag\|Michael Smith\|b=1}}
+\| rowspan=31 \| {{PDCFlag\|Michael Smith\|b=1}}
+
+{{PDCFlag\|Michael van Gerwen\|b=1}}
+
+{{PDCFlag\|Nathan Aspinall\|b=1}}
+
+{{PDCFlag\|Luke Humphries\|b=1}}
+
+{{PDCFlag\|Chris Dobey\|b=1}}
+
+{{PDCFlag\|Andrew Gilding\|b=1}}
+
+{{PDCFlag\|Peter Wright\|b=1}}
+
+{{PDCFlag\|Gerwyn Price\|b=1}}
+
+{{PDCFlag\|Jonny Clayton\|b=1}}
+
+{{PDCFlag\|Rob Cross\|b=1}}
+
+{{PDCFlag\|James Wade\|b=1}}
+
+{{PDCFlag\|Gary Anderson\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[Grand Slam of Darts\]\]'''
+\| style="background:#ffdead;" \| \[\[2022 Grand Slam of Darts\|2022\]\]
+\| Winner
+\| ''{{PDCFlag\|Michael Smith\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[Premier League Darts\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 Premier League Darts\|2023\]\]
+\| Winner
+\| {{PDCFlag\|Michael van Gerwen\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[World Matchplay (darts)\|World Matchplay\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 World Matchplay\|2023\]\]
+\| Winner
+\| {{PDCFlag\|Nathan Aspinall\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[World Grand Prix (darts)\|World Grand Prix\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 World Grand Prix (darts)\|2023\]\]
+\| Winner
+\| {{PDCFlag\|Luke Humphries\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[Masters (darts)\|Masters\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 Masters (darts)\|2023\]\]
+\| Winner
+\| {{PDCFlag\|Chris Dobey\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[UK Open\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 UK Open\|2023\]\]
+\| Winner
+\| {{PDCFlag\|Andrew Gilding\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[European Championship (darts)\|European Championship\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 European Championship (darts)\|2023\]\]
+\| Winner
+\| {{PDCFlag\|Peter Wright\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[Players Championship Finals\]\]'''
+\| style="background:#ffdead;" \| \[\[2022 Players Championship Finals\|2022\]\]
+\| Winner
+\| ''{{PDCFlag\|Michael van Gerwen\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[World Series of Darts Finals\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 World Series of Darts Finals\|2023\]\]
+\| Winner
+\| ''{{PDCFlag\|Michael van Gerwen\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[PDC World Cup of Darts\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 PDC World Cup of Darts\|2023\]\]
+\| Winners
+\| {{PDCFlag\|Gerwyn Price\|b=1}}
+
+{{PDCFlag\|Jonny Clayton\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[PDC World Darts Championship\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 PDC World Darts Championship\|2023\]\]
+\| Runner-up
+\| ''{{PDCFlag\|Michael van Gerwen\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[Grand Slam of Darts\]\]'''
+\| style="background:#ffdead;" \| \[\[2022 Grand Slam of Darts\|2022\]\]
+\| Runner-up
+\| ''{{PDCFlag\|Nathan Aspinall\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[Premier League Darts\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 Premier League Darts\|2023\]\]
+\| Runner-up
+\| ''{{PDCFlag\|Gerwyn Price\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[World Matchplay (darts)\|World Matchplay\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 World Matchplay\|2023\]\]
+\| Runner-up
+\| ''{{PDCFlag\|Jonny Clayton\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[World Grand Prix (darts)\|World Grand Prix\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 World Grand Prix (darts)\|2023\]\]
+\| Runner-up
+\| ''{{PDCFlag\|Gerwyn Price\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[Masters (darts)\|Masters\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 Masters (darts)\|2023\]\]
+\| Runner-up
+\| {{PDCFlag\|Rob Cross\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[UK Open\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 UK Open\|2023\]\]
+\| Runner-up
+\| ''{{PDCFlag\|Michael van Gerwen\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[European Championship (darts)\|European Championship\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 European Championship (darts)\|2023\]\]
+\| Runner-up
+\| {{PDCFlag\|James Wade\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''\[\[Players Championship Finals\]\]'''
+\| style="background:#ffdead;" \| \[\[2022 Players Championship Finals\|2022\]\]
+\| Runner-up
+\| ''{{PDCFlag\|Rob Cross\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[World Series of Darts Finals\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 World Series of Darts Finals\|2023\]\]
+\| Runner-up
+\| ''{{PDCFlag\|Nathan Aspinall\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''\[\[PDC World Cup of Darts\]\]'''
+\| style="background:#ffdead;" \| \[\[2023 PDC World Cup of Darts\|2023\]\]
+\| Runners-Up
+\| ''{{PDCFlag\|Peter Wright\|nolink=1}}''
+
+{{PDCFlag\|Gary Anderson\|b=1}}
+\|-
+\| colspan=4 style="text-align:center" \| '''Note:''' Players in ''italics'' had already qualified for the tournament.
+\|-
+\|}
+
+===European Tour===
+If the list of qualifiers from the main tournaments produced fewer than the required number of players (16), the field will be filled from the reserve lists. The first list consisted of the winners from 2023 European Tour events, in which the winners were ordered firstly by number of wins, then Order of Merit position order at the cut-off date.
+
+{\| class="wikitable"
+\|-
+!colspan=6\|PDC European Tour
+\|-
+!width=150\| Tournament
+!width=200\| Event
+!width=80\| Position
+!width=200\| Player
+!rowspan=16 width=6\|
+!width=200\| Qualifiers
+\|-
+\| rowspan=14 style="background:#ffdead;" \| '''\[\[2023 PDC Pro Tour\|2023 European Tour\]\]'''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''\[\[2023 Baltic Sea Darts Open\|Baltic Sea Darts Open\]\]'''}}
+\|Winner
+\| {{PDCFlag\|Dave Chisnall\|b=1}}
+\| rowspan=14 \| '''{{PDCFlag\|Dave Chisnall}}'''
+
+'''{{PDCFlag\|Krzysztof Ratajski\|}}'''
+
+'''{{PDCFlag\|Ricardo Pietreczko\|}}'''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''European Darts Open'''}}
+\|Winner
+\| ''{{PDCFlag\|Gerwyn Price\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''\[\[2023 International Darts Open\|International Darts Open\]\]'''}}
+\|Winner
+\| ''{{PDCFlag\|Gerwyn Price\|nolink=1}}'' (2)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''German Darts Grand Prix'''}}
+\|Winner
+\| ''{{PDCFlag\|Michael Smith\|nolink=1}}''
+\|\-
+\| style="background:#ffdead;" \| '''Austrian Darts Open'''
+\|Winner
+\| ''{{PDCFlag\|Jonny Clayton\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''Dutch Darts Championship'''
+\|Winner
+\| ''{{PDCFlag\|Dave Chisnall\|nolink=1}}''(2)
+\|-
+\| style="background:#ffdead;" \| '''Belgian Darts Open'''
+\|Winner
+\| ''{{PDCFlag\|Michael van Gerwen\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| '''Czech Darts Open'''
+\|Winner
+\| ''{{PDCFlag\|Peter Wright\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''European Darts Grand Prix'''}}
+\|Winner
+\| ''{{PDCFlag\|Rob Cross\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''European Darts Matchplay'''}}
+\|Winner
+\| ''{{PDCFlag\|Luke Humphries\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''\[\[2023 German Darts Open\|German Darts Open\]\]'''}}
+\|Winner
+\| {{PDCFlag\|Krzysztof Ratajski\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''Hungarian Darts Trophy'''
+\|Winner
+\| ''{{PDCFlag\|Dave Chisnall\|nolink=1}}''(3)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''\[\[2023 German Darts Championship\|German Darts Championship\]\]'''}}
+\|Winner
+\| {{PDCFlag\|Ricardo Pietreczko\|b=1}}
+\|-
+\| colspan=4 style="text-align:center" \| '''Note:''' Players in ''italics'' had already qualified for the tournament.
+\|-
+\|}
+
+===Players Championships===
+If there are still not enough qualifiers after European Tour events are added, the winners of 2023 Players Championship events will be added, firstly in order by number of wins, then in Order of Merit order.
+
+{\| class="wikitable"
+\|-
+!colspan=6\|PDC Pro Tour
+\|-
+!width=150\| Tournament
+!width=200\| Event
+!width=80\| Position
+!width=200\| Player
+!rowspan=33 width=5\|
+!width=210\| Qualifiers
+\|-
+\| rowspan=31 style="background:#ffdead;" \| '''\[\[2023 PDC Pro Tour\]\]'''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 1'''}}
+\|Winner
+\| {{PDCFlag\|Ryan Searle}}
+\| rowspan=31\|'''{{PDCFlag\|Dirk van Duijvenbode}}'''
+
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 2'''}}
+\|Winner
+\| {{PDCFlag\|Danny Noppert}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 3'''}}
+\|Winner
+\| {{PDCFlag\|Kim Huybrechts}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 4'''}}
+\|Winner
+\| {{PDCFlag\|Dirk van Duijvenbode\|b=1}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 5'''}}
+\|Winner
+\| {{PDCFlag\|Ross Smith}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 6'''}}
+\|Winner
+\| ''{{PDCFlag\|Dirk van Duijvenbode\|nolink=1}}''(2)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 7'''}}
+\|Winner
+\| ''{{PDCFlag\|Michael Van Gerwen\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 8'''}}
+\|Winner
+\| ''{{PDCFlag\|Gary Anderson\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 9'''}}
+\|Winner
+\| ''{{PDCFlag\|Krzysztof Ratajski\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 10'''}}
+\|Winner
+\| ''{{PDCFlag\|Dirk van Duijvenbode\|nolink=1}}''(3)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 11'''}}
+\|Winner
+\| ''{{PDCFlag\|Rob Cross\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 12'''}}
+\|Winner
+\| ''{{PDCFlag\|Jonny Clayton\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 13'''}}
+\|Winner
+\| ''{{PDCFlag\|Michael Smith\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 14'''}}
+\|Winner
+\| {{PDCFlag\|Damon Heta}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 15'''}}
+\|Winner
+\| ''{{PDCFlag\|Luke Humphries\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 16'''}}
+\|Winner
+\| {{PDCFlag\|Damon Heta\|nolink=1}} (2)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 17'''}}
+\|Winner
+\| ''{{PDCFlag\|Gerwyn Price\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 18'''}}
+\|Winner
+\| ''{{PDCFlag\|Gerwyn Price\|nolink=1}}''(2)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 19'''}}
+\|Winner
+\| {{PDCFlag\|Callan Rydz}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 20'''}}
+\|Winner
+\| ''{{PDCFlag\|Luke Humphries\|nolink=1}}''(2)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 21'''}}
+\|Winner
+\| ''{{PDCFlag\|Gerwyn Price\|nolink=1}}''(3)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 22'''}}
+\|Winner
+\| {{PDCFlag\|Danny Noppert\|nolink=1}} (2)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 23'''}}
+\|Winner
+\| ''{{PDCFlag\|Dave Chisnall\|nolink=1}}''
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 24'''}}
+\|Winner
+\| ''{{PDCFlag\|Gary Anderson\|nolink=1}}'' (2)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 25'''}}
+\|Winner
+\| ''{{PDCFlag\|Gary Anderson\|nolink=1}}'' (3)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 26'''}}
+\|Winner
+\| {{PDCFlag\|Ryan Joyce}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 27'''}}
+\|Winner
+\| {{PDCFlag\|Radek Szaganski}}
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 28'''}}
+\|Winner
+\| {{PDCFlag\|Ross Smith\|nolink=1}} (2)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 29'''}}
+\|Winner
+\| ''{{PDCFlag\|Gerwyn Price\|nolink=1}}''(4)
+\|-
+\| style="background:#ffdead;" \| {{nowrap\|'''Players Championship 30'''}}
+\|Winner
+\| ''{{PDCFlag\|Dave Chisnall\|nolink=1}}'' (2)
+\|-
+\| colspan=4 style="text-align:center" \| '''Note:''' Players in ''italics'' had already qualified for the tournament.
+\|}
+{{Notelist}}
+
+===PDC Qualifying Event===
+A further eight places in the Grand Slam of Darts will be filled by qualifiers from a PDC Tour Card Holder qualifier to be held on 3 November in \[\[Barnsley\]\].
+
+These are the qualifiers:
+\\* {{PDCFlag\|Danny Noppert}}
+\\* {{PDCFlag\|Stephen Bunting}}
+\\* {{PDCFlag\|Ryan Searle}}
+\\* {{PDCFlag\|Nathan Rafferty}}
+\\* {{PDCFlag\|Damon Heta}}
+\\* {{PDCFlag\|Steve Lennon}}
+\\* {{PDCFlag\|Martijn Kleermaker}}
+\\* {{PDCFlag\|Brendan Dolan}}
+
+===Additional Qualifiers===
+The winners of these tournaments and tours also qualified for the tournament.
+{\| class="wikitable"
+\|-
+!width=300\| Tournament
+!width=50\| Year
+!width=160\| Position
+!width=200\| Player
+\|-
+\| rowspan="2" style="background:#ffdead;" \| '''PDC World Youth Championship'''
+\| rowspan="2" style="background:#ffdead;" \| \[\[2022 PDC World Youth Championship\|2022\]\]
+\| Winner
+\| {{PDCFlag\|Josh Rock\|b=1}}
+\|-
+\| Runner-up
+\| {{PDCFlag\|Nathan Girvan\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''PDC Challenge Tour'''
+\| style="background:#ffdead;" \| \[\[2023 PDC Challenge Tour series\|2023\]\]
+\| Order of Merit Winner
+\| {{PDCFlag\|Berry van Peer\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''PDC Development Tour'''
+\| style="background:#ffdead;" \| \[\[2023 PDC Development Tour series\|2023\]\]
+\| Order of Merit Winner
+\| {{PDCFlag\|Gian van Veen\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''Women's World Matchplay'''
+\| style="background:#ffdead;" \| \[\[2023 Women's World Matchplay\|2023\]\]
+\| Winner
+\| {{PDCFlag\|Beau Greaves\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''PDC Women's Series'''
+\| style="background:#ffdead;" \| \[\[2023 PDC Women's Series\|2023\]\]
+\| Order of Merit Runner-up
+\| {{PDCFlag\|Fallon Sherrock\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''PDC Asian Championship'''
+\| style="background:#ffdead;" \| \[\[2023 PDC Asian Championship\|2023\]\]
+\|Winner
+\| {{PDCFlag\|Haruki Muramatsu\|b=1}}
+\|-
+\| style="background:#ffdead;" \| '''CDC Continental Cup'''
+\| style="background:#ffdead;" \| \[\[2023\_PDC\_Pro\_Tour#CDC\_Continental\_Cup\_2023\|2023\]\]
+\|Winner
+\| {{PDCFlag\|Stowe Buntz\|b=1}}
+\|}
+{{Notelist}}
+
+==Pools==
+{\| class="wikitable"
+\|-
+!width=220\|Pool A
+!width=220\|Pool B
+!width=220\|Pool C
+!width=220\|Pool D
+\|-
+!(Seeded Players)
+!colspan=3\|(Qualifiers)
+\|-
+\| vstyle="text-align:top"\|
+{{PDCFlag\|Michael Smith}} '''(1)'''
+
+{{PDCFlag\|Peter Wright}} '''(2)'''
+
+{{PDCFlag\|Michael van Gerwen}}'''(3)'''
+
+{{PDCFlag\|Luke Humphries}} '''(4)'''
+
+{{PDCFlag\|Gerwyn Price}} '''(5)'''
+
+{{PDCFlag\|Nathan Aspinall}} '''(6)'''
+
+{{PDCFlag\|Danny Noppert}} '''(7)'''
+
+{{PDCFlag\|Jonny Clayton}} '''(8)'''
+\| valign="top"\|
+{{PDCFlag\|Rob Cross}}
+
+{{PDCFlag\|Dirk van Duijvenbode}}
+
+{{PDCFlag\|Dave Chisnall}}
+
+{{PDCFlag\|Damon Heta}}
+
+{{PDCFlag\|James Wade}}
+
+{{PDCFlag\|Ryan Searle}}
+
+{{PDCFlag\|Chris Dobey}}
+
+{{PDCFlag\|Andrew Gilding}}
+\| valign="top"\|
+{{PDCFlag\|Gary Anderson}}
+
+{{PDCFlag\|Stephen Bunting}}
+
+{{PDCFlag\|Krzysztof Ratajski}}
+
+{{PDCFlag\|Josh Rock}}
+
+{{PDCFlag\|Brendan Dolan}}
+
+{{PDCFlag\|Ricardo Pietreczko}}
+
+{{PDCFlag\|Martijn Kleermaker}}
+
+{{PDCFlag\|Gian van Veen}}
+\| vstyle="text-align:top"\|
+{{PDCFlag\|Steve Lennon}}
+
+{{PDCFlag\|Nathan Rafferty}}
+
+{{PDCFlag\|Berry van Peer}}
+
+{{PDCFlag\|Stowe Buntz}}
+
+{{PDCFlag\|Nathan Girvan}}
+
+{{PDCFlag\|Beau Greaves}}
+
+{{PDCFlag\|Haruki Muramatsu}}
+
+{{PDCFlag\|Fallon Sherrock}}
+\|}
+
+{{Notelist}}
+
+==Group stage==
+''All group matches were best of nine legs''
+
+ ''After three games, the top two in each group qualified for the knock-out stage''
+
+''If two or more players were tied on points, the positions were determined first by leg difference, and then the result between the two players.''
+
+NB: P = Played; W = Won; L = Lost; LF = Legs for; LA = Legs against; +/− = Plus/minus record, in relation to legs; Pts = Points; Status = Qualified to knockout stage
+
+{{col-begin}}
+{{col-2}}
+
+=== Group A ===
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|-
+!width=20\|Pos.
+!width=185\|Player
+!width=20\|P
+!width=20\|W
+!width=20\|L
+!width=20\|LF
+!width=20\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=20\|Pts
+!width=70\|{{nowrap\|Status}}
+\|\- style="background:#CCFFCC;"
+\| 1 \|\|style="text-align:left"\| {{PDCFlag\|James Wade\|b=1}} \|\| 3 \|\| 2 \|\| 1 \|\| 14 \|\| 8 \|\| +6 \|\| 4 \|\| rowspan=2\| '''Q'''
+\|\- style="background:#CCFFCC;"
+\| 2 \|\|style="text-align:left"\| {{PDCFlag\|Krzysztof Ratajski\|b=1}} \|\| 3 \|\| 2 \|\| 1 \|\| 14 \|\| 10 \|\| +4 \|\| 4
+\|\- style="background:#FFCCCC;"
+\| 3 \|\|style="text-align:left"\| {{PDCFlag\|Michael Smith}} \|\| 3 \|\| 2 \|\| 1 \|\| 11 \|\| 11 \|\| 0 \|\| 4 \|\| rowspan=2\| '''Eliminated'''
+\|\- style="background:#FFCCCC;"
+\| 4 \|\|style="text-align:left"\| {{PDCFlag\|Nathan Girvan}} \|\| 3 \|\| 0 \|\| 3 \|\| 5 \|\| 15 \|\| {{nowrap\|–10}} \|\| 0
+\|}
+
+11 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|James Wade\|avg=96.46}}
+\| {{dart score\|4\|5}}
+\|style="text-align:left"\| {{PDCFlag\|Krzysztof Ratajski\|avg=99.30\|b=1}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Michael Smith\|avg=98.91\|b=1}}
+\| {{dart score\|5\|2}}
+\|style="text-align:left"\| {{PDCFlag\|Nathan Girvan\|avg=84.00}}
+\|}
+
+12 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|James Wade\|avg=84.12\|b=1}}
+\| {{dart score\|5\|2}}
+\|style="text-align:left"\| {{PDCFlag\|Nathan Girvan\|avg=78.66}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Michael Smith\|avg=88.99\|b=1}}
+\| {{dart score\|5\|4}}
+\|style="text-align:left"\| {{PDCFlag\|Krzysztof Ratajski\|avg=101.00}}
+\|}
+
+13 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Krzysztof Ratajski\|avg=89.39\|b=1}}
+\| {{dart score\|5\|1}}
+\|style="text-align:left"\| {{PDCFlag\|Nathan Girvan\|avg=78.69}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Michael Smith\|avg=92.20}}
+\| {{dart score\|1\|5}}
+\|style="text-align:left"\| {{PDCFlag\|James Wade\|avg=90.49\|b=1}}
+\|}
+
+{{col-2}}
+
+=== Group B ===
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|-
+!width=20\|Pos.
+!width=185\|Player
+!width=20\|P
+!width=20\|W
+!width=20\|L
+!width=20\|LF
+!width=20\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=20\|Pts
+!width=70\|{{nowrap\|Status}}
+\|\- style="background:#CCFFCC;"
+\| 1 \|\|style="text-align:left"\| {{PDCFlag\|Josh Rock\|b=1}} \|\| 3 \|\| 3 \|\| 0 \|\| 15 \|\| 4 \|\| +11 \|\| 6 \|\|rowspan=2\| '''Q'''
+\|\- style="background:#CCFFCC;"
+\| 2 \|\|style="text-align:left"\| {{PDCFlag\|Chris Dobey\|b=1}} \|\| 3 \|\| 2 \|\| 1 \|\| 12 \|\| 12 \|\| 0 \|\| 4
+\|\- style="background:#FFCCCC;"
+\| 3 \|\|style="text-align:left"\| {{PDCFlag\|Jonny Clayton}} \|\| 3 \|\| 1 \|\| 2 \|\| 9 \|\| 12 \|\| –3 \|\| 2 \|\| rowspan=2\| '''Eliminated'''
+\|\- style="background:#FFCCCC;"
+\| 4 \|\|style="text-align:left"\| {{PDCFlag\|Berry van Peer}} \|\| 3 \|\| 0 \|\| 3 \|\| 7 \|\| 15 \|\| –8 \|\| 0
+\|}
+
+11 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Chris Dobey\|avg=85.81}}
+\| {{dart score\|2\|5}}
+\|style="text-align:left"\| {{PDCFlag\|Josh Rock\|avg=91.98\|b=1}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Jonny Clayton\|avg=90.59\|b=1}}
+\| {{dart score\|5\|2}}
+\|style="text-align:left"\| {{PDCFlag\|Berry van Peer\|avg=92.89}}
+\|}
+
+12 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Chris Dobey\|avg=92.72\|b=1}}
+\| {{dart score\|5\|4}}
+\|style="text-align:left"\| {{PDCFlag\|Berry van Peer\|avg=93.11}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Jonny Clayton\|avg=82.59}}
+\| {{dart score\|1\|5}}
+\|style="text-align:left"\| {{PDCFlag\|Josh Rock\|avg=91.71\|b=1}}
+\|}
+
+13 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Josh Rock\|avg=84.24\|b=1}}
+\| {{dart score\|5\|1}}
+\|style="text-align:left"\| {{PDCFlag\|Berry van Peer\|avg=84.79}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Jonny Clayton\|avg=90.73}}
+\| {{dart score\|3\|5}}
+\|style="text-align:left"\| {{PDCFlag\|Chris Dobey\|b=1\|avg=96.74}}
+\|}
+
+{{col-end}}
+{{col-begin}}
+{{col-2}}
+
+=== Group C ===
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|-
+!width=20\|Pos.
+!width=185\|Player
+!width=20\|P
+!width=20\|W
+!width=20\|L
+!width=20\|LF
+!width=20\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=20\|Pts
+!width=70\|Status
+\|\- style="background:#CCFFCC;"
+\| 1 \|\|style="text-align:left"\| {{PDCFlag\|Luke Humphries\|b=1}} \|\| 3 \|\| 3 \|\| 0 \|\| 15 \|\| 4 \|\| +11 \|\| 6 \|\|rowspan=2\| '''Q'''
+\|\- style="background:#CCFFCC;"
+\| 2 \|\|style="text-align:left"\| {{PDCFlag\|Gary Anderson\|b=1}} \|\| 3 \|\| 2 \|\| 1 \|\| 11 \|\| 10 \|\| +1 \|\| 4
+\|\- style="background:#FFCCCC;"
+\| 3 \|\|style="text-align:left"\| {{PDCFlag\|Dirk van Duijvenbode}} \|\| 3 \|\| 1 \|\| 2 \|\| 10 \|\| 12 \|\| –2 \|\| 2 \|\| rowspan=2\| '''Eliminated'''
+\|\- style="background:#FFCCCC;"
+\| 4 \|\|style="text-align:left"\| {{PDCFlag\|Steve Lennon}} (Q)\|\| 3 \|\| 0 \|\| 3 \|\| 5 \|\| 15 \|\| {{nowrap\|–10}} \|\| 0
+\|}
+
+11 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Dirk van Duijvenbode\|avg=85.63}}
+\| {{dart score\|4\|5}}
+\|style="text-align:left"\| {{PDCFlag\|Gary Anderson\|avg=96.37\|b=1}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Luke Humphries\|avg=100.51\|b=1}}
+\| {{dart score\|5\|2}}
+\|style="text-align:left"\| {{PDCFlag\|Steve Lennon\|avg=96.13}}
+\|}
+
+12 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Dirk van Duijvenbode\|avg=83.86\|b=1}}
+\| {{dart score\|5\|2}}
+\|style="text-align:left"\| {{PDCFlag\|Steve Lennon\|avg=84.08}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Luke Humphries\|avg=100.87\|b=1}}
+\| {{dart score\|5\|1}}
+\|style="text-align:left"\| {{PDCFlag\|Gary Anderson\|avg=93.51}}
+\|}
+
+13 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Gary Anderson\|avg=102.77\|b=1}}
+\| {{dart score\|5\|1}}
+\|style="text-align:left"\| {{PDCFlag\|Steve Lennon\|avg=85.86}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Luke Humphries\|avg=101.93\|b=1}}
+\| {{dart score\|5\|1}}
+\|style="text-align:left"\| {{PDCFlag\|Dirk van Duijvenbode\|avg=77.06}}
+\|}
+
+{{col-2}}
+
+=== Group D ===
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|-
+!width=20\|Pos.
+!width=185\|Player
+!width=20\|P
+!width=20\|W
+!width=20\|L
+!width=20\|LF
+!width=20\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=20\|Pts
+!width=70\|Status
+\|\- style="background:#CCFFCC;"
+\| 1 \|\|style="text-align:left"\| {{PDCFlag\|Gerwyn Price\|b=1}} \|\| 3 \|\| 3 \|\| 0 \|\| 15 \|\| 2 \|\| +13 \|\| 6 \|\|rowspan=2\| '''Q'''
+\|\- style="background:#CCFFCC;"
+\| 2 \|\|style="text-align:left"\| {{PDCFlag\|Ryan Searle\|b=1}} (Q) \|\| 3 \|\| 2 \|\| 1 \|\| 10 \|\| 12 \|\| –2 \|\| 4
+\|\- style="background:#FFCCCC;"
+\| 3 \|\|style="text-align:left"\| {{PDCFlag\|Nathan Rafferty}} (Q) \|\| 3 \|\| 1 \|\| 2 \|\| 9 \|\| 12 \|\| –3 \|\| 2 \|\| rowspan=2\|'''Eliminated'''
+\|\- style="background:#FFCCCC;"
+\| 4 \|\|style="text-align:left"\| {{PDCFlag\|Gian van Veen}} \|\| 3 \|\| 0 \|\| 3 \|\| 7 \|\| 15 \|\| –8 \|\| 0
+\|}
+
+11 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Ryan Searle\|avg=91.24\|b=1}}
+\| {{dart score\|5\|4}}
+\|style="text-align:left"\| {{PDCFlag\|Gian van Veen\|avg=89.96}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Gerwyn Price\|avg=95.31\|b=1}}
+\| {{dart score\|5\|1}}
+\|style="text-align:left"\| {{PDCFlag\|Nathan Rafferty\|avg=95.68}}
+\|}
+
+12 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Gian van Veen\|avg=94.63}}
+\| {{dart score\|2\|5}}
+\|style="text-align:left"\| {{PDCFlag\|Nathan Rafferty\|avg=103.09\|b=1}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Gerwyn Price\|avg=110.51\|b=1}}
+\| {{dart score\|5\|0}}
+\|style="text-align:left"\| {{PDCFlag\|Ryan Searle\|avg=94.67}}
+\|}
+
+13 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Gerwyn Price\|avg=112.30\|b=1}}
+\| {{dart score\|5\|1}}
+\|style="text-align:left"\| {{PDCFlag\|Gian van Veen\|avg=99.04}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Ryan Searle\|avg=99.25\|b=1}}
+\| {{dart score\|5\|3}}
+\|style="text-align:left"\| {{PDCFlag\|Nathan Rafferty\|avg=87.19}}
+\|}
+
+{{col-end}}
+{{col-begin}}
+{{col-2}}
+
+=== Group E ===
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|-
+!width=20\|Pos.
+!width=185\|Player
+!width=20\|P
+!width=20\|W
+!width=20\|L
+!width=20\|LF
+!width=20\|LA
+!style="width:2em;"\|{{nowrap\|+/−}}
+!width=20\|Pts
+!width=70\|Status
+\|\- style="background:#CCFFCC;"
+\| 1 \|\|style="text-align:left"\| {{PDCFlag\|Stowe Buntz\|b=1}} \|\| 3 \|\| 2 \|\| 1 \|\| 14 \|\| 9 \|\| +5 \|\| 4 \|\|rowspan=2\| '''Q'''
+\|\- style="background:#CCFFCC;"
+\| 2 \|\|style="text-align:left"\| {{PDCFlag\|Stephen Bunting\|b=1}}(Q) \|\| 3 \|\| 2 \|\| 1 \|\| 13 \|\| 11 \|\| +1 \|\| 4
+\|\- style="background:#FFCCCC;"
+\| 3 \|\|style="text-align:left"\| {{PDCFlag\|Dave Chisnall}} \|\| 3 \|\| 1 \|\| 2 \|\| 13 \|\| 14 \|\| –1 \|\| 2 \|\|rowspan=2\| '''Eliminated'''
+\|\- style="background:#FFCCCC;"
+\| 4 \|\|style="text-align:left"\| {{PDCFlag\|Peter Wright}} \|\| 3 \|\| 1 \|\| 2 \|\| 9 \|\| 14 \|\| –5 \|\| 2
+\|}
+
+11 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Dave Chisnall\|avg=99.91}}
+\| {{dart score\|4\|5}}
+\|style="text-align:left"\| {{PDCFlag\|Stephen Bunting\|avg=95.93\|b=1}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Peter Wright\|avg=81.00}}
+\| {{dart score\|1\|5}}
+\|style="text-align:left"\| {{PDCFlag\|Stowe Buntz\|avg=102.28\|b=1}}
+\|}
+
+12 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Peter Wright\|avg=93.85\|b=1}}
+\| {{dart score\|5\|4}}
+\|style="text-align:left"\| {{PDCFlag\|Dave Chisnall\|avg=88.93}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Stephen Bunting\|avg=95.87}}
+\| {{dart score\|3\|5}}
+\|style="text-align:left"\| {{PDCFlag\|Stowe Buntz\|avg=88.46\|b=1}}
+\|}
+
+14 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Dave Chisnall\|avg=90.68\|b=1}}
+\| {{dart score\|5\|4}}
+\|style="text-align:left"\| {{PDCFlag\|Stowe Buntz\|avg=88.79}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Peter Wright\|avg=92.90}}
+\| {{dart score\|3\|5}}
+\|style="text-align:left"\| {{PDCFlag\|Stephen Bunting\|avg=99.38\|b=1}}
+\|}
+
+{{col-2}}
+
+=== Group F ===
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|-
+!width=20\|Pos.
+!width=185\|Player
+!width=20\|P
+!width=20\|W
+!width=20\|L
+!width=20\|LF
+!width=20\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=20\|Pts
+!width=70\|{{nowrap\|Status}}
+\|\- style="background:#CCFFCC;"
+\| 1 \|\|style="text-align:left"\| {{PDCFlag\|Danny Noppert\|b=1}} (Q) \|\| 3 \|\| 3 \|\| 0 \|\| 15 \|\| 10 \|\| +5 \|\| 6 \|\| rowspan=2\| '''Q'''
+\|\- style="background:#CCFFCC;"
+\| 2 \|\|style="text-align:left"\| {{PDCFlag\|Andrew Gilding\|b=1}} \|\| 3 \|\| 2 \|\| 1 \|\| 13 \|\| 9 \|\| +4 \|\| 4
+\|\- style="background:#FFCCCC;"
+\| 3 \|\|style="text-align:left"\| {{PDCFlag\|Brendan Dolan}} (Q)\|\| 3 \|\| 1 \|\| 2 \|\| 12 \|\| 12 \|\| 0 \|\| 2 \|\| rowspan=2\| '''Eliminated'''
+\|\- style="background:#FFCCCC;"
+\| 4 \|\|style="text-align:left"\| {{PDCFlag\|Haruki Muramatsu}} \|\| 3 \|\| 0 \|\| 3 \|\| 6 \|\| 15 \|\| –9 \|\| 0
+\|}
+
+11 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Andrew Gilding\|avg=89.72\|b=1}}
+\| {{dart score\|5\|3}}
+\|style="text-align:left"\| {{PDCFlag\|Brendan Dolan\|avg=85.32}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Danny Noppert\|avg=86.15\|b=1}}
+\| {{dart score\|5\|3}}
+\|style="text-align:left"\| {{PDCFlag\|Haruki Muramatsu\|avg=90.41}}
+\|}
+
+12 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Brendan Dolan\|avg=97.46\|b=1}}
+\| {{dart score\|5\|2}}
+\|style="text-align:left"\| {{PDCFlag\|Haruki Muramatsu\|avg=86.00}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Danny Noppert\|avg=96.91\|b=1}}
+\| {{dart score\|5\|3}}
+\|style="text-align:left"\| {{PDCFlag\|Andrew Gilding\|avg=92.49}}
+\|}
+
+14 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Andrew Gilding\|avg=99.82\|b=1}}
+\| {{dart score\|5\|1}}
+\|style="text-align:left"\| {{PDCFlag\|Haruki Muramatsu\|avg=85.10}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Danny Noppert\|avg=86.62\|b=1}}
+\| {{dart score\|5\|4}}
+\|style="text-align:left"\| {{PDCFlag\|Brendan Dolan\|avg=88.85}}
+\|}
+
+{{col-end}}
+{{col-begin}}
+{{col-2}}
+
+=== Group G ===
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|-
+!width=20\|Pos.
+!width=185\|Player
+!width=20\|P
+!width=20\|W
+!width=20\|L
+!width=20\|LF
+!width=20\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=20\|Pts
+!width=70\|Status
+\|\- style="background:#CCFFCC;"
+\| 1 \|\|style="text-align:left"\| {{PDCFlag\|Michael van Gerwen\|b=1}} \|\| 3 \|\| 3 \|\| 0 \|\| 15 \|\| 9 \|\| +6 \|\| 6 \|\|rowspan=2\| '''Q'''
+\|\- style="background:#CCFFCC;"
+\| 2 \|\|style="text-align:left"\| {{PDCFlag\|Rob Cross\|b=1}} \|\| 3 \|\| 2 \|\| 1 \|\| 14 \|\| 11 \|\| +2 \|\| 4
+\|\- style="background:#FFCCCC;"
+\| 3 \|\|style="text-align:left"\| {{PDCFlag\|Fallon Sherrock}} \|\| 3 \|\| 1 \|\| 2 \|\| 8 \|\| 14 \|\| –6 \|\| 2 \|\| rowspan=2\| '''Eliminated'''
+\|\- style="background:#FFCCCC;"
+\| 4 \|\|style="text-align:left"\| {{PDCFlag\|Martijn Kleermaker}} (Q) \|\| 3 \|\| 0 \|\| 3 \|\| 12 \|\| 15 \|\| –3 \|\| 0
+\|}
+
+11 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Rob Cross\|avg=96.39\|b=1}}
+\| {{dart score\|5\|4}}
+\|style="text-align:left"\| {{PDCFlag\|Martijn Kleermaker\|avg=89.64}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Michael van Gerwen\|avg=101.30\|b=1}}
+\| {{dart score\|5\|1}}
+\|style="text-align:left"\| {{PDCFlag\|Fallon Sherrock\|avg=92.67}}
+\|}
+
+12 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Martijn Kleermaker\|avg=87.48}}
+\| {{dart score\|4\|5}}
+\|style="text-align:left"\| {{PDCFlag\|Fallon Sherrock\|avg=85.90\|b=1}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Michael van Gerwen\|avg=94.58\|b=1}}
+\| {{dart score\|5\|4}}
+\|style="text-align:left"\| {{PDCFlag\|Rob Cross\|avg=97.19}}
+\|}
+
+14 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Rob Cross\|avg=98.36\|b=1}}
+\| {{dart score\|5\|2}}
+\|style="text-align:left"\| {{PDCFlag\|Fallon Sherrock\|avg=88.22}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Michael van Gerwen\|avg=90.27\|b=1}}
+\| {{dart score\|5\|4}}
+\|style="text-align:left"\| {{PDCFlag\|Martijn Kleermaker\|avg=81.10}}
+\|}
+
+{{col-2}}
+
+=== Group H ===
+{\| class="wikitable" style="text-align:center; margin: 1em auto 1em auto, align:left"
+\|-
+!width=20\|Pos.
+!width=185\|Player
+!width=20\|P
+!width=20\|W
+!width=20\|L
+!width=20\|LF
+!width=20\|LA
+!width=25\|{{nowrap\|+/−}}
+!width=20\|Pts
+!width=70\|Status
+\|\- style="background:#CCFFCC;"
+\| 1 \|\|style="text-align:left"\| {{PDCFlag\|Nathan Aspinall\|b=1}} \|\| 3 \|\| 2 \|\| 1 \|\| 14 \|\| 11 \|\| +3 \|\| 4 \|\| rowspan=2\| '''Q'''
+\|\- style="background:#CCFFCC;"
+\| 2 \|\|style="text-align:left"\| {{PDCFlag\|Damon Heta\|b=1}} (Q)\|\| 3 \|\| 2 \|\| 1 \|\| 12 \|\| 13 \|\| –1 \|\| 4
+\|\- style="background:#FFCCCC;"
+\| 3 \|\|style="text-align:left"\| {{PDCFlag\|Beau Greaves}} \|\| 3 \|\| 1 \|\| 2 \|\| 13 \|\| 11 \|\| +2 \|\| 2 \|\| rowspan=2\| '''Eliminated'''
+\|\- style="background:#FFCCCC;"
+\| 4 \|\|style="text-align:left"\| {{PDCFlag\|Ricardo Pietreczko}} \|\| 3 \|\| 1 \|\| 2 \|\| 10 \|\| 14 \|\| –4 \|\| 2
+\|}
+
+11 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Damon Heta\|avg=98.40\|b=1}}
+\| {{dart score\|5\|4}}
+\|style="text-align:left"\| {{PDCFlag\|Ricardo Pietreczko\|avg=92.44}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Nathan Aspinall\|avg=97.12\|b=1}}
+\| {{dart score\|5\|4}}
+\|style="text-align:left"\| {{PDCFlag\|Beau Greaves\|avg=88.10}}
+\|}
+
+12 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Ricardo Pietreczko\|avg=93.69}}
+\| {{dart score\|1\|5}}
+\|style="text-align:left"\| {{PDCFlag\|Beau Greaves\|avg=95.57\|b=1}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Nathan Aspinall\|avg=94.83\|b=1}}
+\| {{dart score\|5\|2}}
+\|style="text-align:left"\| {{PDCFlag\|Damon Heta\|avg=90.37}}
+\|}
+
+14 November
+{\| style="text-align:center"
+\|-
+!width=223\|
+!width=100\|
+!width=223\|
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Damon Heta\|avg=92.96\|b=1}}
+\| {{dart score\|5\|4}}
+\|style="text-align:left"\| {{PDCFlag\|Beau Greaves\|avg=90.94}}
+\|-
+\|style="text-align:right"\| {{PDCFlagR\|Nathan Aspinall\|avg=82.71}}
+\| {{dart score\|4\|5}}
+\|style="text-align:left"\| {{PDCFlag\|Ricardo Pietreczko\|avg=87.82\|b=1}}
+\|}
+
+{{col-end}}
+
+==Knockout stage==
+{{16TeamBracket
+\| RD1= {{nowrap\|1='''Second round''' ''(best of 19 legs)''
+
+ 15–16 November}}
+
+{{cite web \|last=Gorton \|first=Josh \|date=15 November 2023 \|title=Awesome Anderson puts out Price to set up Humphries clash \|url=https://www.pdc.tv/news/2023/11/15/awesome-anderson-puts-out-price-set-humphries-clash \|access-date=15 November 2023 \|website=\[\[Professional Darts Corporation\|PDC\]\] \|archive-date=15 November 2023 \|archive-url=https://web.archive.org/web/20231115230924/https://www.pdc.tv/news/2023/11/15/awesome-anderson-puts-out-price-set-humphries-clash \|url-status=dead }}{{cite web \|last=Gorton \|first=Josh \|date=16 November 2023 \|title=Heta dumps out Van Gerwen to set up Cross clash \|URL=https://www.pdc.tv/news/2023/11/16/heta-dumps-out-van-gerwen-set-cross-clash \|access-date=16 November 2023 \|website=\[\[Professional Darts Corporation\|PDC\]\] \|archive-date=18 November 2023 \|archive-url=https://web.archive.org/web/20231118230019/https://www.pdc.tv/news/2023/11/16/heta-dumps-out-van-gerwen-set-cross-clash \|url-status=dead }}
+\| RD2= {{nowrap\|1='''Quarter-finals''' ''(best of 31 legs)''
+
+ 17–18 November}}
+
+{{cite web \|last=Phillips \|first=Josh \|date=17 November 2023 \|title=Wade and Humphries to meet in semis after winning quarter-final epics \|URL=https://www.pdc.tv/news/2023/11/17/wade-and-humphries-meet-semis-after-winning-quarter-final-epics \|access-date=17 November 2023 \|website=\[\[Professional Darts Corporation\|PDC\]\] \|archive-date=18 November 2023 \|archive-url=https://web.archive.org/web/20231118230020/https://www.pdc.tv/news/2023/11/17/wade-and-humphries-meet-semis-after-winning-quarter-final-epics \|url-status=dead }}{{cite web \|last=Gorton \|first=Josh \|date=18 November 2023 \|title=Cross and Bunting complete semi final line up in Wolverhampton \|URL=https://www.pdc.tv/news/2023/11/18/cross-and-bunting-complete-semi-final-line-wolverhampton \|access-date=18 November 2023 \|website=\[\[Professional Darts Corporation\|PDC\]\] \|archive-date=18 November 2023 \|archive-url=https://web.archive.org/web/20231118230019/https://www.pdc.tv/news/2023/11/18/cross-and-bunting-complete-semi-final-line-wolverhampton \|url-status=dead }}
+\| RD3= {{nowrap\|1='''Semi-finals''' ''(best of 31 legs)''
+
+ 19 November}}
+\| RD4= {{nowrap\|1='''Final''' ''(best of 31 legs)''
+
+ 19 November}}
+
+\| score-width=20
+\| team-width=225
+\| boldwinner=high
+
+\| RD1-seed01 = A1
+\| RD1-team01 = {{PDCFlag\|James Wade\|avg=94.56}}
+\| RD1-score01= 10
+\| RD1-seed02 = B2
+\| RD1-team02 = {{PDCFlag\|Chris Dobey\|avg=96.46}}
+\| RD1-score02= 8
+\| RD1-seed03 = B1
+\| RD1-team03 = {{PDCFlag\|Josh Rock\|avg=97.38}}
+\| RD1-score03= 10
+\| RD1-seed04 = A2
+\| RD1-team04 = {{PDCFlag\|Krzysztof Ratajski\|avg=98.48}}
+\| RD1-score04= 5
+\| RD1-seed05 = C1
+\| RD1-team05 = {{PDCFlag\|Luke Humphries\|avg=105.42}} (4)
+\| RD1-score05= 10
+\| RD1-seed06 = D2
+\| RD1-team06 = {{PDCFlag\|Ryan Searle\|avg=98.82}}
+\| RD1-score06= 7
+\| RD1-seed07 = D1
+\| RD1-team07 = {{PDCFlag\|Gerwyn Price\|avg=103.54}} (5)
+\| RD1-score07= 6
+\| RD1-seed08 = C2
+\| RD1-team08 = {{PDCFlag\|Gary Anderson\|avg=104.96}}
+\| RD1-score08= 10
+\| RD1-seed09 = E1
+\| RD1-team09 = {{PDCFlag\|Stowe Buntz\|avg=88.06}}
+\| RD1-score09= 10
+\| RD1-seed10 = F2
+\| RD1-team10 = {{PDCFlag\|Andrew Gilding\|avg=91.74}}
+\| RD1-score10= 5
+\| RD1-seed11 = F1
+\| RD1-team11 = {{PDCFlag\|Danny Noppert\|avg=85.41}} (7)
+\| RD1-score11= 4
+\| RD1-seed12 = E2
+\| RD1-team12 = {{PDCFlag\|Stephen Bunting\|avg=90.83}}
+\| RD1-score12= 10
+\| RD1-seed13 = G1
+\| RD1-team13 = {{nowrap\|{{PDCFlag\|Michael van Gerwen\|avg=94.38}} (3)}}
+\| RD1-score13= 7
+\| RD1-seed14 = H2
+\| RD1-team14 = {{PDCFlag\|Damon Heta\|avg=91.23}}
+\| RD1-score14= 10
+\| RD1-seed15 = H1
+\| RD1-team15 = {{PDCFlag\|Nathan Aspinall\|avg=103.44}} (6)
+\| RD1-score15= 8
+\| RD1-seed16 = G2
+\| RD1-team16 = {{PDCFlag\|Rob Cross\|avg=103.97}}
+\| RD1-score16= 10
+
+\| RD2-seed01 = A1
+\| RD2-team01 = {{PDCFlag\|James Wade\|avg=95.56}}
+\| RD2-score01= 16
+\| RD2-seed02 = B1
+\| RD2-team02 = {{PDCFlag\|Josh Rock\|avg=101.31}}
+\| RD2-score02= 15
+\| RD2-seed03 = C1
+\| RD2-team03 = {{nowrap\|{{PDCFlag\|Luke Humphries\|avg=103.56}} (4)}}
+\| RD2-score03= 16
+\| RD2-seed04 = C2
+\| RD2-team04 = {{PDCFlag\|Gary Anderson\|avg=99.61}}
+\| RD2-score04= 14
+\| RD2-seed05 = E1
+\| RD2-team05 = {{PDCFlag\|Stowe Buntz\|avg=89.87}}
+\| RD2-score05= 8
+\| RD2-seed06 = E2
+\| RD2-team06 = {{PDCFlag\|Stephen Bunting\|avg=96.79}}
+\| RD2-score06= 16
+\| RD2-seed07 = H2
+\| RD2-team07 = {{PDCFlag\|Damon Heta\|avg= 92.11}}
+\| RD2-score07= 6
+\| RD2-seed08 = G2
+\| RD2-team08 = {{PDCFlag\|Rob Cross\|avg= 98.18}}
+\| RD2-score08= 16
+
+\| RD3-seed01 = A1
+\| RD3-team01 = {{PDCFlag\|James Wade\|avg=89.45}}
+\| RD3-score01= 10
+\| RD3-seed02 = C1
+\| RD3-team02 = {{nowrap\|{{PDCFlag\|Luke Humphries\|avg=95.80}} (4)}}
+\| RD3-score02= 16
+\| RD3-seed03 = E2
+\| RD3-team03 = {{PDCFlag\|Stephen Bunting\|avg=95.34}}
+\| RD3-score03= 13
+\| RD3-seed04 = G2
+\| RD3-team04 = {{PDCFlag\|Rob Cross\|avg=95.90}}
+\| RD3-score04= 16
+
+\| RD4-seed01 = C1
+\| RD4-team01 = {{nowrap\|{{PDCFlag\|Luke Humphries\|avg=104.69}} (4)}}
+\| RD4-score01= 16
+\| RD4-seed02 = G2
+\| RD4-team02 = {{PDCFlag\|Rob Cross\|avg=103.61}}
+\| RD4-score02= 8
+}}
+
+==Top averages==
+The table lists all players who achieved an \[\[High dart average\|average\]\] of at least 100 in a match.{{cite web \|title=Groupstage of Grand Slam of Darts 2023 - Mastercaller \|url=https://mastercaller.com/tournaments/grand-slam-of-darts/2023/groupstage \|url-status=live \|archive-url=https://web.archive.org/web/20231216120301/https://mastercaller.com/tournaments/grand-slam-of-darts/2023/groupstage \|archive-date=16 December 2023 \|access-date=27 November 2023 \|website=Mastercaller}}{{cite web \|title=Results of Grand Slam of Darts 2023 - Mastercaller \|url=https://mastercaller.com/tournaments/grand-slam-of-darts/2023/results \|url-status=live \|archive-url=https://web.archive.org/web/20231216120347/https://mastercaller.com/tournaments/grand-slam-of-darts/2023/results \|archive-date=16 December 2023 \|access-date=27 November 2023 \|website=Mastercaller}} In the case one player has multiple records, this is indicated by the number in brackets.
+{\| class ="wikitable sortable"
+\|-
+! #
+! Player
+! Round
+! Average
+! Result
+\|-
+\|1
+\|{{PDCFlag\|Gerwyn Price}}
+\|Rowspan=2\|{{nowrap\|Group Stage}}
+\|112.30
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|2
+\|{{PDCFlag\|Gerwyn Price}}(2)
+\|110.51
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|3
+\|{{PDCFlag\|Luke Humphries}}
+\|Rowspan=2\|{{nowrap\|Last 16}}
+\|105.42
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|4
+\|{{PDCFlag\|Gary Anderson}}
+\|104.96
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|5
+\|{{PDCFlag\|Luke Humphries}}(2)
+\|Rowspan=1\|{{nowrap\|Final}}
+\|104.69
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|6
+\|{{PDCFlag\|Rob Cross}}
+\|Rowspan=1\|{{nowrap\|Last 16}}
+\|103.97
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|7
+\|{{PDCFlag\|Rob Cross}}(2)
+\|{{Nowrap\|Final}}
+\|103.61
+\|style="background:#FFCCCC;"\|'''Lost'''
+\|-
+\|8
+\|{{PDCFlag\|Luke Humphries}}(3)
+\|{{Nowrap\|Quarter final}}
+\|103.56
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|9
+\|{{PDCFlag\|Gerwyn Price}}(3)
+\|rowspan=2\|{{nowrap\|Last 16}}
+\|103.54
+\|style="background:#FFCCCC;"\|'''Lost'''
+\|-
+\|10
+\|{{PDCFlag\|Nathan Aspinall}}
+\|103.44
+\|style="background:#FFCCCC;"\|'''Lost'''
+\|-
+\|11
+\|{{PDCFlag\|Nathan Rafferty}}
+\|Rowspan=4\|{{nowrap\|Group Stage}}
+\|103.09
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|12
+\|{{PDCFlag\|Gary Anderson}}(2)
+\|102.77
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|13
+\|{{PDCFlag\|Stowe Buntz}}
+\|102.28
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|14
+\|{{PDCFlag\|Luke Humphries}}(4)
+\|101.93
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|15
+\|{{PDCFlag\|Josh Rock}}
+\|{{Nowrap\|Quarter final}}
+\|101.31
+\|style="background:#FFCCCC;"\|'''Lost'''
+\|-
+\|16
+\|{{PDCFlag\|Michael van Gerwen}}
+\|Rowspan=4\|{{nowrap\|Group Stage}}
+\|101.30
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|17
+\|{{PDCFlag\|Krzysztof Ratajski}}
+\|101.00
+\| style="background:#FFCCCC;"\|'''Lost'''
+\|-
+\|18
+\|{{PDCFlag\|Luke Humphries}}(5)
+\|100.87
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|19
+\|{{PDCFlag\|Luke Humphries}}(6)
+\|100.51
+\|style="background:#CCFFCC;\|'''Won'''
+\|}
+
+== References ==
+{{Reflist\|30em}}
+
+== External links ==
+\*\[https://www.pdc.tv/tournament/cazoo-grand-slam-darts-1 Official website\]
+
+{{Grand Slam of Darts}}
+{{2023 in PDC darts}}
+
+\[\[Category:Grand Slam of Darts\|2023\]\]
+\[\[Category:2020s in the West Midlands (county)\|2023\]\]
+\[\[Category:2023 in darts\|Grand Slam\]\]
+\[\[Category:2023 in English sport\|Grand Slam of Darts\]\]
+\[\[Category:November 2023 sports events in the United Kingdom\|Grand Slam of Darts\]\]

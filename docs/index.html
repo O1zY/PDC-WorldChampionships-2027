@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ally Pally forecast</title>
+<meta name="claude:search" content="A round-by-round forecast of the 2027 World Darts Championship from the last 32 onwards. The bracket is drawn as a dartboard with player photos round the rim and each round a ring closer to the bullseye, followed by a full tournament tree with flags, sets won and the model's win chance for every match. Tap a player to see their route and form.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4ead2,#14201a);--ink:light-dark(#17150f,#f4ead2);--mut:light-dark(#5b5442,#b9b094);--card:light-dark(#fffaf0,#1d2c24);--line:light-dark(#d9caa3,#34473c);--red:light-dark(#c8202b,#e4424b);--green:light-dark(#0c6b3f,#2fa268);--field:#0c4a2e;--fieldink:#f8f0db}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,5vw,58px);font-weight:800}h2{font-size:clamp(28px,3.4vw,40px);font-weight:700}h3{font-size:21px;font-weight:700}
+p{margin:.6em 0 0;max-width:66ch}
+.band{padding:clamp(26px,3.6vw,52px) max(4vw,16px)}.in{max-width:1240px;margin:0 auto}
+.hero{background:var(--field);color:var(--fieldink)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:28px 44px;align-items:center}
+#board{width:100%;height:auto;display:block;overflow:visible}
+#board .pl{cursor:pointer}#board .pl:focus-visible{outline:3px solid #fff;outline-offset:2px;border-radius:50%}
+#board text{font-family:"Barlow Condensed",sans-serif;font-weight:700}
+.dim{opacity:.28}
+.who{margin-top:22px;background:#08361f;border-radius:10px;padding:16px 18px}
+.who header{display:flex;gap:14px;align-items:center}.who img,.who .ini{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 12%;flex:none;background:#e9d9b0;color:#17150f}
+.ini{display:grid;place-items:center;font:700 26px "Barlow Condensed",sans-serif}
+.who small{display:flex;gap:7px;align-items:center;font-size:14px;opacity:.85}
+.bars{margin-top:12px;display:grid;gap:6px}.bars div{display:grid;grid-template-columns:6.4em minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:14px}
+.bars i{display:block;height:10px;border-radius:2px;background:#e8424c;min-width:2px}.bars span:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.form{margin-top:12px;font-size:14px;line-height:1.45}
+.flag{width:21px;height:14px;border-radius:1.5px;flex:none;box-shadow:0 0 0 .5px rgba(0,0,0,.35)}
+.key{font-size:14px;opacity:.88;margin-top:10px}
+.scroll{overflow-x:auto;margin-top:20px;padding:3px 3px 10px;margin-left:-3px;margin-right:-3px;scroll-snap-type:x proximity}
+.tree{display:grid;grid-template-columns:minmax(262px,1.35fr) repeat(4,minmax(182px,1fr));gap:0 28px}
+.col{display:grid;grid-template-rows:auto 1fr;scroll-snap-align:start}
+.col>h3{padding-bottom:10px;position:relative}.col>h3 small{display:block;font:500 13px Barlow,sans-serif;color:var(--mut)}
+.slots{display:grid;grid-auto-rows:1fr}
+.cell{display:flex;align-items:center;position:relative;padding:5px 0}
+.col:not(:last-child) .cell::after{content:"";position:absolute;left:100%;width:14px;border:solid var(--line);border-width:2px 2px 0 0;top:50%;height:50%}
+.col:not(:last-child) .cell:nth-child(even)::after{border-width:0 2px 2px 0;top:0}
+.col:not(:first-child) .cell::before{content:"";position:absolute;right:100%;width:14px;border-top:2px solid var(--line);top:50%}
+.m{width:100%;background:var(--card);border-radius:8px;padding:8px 10px;border:1px solid var(--line)}
+.m.ghost{background:none;border-style:dashed}
+.r{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:9px;align-items:center;padding:3px 0;width:100%;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;min-height:44px}
+.r:focus-visible{outline:2px solid var(--red);border-radius:6px}
+.r img,.r .ini{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:#e9d9b0;color:#17150f;font-size:15px}
+.r b{display:block;font:700 18px/1.1 "Barlow Condensed",sans-serif}.r .sub{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut);line-height:1.2;margin-top:2px}
+.r .num{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}
+.r.lose{color:var(--mut)}.r.lose .num{font-weight:600}.r.gone b{text-decoration:line-through}
+.split{height:7px;border-radius:2px;display:flex;gap:2px;margin:3px 0}.split i{border-radius:2px;background:var(--line)}.split i.f{background:var(--red)}.cell:nth-child(even) .split i.f{background:var(--green)}
+.note{font-size:13px;color:var(--mut);margin-top:5px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.band a{color:inherit}.tbd{cursor:default}.tbd .ini{opacity:.35}.sel{box-shadow:0 0 0 2px var(--red)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;margin-top:20px}
+.big{font:800 58px/1 "Barlow Condensed",sans-serif;color:var(--red)}.big small{font-size:26px;color:var(--ink)}
+.w{display:grid;gap:7px;margin-top:14px}.w div{display:grid;grid-template-columns:8em minmax(0,1fr) 5.4em;gap:10px;align-items:center;font-size:14.5px}.w i{height:16px;background:var(--line);border-radius:2px;display:block}.w .on i{background:var(--green)}.w .on{font-weight:600}.w span:last-child{font-variant-numeric:tabular-nums;text-align:right}
+.alt{background:light-dark(#ead9ae,#1a2a21)}
+ul{padding-left:1.1em;margin:.7em 0 0;max-width:70ch}li{margin:.3em 0}
+details{margin-top:16px;font-size:14px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .pic{order:-1}.hero .pic{max-width:640px;margin:0 auto;width:100%}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){#board .nm{display:none}.hero .pic{margin:0 -4px;width:calc(100% + 8px)}.tree{grid-template-columns:270px repeat(4,204px);gap:0 28px}}
+</style></head><body>
+<header class="band hero"><div class="in">
+ <div><h1 id="title">World Darts Championship: the last 32, forecast</h1>
+  <p id="lede"></p>
+  <section class="who" id="who" aria-live="polite"></section></div>
+ <div class="pic"><svg id="board" viewBox="0 0 1000 1000" role="group" aria-label="Tournament bracket drawn as a dartboard"></svg>
+  <p class="key">Each round is one ring closer to the bull. The wider a player's slice, the likelier the model thinks they are to win that match. The inner rings fill in as players win. Tap any face.</p></div>
+</div></header>
+<main>
+<section class="band"><div class="in"><h2>The tree</h2><p id="treep"></p><div class="scroll" tabindex="0" role="region" aria-label="Tournament tree, scrolls sideways"><div class="tree" id="tree"></div></div></div></section>
+<section class="band alt"><div class="in"><h2>How far to trust it</h2><div class="cols">
+ <div><h3>This tournament</h3><div id="rec"></div></div>
+ <div><h3>Past World Championships</h3><div class="big">108<small> of 152</small></div><p>Matches called correctly from the last 32 onwards, 2022 to 2026, using only what was known before each round. When it said 80 to 90%, the favourite won 81% of the time. Backing the higher seed does nearly as well at picking winners (69%). The model's edge is knowing how sure to be.</p></div>
+ <div><h3>How much this fortnight counts</h3><p>I tested giving matches at the current championship extra weight. Four times a normal match predicted best.</p><div class="w" id="w"></div></div>
+</div></div></section>
+<section class="band"><div class="in"><h2>How it works</h2>
+<ul><li><b>Scoring rating.</b> Every player is rated on three-dart average across <span id="trained"></span> matches since late 2022, adjusted for the event and weighted towards recent form.</li>
+<li><b>Chance of a set.</b> The gap between two ratings gives the chance of winning a set, learned from 502 matches at past World Championships. That is then played out over the format: first to 4 sets in the last 32 and last 16, up to first to 7 in the final.</li>
+<li><b>Learning between rounds.</b> After each round, every new average goes into the ratings at four times normal weight, and the model is re-run. I also tested letting it rewrite its own confidence after a round of upsets. That made it worse, so it only shifts slowly.</li>
+<li><b>Left out because they didn't help.</b> Seeding and winning margins added nothing once scoring was known.</li>
+<li><b>What it can't see.</b> Checkout percentage isn't in the data. Some players have very few recorded matches (Jack Drayton and Archie Self came into the last 32 with two each, both from this tournament), so their numbers lean on those.</li></ul>
+<details><summary>Data and photo credits</summary><p>Match scores and averages from Wikipedia (CC BY-SA 4.0). Bookmaker chances are Paddy Power prices taken before the round, with the margin removed; they are shown for comparison and never used by the model. Analysis by Ollie Hanks.</p><p id="cred"></p></details></div></section>
+</main>
+<script>
+{
+const FL={England:'<path fill="#fff" d="M0 0h60v40H0z"/><path fill="#ce1124" d="M25 0h10v40H25zM0 15h60v10H0z"/>',Scotland:'<path fill="#005eb8" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/>',Netherlands:'<path fill="#fff" d="M0 0h60v40H0z"/><path fill="#ae1c28" d="M0 0h60v13.3H0z"/><path fill="#21468b" d="M0 26.7h60V40H0z"/>',Germany:'<path d="M0 0h60v13.4H0z"/><path fill="#d00" d="M0 13.3h60v13.4H0z"/><path fill="#ffce00" d="M0 26.7h60V40H0z"/>',Poland:'<path fill="#fff" d="M0 0h60v20H0z"/><path fill="#dc143c" d="M0 20h60v20H0z"/>','Czech Republic':'<path fill="#fff" d="M0 0h60v20H0z"/><path fill="#d7141a" d="M0 20h60v20H0z"/><path fill="#11457e" d="M0 0l30 20L0 40z"/>',Norway:'<path fill="#ba0c2f" d="M0 0h60v40H0z"/><path fill="#fff" d="M16 0h12v40H16zM0 14h60v12H0z"/><path fill="#00205b" d="M19 0h6v40h-6zM0 17h60v6H0z"/>','Northern Ireland':'<path fill="#fff" d="M0 0h60v40H0z"/><path fill="#ce1124" d="M25 0h10v40H25zM0 15h60v10H0z"/><path fill="#fff" stroke="#ce1124" stroke-width=".8" d="M30 9l3.2 5.5h6.3L36.400 20l3.100 5.500h-6.300L30 31l-3.200-5.500h-6.300L23.600 20l-3.100-5.500h6.300z"/><circle cx="30" cy="20" r="3" fill="#ce1124"/>','Hong Kong':'<path fill="#de2910" d="M0 0h60v40H0z"/><g fill="#fff">'+[0,72,144,216,288].map(a=>`<ellipse cx="30" cy="12.500" rx="3.600" ry="7" transform="rotate(${a} 30 20)"/>`).join('')+'</g>'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),pc=v=>v<.005?'<1%':v>.995?'>99%':Math.round(v*100)+'%';
+const flag=n=>`<svg class="flag" viewBox="0 0 60 40" role="img" aria-label="${esc(n)}">${FL[n]||''}</svg>`;
+const RN={1:'Round 1',2:'Round 2',3:'Last 32',4:'Last 16',5:'Quarter-finals',6:'Semi-finals',7:'Final',8:'Champion'},SETS={3:4,4:4,5:5,6:6,7:7};
+const sur=n=>n==='Man Lok Leung'?'Leung':n.replace(/^\S+ /,''),ini=n=>n.split(' ').map(x=>x[0]).slice(0,1)+sur(n)[0].toUpperCase();
+fetch('data.json').then(r=>r.json()).then(D=>{
+ const P=D.players,cur=D.current,$=i=>document.getElementById(i),order=D.rounds[3].flatMap(m=>[m.p1,m.p2]);let sel=null;
+ // seat(rd,i): who is in seat i of round rd, or null until a result decides it
+ const real={3:order.slice()};
+ for(let r=4;r<=8;r++){real[r]=Array(2**(8-r)).fill(null);(D.rounds[r-1]||[]).forEach(m=>{if(m.result)real[r][m.ix]=m.result[0]>m.result[1]?m.p1:m.p2})}
+ const seat=(r,i)=>real[r][i];
+ const face=(n,c='')=>P[n].photo?`<img class="${c}" src="${esc(P[n].photo)}" alt="" loading="lazy">`:`<span class="ini ${c}" aria-hidden="true">${esc(ini(n))}</span>`;
+ // dartboard
+ const pt=(r,a)=>[500+r*Math.sin(a),500-r*Math.cos(a)],T=Math.PI*2;
+ const arc=(r0,r1,a0,a1)=>{const l=a1-a0>Math.PI?1:0,[a,b]=pt(r1,a0),[c,d]=pt(r1,a1),[e,f]=pt(r0,a1),[g,h]=pt(r0,a0);return`M${a} ${b}A${r1} ${r1} 0 ${l} 1 ${c} ${d}L${e} ${f}A${r0} ${r0} 0 ${l} 0 ${g} ${h}Z`};
+ const RR={3:[352,29],4:[251,24],5:[186,24],6:[124,22],7:[73,18],8:[0,38]};
+ const chance=(r,i)=>{const m=(D.rounds[r]||[]).find(m=>m.ix===i);return m?(m.result?(m.result[0]>m.result[1]?1:0):m.prob1):null};
+ let defs='',g=`<circle cx="500" cy="500" r="388" fill="#15130f"/>`;
+ const band={3:[279,318],4:[212,224],5:[149,159],6:[97,104]};
+ for(const r of[3,4,5,6]){const n=2**(7-r),w=T/n;for(let i=0;i<n;i++){const a0=i*w,p=chance(r,i),[x,y]=band[r],pad=.006*318/y;if(p===null){g+=`<path d="${arc(x,y,a0+pad,a0+w-pad)}" fill="${i%2?'#1c8a55':'#d52a35'}" opacity=".3"/>`;continue}const mid=a0+w*p;
+  const c=i%2?'#1c8a55':'#d52a35',lo='#efe0b8';
+  if(r===3)g+=`<path d="${arc(0,279,a0,a0+w)}" fill="${i%2?'#efe0b8':'#211e18'}" opacity=".14"/>`;
+  if(p>0.002)g+=`<path d="${arc(x,y,a0+pad,Math.max(mid-pad/2,a0+pad+.002))}" fill="${p>=.5?c:lo}"/>`;
+  if(p<0.998)g+=`<path d="${arc(x,y,Math.min(mid+pad/2,a0+w-pad-.002),a0+w-pad)}" fill="${p<.5?c:lo}"/>`;
+  if(r===3){const fs=p>=.5,q=fs?(a0+mid)/2:(mid+a0+w)/2,[tx,ty]=pt(298.5,q),m=D.rounds[3][i];g+=`<text x="${tx}" y="${ty+6.500}" text-anchor="middle" font-size="19" fill="#fff">${m.result?m.result.slice().sort((a,b)=>b-a).join('-'):pc(Math.max(p,1-p))}</text>`}}}
+ for(let r=3;r<=8;r++){const n=2**(8-r),w=T/n,[R,s]=RR[r];for(let i=0;i<n;i++){const N=seat(r,i),a=(i+.5)*w,[x,y]=pt(R,a),id=`c${r}_${i}`;if(!N){g+=r===8?'<circle cx="500" cy="500" r="36" fill="#1c8a55"/><circle cx="500" cy="500" r="17" fill="#d52a35"/>':`<circle cx="${x}" cy="${y}" r="${s*.8}" fill="none" stroke="#e9d9b0" stroke-width="1.5" opacity=".28"/>`;continue}const out=P[N].out&&r===3||(D.rounds[r]||[]).some(m=>m.result&&(m.result[0]>m.result[1]?m.p2:m.p1)===N);
+  defs+=`<clipPath id="${id}"><circle cx="${x}" cy="${y}" r="${s}"/></clipPath>`;
+  g+=`<g class="pl" tabindex="0" role="button" data-n="${esc(N)}" aria-label="${esc(N)}, ${RN[r]}"><circle cx="${x}" cy="${y}" r="${s}" fill="#e9d9b0"/><g opacity="${out?.35:1}">${P[N].photo?`<image href="${esc(P[N].photo)}" x="${x-s}" y="${y-s*1.02}" width="${2*s}" height="${2*s*1.35}" preserveAspectRatio="xMidYMin slice" clip-path="url(#${id})"/>`:`<text x="${x}" y="${y+s*.32}" text-anchor="middle" font-size="${s*.95}" fill="#17150f">${esc(ini(N))}</text>`}</g><circle class="rim" cx="${x}" cy="${y}" r="${s}" fill="none" stroke="#f8f0db" stroke-width="3"/></g>`;
+  if(r===3){const deg=a*180/Math.PI,left=a>Math.PI,[lx,ly]=pt(394,a);g+=`<text class="nm" x="${lx}" y="${ly}" font-size="22" fill="#f8f0db" dominant-baseline="middle" text-anchor="${left?'end':'start'}" transform="rotate(${left?deg+90:deg-90} ${lx} ${ly})"${out?' opacity=".45"':''}>${esc(sur(N))}</text>`}}}
+ $('board').innerHTML=`<defs>${defs}</defs>${g}`;
+ // tree
+ const row=(n,num,sub,cls='',nm=n)=>`<button type="button" class="r ${cls}" data-n="${esc(n)}">${face(n)}<span><b>${esc(nm)}</b><span class="sub">${flag(P[n].nat)}${sub}</span></span><span class="num">${num}</span></button>`;
+ const seedt=n=>P[n].seed?`Seed ${P[n].seed}`:'Unseeded';
+ const setsWon=n=>{let t=0;P[n].results.forEach(x=>t+=x.f);return t};
+ $('tree').innerHTML=[3,4,5,6,7].map(r=>{const n=2**(7-r);let h='';for(let i=0;i<n;i++){const m=(D.rounds[r]||[]).find(m=>m.ix===i);
+   if(m){const p=m.prob1,R=m.result,w=R?R[0]>R[1]:null,ok=R&&(p>.5)===w;
+    h+=`<div class="cell"><div class="m">${row(m.p1,R?R[0]:pc(p),seedt(m.p1),R?(w?'':'lose gone'):p<.5?'lose':'')}<div class="split" aria-hidden="true"><i class="${p>=.5?'f':''}" style="width:${p*100}%"></i><i class="${p<.5?'f':''}" style="width:${100-p*100}%"></i></div>${row(m.p2,R?R[1]:pc(1-p),seedt(m.p2),R?(w?'lose gone':''):p>.5?'lose':'')}<div class="note"><span>${R?`Model said ${esc(sur(p>.5?m.p1:m.p2))} ${pc(Math.max(p,1-p))}: ${ok?'right':'wrong'}`:`Likeliest: ${esc(sur(p>=.5?m.p1:m.p2))} ${Math.max(...m.score)}-${Math.min(...m.score)}`}</span>${m.market1!=null?`<span>${(m.market1>.5)===(p>.5)?`Bookies ${pc(p>=.5?m.market1:1-m.market1)}`:`Bookies disagree: ${esc(sur(m.market1>.5?m.p1:m.p2))} ${pc(Math.max(m.market1,1-m.market1))}`}</span>`:''}</div></div></div>`}
+   else{h+=`<div class="cell"><div class="m ghost">${[0,1].map(k=>seat(r,2*i+k)).map(n=>n?row(n,'','Through','',sur(n)):`<div class="r tbd"><span class="ini"></span><span class="sub">To be decided</span><span></span></div>`).join('')}</div></div>`}}
+  return`<div class="col"><h3>${RN[r]}<small>First to ${SETS[r]} sets</small></h3><div class="slots">${h}</div></div>`}).join('');
+ // player panel
+ const show=n=>{sel=n;const p=P[n],m=D.rounds[cur].find(m=>m.p1===n||m.p2===n),q=m&&(m.p1===n?m.prob1:1-m.prob1),o=m&&(m.p1===n?m.p2:m.p1);$('who').innerHTML=`<header>${face(n)}<div><h3 style="font-size:28px">${esc(n)}</h3><small>${flag(p.nat)} ${esc(p.nat)}, ${seedt(n).toLowerCase()}</small></div></header>${p.out?'<p>Out of the tournament.</p>':m&&!m.result?`<p style="font-size:14px">Chance of winning this match</p><div class="bars">${[[n,q],[o,1-q]].map(([x,v])=>`<div><span>${esc(sur(x))}</span><i style="width:${Math.max(v*100,.5)}%"></i><span>${pc(v)}</span></div>`).join('')}</div>`:cur===7?'<p>World champion.</p>':`<p>Through to the ${RN[cur+1].toLowerCase()}.</p>`}<div class="form">${setsWon(n)} sets won so far. ${p.results.map(x=>`${x.f>x.a?'Beat':'Lost to'} ${esc(x.opp)} ${x.f}-${x.a}, averaging ${x.avg.toFixed(2)}`).join('. ')}.${p.n<=5?` Only ${p.n} matches on record, so treat this one with care.`:''}</div>`;
+  document.querySelectorAll('#board .pl').forEach(e=>{const on=e.dataset.n===n;e.querySelector('.rim').setAttribute('stroke',on?'#ffd23f':'#e9d9b0');e.querySelector('.rim').setAttribute('stroke-width',on?6:2.500)});
+  document.querySelectorAll('.tree .m').forEach(e=>e.classList.toggle('sel',!!e.querySelector(`[data-n="${CSS.escape(n)}"]`)))};
+ $('board').addEventListener('click',e=>{const t=e.target.closest('.pl');t&&show(t.dataset.n)});
+ $('board').addEventListener('keydown',e=>{const t=e.target.closest('.pl');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(t.dataset.n)}});
+ $('tree').addEventListener('click',e=>{const t=e.target.closest('.r');t&&show(t.dataset.n)});
+ // words
+ const M=D.rounds[cur],fav=M.map(m=>m.prob1>=.5?[m.p1,m.prob1]:[m.p2,1-m.prob1]).sort((a,b)=>b[1]-a[1])[0][0],mk=new Date(D.made);
+ $('title').textContent=`World Darts Championship: the ${RN[cur].toLowerCase()}, forecast`;
+ $('lede').textContent=`My model gives every match a winner and a chance, one round at a time, then learns from the results before calling the next. Locked ${mk.toLocaleString('en-GB',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'})}, before the round began.`;
+ $('treep').textContent=cur===7?`The final shows the model's chance for each player. Earlier rounds show the score, and whether the model called it.`:`${RN[cur].replace(/s$/,'')} matches show the model's chance for each player. Later rounds stay blank until the players are known, then get a fresh forecast.`;
+ $('trained').textContent=D.trained.toLocaleString('en-GB');
+ $('rec').innerHTML=D.record.map(r=>`<div class="big">${r.right}<small> of ${r.n}</small></div><p style="margin:.1em 0 .9em">${RN[r.rd]}${r.live?', forecast before play':', worked out afterwards using only pre-match data'}</p>`).join('');
+ const br=D.weights.map(w=>w.brier),hi=Math.max(...br),lo=Math.min(...br);
+ $('w').innerHTML=D.weights.map(w=>`<div class="${w.w===4?'on':''}"><span>${w.w<.1?'Ignore them':w.w===1?'Same as others':w.w+' times'}</span><i style="width:${(w.brier/hi*100).toFixed(1)}%"></i><span>${w.brier.toFixed(3)}</span></div>`).join('')+'<p style="font-size:14px;margin:0">Brier score, last 32 onwards. Lower is better; a coin toss scores 0.250.</p>';
+ const LU=l=>l==='CC0'?'https://creativecommons.org/publicdomain/zero/1.0/':`https://creativecommons.org/licenses/${l.includes('SA')?'by-sa':'by'}/${l.split(' ').pop()}/`;
+ $('cred').innerHTML='Photos from Wikimedia Commons, cropped: '+D.credits.map(c=>`${esc(c.n)} (<a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(c.file)}">${esc(c.by)}</a>, <a href="${LU(c.lic)}">${esc(c.lic)}</a>)`).join('; ')+'.';
+ show(fav);
+}).catch(e=>{document.getElementById('lede').textContent='The forecast data did not load. Refresh the page to try again.';console.error(e)});
+}
+</script></body></html>

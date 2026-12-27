@@ -1,0 +1,1067 @@
+{{refimprove\|date=February 2021}}
+{{Infobox individual darts tournament
+\|image =
+\|tournament\_name = 2021 Ladbrokes UK Open
+\|dates = 5–7 March 2021
+\|venue = \[\[Arena MK\]\]
+\|location = \[\[Milton Keynes\]\], England
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+
+Final – best of 21
+\|prize\_fund = £450,000
+\|winners\_share = £100,000
+\|nine\_dart = \[\[Sebastian Białecki\]\]
+
+Jitse van der Wal
+\|high\_checkout = {{ubl\|'''170'''\|\[\[Chris Dobey\]\]\|\[\[Glen Durrant\]\]\|\[\[Geert Nentjes\]\]\|\[\[Devon Petersen\]\]\|\[\[Michael Smith (darts player)\|Michael Smith\]\]}}
+\|winner = '''{{flagathlete\|\[\[James Wade\]\]\|ENG}}'''
+\|prev = \[\[2020 UK Open\|2020\]\]
+\|next = \[\[2022 UK Open\|2022\]\]
+}}
+
+The '''2021 \[\[Ladbrokes\]\] \[\[UK Open\]\]''' was a \[\[darts\]\] tournament staged by the \[\[Professional Darts Corporation\]\]. It was the nineteenth year of the tournament where players compete in a single elimination tournament to be crowned champion. The tournament was held for the first time at the \[\[Arena MK\]\] in \[\[Milton Keynes\]\], England, from 5 to 7 March 2021, and was played \[\[behind closed doors (sport)\|behind closed doors\]\] due to the \[\[COVID-19 pandemic\]\].{{cite web\|url=https://www.skysports.com/darts/news/12288/12199276/the-uk-open-to-move-to-the-marshall-arena-in-milton-keynes-this-march\|title=The UK Open to move to the Marshall Arena in Milton Keynes this March\|website=Sky Sports\|date=26 January 2021\|access-date=19 February 2021}}
+
+\[\[Michael van Gerwen\]\] was the defending champion after defeating \[\[Gerwyn Price\]\] 11–9 in the \[\[2020 UK Open\|2020 final\]\].{{cite web\|url=https://www.pdc.tv/news/2020/03/08/ladbrokes-uk-open-glory-nine-dart-van-gerwen \|archive-url=https://web.archive.org/web/20200801184803/https://www.pdc.tv/news/2020/03/08/ladbrokes-uk-open-glory-nine-dart-van-gerwen \|url-status=dead \|archive-date=August 1, 2020 \|title=Ladbrokes UK Open glory for nine-dart Van Gerwen\|date=8 March 2020\|work=PDC\|access-date=8 March 2020}} However, he lost 11–5 to \[\[Luke Humphries\]\] in the semi-finals.
+
+\[\[Lisa Ashton\]\] became the first woman to win a match at the UK Open since 2005, defeating Aaron Beeney 6–2 in Round 2, and also set a new world record for the highest televised average by a female player, with an average of 100.34. \[\[Sebastian Białecki\]\], the first player born after the \[\[2003 UK Open\|inaugural event in 2003\]\] to play in the UK Open,{{cite web \|last1=Allen \|first1=Dave \|title=Ever-present trio joined as history-makers by teenager \|url=https://www.pdc.tv/news/2021/03/04/ever-present-trio-joined-history-makers-teenager \|archive-url=https://web.archive.org/web/20210304154731/https://www.pdc.tv/news/2021/03/04/ever-present-trio-joined-history-makers-teenager \|url-status=dead \|archive-date=March 4, 2021 \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=5 March 2021}} hit a \[\[nine-dart finish\]\] in his opening round victory over Jim McEwan. Jitse van der Wal then hit a nine-dart finish against Białecki in the second round.{{cite web \|last1=Phillips \|first1=Josh \|title=Ladbrokes UK Open Day One \|url=https://www.pdc.tv/news/2021/03/05/ladbrokes-uk-open-day-one \|archive-url=https://web.archive.org/web/20210709182832/https://www.pdc.tv/news/2021/03/05/ladbrokes-uk-open-day-one \|url-status=dead \|archive-date=July 9, 2021 \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=5 March 2021}}
+
+\[\[James Wade\]\] won his third UK Open title, and his first since \[\[2011 UK Open\|2011\]\], with an 11–5 victory over \[\[Luke Humphries\]\] in the final.
+
+==Prize money==
+The prize fund remained at £450,000. With the withdrawal of seven tour card players the field is reduced to 153 players.
+
+{\| class="wikitable"
+! colspan=2 \| Stage (no. of players)
+! Prize money
+
+(Total: £450,000)
+\|-
+\| '''Winner'''
+\| align=center \| (1)
+\| align=center \| £100,000
+\|-
+\| '''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £40,000
+\|-
+\| '''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £20,000
+\|-
+\| '''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £12,500
+\|-
+\| '''Last 16 (sixth round)'''
+\| align=center \| (8)
+\| align=center \| £7,500
+\|-
+\| '''Last 32 (fifth round)'''
+\| align=center \| (16)
+\| align=center \| £4,000
+\|-
+\| '''Last 64 (fourth round)'''
+\| align=center \| (32)
+\| align=center \| £2,000
+\|-
+\| '''Last 95 (third round)'''
+\| align=center \| (31)
+\| align=center \| £1,000
+\|-
+\| '''Last 127 (second round)'''
+\| align=center \| (32)
+\| align=center \| £0
+\|-
+\| '''Last 153 (first round)'''
+\| align=center \| (25)
+\| align=center \| £0
+\|}
+
+==Format==
+There is a slight change in format for this year. Due to the \[\[COVID-19 pandemic\]\], no Rileys amateur qualifiers could be held. In 2021, the top eight of both the UK and European Qualifying School Order of Merits who have not yet qualified for the tournament filled those 16 spots.{{cite web\|url=https://www.pdc.tv/news/2021/01/26/2021-ladbrokes-uk-open-be-played-milton-keynes \|archive-url=https://web.archive.org/web/20210126144931/https://www.pdc.tv/news/2021/01/26/2021-ladbrokes-uk-open-be-played-milton-keynes \|url-status=dead \|archive-date=January 26, 2021 \|title=2021 Ladbrokes UK Open to be played in Milton Keynes\|date=26 January 2021\|work=PDC\|access-date=26 January 2021}}
+
+The 153 participants will enter the competition incrementally, with 50 players entering in the first round, with match winners joining the 32 players entering in the second and third rounds to leave the last 64 in the fourth round.
+
+\*No players are seeded.
+\*A random draw is held for each of the following rounds following the conclusion of the third round.
+\*All matches in the first, second and third rounds will be played over best of 11 legs.
+\*All matches in the fourth, fifth and sixth rounds and quarter-finals will be played over best of 19 legs.
+\*All matches in the semi-finals and final will be played over best of 21 legs.
+\*Eight boards will be used for matches in the first, second, third and fourth rounds.
+\*Four boards will be used for matches in the fifth round.
+\*Two boards will be used for matches in the sixth round.
+\*One board will be used for all the matches in the quarter-finals, semi-finals and final.
+
+==Qualifiers==
+\[\[Boris Krčmar\]\], \[\[Daniel Larsson (darts player)\|Daniel Larsson\]\], \[\[Darren Penhall\]\], \[\[Wesley Harms\]\], \[\[Michael Unterbuchner\]\] and \[\[Robert Marijanović\]\] withdrew before the draw was made.
+
+\[\[Cristo Reyes\]\] and Florian Hempel withdrew after the draw took place, so their opponents Jitse van der Wal (in round 1) and \[\[Ryan Joyce\]\] (in round 3) both got byes to their next respective rounds.{{cite web\|url=https://www.pdc.tv/news/2021/03/04/2021-ladbrokes-uk-open-preview\|archive-url=https://web.archive.org/web/20210304170654/https://www.pdc.tv/news/2021/03/04/2021-ladbrokes-uk-open-preview\|url-status=dead\|archive-date=March 4, 2021\|title=2021 Ladbrokes UK Open Preview\|date=4 March 2021\|work=PDC\|access-date=4 March 2021}} \[\[Justin Pipe\]\] tested positive for \[\[COVID-19\]\], meaning \[\[Luke Humphries\]\] received a bye to round 4.{{cite web\|url=https://www.pdc.tv/news/2021/03/04/pipe-miss-ladbrokes-uk-open-after-positive-covid-test\|archive-url=https://web.archive.org/web/20210709183711/https://www.pdc.tv/news/2021/03/04/pipe-miss-ladbrokes-uk-open-after-positive-covid-test\|url-status=dead\|archive-date=July 9, 2021\|title=Pipe to miss Ladbrokes UK Open after positive Covid test\|date=4 March 2021\|work=PDC\|access-date=4 March 2021}}
+
+===Number 1–32 of the PDC Order of Merit (receiving byes into fourth round)===
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=1
+\| {{PDCFlag\|Gerwyn Price}}
+\| {{PDCFlag\|Michael van Gerwen}}
+\| {{PDCFlag\|Peter Wright}}
+\| {{PDCFlag\|Rob Cross}}
+\| {{PDCFlag\|James Wade}}
+\| {{PDCFlag\|Gary Anderson}}
+\| {{PDCFlag\|Dave Chisnall}}
+\| {{PDCFlag\|Michael Smith}}
+\| {{PDCFlag\|Dimitri Van den Bergh}}
+\| {{PDCFlag\|Nathan Aspinall}}
+\| {{PDCFlag\|Daryl Gurney}}
+\| {{PDCFlag\|Ian White}}
+\| {{PDCFlag\|Glen Durrant}}
+\| {{PDCFlag\|Krzysztof Ratajski}}
+\| {{PDCFlag\|Jose de Sousa}}
+\| {{PDCFlag\|Joe Cullen}}
+\| {{PDCFlag\|Stephen Bunting}}
+\| {{PDCFlag\|Jonny Clayton}}
+\| {{PDCFlag\|Simon Whitlock}}
+\| {{PDCFlag\|Mensur Suljovic}}
+\| {{PDCFlag\|Mervyn King}}
+\| {{PDCFlag\|Danny Noppert}}
+\| {{PDCFlag\|Jeffrey de Zwaan}}
+\| {{PDCFlag\|Adrian Lewis}}
+\| {{PDCFlag\|Chris Dobey}}
+\| {{PDCFlag\|Vincent van der Voort}}
+\| {{PDCFlag\|Jermaine Wattimena}}
+\| {{PDCFlag\|Jamie Hughes}}
+\| {{PDCFlag\|Gabriel Clemens}}
+\| {{PDCFlag\|Dirk van Duijvenbode}}
+\| {{PDCFlag\|Ricky Evans}}
+\| {{PDCFlag\|Devon Petersen}}
+}}
+}}
+
+===Number 33–64 of the PDC Order of Merit (receiving byes into third round)===
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=33
+\| {{PDCFlag\|Steve Beaton}}
+\| {{PDCFlag\|Brendan Dolan}}
+\| {{PDCFlag\|William O’Connor}}
+\| {{PDCFlag\|Keegan Brown}}
+\| {{PDCFlag\|Ryan Searle}}
+\| {{PDCFlag\|Kim Huybrechts}}
+\| {{PDCFlag\|Max Hopp}}
+\| {{PDCFlag\|Darius Labanauskas}}
+\| {{PDCFlag\|Luke Humphries}}
+\| {{PDCFlag\|John Henderson}}
+\| {{PDCFlag\|Ross Smith}}
+\| {{PDCFlag\|Ryan Joyce}}
+\| {{PDCFlag\|Darren Webster}}
+\| {{PDCFlag\|Steve West}}
+\| ~~{{PDCFlag\|Justin Pipe}}~~ ''(withdrew)''
+\| {{PDCFlag\|Damon Heta}}
+\| {{PDCFlag\|Luke Woodhouse}}
+\| {{PDCFlag\|Ron Meulenkamp}}
+\| {{PDCFlag\|Steve Lennon}}
+\| {{PDCFlag\|Andy Boulton}}
+\| {{PDCFlag\|Madars Razma}}
+\| {{PDCFlag\|Jelle Klaasen}}
+\| {{PDCFlag\|Mickey Mansell}}
+\| {{PDCFlag\|Adam Hunt}}
+\| {{PDCFlag\|Callan Rydz}}
+\| {{PDCFlag\|Matthew Edgar}}
+\| {{PDCFlag\|Ted Evetts}}
+\| {{PDCFlag\|Josh Payne}}
+\| {{PDCFlag\|Jason Lowe}}
+\| {{PDCFlag\|James Wilson}}
+\| {{PDCFlag\|Mark McGeeney}}
+\| ~~{{PDCFlag\|Cristo Reyes}}~~ ''(withdrew)''
+}}
+}}
+
+===Number 65–96 of the PDC Order of Merit (receiving byes into second round)===
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=65
+\| {{PDCFlag\|Maik Kuivenhoven}}
+\| {{PDCFlag\|Jeff Smith}}
+\| {{PDCFlag\|Scott Waites}}
+\| {{PDCFlag\|Ryan Murray}}
+\| {{PDCFlag\|Martijn Kleermaker}}
+\| {{PDCFlag\|Wayne Jones}}
+\| {{PDCFlag\|Karel Sedlacek}}
+\| {{PDCFlag\|Derk Telnekes}}
+\| {{PDCFlag\|Nick Kenny}}
+\| {{PDCFlag\|Andy Hamilton}}
+\| {{PDCFlag\|Mike De Decker}}
+\| {{PDCFlag\|Ryan Meikle}}
+\| {{PDCFlag\|Lisa Ashton}}
+\| {{PDCFlag\|Bradley Brooks}}
+\| {{PDCFlag\|William Borland}}
+\| {{PDCFlag\|Ciaran Teehan}}
+\| {{PDCFlag\|Alan Tabern}}
+\| {{PDCFlag\|Kai Fan Leung}}
+\| {{PDCFlag\|Jesus Noguera}}
+\| {{PDCFlag\|Raymond van Barneveld}}
+\| {{PDCFlag\|Krzysztof Kciuk}}
+\| {{PDCFlag\|Steve Brown}}
+\| {{PDCFlag\|Peter Jacques}}
+\| {{PDCFlag\|Martin Atkins (Wigan)}}
+\| {{PDCFlag\|Steffen Siepmann}}
+\| {{PDCFlag\|Gary Blades}}
+\| {{PDCFlag\|Alan Soutar}}
+\| {{PDCFlag\|Harald Leitinger}}
+\| {{PDCFlag\|Eddie Lovely}}
+\| {{PDCFlag\|Keane Barry}}
+\| {{PDCFlag\|Jon Worsley}}
+\| {{PDCFlag\|Aaron Beeney}}
+}}
+}}
+
+===Number 97–128 of the PDC Order of Merit (starting in first round)===
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=97
+\| {{PDCFlag\|John Brown}}
+\| {{PDCFlag\|Gordon Mathers}}
+\| {{PDCFlag\|John Michael}}
+\| {{PDCFlag\|Jake Jones}}
+\| {{PDCFlag\|Kirk Shepherd}}
+\| {{PDCFlag\|Martin Schindler}}
+\| {{PDCFlag\|Lewis Williams}}
+\| {{PDCFlag\|Jack Main}}
+\| {{PDCFlag\|Berry van Peer}}
+\| {{PDCFlag\|Scott Mitchell}}
+\| {{PDCFlag\|Ritchie Edhouse}}
+\| {{PDCFlag\|Geert Nentjes}}
+\| {{PDCFlag\|Geert De Vos}}
+\| {{PDCFlag\|Martin Lukeman}}
+\| {{PDCFlag\|Danny Baggish}}
+\| {{PDCFlag\|Joe Murnan}}
+\| {{PDCFlag\|Peter Hudson}}
+\| {{PDCFlag\|Zoran Lerchbacher}}
+\| {{PDCFlag\|Adam Gawlas}}
+\| {{PDCFlag\|Boris Koltsov\|flag=RUS}}
+\| {{PDCFlag\|Brett Claydon}}
+\| {{PDCFlag\|Andrew Gilding}}
+\| {{PDCFlag\|David Evans}}
+\| {{PDCFlag\|Jason Heaver}}
+\| ~~{{PDCFlag\|Florian Hempel}}~~ ''(withdrew)''
+\| {{PDCFlag\|Niels Zonneveld}}
+}}
+}}
+
+===PDC Development Tour qualifiers (starting in first round)===
+The top 8 ranked players from the 2020 Development Tour Order of Merit who didn't have a Tour Card for the 2021 season qualified for the first round.
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=1
+\| {{PDCFlag\|Damian Mol}}
+\| {{PDCFlag\|Kevin Doets}}
+\| {{PDCFlag\|Dom Taylor}}
+\| {{PDCFlag\|Joe Davis}}
+\| {{PDCFlag\|Keelan Kay}}
+\| {{PDCFlag\|Brian Raman}}
+\| {{PDCFlag\|Rhys Griffin}}
+\| {{PDCFlag\|Sebastian Bialecki}}
+}}
+}}
+
+===PDC Challenge Tour qualifiers (starting in first round)===
+The top 8 ranked players from the 2020 Challenge Tour Order of Merit who didn't have a Tour Card for the 2021 season qualified for the first round.
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=1
+\| {{PDCFlag\|Matthew Dennant}}
+\| {{PDCFlag\|Jim Williams}}
+\| {{PDCFlag\|Robert Collins}}
+\| {{PDCFlag\|Maikel Verberk}}
+\| {{PDCFlag\|Jitse van der Wal}}
+\| {{PDCFlag\|Nathan Rafferty}}
+\| {{PDCFlag\|Richie Burnett}}
+\| {{PDCFlag\|Scott Taylor}}
+}}
+}}
+
+===PDC UK Qualifying School qualifiers (starting in first round)===
+The top 8 ranked players from the 2021 UK Qualifying School Order of Merit who didn't have a Tour Card for the 2021 season qualified for the first round.
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=1
+\| {{PDCFlag\|Chas Barstow}}
+\| {{PDCFlag\|Gavin Carlin}}
+\| {{PDCFlag\|Martin Thomas}}
+\| {{PDCFlag\|Kevin McDine}}
+\| {{PDCFlag\|Jim McEwan}}
+\| {{PDCFlag\|Shane McGuirk}}
+\| {{PDCFlag\|Matt Jackson}}
+\| {{PDCFlag\|Sean Fisher}}
+}}
+}}
+
+===PDC European Qualifying School qualifiers (starting in first round)===
+The top 8 ranked players from the 2021 European Qualifying School Order of Merit who didn't have a Tour Card for the 2021 season qualified for the first round.
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=1
+\| {{PDCFlag\|Rusty-Jake Rodriguez}}
+\| {{PDCFlag\|Luc Peters}}
+\| {{PDCFlag\|Rowby-John Rodriguez}}
+\| {{PDCFlag\|Lorenzo Pronk}}
+\| {{PDCFlag\|Gino Vos}}
+\| {{PDCFlag\|Michael Rasztovits}}
+\| {{PDCFlag\|Ryan de Vreede}}
+\| {{PDCFlag\|Lukas Wenig}}
+}}
+}}
+{{notelist}}
+
+==Draw==
+
+===Friday 5 March===
+
+====First round (best of eleven legs)====
+With the withdrawal of the six Tour Card holders, six players received a bye to the second round.
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+\|-
+\|align=right\|{{PDCFlagR\|Robert Collins\|avg=\|b=1}}
+\|align=center\| w/o
+\|Bye
+\|
+\|align=right\|{{PDCFlagR\|David Evans\|avg=\|b=1}}
+\|align=center\| w/o
+\|Bye
+\|-
+\|align=right\|{{PDCFlagR\|Andrew Gilding\|avg=\|b=1}}
+\|align=center\| w/o
+\|Bye
+\|
+\|align=right\|{{PDCFlagR\|Michael Rasztovits\|avg=\|b=1}}
+\|align=center\| w/o
+\|Bye
+\|-
+\|align=right\|{{PDCFlagR\|Martin Thomas\|avg=\|b=1}}
+\|align=center\| w/o
+\|Bye
+\|
+\|align=right\|{{PDCFlagR\|Scott Mitchell\|avg=\|b=1}}
+\|align=center\| w/o
+\|Bye
+\|-
+\|align=right\|{{PDCFlagR\|Rhys Griffin\|avg=89.44\|b=1}}
+\|align=center\| '''6''' – 5
+\|{{PDCFlag\|Sean Fisher\|avg=92.68}}
+\|
+\|align=right\|{{PDCFlagR\|Matt Jackson\|avg=84.19}}
+\|align=center\| 3 – '''6'''
+\|{{PDCFlag\|Nathan Rafferty\|avg=85.13\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Brett Claydon\|avg=81.12}}
+\|align=center\| 3 – '''6'''
+\|{{PDCFlag\|Danny Baggish\|avg=88.68\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Keelan Kay\|avg=81.55}}
+\|align=center\| 5 – '''6'''
+\|{{PDCFlag\|Kevin McDine\|avg=89.93\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Boris Koltsov\|flag=RUS\|avg=89.02\|b=1}}
+\|align=center\| '''6''' – 1
+\|{{PDCFlag\|Rusty-Jake Rodriguez\|avg=87.38}}
+\|
+\|align=right\|{{PDCFlagR\|Rowby-John Rodriguez\|avg=98.44\|b=1}}
+\|align=center\| '''6''' – 4
+\|{{PDCFlag\|Brian Raman\|avg=91.95}}
+\|-
+\|align=right\|{{PDCFlagR\|Berry van Peer\|avg=88.19}}
+\|align=center\| 5 – '''6'''
+\|{{PDCFlag\|Martin Schindler\|avg=92.06\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Jitse van der Wal\|avg=\|b=1}}
+\|align=center\| w/o
+\|{{PDCFlag\|Florian Hempel\|avg=}}
+\|-
+\|align=right\|{{PDCFlagR\|Geert De Vos\|avg=85.86}}
+\|align=center\| 2 – '''6'''
+\|{{PDCFlag\|Niels Zonneveld\|avg=96.18\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Martin Lukeman\|avg=88.18}}
+\|align=center\| 4 – '''6'''
+\|{{PDCFlag\|Maikel Verberk\|avg=93.96\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Scott Taylor\|avg=95.20\|b=1}}
+\|align=center\| '''6''' – 4
+\|{{PDCFlag\|John Michael\|avg=86.79}}
+\|
+\|align=right\|{{PDCFlagR\|Shane McGuirk\|avg=92.09}}
+\|align=center\| 2 – '''6'''
+\|{{PDCFlag\|Jack Main\|avg=94.50\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Jason Heaver\|avg=92.91\|b=1}}
+\|align=center\| '''6''' – 2
+\|{{PDCFlag\|Lorenzo Pronk\|avg=81.14}}
+\|
+\|align=right\|{{PDCFlagR\|Luc Peters\|avg=86.05}}
+\|align=center\| 3 – '''6'''
+\|{{PDCFlag\|Lewis Williams\|avg=94.34\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Jim McEwan\|avg=90.40}}
+\|align=center\| 2 – '''6'''
+\|{{PDCFlag\|Sebastian Bialecki\|avg=95.70\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Chas Barstow\|avg=89.91\|b=1}}
+\|align=center\| '''6''' – 4
+\|{{PDCFlag\|Lukas Wenig\|avg=90.66}}
+\|-
+\|align=right\|{{PDCFlagR\|Joe Murnan\|avg=85.59\|b=1}}
+\|align=center\| '''6''' – 2
+\|{{PDCFlag\|Matthew Dennant\|avg=83.15}}
+\|
+\|align=right\|{{PDCFlagR\|Joe Davis\|avg=85.39}}
+\|align=center\| 3 – '''6'''
+\|{{PDCFlag\|Kevin Doets\|avg=89.66\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Adam Gawlas\|avg=87.84}}
+\|align=center\| 4 – '''6'''
+\|{{PDCFlag\|Gino Vos\|avg=94.61\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Geert Nentjes\|avg=92.19\|b=1}}
+\|align=center\| '''6''' – 5
+\|{{PDCFlag\|Richie Burnett\|avg=91.94}}
+\|-
+\|align=right\|{{PDCFlagR\|John Brown\|avg=97.99\|b=1}}
+\|align=center\| '''6''' – 4
+\|{{PDCFlag\|Gavin Carlin\|avg=91.48}}
+\|
+\|align=right\|{{PDCFlagR\|Jake Jones\|avg=77.53}}
+\|align=center\| 5 – '''6'''
+\|{{PDCFlag\|Dom Taylor\|avg=81.52\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Zoran Lerchbacher\|avg=96.50}}
+\|align=center\| 5 – '''6'''
+\|{{PDCFlag\|Jim Williams\|avg=91.62\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Gordon Mathers\|avg=95.08}}
+\|align=center\| 3 – '''6'''
+\|{{PDCFlag\|Kirk Shepherd\|avg=100.06\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Peter Hudson\|avg=96.70\|b=1}}
+\|align=center\| '''6''' – 1
+\|{{PDCFlag\|Ryan de Vreede\|avg=88.22}}
+\|
+\|align=right\|{{PDCFlagR\|Ritchie Edhouse\|avg=90.27}}
+\|align=center\| 4 – '''6'''
+\|{{PDCFlag\|Damian Mol\|avg=92.22\|b=1}}
+\|-
+\|}
+
+====Second round (best of eleven legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+\|-
+\|align=right\|{{PDCFlagR\|Scott Waites\|avg=\|b=1}}
+\|align=center\| w/o
+\|{{PDCFlag\|Steve Brown\|avg=}}
+\|
+\|align=right\|{{PDCFlagR\|Scott Taylor\|avg=87.43\|b=1}}
+\|align=center\| '''6''' – 5
+\|{{PDCFlag\|Maikel Verberk\|avg=87.96}}
+\|-
+\|align=right\|{{PDCFlagR\|Nick Kenny\|avg=94.69\|b=1}}
+\|align=center\| '''6''' – 5
+\|{{PDCFlag\|Ryan Meikle\|avg=92.25}}
+\|
+\|align=right\|{{PDCFlagR\|Ciaran Teehan\|avg=94.00\|b=1}}
+\|align=center\| '''6''' – 5
+\|{{PDCFlag\|Danny Baggish\|avg=91.28}}
+\|-
+\|align=right\|{{PDCFlagR\|Lewis Williams\|avg=93.91}}
+\|align=center\| 5 – '''6'''
+\|{{PDCFlag\|Scott Mitchell\|avg=91.10\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Keane Barry\|avg=81.97\|b=1}}
+\|align=center\| '''6''' – 1
+\|{{PDCFlag\|Geert Nentjes\|avg=76.60}}
+\|-
+\|align=right\|{{PDCFlagR\|Maik Kuivenhoven\|avg=80.96\|b=1}}
+\|align=center\| '''6''' – 4
+\|{{PDCFlag\|Boris Koltsov\|flag=RUS\|avg=78.78}}
+\|
+\|align=right\|{{PDCFlagR\|Kevin McDine\|avg=77.40}}
+\|align=center\| 3 – '''6'''
+\|{{PDCFlag\|Rowby-John Rodriguez\|avg=85.00\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Joe Murnan\|avg=87.99}}
+\|align=center\| 3 – '''6'''
+\|{{PDCFlag\|Kai Fan Leung\|avg=91.03\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Andy Hamilton\|avg=86.04\|b=1}}
+\|align=center\| '''6''' – 5
+\|{{PDCFlag\|Damian Mol\|avg=80.31}}
+\|-
+\|align=right\|{{PDCFlagR\|Alan Soutar\|avg=93.60\|b=1}}
+\|align=center\| '''6''' – 3
+\|{{PDCFlag\|Raymond van Barneveld\|avg=87.46}}
+\|
+\|align=right\| {{PDCFlagR\|Jack Main\|avg=85.57\|b=1}}
+\|align=center\| '''6''' – 4
+\|{{PDCFlag\|Robert Collins\|avg=86.56}}
+\|-
+\|align=right\| {{PDCFlagR\|Sebastian Bialecki\|avg=93.05\|b=1}}
+\|align=center\| '''6''' – 3
+\|{{PDCFlag\|Jitse van der Wal\|avg=88.10}}
+\|
+\|align=right\|{{PDCFlagR\|Chas Barstow\|avg=89.66\|b=1}}
+\|align=center\| '''6''' – 1
+\|{{PDCFlag\|Martin Thomas\|avg=84.73}}
+\|-
+\|align=right\|{{PDCFlagR\|Michael Rasztovits\|avg=92.38}}
+\|align=center\| 2 – '''6'''
+\|{{PDCFlag\|Peter Jacques\|avg=103.54\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|William Borland\|avg=97.65}}
+\|align=center\| 4 – '''6'''
+\|{{PDCFlag\|Kevin Doets\|avg=98.43\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Aaron Beeney\|avg=86.71}}
+\|align=center\| 2 – '''6'''
+\|{{PDCFlag\|Lisa Ashton\|avg=100.34\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Martin Atkins (Wigan)\|avg=96.05\|b=1}}
+\|align=center\| '''6''' – 3
+\|{{PDCFlag\|Bradley Brooks\|avg=85.03}}
+\|-
+\|align=right\|{{PDCFlagR\|Jason Heaver\|avg=84.48}}
+\|align=center\| 5 – '''6'''
+\|{{PDCFlag\|Eddie Lovely\|avg=83.31\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Niels Zonneveld\|avg=81.58}}
+\|align=center\| 2 – '''6'''
+\|{{PDCFlag\|Derk Telnekes\|avg=84.09\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Jon Worsley\|avg=92.19}}
+\|align=center\| 1 – '''6'''
+\|{{PDCFlag\|Andrew Gilding\|avg=97.78\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Martijn Kleermaker\|avg=82.43\|b=1}}
+\|align=center\| '''6''' – 3
+\|{{PDCFlag\|Wayne Jones\|avg=80.89}}
+\|-
+\|align=right\|{{PDCFlagR\|Peter Hudson\|avg=92.35\|b=1}}
+\|align=center\| '''6''' – 1
+\|{{PDCFlag\|Jesus Noguera\|avg=80.45}}
+\|
+\|align=right\|{{PDCFlagR\|Jim Williams\|avg=101.79\|b=1}}
+\|align=center\| '''6''' – 1
+\|{{PDCFlag\|Kirk Shepherd\|avg=90.63}}
+\|-
+\|align=right\|{{PDCFlagR\|John Brown\|avg=80.40\|b=1}}
+\|align=center\| '''6''' – 5
+\|{{PDCFlag\|Nathan Rafferty\|avg=76.61}}
+\|
+\|align=right\|{{PDCFlagR\|Dom Taylor\|avg=70.59}}
+\|align=center\| 0 – '''6'''
+\|{{PDCFlag\|Gary Blades\|avg=85.08\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Steffen Siepmann\|avg=85.38}}
+\|align=center\| 4 – '''6'''
+\|{{PDCFlag\|David Evans\|avg=83.05\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Mike De Decker\|avg=88.35}}
+\|align=center\| 4 – '''6'''
+\|{{PDCFlag\|Rhys Griffin\|avg=88.29\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Alan Tabern\|avg=93.55}}
+\|align=center\| 5 – '''6'''
+\|{{PDCFlag\|Gino Vos\|avg=92.66\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Ryan Murray\|avg=92.87}}
+\|align=center\| 2 – '''6'''
+\|{{PDCFlag\|Krzysztof Kciuk\|avg=93.89\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Jeff Smith\|avg=88.19}}
+\|align=center\| 1 – '''6'''
+\|{{PDCFlag\|Martin Schindler\|avg=95.75\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Harald Leitinger\|avg=72.00}}
+\|align=center\| 0 – '''6'''
+\|{{PDCFlag\|Karel Sedlacek\|avg=87.55\|b=1}}
+\|\-
+\|}
+
+====Third round (best of eleven legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+\|-
+\|align=right\|{{PDCFlagR\|Lisa Ashton\|avg=80.95}}
+\|align=center\| 2 – '''6'''
+\|{{PDCFlag\|Darius Labanauskas\|avg=85.45\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Keane Barry\|avg=85.99}}
+\|align=center\| 2 – '''6'''
+\|{{PDCFlag\|Luke Woodhouse\|avg=93.12\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Max Hopp\|avg=99.61\|b=1}}
+\|align=center\| '''6''' – 3
+\|{{PDCFlag\|William O'Connor\|avg=95.46}}
+\|
+\|align=right\|{{PDCFlagR\|Kai Fan Leung\|avg=87.39\|b=1}}
+\|align=center\| '''6''' – 5
+\|{{PDCFlag\|Nick Kenny\|avg=95.52}}
+\|-
+\|align=right\|{{PDCFlagR\|Scott Mitchell\|avg=94.42\|b=1}}
+\|align=center\| '''6''' – 3
+\|{{PDCFlag\|Andrew Gilding\|avg=93.68}}
+\|
+\|align=right\|{{PDCFlagR\|Karel Sedlacek\|avg=93.94\|b=1}}
+\|align=center\| '''6''' – 0
+\|{{PDCFlag\|Rhys Griffin\|avg=84.23}}
+\|-
+\|align=right\|{{PDCFlagR\|James Wilson\|avg=80.88}}
+\|align=center\| 1 – '''6'''
+\|{{PDCFlag\|Keegan Brown\|avg=100.24\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Steve West\|avg=93.37}}
+\|align=center\| 1 – '''6'''
+\|{{PDCFlag\|Jason Lowe\|avg=93.27\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Krzysztof Kciuk\|avg=97.36}}
+\|align=center\| 5 – '''6'''
+\|{{PDCFlag\|Kim Huybrechts\|avg=98.00\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Maik Kuivenhoven\|avg=87.22}}
+\|align=center\| 1 – '''6'''
+\|{{PDCFlag\|Brendan Dolan\|avg=92.79\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Jack Main\|avg=93.13}}
+\|align=center\| 5 – '''6'''
+\|{{PDCFlag\|Ryan Searle\|avg=94.29\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Ryan Joyce\|avg=\|b=1}}
+\|align=center\| w/o
+\|{{PDCFlag\|Cristo Reyes\|avg=}}
+\|-
+\|align=right\|{{PDCFlagR\|Mark McGeeney\|avg=79.67\|b=1}}
+\|align=center\| '''6''' – 5
+\|{{PDCFlag\|Steve Beaton\|avg=85.59}}
+\|
+\|align=right\|{{PDCFlagR\|Eddie Lovely\|avg=88.84}}
+\|align=center\| 2 – '''6'''
+\|{{PDCFlag\|Ron Meulenkamp\|avg=96.07\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Jim Williams\|avg=95.09}}
+\|align=center\| 2 – '''6'''
+\|{{PDCFlag\|Madars Razma\|avg=97.48\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Ted Evetts\|avg=87.00}}
+\|align=center\| 4 – '''6'''
+\|{{PDCFlag\|Darren Webster\|avg=99.60\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Martin Schindler\|avg=93.38}}
+\|align=center\| 5 – '''6'''
+\|{{PDCFlag\|Martijn Kleermaker\|avg=95.03\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Justin Pipe\|avg=}}
+\|align=center\| w/o
+\|{{PDCFlag\|Luke Humphries\|avg=\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|John Henderson\|avg=92.75\|b=1}}
+\|align=center\| '''6''' – 5
+\|{{PDCFlag\|Matthew Edgar\|avg=92.65}}
+\|
+\|align=right\|{{PDCFlagR\|Scott Taylor\|avg=86.03}}
+\|align=center\| 0 – '''6'''
+\|{{PDCFlag\|Adam Hunt\|avg=95.94\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Rowby-John Rodriguez\|avg=88.89\|b=1}}
+\|align=center\| '''6''' – 5
+\|{{PDCFlag\|Josh Payne\|avg=85.00}}
+\|
+\|align=right\|{{PDCFlagR\|Damon Heta\|avg=81.66}}
+\|align=center\| 1 – '''6'''
+\|{{PDCFlag\|David Evans\|avg=79.04\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Kevin Doets\|avg=89.42}}
+\|align=center\| 4 – '''6'''
+\|{{PDCFlag\|Steve Lennon\|avg=99.41\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Sebastian Bialecki\|avg=89.80\|b=1}}
+\|align=center\| '''6''' – 3
+\|{{PDCFlag\|Derk Telnekes\|avg=90.89}}
+\|-
+\|align=right\|{{PDCFlagR\|Peter Hudson\|avg=97.77\|b=1}}
+\|align=center\| '''6''' – 1
+\|{{PDCFlag\|Gino Vos\|avg=92.59}}
+\|
+\|align=right\|{{PDCFlagR\|John Brown\|avg=81.04\|b=1}}
+\|align=center\| '''6''' – 3
+\|{{PDCFlag\|Chas Barstow\|avg=84.35}}
+\|-
+\|align=right\|{{PDCFlagR\|Andy Boulton\|avg=101.70\|b=1}}
+\|align=center\| '''6''' – 3
+\|{{PDCFlag\|Jelle Klaasen\|avg=91.34}}
+\|
+\|align=right\|{{PDCFlagR\|Andy Hamilton\|avg=99.32\|b=1}}
+\|align=center\| '''6''' – 1
+\|{{PDCFlag\|Gary Blades\|avg=84.39}}
+\|-
+\|align=right\|{{PDCFlagR\|Ross Smith\|avg=95.91}}
+\|align=center\| 5 – '''6'''
+\|{{PDCFlag\|Callan Rydz\|avg=96.06\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Peter Jacques\|avg=85.32\|b=1}}
+\|align=center\| '''6''' – 1
+\|{{PDCFlag\|Ciaran Teehan\|avg=75.90}}
+\|-
+\|align=right\|{{PDCFlagR\|Martin Atkins Wigan\|avg=96.04}}
+\|align=center\| 4 – '''6'''
+\|{{PDCFlag\|Scott Waites\|avg=101.94\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Alan Soutar\|avg=103.88\|b=1}}
+\|align=center\| '''6''' – 3
+\|{{PDCFlag\|Mickey Mansell\|avg=91.88}}
+\|-
+\|}
+
+====Fourth round (best of nineteen legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+\|-
+\|align=right\|{{PDCFlagR\|Daryl Gurney\|avg=101.43\|b=1}}
+\|align=center\| {{nowrap\|'''10''' – 8}}
+\|{{PDCFlag\|Jason Lowe\|avg=99.30}}
+\|
+\|align=right\|{{PDCFlagR\|Ryan Searle\|avg=103.55\|b=1}}
+\|align=center\| {{nowrap\|'''10''' – 7}}
+\|{{PDCFlag\|Adrian Lewis\|avg=96.34}}
+\|-
+\|align=right\|{{PDCFlagR\|Max Hopp\|avg=98.79\|b=1}}
+\|align=center\| '''10''' – 6
+\|{{PDCFlag\|Vincent van der Voort\|avg=99.51}}
+\|
+\|align=right\|{{PDCFlagR\|John Brown\|avg=90.53\|b=1}}
+\|align=center\| '''10''' – 6
+\|{{PDCFlag\|Mark McGeeney\|avg=83.89}}
+\|-
+\|align=right\|{{PDCFlagR\|Callan Rydz\|avg=86.41\|b=1}}
+\|align=center\| '''10''' – 6
+\|{{PDCFlag\|Jermaine Wattimena\|avg=89.11}}
+\|
+\|align=right\|{{PDCFlagR\|Jonny Clayton\|avg=99.90\|b=1}}
+\|align=center\| '''10''' – 7
+\|{{PDCFlag\|Rowby-John Rodriguez\|avg=95.04}}
+\|-
+\|align=right\|{{PDCFlagR\|Darius Labanauskas\|avg=93.20\|b=1}}
+\|align=center\| '''10''' – 5
+\|{{PDCFlag\|Darren Webster\|avg=89.08}}
+\|
+\|align=right\|{{PDCFlagR\|Joe Cullen\|avg=99.19}}
+\|align=center\| 9 – '''10'''
+\|{{PDCFlag\|Michael Smith\|avg=101.57\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Ryan Joyce\|avg=98.04}}
+\|align=center\| 9 – '''10'''
+\|{{PDCFlag\|James Wade\|avg=102.37\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Michael van Gerwen\|avg=99.06\|b=1}}
+\|align=center\| '''10''' – 8
+\|{{PDCFlag\|Scott Mitchell\|avg=95.05}}
+\|-
+\|align=right\|{{PDCFlagR\|Gerwyn Price\|avg=94.35\|b=1}}
+\|align=center\| '''10''' – 5
+\|{{PDCFlag\|Peter Hudson\|avg=87.85}}
+\|
+\|align=right\|{{PDCFlagR\|Ian White\|avg=97.83}}
+\|align=center\| 7 – '''10'''
+\|{{PDCFlag\|Ricky Evans\|avg=97.79\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Alan Soutar\|avg=92.06\|b=1}}
+\|align=center\| '''10''' – 5
+\|{{PDCFlag\|Stephen Bunting\|avg=94.73}}
+\|
+\|align=right\|{{PDCFlagR\|Kai Fan Leung\|avg=89.30}}
+\|align=center\| 7 – '''10'''
+\|{{PDCFlag\|Brendan Dolan\|avg=97.18\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Peter Wright\|avg=94.25}}
+\|align=center\| 5 – '''10'''
+\|{{PDCFlag\|Dave Chisnall\|avg=100.11\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Andy Hamilton\|avg=89.50}}
+\|align=center\| 8 – '''10'''
+\|{{PDCFlag\|Rob Cross\|avg=92.56\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Martijn Kleermaker\|avg=87.37\|b=1}}
+\|align=center\| '''10''' – 8
+\|{{PDCFlag\|Jamie Hughes\|avg=84.73}}
+\|
+\|align=right\|{{PDCFlagR\|Karel Sedlacek\|avg=90.28}}
+\|align=center\| 7 – '''10'''
+\|{{PDCFlag\|Simon Whitlock\|avg=98.45\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Nathan Aspinall\|avg=101.66}}
+\|align=center\| 5 – '''10'''
+\|{{PDCFlag\|Krzysztof Ratajski\|avg=102.57\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Gary Anderson\|avg=93.72}}
+\|align=center\| 9 – '''10'''
+\|{{PDCFlag\|Dirk van Duijvenbode\|avg=101.03\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Devon Petersen\|avg=95.17\|b=1}}
+\|align=center\| '''10''' – 5
+\|{{PDCFlag\|Jeffrey De Zwaan\|avg=91.48}}
+\|
+\|align=right\|{{PDCFlagR\|Luke Woodhouse\|avg=95.52\|b=1}}
+\|align=center\| '''10''' – 5
+\|{{PDCFlag\|Dimitri Van den Bergh\|avg=91.70}}
+\|-
+\|align=right\|{{PDCFlagR\|Andy Boulton\|avg=92.22}}
+\|align=center\| 9 – '''10'''
+\|{{PDCFlag\|Peter Jacques\|avg=92.61\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Mensur Suljovic\|avg=99.53\|b=1}}
+\|align=center\| '''10''' – 6
+\|{{PDCFlag\|Sebastian Bialecki\|avg=93.48}}
+\|-
+\|align=right\|{{PDCFlagR\|Gabriel Clemens\|avg=97.50\|b=1}}
+\|align=center\| '''10''' – 4
+\|{{PDCFlag\|Adam Hunt\|avg=93.69}}
+\|
+\|align=right\|{{PDCFlagR\|Mervyn King\|avg=102.45}}
+\|align=center\| 9 – '''10'''
+\|{{PDCFlag\|José de Sousa\|avg=97.98\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Steve Lennon\|avg=93.01}}
+\|align=center\| 7 – '''10'''
+\|{{PDCFlag\|Ron Meulenkamp\|avg=94.43\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|David Evans\|avg=92.19}}
+\|align=center\| 6 – '''10'''
+\|{{PDCFlag\|Madars Razma\|avg=100.26\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Scott Waites\|avg=96.04\|b=1}}
+\|align=center\| '''10''' – 6
+\|{{PDCFlag\|Keegan Brown\|avg=87.34}}
+\|
+\|align=right\|{{PDCFlagR\|John Henderson\|avg=91.51}}
+\|align=center\| 6 – '''10'''
+\|{{PDCFlag\|Chris Dobey\|avg=95.13\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Glen Durrant\|avg=89.61}}
+\|align=center\| 6 – '''10'''
+\|{{PDCFlag\|Danny Noppert\|avg=95.02\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Kim Huybrechts\|avg=99.85}}
+\|align=center\| 8 – '''10'''
+\|{{PDCFlag\|Luke Humphries\|avg=99.29\|b=1}}
+\|-
+\|}
+
+===Saturday 6 March===
+
+====Fifth round (best of nineteen legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+\|-
+\|align=right\|{{PDCFlagR\|Scott Waites\|avg=91.16}}
+\|align=center\| {{nowrap\|5 – '''10'''}}
+\|{{PDCFlag\|Devon Petersen\|avg=94.01\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Darius Labanauskas\|avg=95.07}}
+\|align=center\| {{nowrap\|9 – '''10'''}}
+\|{{PDCFlag\|Simon Whitlock\|avg=98.02\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Rob Cross\|avg=101.75}}
+\|align=center\| 7 – '''10'''
+\|{{PDCFlag\|James Wade\|avg=97.50\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Luke Humphries\|avg=101.68\|b=1}}
+\|align=center\| '''10''' – 7
+\|{{PDCFlag\|Ryan Searle\|avg=101.38}}
+\|-
+\|align=right\|{{PDCFlagR\|Gerwyn Price\|avg=98.66\|b=1}}
+\|align=center\| '''10''' – 3
+\|{{PDCFlag\|Ricky Evans\|avg=92.37}}
+\|
+\|align=right\|{{PDCFlagR\|Michael Smith\|avg=90.30}}
+\|align=center\| 9 – '''10'''
+\|{{PDCFlag\|Jose de Sousa\|avg=93.17\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Callan Rydz\|avg=86.65}}
+\|align=center\| 6 – '''10'''
+\|{{PDCFlag\|Martijn Kleermaker\|avg=88.65\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Alan Soutar\|avg=92.33\|b=1}}
+\|align=center\| '''10''' – 7
+\|{{PDCFlag\|Ron Meulenkamp\|avg=93.73}}
+\|-
+\|align=right\|{{PDCFlagR\|Chris Dobey\|avg=99.31\|b=1}}
+\|align=center\| '''10''' – 1
+\|{{PDCFlag\|John Brown\|avg=84.73}}
+\|
+\|align=right\|{{PDCFlagR\|Luke Woodhouse\|avg=90.09}}
+\|align=center\| 6 – '''10'''
+\|{{PDCFlag\|Brendan Dolan\|avg=93.61\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Peter Jacques\|avg=93.49\|b=1}}
+\|align=center\| '''10''' – 9
+\|{{PDCFlag\|Max Hopp\|avg=91.93}}
+\|
+\|align=right\|{{PDCFlagR\|Dave Chisnall\|avg=104.37\|b=1}}
+\|align=center\| '''10''' – 7
+\|{{PDCFlag\|Danny Noppert\|avg=99.40}}
+\|-
+\|align=right\|{{PDCFlagR\|Michael van Gerwen\|avg=103.78\|b=1}}
+\|align=center\| '''10''' – 4
+\|{{PDCFlag\|Mensur Suljovic\|avg=98.89}}
+\|
+\|align=right\|{{PDCFlagR\|Daryl Gurney\|avg=93.06}}
+\|align=center\| 7 – '''10'''
+\|{{PDCFlag\|Gabriel Clemens\|avg=100.86\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Jonny Clayton\|avg=108.39\|b=1}}
+\|align=center\| '''10''' – 3
+\|{{PDCFlag\|Dirk van Duijvenbode\|avg=99.07}}
+\|
+\|align=right\|{{PDCFlagR\|Krzysztof Ratajski\|avg=100.55\|b=1}}
+\|align=center\| '''10''' – 8
+\|{{PDCFlag\|Madars Razma\|avg=93.89}}
+\|-
+\|}
+
+====Sixth round (best of nineteen legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+\|-
+\|align=right\|{{PDCFlagR\|Jose de Sousa\|avg=97.42}}
+\|align=center\| {{nowrap\|9 – '''10'''}}
+\|{{PDCFlag\|Michael van Gerwen\|avg=99.72\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Devon Petersen\|avg=90.11\|b=1}}
+\|align=center\| {{nowrap\|'''10''' – 4}}
+\|{{PDCFlag\|Peter Jacques\|avg=88.20}}
+\|-
+\|align=right\|{{PDCFlagR\|Gabriel Clemens\|avg=89.36}}
+\|align=center\| 5 – '''10'''
+\|{{PDCFlag\|James Wade\|avg=99.99\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Luke Humphries\|avg=93.53\|b=1}}
+\|align=center\| '''10''' – 4
+\|{{PDCFlag\|Martijn Kleermaker\|avg=82.11}}
+\|-
+\|align=right\|{{PDCFlagR\|Brendan Dolan\|avg=94.04}}
+\|align=center\| 9 – '''10'''
+\|{{PDCFlag\|Simon Whitlock\|avg=98.78\|b=1}}
+\|
+\|align=right\|{{PDCFlagR\|Chris Dobey\|avg=101.31}}
+\|align=center\| 5 – '''10'''
+\|{{PDCFlag\|Gerwyn Price\|avg=102.07\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Krzysztof Ratajski\|avg=103.52\|b=1}}
+\|align=center\| '''10''' – 3
+\|{{PDCFlag\|Jonny Clayton\|avg=96.05}}
+\|
+\|align=right\|{{PDCFlagR\|Dave Chisnall\|avg=99.52\|b=1}}
+\|align=center\| '''10''' – 8
+\|{{PDCFlag\|Alan Soutar\|avg=91.28}}
+\|-
+\|}
+
+===Sunday 7 March===
+
+====Quarter-finals (best of nineteen legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+\|-
+\|align=right\|{{PDCFlagR\|Simon Whitlock\|avg=96.70}}
+\|align=center\| {{nowrap\|1=8 – '''10'''}}
+\|{{PDCFlag\|James Wade\|avg=98.39\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Gerwyn Price\|avg=100.71\|b=1}}
+\|align=center\| {{nowrap\|1='''10''' – 9}}
+\|{{PDCFlag\|Devon Petersen\|avg=98.21}}
+\|-
+\|align=right\|{{PDCFlagR\|Dave Chisnall\|avg=96.07}}
+\|align=center\| 9 – '''10'''
+\|{{PDCFlag\|Luke Humphries\|avg=98.78\|b=1}}
+\|-
+\|align=right\|{{PDCFlagR\|Krzysztof Ratajski\|avg=104.14}}
+\|align=center\| 7 – '''10'''
+\|{{PDCFlag\|Michael van Gerwen\|avg=102.82\|b=1}}
+\|}
+
+====Semi-finals and Final====
+{{4TeamBracket
+\| RD1='''Semi-finals'''
+
+''(best of 21 legs)''
+\| RD2='''Final'''
+
+''(best of 21 legs)''
+\|team-width=180
+\| RD1-seed1 =
+\| RD1-team1 = {{PDCFlag\|James Wade\|avg=97.63\|b=1}}
+\| RD1-score1= '''11'''
+\| RD1-seed2 =
+\| RD1-team2 = {{PDCFlag\|Gerwyn Price\|avg=96.68}}
+\| RD1-score2= 6
+\| RD1-seed3 =
+\| RD1-team3 = {{PDCFlag\|Luke Humphries\|avg=107.41\|b=1}}
+\| RD1-score3= '''11'''
+\| RD1-seed4 =
+\| RD1-team4 = {{PDCFlag\|Michael van Gerwen\|avg=106.27}}
+\| RD1-score4= 5
+\| RD2-seed1 =
+\| RD2-team1 = {{PDCFlag\|James Wade\|avg=102.52\|b=1}}
+\| RD2-score1= '''11'''
+\| RD2-seed2 =
+\| RD2-team2 = {{PDCFlag\|Luke Humphries\|avg=97.95}}
+\| RD2-score2= 5
+}}
+
+==References==
+{{reflist}}
+
+{{UK Open}}
+{{2021 in PDC darts}}
+
+\[\[Category:UK Open\]\]
+\[\[Category:2021 in darts\|UK Open\]\]
+\[\[Category:2021 in English sport\|UK Open\]\]
+\[\[Category:March 2021 sports events in the United Kingdom\|UK Open\]\]
+\[\[Category:Sports competitions in Milton Keynes\]\]
+\[\[Category:2020s in Buckinghamshire\]\]

@@ -1,0 +1,1064 @@
+{{Use dmy dates\|date=February 2025}}
+{{Use British English\|date=February 2025}}{{Infobox individual darts tournament
+\|image =
+\|tournament\_name = 2024 Ladbrokes UK Open
+\|dates = 1–3 March 2024
+\|venue = \[\[Butlin's Minehead\]\]
+\|location = \[\[Minehead\]\], England
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+
+Final – best of 21
+\|prize\_fund = £600,000
+\|winners\_share = £110,000
+\|nine\_dart =
+\|high\_checkout = {{ubl\|'''170'''\|\[\[Daniel Klose\]\]\|\[\[Andy Baetens\]\]\|\[\[Kevin Doets\]\]\|\[\[Luke Littler\]\]}}
+\|winner = '''{{flagathlete\|\[\[Dimitri Van den Bergh\]\]\|BEL}}'''
+\|prev = \[\[2023 UK Open\|2023\]\]
+\|next = \[\[2025 UK Open\|2025\]\]
+}}
+\[\[File:Dimitri Van den Bergh 2025.png\|thumb\|\[\[Dimitri Van den Bergh\]\] won the UK Open for the first time in his career.\]\]
+\[\[File:The Prime Minister welcomes Luke Humphries to Downing Street (53444857015) (cropped).jpg\|thumb\|\[\[Luke Humphries\]\] was defeated in the final for the second time.\]\]
+
+The '''2024 \[\[UK Open\]\]''' (known for sponsorship reasons as the '''2024 \[\[Ladbrokes\]\] UK Open''') was a professional \[\[darts\]\] tournament that was held from 1 to 3 March 2024 \[\[Butlin's Minehead\|Butlin's\]\] in \[\[Minehead\]\], England. It was the twenty-second \[\[UK Open\]\] to be staged by the \[\[Professional Darts Corporation\]\]. The tournament featured 158 participants which comprised \[\[List of players with a 2024 PDC Tour Card\|PDC Tour Card holders\]\], PDC Challenge/Development Tour players and amateur qualifiers.
+
+\[\[Andrew Gilding\]\] was the defending champion after defeating \[\[Michael van Gerwen\]\] 11–10 in the \[\[2023 UK Open\|2023 final\]\] to win his first major title,{{cite web\|url=https://www.bbc.co.uk/sport/darts/64859851\|title=Andrew Gilding shocks Michael van Gerwen to win UK Open\|date=6 March 2023\|work=BBC Sport\|access-date=22 February 2024}} but he lost 10–1 to \[\[Peter Wright (darts player)\|Peter Wright\]\] in the fifth round.
+
+\[\[Dimitri Van den Bergh\]\] beat \[\[Luke Humphries\]\] 11–10 to win the UK Open for the first time in his career.
+
+==Prize money==
+The prize fund was unchanged at £600,000.
+
+{\| class="wikitable"
+! colspan=2 \| Stage (no. of players)
+! Prize money
+
+(Total: £600,000)
+\|-
+\| '''Winner'''
+\| align=center \| (1)
+\| align=center \| £110,000
+\|-
+\| '''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £50,000
+\|-
+\| '''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £30,000
+\|-
+\| '''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £15,000
+\|-
+\| '''Last 16 (sixth round)'''
+\| align=center \| (8)
+\| align=center \| £10,000
+\|-
+\| '''Last 32 (fifth round)'''
+\| align=center \| (16)
+\| align=center \| £5,000
+\|-
+\| '''Last 64 (fourth round)'''
+\| align=center \| (32)
+\| align=center \| £2,500
+\|-
+\| '''Last 96 (third round)'''
+\| align=center \| (32)
+\| align=center \| £1,500
+\|-
+\| '''Last 128 (second round)'''
+\| align=center \| (32)
+\| align=center \| £1,000
+\|-
+\| '''Last 160 (first round)'''
+\| align=center \| (32)
+\| align=center \| n/a
+\|}
+
+==Format==
+The 158 participants entered the competition incrementally, with 62 players entering in the first round. Match winners joined the 32 players entering in the second and third rounds to leave the last 64 in the fourth round.
+
+\\* No players were seeded.
+\\* A random draw was held for each of the following rounds following the conclusion of the third round.
+\\* All matches in the first, second and third rounds were played over best of 11 legs.
+\\* All matches in the fourth, fifth and sixth rounds and quarter-finals were played over best of 19 legs.
+\\* All matches in the semi-finals and final were played over best of 21 legs.
+\\* Eight boards were used for matches in the first, second, third and fourth rounds.
+\\* Four boards were used for matches in the fifth round.
+\\* Two boards were used for matches in the sixth round.
+\\* One board was used for all the matches in the quarter-finals, semi-finals and final.
+
+==Qualifiers==
+\[\[File:Andrew Gilding - 2024-12-23.png\|thumb\|Andrew Gilding was the defending champion going into the tournament.\]\]
+The 128 \[\[List of players with a 2023 PDC Tour Card\|Tour Card holders\]\] will have a staggered entry based on their Order of Merit ranking on 27 February 2024. They will be joined by the top 8 non-qualified players from each of the 2023 Challenge & Development Tour Orders of Merit, and by the winners of 16 Amateur Qualification events organised through Riley's Sports Bars.{{cite web \|title=PDC Order of Merit Rules \|url=https://www.pdc.tv/pdc-order-merit-rules \|access-date=20 January 2023}}
+
+\[\[Adrian Lewis\]\] and \[\[Adam Hunt\]\], who were due to enter the third and first rounds respectively, did not enter the competition. All players below Lewis moved up one space, and two byes were offered in the first round.{{cite web \|last1=Gorton \|first1=Josh \|date=22 February 2024 \|title=2024 Ladbrokes UK Open draw confirmed \|url=https://www.pdc.tv/news/2024/02/22/2024-ladbrokes-uk-open-draw-confirmed \|archive-url=https://web.archive.org/web/20240222155656/https://www.pdc.tv/news/2024/02/22/2024-ladbrokes-uk-open-draw-confirmed \|url-status=dead \|archive-date=22 February 2024 \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=22 February 2024}}
+
+===Number 1–32 on the PDC Order of Merit (receiving byes into fourth round)===
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=1
+\| {{PDCFlag\|Luke Humphries}} ''(runner-up)''
+\| {{PDCFlag\|Michael van Gerwen}} ''(fourth round)''
+\| {{PDCFlag\|Michael Smith}} ''(fifth round)''
+\| {{PDCFlag\|Nathan Aspinall}} ''(fifth round)''
+\| {{PDCFlag\|Gerwyn Price}} ''(fourth round)''
+\| {{PDCFlag\|Rob Cross}} ''(quarter-finals)''
+\| {{PDCFlag\|Danny Noppert}} ''(fifth round)''
+\| {{PDCFlag\|Peter Wright}} ''(sixth round)''
+\| {{PDCFlag\|Jonny Clayton}} ''(sixth round)''
+\| {{PDCFlag\|Dave Chisnall}} ''(sixth round)''
+\| {{PDCFlag\|Damon Heta}} ''(semi-finals)''
+\| {{PDCFlag\|Dirk van Duijvenbode}} ''(fourth round)''
+\| {{PDCFlag\|Joe Cullen}} ''(fourth round)''
+\| {{PDCFlag\|Dimitri Van den Bergh}} '''''(champion)'''''
+\| {{PDCFlag\|Chris Dobey}} ''(fifth round)''
+\| {{PDCFlag\|Ross Smith}} ''(fifth round)''
+\| {{PDCFlag\|Stephen Bunting}} ''(quarter-finals)''
+\| {{PDCFlag\|Ryan Searle}} ''(fourth round)''
+\| {{PDCFlag\|Andrew Gilding}} ''(fifth round)''
+\| {{PDCFlag\|James Wade}} ''(fourth round)''
+\| {{PDCFlag\|Josh Rock}} ''(fifth round)''
+\| {{PDCFlag\|Gabriel Clemens}} ''(fourth round)''
+\| {{PDCFlag\|Martin Schindler}} ''(fifth round)''
+\| {{PDCFlag\|Krzysztof Ratajski}} ''(fifth round)''
+\| {{PDCFlag\|Gary Anderson}} ''(sixth round)''
+\| {{PDCFlag\|José de Sousa}} ''(fourth round)''
+\| {{PDCFlag\|Brendan Dolan}} ''(fourth round)''
+\| {{PDCFlag\|Daryl Gurney}} ''(fourth round)''
+\| {{PDCFlag\|Raymond van Barneveld}} ''(fourth round)''
+\| {{PDCFlag\|Luke Littler}} ''(quarter-finals)''
+\| {{PDCFlag\|Scott Williams}} ''(fourth round)''
+\| {{PDCFlag\|Kim Huybrechts}} ''(fourth round)''
+}}
+}}
+
+===Number 33–64 on the PDC Order of Merit (receiving byes into third round)===
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=33
+\|{{PDCFlag\|Callan Rydz}} ''(third round)''
+\|{{PDCFlag\|Madars Razma}} ''(third round)''
+\|{{PDCFlag\|Martin Lukeman}} ''(quarter-finals)''
+\|{{PDCFlag\|Ricardo Pietreczko}} ''(fourth round)''
+\|{{PDCFlag\|Ryan Joyce}} ''(third round)''
+\|{{PDCFlag\|Luke Woodhouse}} ''(sixth round)''
+\|{{PDCFlag\|Mike De Decker}} ''(fifth round)''
+\|{{PDCFlag\|Jim Williams}} ''(third round)''
+\|{{PDCFlag\|Gian van Veen}} ''(sixth round)''
+\|{{PDCFlag\|William O'Connor}} ''(third round)''
+\|{{PDCFlag\|Keane Barry}} ''(sixth round)''
+\|{{PDCFlag\|Alan Soutar}} ''(third round)''
+\|{{PDCFlag\|Simon Whitlock}} ''(fourth round)''
+\|{{PDCFlag\|Ricky Evans}} ''(semi-finals)''
+\|{{PDCFlag\|Jermaine Wattimena}} ''(third round)''
+\|{{PDCFlag\|Rowby-John Rodriguez}} ''(fourth round)''
+\|{{PDCFlag\|Matt Campbell}} ''(third round)''
+\|{{PDCFlag\|Steve Beaton}} ''(third round)''
+\| ~~{{PDCFlag\|Adrian Lewis}}~~{{Efn\|name=withdrew\|Withdrew prior to tournament draw}}
+\|{{PDCFlag\|Mickey Mansell}} ''(fourth round)''
+\|{{PDCFlag\|Boris Krčmar}} ''(fourth round)''
+\|{{PDCFlag\|Cameron Menzies}} ''(fourth round)''
+\|{{PDCFlag\|Vincent van der Voort}} ''(fifth round)''
+\|{{PDCFlag\|Mensur Suljović}} ''(fifth round)''
+\|{{PDCFlag\|Jamie Hughes}} ''(third round)''
+\|{{PDCFlag\|Ritchie Edhouse}} ''(third round)''
+\|{{PDCFlag\|Florian Hempel}} ''(fourth round)''
+\|{{PDCFlag\|Adam Gawlas}} ''(fourth round)''
+\|{{PDCFlag\|Ryan Meikle}} ''(fifth round)''
+\|{{PDCFlag\|Kevin Doets}} ''(fifth round)''
+\|{{PDCFlag\|Ian White}} ''(third round)''
+\|{{PDCFlag\|Mervyn King}} ''(sixth round)''
+\|{{PDCFlag\|Richard Veenstra}} ''(fourth round)''
+}}
+}}
+
+===Number 65–96 on the PDC Order of Merit (receiving byes into second round)===
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=66
+
+\| {{PDCFlag\|Niels Zonneveld}} ''(second round)''
+\| {{PDCFlag\|Lee Evans}} ''(third round)''
+\| {{PDCFlag\|Dylan Slevin}} ''(third round)''
+\| {{PDCFlag\|Keegan Brown}} ''(second round)''
+\| {{PDCFlag\|Maik Kuivenhoven}} ''(third round)''
+\| {{PDCFlag\|Stephen Burton}} ''(second round)''
+\| {{PDCFlag\|Jeffrey de Zwaan}} ''(third round)''
+\| {{PDCFlag\|Daniel Klose}} ''(fourth round)''
+\| {{PDCFlag\|Karel Sedláček}} ''(second round)''
+\| {{PDCFlag\|Arron Monk}} ''(second round)''
+\| {{PDCFlag\|Robert Owen}} ''(third round)''
+\| {{PDCFlag\|Jeffrey Sparidaans}} ''(second round)''
+\| {{PDCFlag\|Pascal Rupprecht}} ''(second round)''
+\| {{PDCFlag\|Jurjen van der Velde}} ''(second round)''
+\| {{PDCFlag\|Nick Kenny}} ''(fourth round)''
+\| {{PDCFlag\|Adam Smith-Neale}} ''(second round)''
+\| {{PDCFlag\|Graham Hall}} ''(second round)''
+\| {{PDCFlag\|Graham Usher}} ''(fifth round)''
+\| {{PDCFlag\|Josh Payne}} ''(fourth round)''
+\| {{PDCFlag\|Ronny Huybrechts}} ''(third round)''
+\| {{PDCFlag\|Geert Nentjes}} ''(third round)''
+\| {{PDCFlag\|Owen Roelofs}} ''(third round)''
+\| {{PDCFlag\|Danny van Trijp}} ''(second round)''
+\| {{PDCFlag\|Adam Warner}} ''(second round)''
+\| {{PDCFlag\|Robbie Knops}} ''(second round)''
+\| {{PDCFlag\|Christian Perez}} ''(third round)''
+\| {{PDCFlag\|Callum Goffin}} ''(second round)''
+\| {{PDCFlag\|Steve Lennon}} ''(second round)''
+\| {{PDCFlag\|Berry van Peer}} ''(second round)''
+\| {{PDCFlag\|James Hurrell}} ''(second round)''
+\| {{PDCFlag\|Mario Vandenbogaerde}} ''(third round)''
+\| {{PDCFlag\|Andy Baetens}} ''(second round)''
+}}
+}}
+
+===Number 97–128 on the PDC Order of Merit (starting in first round)===
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=98
+
+\|{{PDCFlag\|Leighton Bennett}} ''(first round)''
+\|{{PDCFlag\|Jacques Labre}} ''(third round)''
+\|{{PDCFlag\|Paul Krohne}} ''(first round)''
+\|{{PDCFlag\|Wessel Nijman}} ''(third round)''
+\|{{PDCFlag\|Matthew Dennant}} ''(third round)''
+\|{{PDCFlag\|Michele Turetta}} ''(first round)''
+\|{{PDCFlag\|Rhys Griffin}} ''(second round)''
+\|{{PDCFlag\|Nathan Rafferty}} ''(first round)''
+\|{{PDCFlag\|Thibault Tricole}} ''(third round)''
+\| ~~{{PDCFlag\|Adam Hunt}}~~{{Efn\|name=withdrew\|Withdrew prior to tournament draw}}
+\|{{PDCFlag\|Chris Landman}} ''(second round)''
+\|{{PDCFlag\|Lukas Wenig}} ''(first round)''
+\|{{PDCFlag\|Brett Claydon}} ''(fourth round)''
+\|{{PDCFlag\|William Borland}} ''(first round)''
+\|{{PDCFlag\|Patrick Geeraets}} ''(fourth round)''
+\|{{PDCFlag\|Haupai Puha}} ''(second round)''
+\|{{PDCFlag\|Darren Beveridge}} ''(second round)''
+\|{{PDCFlag\|Danny Lauby}} ''(fourth round)''
+\|{{PDCFlag\|Radek Szaganski}} ''(first round)''
+\|{{PDCFlag\|Dom Taylor}} ''(second round)''
+\|{{PDCFlag\|Jitse Van der Wal}} ''(first round)''
+\|{{PDCFlag\|Owen Bates}} ''(second round)''
+\|{{PDCFlag\|George Killington}} ''(third round)''
+\|{{PDCFlag\|Joshua Richardson}} ''(fourth round)''
+\|{{PDCFlag\|Benjamin Drue Reus}} ''(fifth round)''
+\|{{PDCFlag\|Jules van Dongen}} ''(first round)''
+\|{{PDCFlag\|Jeffrey de Graaf}} ''(first round)''
+\|{{PDCFlag\|Jelle Klaasen}} ''(first round)''
+\|{{PDCFlag\|Martijn Dragt}} ''(first round)''
+\|{{PDCFlag\|Robert Grundy}} ''(second round)''
+\|{{PDCFlag\|Tim Wolters}} ''(fourth round)''
+}}
+}}
+
+===PDC Development Tour qualifiers (starting in first round)===
+The top 8 ranked players from the 2023 Development Tour Order of Merit who didn't have a Tour Card for the 2024 season qualified for the first round.{{cite web \|title=UK Open Finals \|url=https://www.pdpa.co.uk/events/uk-open-finals-2/ \|publisher=Professional Darts Players Association \|access-date=22 February 2024 \|archive-url=https://web.archive.org/web/20230120183926/https://www.pdpa.co.uk/events/uk-open-finals-2/ \|archive-date=20 January 2023 \|url-status=dead}}
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=1
+\| {{PDCFlag\|Sebastian Bialecki}} ''(first round)''
+\| {{PDCFlag\|Rusty-Jake Rodriguez}} ''(first round)''
+\| {{PDCFlag\|Bradley Brooks}} ''(second round)''
+\| {{PDCFlag\|Cam Crabtree}} ''(first round)''
+\| {{PDCFlag\|Jarred Cole}} ''(third round)''
+\| {{PDCFlag\|Bradly Roes}} ''(first round)''
+\| {{PDCFlag\|Christopher Toonders}} ''(first round)''
+\| {{PDCFlag\|Dominik Gruellich}} ''(first round)''
+}}
+}}
+
+===PDC Challenge Tour qualifiers (starting in first round)===
+The top 8 ranked players from the 2023 Challenge Tour Order of Merit who didn't have a Tour Card for the 2024 season qualified for the first round.
+
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=1
+\| {{PDCFlag\|John Henderson}} ''(third round)''
+\| {{PDCFlag\|Andy Boulton}} ''(first round)''
+\| {{PDCFlag\|Christian Kist}} ''(first round)''
+\| {{PDCFlag\|Wesley Plaisier}} ''(third round)''
+\| {{PDCFlag\|Darryl Pilgrim}} ''(first round)''
+\| {{PDCFlag\|Scott Mitchell}} ''(fourth round)''
+\| {{PDCFlag\|Conan Whitehead}} ''(first round)''
+\| {{PDCFlag\|Ron Meulenkamp}} ''(second round)''
+}}
+}}
+
+===Amateur qualifiers (starting in first round)===
+The winners of qualifiers organised by Rileys Sports Bars, held through January and February 2024, qualified for the first round.{{cite web \|last1=Gorton\|first1=Josh\|title=Final Rileys Amateur Qualifiers confirmed for 2024 Ladbrokes UK Open
+ \|url=https://www.pdc.tv/news/2024/02/20/final-rileys-amateur-qualifiers-confirmed-2024-ladbrokes-uk-open \|archive-url=https://web.archive.org/web/20240220210330/https://www.pdc.tv/news/2024/02/20/final-rileys-amateur-qualifiers-confirmed-2024-ladbrokes-uk-open \|url-status=dead \|archive-date=20 February 2024 \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|access-date=22 February 2024}} Entry to these tournaments was open to all players who had not qualified via another method, regardless of PDC Membership status.
+
+{{columns-list\|colwidth=18em\|
+\\* {{nowrap\|{{PDCFlag\|Kevin Burness\|flag=NIR}} (\[\[Liverpool\]\])}} ''(first round)''
+\\* {{nowrap\|{{PDCFlag\|Ashley Coleman}} (\[\[Norwich\]\])}} ''(first round)''
+\\* {{nowrap\|{{PDCFlag\|Joe Croft}} (\[\[South Benfleet\]\])}} ''(third round)''
+\\* {{nowrap\|{{PDCFlag\|Leonard Gates}} (\[\[Victoria, London\|Victoria\]\])}} ''(fourth round)''
+\\* {{nowrap\|{{PDCFlag\|Harry Gregory}} (\[\[Liverpool\]\])}} ''(first round)''
+\\* {{nowrap\|{{PDCFlag\|Johnny Haines}} (\[\[Coventry\]\])}} ''(second round)''
+\\* {{nowrap\|{{PDCFlag\|Jason Hogg}} (\[\[Aberdeen\]\])}} ''(first round)''
+\\* {{nowrap\|{{PDCFlag\|Harry Lane}} (\[\[Victoria, London\|Victoria\]\])}} ''(second round)''
+\\* {{nowrap\|{{PDCFlag\|Tom Lonsdale}} (\[\[Coventry\]\])}} ''(second round)''
+\\* {{nowrap\|{{PDCFlag\|Thomas Lovely}} (\[\[Chorlton-cum-Hardy\]\])}} ''(first round)''
+\\* {{nowrap\|{{PDCFlag\|Jack Male}} (\[\[Liverpool\]\]}}) ''(second round)''
+\\* {{nowrap\|{{PDCFlag\|Connor Scutt}} (\[\[Harlow\]\])}} ''(first round)''
+\\* {{nowrap\|{{PDCFlag\|David Sumner}} (\[\[Chester\]\])}} ''(first round)''
+\\* {{nowrap\|{{PDCFlag\|Michael Taylor}} (\[\[Chorlton-cum-Hardy\]\])}} ''(third round)''
+\\* {{nowrap\|{{PDCFlag\|Jenson Walker}} (\[\[Solihull\]\])}} ''(second round)''
+\\* {{nowrap\|{{PDCFlag\|Brandon Western}} (\[\[Norwich\]\]}}) ''(first round)''
+}}
+{{notelist}}
+
+==Draw==
+
+===Friday 1 March===
+
+====First round (best of eleven legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Jacques Labre\|b=1\|avg=}}
+\|align=center\| '''bye'''
+\|
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Christian Kist\|txt=(CT)\|avg=86.73}}
+\|align=center\| 3 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Patrick Geeraets\|b=1\|avg=87.22}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Matthew Dennant\|b=1\|avg=98.63}}
+\|align=center\| '''6''' – 4
+\|{{#invoke:DartsRankings\|PDCFlag\|Jeffrey de Graaf\|avg=95.18}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Conan Whitehead\|txt=(CT)\|avg=93.64}}
+\|align=center\| 4 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Leonard Gates\|b=1\|txt=(Q)\|avg=93.42}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Dom Taylor\|b=1\|avg=82.11}}
+\|align=center\| '''6''' – 5
+\|{{#invoke:DartsRankings\|PDCFlag\|Brandon Western\|txt=(Q)\|avg=81.33}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Lukas Wenig\|avg=83.46}}
+\|align=center\| 4 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Tom Lonsdale\|b=1\|txt=(Q)\|avg=93.85}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Jarred Cole\|txt=(DT)\|b=1\|avg=}}
+\|align=center\| '''bye'''
+\|
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Leighton Bennett\|avg=97.38}}
+\|align=center\| 4 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Scott Mitchell\|\|b=1\|txt=(CT)\|avg=95.57}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Danny Lauby\|b=1\|avg=86.28}}
+\|align=center\| '''6''' – 3
+\|{{#invoke:DartsRankings\|PDCFlag\|Nathan Rafferty\|avg=82.87}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Kevin Burness\|flag=NIR\|txt=(Q)\|avg=93.78}}
+\|align=center\| 4 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|John Henderson\|b=1\|txt=(CT)\|avg=87.49}}}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Owen Bates\|b=1\|avg=92.28}}
+\|align=center\| '''6''' – 5
+\|{{#invoke:DartsRankings\|PDCFlag\|Andy Boulton\|txt=(CT)\|avg=88.02}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Connor Scutt\|txt=(Q)\|avg=84.42}}
+\|align=center\| 5 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Wesley Plaisier\|b=1\|txt=(CT)\|avg=85.86}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Jules van Dongen\|avg=90.44}}
+\|align=center\| 5 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Thibault Tricole\|b=1\|avg=90.14}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Jack Male\|b=1\|txt=(Q)\|avg=80.97}}
+\|align=center\| '''6''' – 5
+\|{{#invoke:DartsRankings\|PDCFlag\|Martijn Dragt\|avg=79.50}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Ashley Coleman\|txt=(Q)\|avg=84.56}}
+\|align=center\| 3 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Tim Wolters\|b=1\|avg=91.74}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Brett Claydon\|b=1\|avg=90.31}}
+\|align=center\| '''6''' – 4
+\|{{#invoke:DartsRankings\|PDCFlag\|Thomas Lovely\|txt=(Q)\|avg=90.77}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Bradly Roes\|txt=(DT)\|avg=81.12}}
+\|align=center\| 4 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Benjamin Drue Reus\|b=1\|avg=85.54}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Haupai Puha\|\|b=1\|avg=89.50}}
+\|align=center\| '''6''' – 4
+\|{{#invoke:DartsRankings\|PDCFlag\|Jelle Klaasen\|avg= 90.12}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Jitse van der Wal\|avg=94.56}}
+\|align=center\| 3 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Johnny Haines\|b=1\|txt=(Q)\|avg=95.62}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Sebastian Bialecki\|txt=(DT)\|avg=89.71}}}}
+\|align=center\| {{nowrap\|4 – '''6'''}}
+\|{{#invoke:DartsRankings\|PDCFlag\|Jenson Walker\|b=1\|txt=(Q)\|avg=88.46}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Bradley Brooks\|b=1\|txt=(DT)\|avg=90.04}}
+\|align=center\| '''6''' – 3
+\|{{#invoke:DartsRankings\|PDCFlag\|Cam Crabtree\|txt=(DT)\|avg=88.36}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Paul Krohne\|avg=77.05}}
+\|align=center\| 5 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Michael Taylor\|b=1\|txt=(Q)\|avg=75.18}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Christopher Toonders\|txt=(DT)\|avg=80.68}}
+\|align=center\| 3 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Chris Landman\|b=1\|avg=86.14}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|George Killington\|b=1\|avg=80.89}}
+\|align=center\| '''6''' – 4
+\|{{#invoke:DartsRankings\|PDCFlag\|Radek Szaganski\|avg=76.92}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Rusty-Jake Rodriguez\|txt=(DT)\|avg=86.91}}}}
+\|align=center\| {{nowrap\|1 – '''6'''}}
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Ron Meulenkamp\|b=1\|txt=(CT)\|avg=96.19}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Harry Gregory\|txt=(Q)\|avg=86.02}}
+\|align=center\| 5 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Rhys Griffin\|b=1\|avg=94.31}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Joe Croft\|b=1\|txt=(Q)\|avg=84.67}}
+\|align=center\| '''6''' – 5
+\|{{#invoke:DartsRankings\|PDCFlag\|William Borland\|avg=81.38}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Jason Hogg\|txt=(Q)\|avg=89.78}}
+\|align=center\| 4 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Darren Beveridge\|b=1\|avg=87.64}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Harry Lane\|b=1\|txt=(Q)\|avg=92.89}}
+\|align=center\| '''6''' – 3
+\|{{#invoke:DartsRankings\|PDCFlag\|Dominik Gruellich\|txt=(DT)\|avg=83.06}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Darryl Pilgrim\|txt=(CT)\|avg=94.68}}
+\|align=center\| 5 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Joshua Richardson\|b=1\|avg=93.34}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Michele Turetta\|avg=84.99}}
+\|align=center\| 3 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Robert Grundy\|b=1\|avg=87.31}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|David Sumner\|txt=(Q)\|avg=81.54}}
+\|align=center\| 3 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Wessel Nijman\|b=1\|avg=93.55}}
+\|-
+\|}
+
+====Second round (best of eleven legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Niels Zonneveld\|avg=101.10}}
+\|align=center\| 4 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Wessel Nijman\|b=1\|avg=103.84}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Arron Monk\|avg=84.71}}
+\|align=center\| {{nowrap\|4 – '''6'''}}
+\|{{#invoke:DartsRankings\|PDCFlag\|Dylan Slevin\|b=1\|avg=94.46}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Ronny Huybrechts\|b=1\|avg=82.36}}
+\|align=center\| '''6''' – 2
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Harry Lane\|txt=(Q)\|avg=77.51}}}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Chris Landman\|avg=89.67}}}}
+\|align=center\| 0 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Lee Evans\|b=1\|avg=92.02}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|James Hurrell\|avg=86.07}}
+\|align=center\| 2 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Joe Croft\|txt=(Q)\|b=1\|avg=86.76}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Geert Nentjes\|b=1\|avg=93.52}}
+\|align=center\| '''6''' – 3
+\|{{#invoke:DartsRankings\|PDCFlag\|Pascal Rupprecht\|avg=87.86}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Joshua Richardson\|b=1\|avg=86.45}}}}
+\|align=center\| {{nowrap\|'''6''' – 2}}
+\|{{#invoke:DartsRankings\|PDCFlag\|Keegan Brown\|avg=78.11}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Berry van Peer\|avg=93.42}}
+\|align=center\| 2 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Maik Kuivenhoven\|b=1\|avg=99.28}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Darren Beveridge\|avg=88.75}}}}
+\|align=center\| 4 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Scott Mitchell\|b=1\|txt=(CT)\|avg=94.52}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Jurjen van der Velde\|avg=87.37}}
+\|align=center\| 4 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Jeffrey de Zwaan\|b=1\|avg=92.94}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Rhys Griffin\|avg=82.94}}
+\|align=center\| 3 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Leonard Gates\|b=1\|txt=(Q)\|avg=94.74}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Karel Sedlacek\|avg=89.69}}
+\|align=center\| 3 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Robert Owen\|b=1\|avg=97.29}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|George Killington\|b=1\|avg=89.22}}}}
+\|align=center\| '''6''' – 5
+\|{{#invoke:DartsRankings\|PDCFlag\|Robbie Knops\|avg=85.45}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Wesley Plaisier\|txt=(CT)\|b=1\|avg=93.29}}}}
+\|align=center\| '''6''' – 2
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Haupai Puha\|avg=79.81}}}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Jacques Labre\|b=1\|avg=82.52}}
+\|align=center\| '''6''' – 4
+\|{{#invoke:DartsRankings\|PDCFlag\|Steve Lennon\|avg=84.78}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Owen Bates\|avg=88.09}}}}
+\|align=center\| 5 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Graham Usher\|b=1\|avg=89.46}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Robert Grundy\|avg=82.85}}
+\|align=center\| 5 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Jarred Cole\|b=1\|txt=(DT)\|avg=82.18}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Michael Taylor\|txt=(Q)\|b=1\|avg=81.13}}}}
+\|align=center\| '''6''' – 2
+\|{{#invoke:DartsRankings\|PDCFlag\|Graham Hall\|avg=78.77}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Jeffrey Sparidaans\|avg=76.09}}
+\|align=center\| 2 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Christian Perez\|b=1\|avg=91.88}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Jenson Walker\|txt=(Q)\|avg=80.94}}}}
+\|align=center\| 3 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Tim Wolters\|b=1\|avg=87.55}}}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Daniel Klose\|b=1\|avg=93.02}}
+\|align=center\| '''6''' – 3
+\|{{#invoke:DartsRankings\|PDCFlag\|Adam Warner\|avg=93.30}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Matthew Dennant\|b=1\|avg=85.44}}}}
+\|align=center\| '''6''' – 1
+\|{{#invoke:DartsRankings\|PDCFlag\|Danny van Trijp\|avg=76.89}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Bradley Brooks\|txt=(DT)\|avg=80.13}}}}
+\|align=center\| 5 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Thibault Tricole\|b=1\|avg=90.67}}}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Dom Taylor\|avg=82.42}}}}
+\|align=center\| 5 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|John Henderson\|txt=(CT)\|b=1\|avg=83.63}}}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Adam Smith-Neale\|avg=88.49}}
+\|align=center\| 4 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Patrick Geeraets\|b=1\|avg=86.08}}}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Jack Male\|txt=(Q)\|avg=79.10}}}}
+\|align=center\| 5 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Danny Lauby\|b=1\|avg=76.20}}}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Tom Lonsdale\|txt=(Q)\|avg=81.28}}}}
+\|align=center\| 3 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Benjamin Drue Reus\|b=1\|avg=85.47}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Callum Goffin\|avg=79.14}}
+\|align=center\| 2 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Nick Kenny\|b=1\|avg=84.66}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Andy Baetens\|avg=100.37}}
+\|align=center\| 4 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Brett Claydon\|b=1\|avg=96.10}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Owen Roelofs\|b=1\|avg=80.37}}
+\|align=center\| '''6''' – 1
+\|{{#invoke:DartsRankings\|PDCFlag\|Stephen Burton\|avg=79.93}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|John Haines\|txt=(Q)\|avg=82.43}}}}
+\|align=center\| 3 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Mario Vandenbogaerde\|b=1\|avg=84.38}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Josh Payne\|b=1\|avg=93.40}}
+\|align=center\| '''6''' – 5
+\|{{#invoke:DartsRankings\|PDCFlag\|Ron Meulenkamp\|txt=(CT)\|avg=91.59}}
+\|-
+\|}
+
+====Third round (best of eleven legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Mike De Decker\|b=1\|avg=91.58}}
+\|align=center\| '''6''' – 3
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Wessel Nijman\|avg=88.16}}}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Nick Kenny\|b=1\|avg=93.84}}}}
+\|align=center\| '''6''' – 5
+\|{{#invoke:DartsRankings\|PDCFlag\|Matt Campbell\|avg=90.00}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Benjamin Drue Reus\|b=1\|avg=94.00}}}}
+\|align=center\| {{nowrap\|'''6''' – 5}}
+\|{{#invoke:DartsRankings\|PDCFlag\|Callan Rydz\|avg=93.37}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Maik Kuivenhoven\|avg=89.59}}}}
+\|align=center\| 5 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Simon Whitlock\|b=1\|avg=90.31}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Steve Beaton\|avg=85.58}}
+\|align=center\| 5 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Josh Payne\|b=1\|avg=87.77}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Martin Lukeman\|b=1\|avg=102.34}}
+\|align=center\| '''6''' – 5
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Jermaine Wattimena\|avg=97.59}}}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Gian van Veen\|b=1\|avg=94.83}}
+\|align=center\| '''6''' – 3
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|John Henderson\|txt=(CT)\|avg=87.80}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Alan Soutar\|avg=90.04}}
+\|align=center\| 4 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Brett Claydon\|b=1\|avg=87.09}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Mervyn King\|b=1\|avg=91.36}}
+\|align=center\| '''6''' – 4
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|George Killington\|avg=89.82}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|William O'Connor\|avg=88.29}}
+\|align=center\| 0 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Mensur Suljovic\|b=1\|avg=90.18}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Graham Usher\|b=1\|avg=87.87}}}}
+\|align=center\| '''6''' – 3
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Ronny Huybrechts\|avg=86.20}}}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Robert Owen\|avg=92.54}}}}
+\|align=center\| 5 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Kevin Doets\|b=1\|avg=90.05}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Thibault Tricole\|avg=86.70}}}}
+\|align=center\| 3 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Cameron Menzies\|b=1\|avg=102.91}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Joshua Richardson\|b=1\|avg=91.20}}}}
+\|align=center\| '''6''' – 5
+\|{{#invoke:DartsRankings\|PDCFlag\|Jamie Hughes\|avg=94.88}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Keane Barry\|b=1\|avg=92.54}}
+\|align=center\| '''6''' – 4
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Joe Croft\|txt=(Q)\|avg=92.23}}}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Tim Wolters\|b=1\|avg=86.87}}}}
+\|align=center\| '''6''' – 4
+\|{{#invoke:DartsRankings\|PDCFlag\|Ryan Joyce\|avg=90.53}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Ryan Meikle\|b=1\|avg=87.62}}
+\|align=center\| '''6''' – 3
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Geert Nentjes\|avg=81.06}}}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Matthew Dennant\|avg=86.31}}}}
+\|align=center\| 5 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Scott Mitchell\|txt=(CT)\|b=1\|avg=88.63}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Jim Williams\|avg=84.89}}
+\|align=center\| 2 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Leonard Gates\|txt=(Q)\|b=1\|avg=92.35}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Adam Gawlas\|b=1\|avg=96.97}}
+\|align=center\| '''6''' – 0
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Jarred Cole\|txt=(DT)\|avg=85.60}}}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Owen Roelofs\|avg=85.37}}}}
+\|align=center\| 1 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Richard Veenstra\|b=1\|avg=90.82}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Ricky Evans\|b=1\|avg=90.77}}
+\|align=center\| '''6''' – 3
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Lee Evans\|avg=88.57}}}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Danny Lauby\|b=1\|avg=89.39}}}}
+\|align=center\| '''6''' – 2
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Jacques Labre\|avg=80.70}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Ricardo Pietreczko\|b=1\|avg=83.98}}
+\|align=center\| '''6''' – 3
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Michael Taylor\|txt=(Q)\|avg=83.18}}}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Boris Krcmar\|b=1\|avg=95.94}}
+\|align=center\| '''6''' – 1
+\|{{#invoke:DartsRankings\|PDCFlag\|Ritchie Edhouse\|avg=87.06}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Wesley Plaisier\|txt=(CT)\|avg=81.94}}}}
+\|align=center\| 3 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Daniel Klose\|b=1\|avg=84.88}}}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Luke Woodhouse\|b=1\|avg=93.32}}
+\|align=center\| '''6''' – 4
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Dylan Slevin\|avg=94.34}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Jeffrey de Zwaan\|avg=89.97}}
+\|align=center\| 1 – '''6'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Patrick Geeraets\|b=1\|avg=101.21}}}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Mario Vandenbogaerde\|avg=92.56}}}}
+\|align=center\| 2 – '''6'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Florian Hempel\|b=1\|avg=96.71}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Mickey Mansell\|b=1\|avg=94.42}}
+\|align=center\| '''6''' – 4
+\|{{#invoke:DartsRankings\|PDCFlag\|Ian White\|avg=88.67}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Vincent van der Voort\|b=1\|avg=91.28}}
+\|align=center\| '''6''' – 4
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Christian Perez\|avg=90.12}}}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Rowby-John Rodriguez\|b=1\|avg=88.16}}}}
+\|align=center\| {{nowrap\|'''6''' – 4}}
+\|{{#invoke:DartsRankings\|PDCFlag\|Madars Razma\|avg=87.84}}
+\|-
+\|}
+
+====Fourth round (best of nineteen legs)====
+
+The draw was made after the results of the third round.{{cite web\|last=Gill\|first=Samuel\|date=1 March 2024\|title=Draw Confirmed for Fourth round 2024 UK Open darts as Michael van Gerwen, Luke Littler, Luke Humphries and Gerwyn Price begin campaign\|url=https://dartsnews.com/pdc/draw-confirmed-for-fourth-round-2024-uk-open-darts-as-michael-van-gerwen-luke-littler-luke-humphries-and-gerwyn-price-begin-campaign\|access-date=1 March 2024\|website=Darts News}}
+
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Ryan Searle\|avg=92.14}}
+\|align=center\| {{nowrap\|9 – '''10'''}}
+\|{{#invoke:DartsRankings\|PDCFlag\|Graham Usher\|b=1\|avg=91.62}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Josh Payne\|avg=86.99}}
+\|align=center\| {{nowrap\|7 – '''10'''}}
+\|{{#invoke:DartsRankings\|PDCFlag\|Andrew Gilding\|b=1\|avg=94.21}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Kevin Doets\|b=1\|avg=94.89}}
+\|align=center\| '''10''' – 6
+\|{{#invoke:DartsRankings\|PDCFlag\|Daniel Klose\|avg=88.19}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Michael van Gerwen\|avg=92.37}}
+\|align=center\| 7 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Mensur Suljovic\|b=1\|avg=90.98}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Ross Smith\|b=1\|avg=98.98}}
+\|align=center\| '''10''' – 8
+\|{{#invoke:DartsRankings\|PDCFlag\|Daryl Gurney\|avg=90.93}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Scott Mitchell\|txt=(CT)\|avg=93.00}}
+\|align=center\| 6 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Nathan Aspinall\|b=1\|avg=96.64}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Ryan Meikle\|b=1\|avg=85.08}}
+\|align=center\| '''10''' – 6
+\|{{#invoke:DartsRankings\|PDCFlag\|Brett Claydon\|avg=85.59}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Benjamin Drue Reus\|b=1\|avg=88.84}}
+\|align=center\| '''10''' – 7
+\|{{#invoke:DartsRankings\|PDCFlag\|José de Sousa\|avg=85.25}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Chris Dobey\|b=1\|avg=99.39}}
+\|align=center\| '''10''' – 3
+\|{{#invoke:DartsRankings\|PDCFlag\|Mickey Mansell\|avg=93.52}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Danny Noppert\|b=1\|avg=99.83}}
+\|align=center\| '''10''' – 8
+\|{{#invoke:DartsRankings\|PDCFlag\|Gabriel Clemens\|avg=97.83}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Danny Lauby\|avg=86.18}}
+\|align=center\| 3 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Stephen Bunting\|b=1\|avg=92.84}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Scott Williams\|avg=96.53}}
+\|align=center\| 4 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Ricky Evans\|b=1\|avg=96.53}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Kim Huybrechts\|avg=85.08}}
+\|align=center\| 6 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Keane Barry\|b=1\|avg=92.58}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Michael Smith\|b=1\|avg=93.59}}
+\|align=center\| '''10''' – 7
+\|{{#invoke:DartsRankings\|PDCFlag\|Joe Cullen\|avg=97.53}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Rowby-John Rodriguez\|avg=83.38}}}}
+\|align=center\| 3 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Rob Cross\|b=1\|avg=96.68}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Simon Whitlock\|avg=84.92}}
+\|align=center\| 8 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Damon Heta\|b=1\|avg=95.60}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Cameron Menzies\|avg=90.84}}
+\|align=center\| 5 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Gary Anderson\|b=1\|avg=96.35}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Raymond van Barneveld\|avg=93.49}}}}
+\|align=center\| {{nowrap\|9 – '''10'''}}
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Luke Woodhouse\|b=1\|avg=94.62}}}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Gerwyn Price\|avg=99.54}}
+\|align=center\| 9 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Martin Schindler\|b=1\|avg=98.93}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Jonny Clayton\|b=1\|avg=83.57}}
+\|align=center\| '''10''' – 9
+\|{{#invoke:DartsRankings\|PDCFlag\|Tim Wolters\|avg=85.86}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|James Wade\|avg=95.90}}
+\|align=center\| 7 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Luke Littler\|b=1\|avg=101.81}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Leonard Gates\|txt=(Q)\|avg=83.39}}
+\|align=center\| 5 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Martin Lukeman\|b=1\|avg=92.35}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Brendan Dolan\|avg=94.66}}
+\|align=center\| 8 – '''10'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Dimitri Van den Bergh\|b=1\|avg=99.80}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Gian van Veen\|b=1\|avg=90.97}}
+\|align=center\| '''10''' – 7
+\|{{#invoke:DartsRankings\|PDCFlag\|Florian Hempel\|avg=90.56}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Mike De Decker\|b=1\|avg=96.12}}
+\|align=center\| '''10''' – 6
+\|{{#invoke:DartsRankings\|PDCFlag\|Richard Veenstra\|avg=90.86}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Dirk van Duijvenbode\|avg=95.69}}
+\|align=center\| 7 – '''10'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Luke Humphries\|b=1\|avg=101.16}}}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Nick Kenny\|avg=89.39}}
+\|align=center\| 4 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Dave Chisnall\|b=1\|avg=92.14}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Krzysztof Ratajski\|b=1\|avg=94.19}}
+\|align=center\| '''10''' – 4
+\|{{#invoke:DartsRankings\|PDCFlag\|Adam Gawlas\|avg=92.19}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Joshua Richardson\|avg=94.32}}
+\|align=center\| 3 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Peter Wright\|b=1\|avg=94.28}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Josh Rock\|b=1\|avg=98.30}}
+\|align=center\| '''10''' – 5
+\|{{#invoke:DartsRankings\|PDCFlag\|Patrick Geeraets\|avg=88.18}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Mervyn King\|b=1\|avg=95.63}}
+\|align=center\| '''10''' – 3
+\|{{#invoke:DartsRankings\|PDCFlag\|Ricardo Pietreczko\|avg=98.34}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Vincent van der Voort\|b=1\|avg=84.82}}
+\|align=center\| '''10''' – 5
+\|{{#invoke:DartsRankings\|PDCFlag\|Boris Krcmar\|avg=82.55}}
+\|-
+\|}
+
+===Saturday 2 March===
+====Fifth round (best of nineteen legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Ricky Evans\|b=1\|avg=97.23}}
+\|align=center\| {{nowrap\|'''10''' – 5}}
+\|{{#invoke:DartsRankings\|PDCFlag\|Mike De Decker\|avg=94.17}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Peter Wright\|b=1\|avg=101.56}}
+\|align=center\| {{nowrap\|'''10''' – 1}}
+\|{{#invoke:DartsRankings\|PDCFlag\|Andrew Gilding\|avg=89.75}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Luke Littler\|b=1\|avg=101.86}}
+\|align=center\| '''10''' – 8
+\|{{#invoke:DartsRankings\|PDCFlag\|Martin Schindler\|avg=98.25}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Stephen Bunting\|b=1\|avg=93.76}}
+\|align=center\| '''10''' – 9
+\|{{#invoke:DartsRankings\|PDCFlag\|Kevin Doets\|avg=92.22}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Michael Smith\|avg=96.00}}
+\|align=center\| {{nowrap\|9 – '''10'''}}
+\|{{#invoke:DartsRankings\|PDCFlag\|Luke Woodhouse\|b=1\|avg=97.45}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Dave Chisnall\|b=1\|avg=98.67}}
+\|align=center\| '''10''' – 6
+\|{{#invoke:DartsRankings\|PDCFlag\|Mensur Suljovic\|avg=91.67}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Vincent van der Voort\|avg=85.95}}
+\|align=center\| 6 – '''10'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Dimitri Van den Bergh\|b=1\|avg=96.41}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Gary Anderson\|b=1\|avg=92.72}}
+\|align=center\| '''10''' – 5
+\|{{#invoke:DartsRankings\|PDCFlag\|Chris Dobey\|avg=89.69}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Graham Usher\|avg=84.20}}
+\|align=center\| 7 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Gian van Veen\|b=1\|avg=93.57}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Rob Cross\|b=1\|avg=105.19}}
+\|align=center\| '''10''' – 4
+\|{{#invoke:DartsRankings\|PDCFlag\|Josh Rock\|avg=98.51}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Jonny Clayton\|b=1\|avg=92.93}}
+\|align=center\| '''10''' – 8
+\|{{#invoke:DartsRankings\|PDCFlag\|Ross Smith\|avg=97.49}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Benjamin Drue Reus\|avg=89.51}}}}
+\|align=center\| {{nowrap\|3 – '''10'''}}
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Luke Humphries\|b=1\|avg=101.01}}}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Damon Heta\|b=1\|avg=96.47}}
+\|align=center\| '''10''' – 9
+\|{{#invoke:DartsRankings\|PDCFlag\|Nathan Aspinall\|avg=94.64}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Martin Lukeman\|b=1\|avg=98.84}}
+\|align=center\| '''10''' – 9
+\|{{#invoke:DartsRankings\|PDCFlag\|Danny Noppert\|avg=97.93}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Keane Barry\|b=1\|avg=92.50}}
+\|align=center\| '''10''' – 3
+\|{{#invoke:DartsRankings\|PDCFlag\|Ryan Meikle\|avg=85.12}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Krzysztof Ratajski\|avg=88.83}}
+\|align=center\| 9 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Mervyn King\|b=1\|avg=88.97}}
+\|-
+\|}
+
+====Sixth round (best of nineteen legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Peter Wright\|avg=95.86}}
+\|align=center\| {{nowrap\|9 – '''10'''}}
+\|{{#invoke:DartsRankings\|PDCFlag\|Stephen Bunting\|b=1\|avg=99.86}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Mervyn King\|avg=88.23}}
+\|align=center\| {{nowrap\|4 – '''10'''}}
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Luke Humphries\|b=1\|avg=99.93}}}}
+\|-
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Jonny Clayton\|avg=92.90}}}}
+\|align=center\| 7 – '''10'''
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Dimitri Van den Bergh\|b=1\|avg=90.06}}}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Damon Heta\|b=1\|avg=93.94}}
+\|align=center\| '''10''' – 8
+\|{{#invoke:DartsRankings\|PDCFlag\|Gian van Veen\|avg=95.21}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Ricky Evans\|\|b=1\|avg=91.50}}
+\|align=center\| '''10''' – 6
+\|{{#invoke:DartsRankings\|PDCFlag\|Luke Woodhouse\|avg=91.00}}
+\|
+\|{{nowrap\|{{#invoke:DartsRankings\|PDCFlag\|Martin Lukeman\|b=1\|avg=100.33}}}}
+\|align=center\| '''10''' – 5
+\|{{#invoke:DartsRankings\|PDCFlag\|Gary Anderson\|avg=102.57}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Rob Cross\|b=1\|avg=96.64}}
+\|align=center\| '''10''' – 4
+\|{{#invoke:DartsRankings\|PDCFlag\|Keane Barry\|avg=91.34}}
+\|
+\|{{#invoke:DartsRankings\|PDCFlag\|Luke Littler\|b=1\|avg=103.38}}
+\|align=center\| '''10''' – 5
+\|{{#invoke:DartsRankings\|PDCFlag\|Dave Chisnall\|avg=101.63}}
+\|-
+\|}
+
+===Sunday 3 March===
+
+====Quarter-finals (best of nineteen legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Stephen Bunting\|avg=98.07}}
+\|align=center\| 2 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Luke Humphries\|b=1\|avg=102.02}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Ricky Evans\|b=1\|avg=85.68}}
+\|align=center\| '''10''' – 7
+\|{{#invoke:DartsRankings\|PDCFlag\|Rob Cross\|avg=87.45}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Damon Heta\|b=1\|avg=106.04}}
+\|align=center\| '''10''' – 8
+\|{{#invoke:DartsRankings\|PDCFlag\|Luke Littler\|avg=104.77}}
+\|-
+\|{{#invoke:DartsRankings\|PDCFlag\|Martin Lukeman\|avg=95.56}}
+\|align=center\| 5 – '''10'''
+\|{{#invoke:DartsRankings\|PDCFlag\|Dimitri Van den Bergh\|b=1\|avg=93.91}}
+\|}
+
+==== Semi-finals and Final (best of twenty-one legs) ====
+{{4TeamBracket
+\| RD1='''Semi-finals'''
+\| RD2='''Final'''
+\|team-width=180
+\| RD1-seed1 =
+\| RD1-team1 = {{#invoke:DartsRankings\|PDCFlag\|Dimitri Van den Bergh\|b=1\|avg=96.32}}
+\| RD1-score1= '''11'''
+\| RD1-seed2 =
+\| RD1-team2 = {{#invoke:DartsRankings\|PDCFlag\|Damon Heta\|avg=95.55}}
+\| RD1-score2= 6
+\| RD1-seed3 =
+\| RD1-team3 = {{#invoke:DartsRankings\|PDCFlag\|Luke Humphries\|b=1\|avg=98.86}}
+\| RD1-score3= '''11'''
+\| RD1-seed4 =
+\| RD1-team4 = {{#invoke:DartsRankings\|PDCFlag\|Ricky Evans\|avg=87.41}}
+\| RD1-score4= 2
+\| RD2-seed1 =
+\| RD2-team1 = {{#invoke:DartsRankings\|PDCFlag\|Dimitri Van den Bergh\|b=1\|avg=95.18}}
+\| RD2-score1= '''11'''
+\| RD2-seed2 =
+\| RD2-team2 = {{#invoke:DartsRankings\|PDCFlag\|Luke Humphries\|avg=96.07}}
+\| RD2-score2= 10
+}}
+
+==References==
+{{reflist}}
+
+{{UK Open Darts}}
+{{2024 in PDC darts}}
+
+\[\[Category:UK Open\]\]
+\[\[Category:2024 in darts\|UK Open\]\]
+\[\[Category:2024 in English sport\|UK Open\]\]
+\[\[Category:March 2024 sports events in the United Kingdom\|UK Open\]\]
+\[\[Category:Minehead\]\]
+\[\[Category:Sports competitions in Somerset\]\]
+\[\[Category:2020s in Somerset\]\]

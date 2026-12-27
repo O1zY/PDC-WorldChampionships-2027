@@ -1,0 +1,1060 @@
+{{Infobox individual darts tournament
+\|image =
+\|tournament\_name = 2023 Cazoo UK Open
+\|dates = 3–5 March 2023
+\|venue = \[\[Butlin's Minehead\]\]
+\|location = \[\[Minehead\]\], England
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+
+Final – best of 21
+\|prize\_fund = £600,000
+\|winners\_share = £110,000
+\|nine\_dart =
+\|high\_checkout = {{ubl\|'''170'''\|\[\[Michael van Gerwen\]\] (x2)\|\[\[Adam Gawlas\]\]\|\[\[Chris Dobey\]\]\|\[\[Steve Beaton\]\]\|\[\[Joe Cullen (darts player)\|Joe Cullen\]\]}}
+\|winner = '''{{flagathlete\|\[\[Andrew Gilding\]\]\|ENG}}'''
+\|prev = \[\[2022 UK Open\|2022\]\]
+\|next = \[\[2024 UK Open\|2024\]\]
+}}
+The '''2023 \[\[Cazoo\]\] \[\[UK Open\]\]''' was a \[\[darts\]\] tournament staged by the \[\[Professional Darts Corporation\]\]. It was the twenty-first year of the tournament where players compete in a \[\[single-elimination\]\] tournament to be crowned champion. The tournament was held at \[\[Butlin's Minehead\]\], England, from 3 to 5 March 2023.
+
+\[\[Danny Noppert\]\] was the defending champion after defeating \[\[Michael Smith (darts player)\|Michael Smith\]\] 11–10 in the \[\[2022 UK Open\|2022 final\]\] to win his first major title,{{cite news \|date=7 March 2022 \|title=Danny Noppert beats Michael Smith to claim UK Open title in thrilling final-leg finish \|url=https://www.skysports.com/darts/news/12288/12559721/danny-noppert-beats-michael-smith-to-claim-uk-open-title-in-thrilling-final-leg-finish \|url-status=live \|archive-url=https://web.archive.org/web/20220922164517/https://www.skysports.com/darts/news/12288/12559721/danny-noppert-beats-michael-smith-to-claim-uk-open-title-in-thrilling-final-leg-finish \|archive-date=22 September 2022 \|accessdate=7 March 2022 \|work=Sky}} but he lost to \[\[William O'Connor (darts player)\|William O'Connor\]\] 10–9 in the fifth round.
+
+\[\[Andrew Gilding\]\] won his first major title, beating \[\[Michael van Gerwen\]\] 11–10 in a last leg decider when van Gerwen missed a dart at double 16 to win the match and the title.{{cite news \|last=Gorton \|first=Josh \|date=5 March 2023 \|title=Gilding strikes gold to stun Van Gerwen & clinch UK Open glory \|url=https://www.pdc.tv/news/2023/03/05/gilding-strikes-gold-stun-van-gerwen-clinch-uk-open-glory \|url-status=dead \|archive-url=https://web.archive.org/web/20230930095449/https://www.pdc.tv/news/2023/03/05/gilding-strikes-gold-stun-van-gerwen-clinch-uk-open-glory \|archive-date=30 September 2023 \|access-date=6 March 2023 \|work=\[\[Professional Darts Corporation\|PDC\]\]}} He became the oldest man to win a major TV title in his debut PDC final appearance.
+
+==Prize money==
+The prize fund was increased from £450,000 to £600,000.{{cite news \|last=Phillips \|first=Josh \|date=15 February 2023 \|title=Cazoo UK Open & European Tour prize fund increases announced \|url=https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|url-status=dead \|archive-url=https://web.archive.org/web/20240116164709/https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|archive-date=16 January 2024 \|access-date=15 February 2023 \|work=\[\[Professional Darts Corporation\|PDC\]\]}}
+
+The tournament will now also pay down to the last 128 for the first time, with second-round losers to receive £1,000.
+
+{\| class="wikitable"
+! colspan=2 \| Stage (no. of players)
+! Prize money
+
+(Total: £600,000)
+\|-
+\| '''Winner'''
+\| align=center \| (1)
+\| align=center \| £110,000
+\|-
+\| '''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £50,000
+\|-
+\| '''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £30,000
+\|-
+\| '''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £15,000
+\|-
+\| '''Last 16 (sixth round)'''
+\| align=center \| (8)
+\| align=center \| £10,000
+\|-
+\| '''Last 32 (fifth round)'''
+\| align=center \| (16)
+\| align=center \| £5,000
+\|-
+\| '''Last 64 (fourth round)'''
+\| align=center \| (32)
+\| align=center \| £2,500
+\|-
+\| '''Last 96 (third round)'''
+\| align=center \| (32)
+\| align=center \| £1,500
+\|-
+\| '''Last 128 (second round)'''
+\| align=center \| (32)
+\| align=center \| £1,000
+\|-
+\| '''Last 160 (first round)'''
+\| align=center \| (30)
+\| align=center \| n/a
+\|}
+
+==Format==
+The 158 participants will enter the competition incrementally, with 62 players entering in the first round, with match winners joining the 32 players entering in the second and third rounds to leave the last 64 in the fourth round.
+
+\\* No players are seeded.
+\\* A random draw is held for each of the following rounds following the conclusion of the third round.
+\\* All matches in the first, second and third rounds will be played over best of 11 legs.
+\\* All matches in the fourth, fifth and sixth rounds and quarter-finals will be played over best of 19 legs.
+\\* All matches in the semi-finals and final will be played over best of 21 legs.
+\\* Eight boards will be used for matches in the first, second, third and fourth rounds.
+\\* Four boards will be used for matches in the fifth round.
+\\* Two boards will be used for matches in the sixth round.
+\\* One board will be used for all the matches in the quarter-finals, semi-finals and final.
+
+==Qualifiers==
+The 128 \[\[List of players with a 2023 PDC Tour Card\|Tour Card holders\]\] will have a staggered entry based on their world ranking on 27 February 2023. They will be joined by the top eight non-qualified players from each of the 2022 Challenge & Development Tour Orders of Merit, and by the winners of 16 Amateur Qualification events organised through Riley's Sports Bars.{{cite web \|title=PDC Order of Merit Rules \|url=https://www.pdc.tv/pdc-order-merit-rules \|access-date=20 January 2023 \|website=\[\[Professional Darts Corporation\|PDC\]\]}}
+
+The field was confirmed on 27 February, with both \[\[Corey Cadby\]\] and \[\[Christian Perez (darts player)\|Christian Perez\]\] not participating, meaning there were two byes to the second round. Also, Challenge Tour qualifier \[\[David Pallett\]\] turned down his invite, so \[\[Lukas Wenig\]\], who was next on the list, took his place.{{cite news \|last=Gorton \|first=Josh \|date=7 March 2022 \|title=2023 Cazoo UK Open field confirmed \|url=https://www.pdc.tv/news/2023/02/27/2023-cazoo-uk-open-field-confirmed \|url-status=dead \|archive-url=https://web.archive.org/web/20230227130321/https://www.pdc.tv/news/2023/02/27/2023-cazoo-uk-open-field-confirmed \|archive-date=27 February 2023 \|access-date=27 February 2023 \|work=\[\[Professional Darts Corporation\|PDC\]\]}}
+
+===Number 1–32 on the PDC Order of Merit (receiving byes into fourth round)===
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=1
+\| {{flagicon\|ENG}} \[\[Michael Smith (darts player)\|Michael Smith\]\] ''(fifth round)''
+\| {{flagicon\|SCO}} \[\[Peter Wright (darts player)\|Peter Wright\]\] ''(sixth round)''
+\| {{flagicon\|NED}} \[\[Michael van Gerwen\]\] ''(runner-up)''
+\| {{flagicon\|WAL}} \[\[Gerwyn Price\]\] ''(fifth round)''
+\| {{flagicon\|ENG}} \[\[Luke Humphries\]\] ''(sixth round)''
+\| {{flagicon\|ENG}} \[\[Rob Cross (darts player)\|Rob Cross\]\] ''(quarter-finals)''
+\| {{flagicon\|WAL}} \[\[Jonny Clayton\]\] ''(sixth round)''
+\| {{flagicon\|NED}} \[\[Danny Noppert\]\] ''(fifth round)''
+\| {{flagicon\|ENG}} \[\[James Wade\]\] ''(fourth round)''
+\| {{flagicon\|ENG}} \[\[Nathan Aspinall\]\] ''(quarter-finals)''
+\| {{flagicon\|BEL}} \[\[Dimitri Van den Bergh\]\] ''(semi-finals)''
+\| {{flagicon\|NED}} \[\[Dirk van Duijvenbode\]\] ''(fourth round)''
+\| {{flagicon\|ENG}} \[\[Joe Cullen (darts player)\|Joe Cullen\]\] ''(sixth round)''
+\| {{flagicon\|ENG}} \[\[Ryan Searle (darts player)\|Ryan Searle\]\] ''(fourth round)''
+\| {{flagicon\|PRT}} \[\[Jose de Sousa\]\] ''(fifth round)''
+\| {{flagicon\|ENG}} \[\[Dave Chisnall\]\] ''(fourth round)''
+\| {{flagicon\|AUS}} \[\[Damon Heta\]\] ''(fourth round)''
+\| {{flagicon\|ENG}} \[\[Ross Smith (darts player)\|Ross Smith\]\]
+\| {{flagicon\|GER}} \[\[Gabriel Clemens\]\] ''(fourth round)''
+\| {{flagicon\|POL}} \[\[Krzysztof Ratajski\]\] ''(fourth round)''
+\| {{flagicon\|ENG}} \[\[Chris Dobey\]\] ''(fifth round)''
+\| {{flagicon\|ENG}} \[\[Stephen Bunting\]\] ''(fourth round)''
+\| {{flagicon\|SCO}} \[\[Gary Anderson (darts player)\|Gary Anderson\]\] ''(sixth round)''
+\| {{flagicon\|ENG}} \[\[Callan Rydz\]\] ''(fifth round)''
+\| {{flagicon\|NIR}} \[\[Brendan Dolan\]\] ''(sixth round)''
+\| {{flagicon\|NIR}} \[\[Daryl Gurney\]\] ''(fourth round)''
+\| {{flagicon\|GER}} \[\[Martin Schindler\]\] ''(quarter-finals)''
+\| {{flagicon\|BEL}} \[\[Kim Huybrechts\]\] ''(fifth round)''
+\| {{flagicon\|ENG}} \[\[Mervyn King (darts player)\|Mervyn King\]\] ''(fifth round)''
+\| {{flagicon\|NED}} \[\[Vincent van der Voort\]\] ''(fourth round)''
+\| {{flagicon\|NED}} \[\[Raymond van Barneveld\]\] ''(fourth round)''
+\| {{flagicon\|SCO}} \[\[Alan Soutar\]\] ''(fourth round)''
+}}
+}}
+
+===Number 33–64 on the PDC Order of Merit (receiving byes into third round)===
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=33
+\| {{flagicon\|AUT}} \[\[Mensur Suljović\]\]
+\| {{flagicon\|LVA}} \[\[Madars Razma\]\]
+\| {{flagicon\|ENG}} \[\[Adrian Lewis\]\]
+\| {{flagicon\|NIR}} \[\[Josh Rock\]\]
+\| {{flagicon\|AUS}} \[\[Simon Whitlock\]\]
+\| {{flagicon\|IRE}} \[\[William O'Connor (darts player)\|William O'Connor\]\]
+\| {{flagicon\|ENG}} \[\[Martin Lukeman\]\]
+\| {{flagicon\|NED}} \[\[Martijn Kleermaker\]\]
+\| {{flagicon\|ENG}} \[\[Andrew Gilding\]\] '''''(champion)'''''
+\| {{flagicon\|IRE}} \[\[Keane Barry\]\]
+\| {{flagicon\|ENG}} \[\[Ryan Joyce\]\]
+\| {{flagicon\|ENG}} \[\[Ian White (darts player)\|Ian White\]\]
+\| {{flagicon\|ENG}} \[\[Ritchie Edhouse\]\]
+\| {{flagicon\|ENG}} \[\[Ryan Meikle\]\]
+\| {{flagicon\|NED}} \[\[Jermaine Wattimena\]\]
+\| {{flagicon\|ENG}} \[\[Luke Woodhouse\]\]
+\| {{flagicon\|ENG}} \[\[Ricky Evans (darts player)\|Ricky Evans\]\]
+\| {{flagicon\|ENG}} \[\[Jamie Hughes (darts player)\|Jamie Hughes\]\]
+\| {{flagicon\|GER}} \[\[Florian Hempel\]\]
+\| {{flagicon\|ENG}} \[\[Steve Beaton\]\]
+\| {{flagicon\|AUT}} \[\[Rowby-John Rodriguez\]\]
+\| {{flagicon\|BEL}} \[\[Mike De Decker\]\]
+\| {{flagicon\|HRV}} \[\[Boris Krčmar\]\]
+\| {{flagicon\|LTU}} \[\[Darius Labanauskas\]\]
+\| {{flagicon\|WAL}} \[\[Jim Williams (darts player)\|Jim Williams\]\]
+\| {{flagicon\|ENG}} \[\[Scott Williams (darts player)\|Scott Williams\]\]
+\| {{flagicon\|WAL}} \[\[Lewy Williams\]\]
+\| {{flagicon\|IRE}} \[\[Steve Lennon\]\]
+\| {{flagicon\|ZAF}} \[\[Devon Petersen\]\]
+\| {{flagicon\|CZE}} \[\[Adam Gawlas\]\] ''(semi-finals)''
+\| {{flagicon\|ENG}} \[\[Joe Murnan\]\]
+\| {{flagicon\|CAN}} \[\[Jeff Smith (darts player)\|Jeff Smith\]\]
+}}
+}}
+
+===Number 65–96 on the PDC Order of Merit (receiving byes into second round)===
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=65
+\| {{flagicon\|CAN}} \[\[Matt Campbell (darts player)\|Matt Campbell\]\]
+\| {{flagicon\|NED}} \[\[Danny Jansen\]\]
+\| {{flagicon\|SCO}} \[\[Cameron Menzies\]\]
+\| {{flagicon\|NIR}} \[\[Nathan Rafferty\]\]
+\| {{flagicon\|NIR}} \[\[Mickey Mansell\]\]
+\| {{flagicon\|IRE}} \[\[John O'Shea (darts player)\|John O'Shea\]\]
+\| {{flagicon\|ENG}} \[\[Scott Waites\]\]
+\| {{flagicon\|BEL}} \[\[Mario Vandenbogaerde\]\]
+\| {{flagicon\|NED}} \[\[Kevin Doets\]\]
+\| {{flagicon\|ENG}} \[\[Ted Evetts\]\]
+\| {{flagicon\|NED}} \[\[Jimmy Hendriks\]\]
+\| {{flagicon\|GER}} \[\[Ricardo Pietreczko\]\]
+\| {{flagicon\|ESP}} \[\[José Justicia\]\]
+\| {{flagicon\|WAL}} \[\[Richie Burnett\]\]
+\| {{flagicon\|POL}} \[\[Krzysztof Kciuk\]\]
+\| {{flagicon\|ENG}} \[\[Connor Scutt\]\]
+\| {{flagicon\|BEL}} \[\[Brian Raman\]\]
+\| {{flagicon\|ENG}} \[\[Bradley Brooks\]\]
+\| {{flagicon\|ENG}} \[\[James Wilson (darts player)\|James Wilson\]\]
+\| {{flagicon\|POL}} \[\[Radek Szagański\]\]
+\| {{flagicon\|AUT}} \[\[Rusty-Jake Rodriguez\]\]
+\| {{flagicon\|ENG}} Shaun Wilkinson
+\| {{flagicon\|ENG}} \[\[George Killington\]\]
+\| {{flagicon\|NED}} Luc Peters
+\| {{flagicon\|ESP}} \[\[Tony Martinez (darts player)\|Tony Martinez\]\]
+\| {{flagicon\|SCO}} \[\[Ross Montgomery\]\]
+\| {{flagicon\|NED}} Damian Mol
+\| {{flagicon\|SCO}} Jamie Clark
+\| {{flagicon\|USA}} \[\[Jules van Dongen\]\]
+\| {{flagicon\|NIR}} \[\[Kevin Burness\]\]
+\| {{flagicon\|NED}} \[\[Richard Veenstra\]\]
+\| {{flagicon\|ENG}} \[\[Keegan Brown\]\]
+}}
+}}
+
+===Number 97–128 on the PDC Order of Merit (starting in first round)===
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=97
+\| {{flagicon\|ENG}} \[\[Darren Webster\]\] ''(third round)''
+\| {{flagicon\|ENG}} Nick Fullwell ''(first round)''
+\| {{flagicon\|IRL}} \[\[Dylan Slevin\]\] ''(fourth round)''
+\| {{flagicon\|NED}} \[\[Niels Zonneveld\]\] ''(third round)''
+\| {{flagicon\|DEN}} \[\[Vladimir Andersen\]\] ''(first round)''
+\| {{flagicon\|NED}} \[\[Maik Kuivenhoven\]\] ''(first round)''
+\| {{flagicon\|ENG}} \[\[Arron Monk\]\] ''(second round)''
+\| {{flagicon\|ENG}} \[\[Graham Usher (darts player)\|Graham Usher\]\] ''(third round)''
+\| {{flagicon\|NED}} \[\[Jeffrey Sparidaans\]\] ''(first round)''
+\| {{flagicon\|NED}} \[\[Gian van Veen\]\] ''(third round)''
+\| {{flagicon\|ENG}} \[\[Stephen Burton (darts player)\|Stephen Burton\]\] ''(second round)''
+\| {{flagicon\|BEL}} \[\[Robbie Knops\]\] ''(third round)''
+\| {{flagicon\|NED}} \[\[Jeffrey de Zwaan\]\] ''(sixth round)''
+\| {{flagicon\|ENG}} \[\[Josh Payne (darts player)\|Josh Payne\]\] ''(first round)''
+\| {{flagicon\|NED}} \[\[Geert Nentjes\]\] ''(second round)''
+\| {{flagicon\|GER}} \[\[Pascal Rupprecht\]\] ''(first round)''
+\| {{flagicon\|WAL}} \[\[Robert Owen (darts player)\|Robert Owen\]\] ''(first round)''
+\| {{flagicon\|ENG}} \[\[Adam Warner\]\] ''(second round)''
+\| {{flagicon\|WAL}} \[\[Nick Kenny (darts player)\|Nick Kenny\]\] ''(second round)''
+\| {{flagicon\|NED}} \[\[Jurjen van der Velde\]\] ''(third round)''
+\| {{flagicon\|GER}} \[\[Daniel Klose\]\] ''(second round)''
+\| {{flagicon\|ENG}} \[\[Graham Hall (darts player)\|Graham Hall\]\] ''(second round)''
+\| {{flagicon\|ENG}} \[\[Adam Smith-Neale\]\] ''(first round)''
+\| {{flagicon\|BEL}} \[\[Ronny Huybrechts\]\] ''(second round)''
+\| {{flagicon\|CZE}} \[\[Karel Sedláček\]\] ''(fifth round)''
+\| {{flagicon\|ENG}} \[\[Lee Evans (darts player)\|Lee Evans\]\] ''(first round)''
+\| {{flagicon\|NED}} \[\[Owen Roelofs\]\] ''(third round)''
+\| {{flagicon\|NED}} \[\[Danny van Trijp\]\] ''(first round)''
+\| ~~{{flagicon\|AUS}} \[\[Corey Cadby\]\]~~
+\| {{flagicon\|WAL}} \[\[Callum Goffin\]\] ''(first round)''
+\| {{flagicon\|FRA}} \[\[Jacques Labre\]\] ''(first round)''
+\| ~~{{flagicon\|PHI}} \[\[Christian Perez (darts player)\|Christian Perez\]\]~~
+}}
+}}
+
+===PDC Development Tour qualifiers (starting in first round)===
+The top 8 ranked players from the 2022 Development Tour Order of Merit who didn't have a Tour Card for the 2023 season qualified for the first round.{{cite web \|title=UK Open Finals \|url=https://www.pdpa.co.uk/events/uk-open-finals-2/ \|website=Professional Darts Players Association \|access-date=2023-01-20 \|archive-url=https://web.archive.org/web/20230120183926/https://www.pdpa.co.uk/events/uk-open-finals-2/ \|archive-date=2023-01-20 \|url-status=dead}}
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=1
+\| {{flagicon\|SCO}} \[\[Nathan Girvan\]\] ''(first round)''
+\| {{flagicon\|POL}} \[\[Sebastian Białecki\]\] ''(first round)''
+\| {{flagicon\|IRL}} \[\[Conor Heneghan\]\] ''(third round)''
+\| {{flagicon\|ENG}} \[\[Jarred Cole\]\] ''(first round)''
+\| {{flagicon\|NED}} \[\[Jitse Van der Wal\]\] ''(second round)''
+\| {{flagicon\|ENG}} \[\[Joshua Richardson\]\] ''(first round)''
+\| {{flagicon\|ENG}} \[\[Christopher Holt\]\] ''(first round)''
+\| {{flagicon\|ENG}} \[\[Dom Taylor\]\] ''(first round)''
+
+}}
+}}
+
+===PDC Challenge Tour qualifiers (starting in first round)===
+The top 8 ranked players from the 2022 Challenge Tour Order of Merit who didn't have a Tour Card for the 2023 season qualified for the first round.
+
+{{columns-list\|colwidth=18em\|
+{{ordered list\|start=1
+\| {{flagicon\|FRA}} \[\[Thibault Tricole\]\] ''(first round)''
+\| ~~{{flagicon\|ENG}} \[\[David Pallett\]\]~~
+\| {{flagicon\|NED}} \[\[Christian Kist\]\] ''(first round)''
+\| {{flagicon\|BEL}} \[\[Kenny Neyens\]\] ''(first round)''
+\| {{flagicon\|SCO}} \[\[Jim McEwan\]\] ''(second round)''
+\| {{flagicon\|ENG}} \[\[Andy Jenkins\]\] ''(first round)''
+\| {{flagicon\|IRL}} \[\[Michael Flynn (darts player)\|Michael Flynn\]\] ''(second round)''
+\| {{flagicon\|NED}} \[\[Jelle Klaasen\]\] ''(third round)''
+\| {{flagicon\|GER}} \[\[Lukas Wenig\]\] ''(first round)''
+}}
+}}
+
+===Amateur qualifiers (starting in first round)===
+The winners of qualifiers organised by Rileys Sports Bars, held through January and February 2023, qualified for the first round.{{cite news \|last=Allen \|first=Dave \|date=20 January 2023 \|title=2023 Rileys Amateur Qualifiers set to begin this weekend \|url=https://www.pdc.tv/news/2023/01/20/2023-rileys-amateur-qualifiers-set-begin-weekend \|url-status=dead \|archive-url=https://web.archive.org/web/20231129020736/https://www.pdc.tv/news/2023/01/20/2023-rileys-amateur-qualifiers-set-begin-weekend \|archive-date=29 November 2023 \|access-date=20 January 2023 \|work=\[\[Professional Darts Corporation\|PDC\]\]}} Entry to these tournaments was open to all players who had not qualified via another method, regardless of PDC Membership status.
+
+{{columns-list\|colwidth=18em\|
+\\* {{flagicon\|ENG}} \[\[Thomas Banks (darts player)\|Thomas Banks\]\] (\[\[Harlow\]\]) ''(fourth round)''
+\\* {{flagicon\|ENG}} \[\[Brett Claydon\]\] (\[\[Norwich\]\]) ''(first round)''
+\\* {{flagicon\|ENG}} \[\[Gary Davey\]\] (\[\[Liverpool\]\]) ''(second round)''
+\\* {{flagicon\|ENG}} \[\[Noel Grant (darts player)\|Noel Grant\]\] (\[\[Coventry\]\]) ''(first round)''
+\\* {{flagicon\|ENG}} \[\[Lewis Gurney\]\] (\[\[Chester\]\]) ''(third round)''
+\\* {{flagicon\|ENG}} \[\[Harry Lane (darts player)\|Harry Lane\]\] (\[\[Victoria, London\]\]) ''(first round)''
+\\* {{flagicon\|USA}} \[\[Danny Lauby\]\] (\[\[Coventry\]\]) ''(first round)''
+\\* {{flagicon\|ENG}} \[\[Daniel Lee (darts player)\|Daniel Lee\]\] (\[\[Solihull\]\]) ''(first round)''
+\\* {{flagicon\|ENG}} \[\[Luke Littler\]\] (\[\[Chorlton-cum-Hardy\]\]) ''(fourth round)''
+\\* {{flagicon\|ENG}} \[\[Callum Loose\]\] (\[\[Chorlton-cum-Hardy\]\]) ''(first round)''
+\\* {{flagicon\|ENG}} \[\[Jim Moston\]\] (\[\[Liverpool\]\]) ''(second round)''
+\\* {{flagicon\|ENG}} \[\[Darryl Pilgrim\]\] (\[\[Victoria, London\]\]) ''(first round)''
+\\* {{flagicon\|ENG}} \[\[Dan Read\]\] (\[\[South Benfleet\]\]) ''(third round)''
+\\* {{flagicon\|ENG}} \[\[James Richardson (darts player)\|James Richardson\]\] (\[\[Chester\]\]) ''(second round)''
+\\* {{flagicon\|ENG}} \[\[Stuart White (darts player)\|Stuart White\]\] (\[\[Victoria, London\]\]) ''(first round)''
+\\* {{flagicon\|ENG}} \[\[Jonathan Wynn\]\] (\[\[Norwich\]\]) ''(first round)''
+}}
+{{notelist}}
+
+==Draw==
+
+===Friday 3 March===
+
+====First round (best of eleven legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+\|-
+\|{{PDCFlag\|Luke Littler\|txt=(Q)\|avg=93.94\|b=1}}
+\|align=center\| '''6'''–0
+\|{{PDCFlag\|Nick Fullwell\|avg=75.16}}
+\|
+\|{{PDCFlag\|Jelle Klaasen\|txt=(CT)\|avg=92.62\|b=1}}
+\|align=center\| '''6'''–2
+\|{{PDCFlag\|Josh Payne\|avg=91.59}}
+\|-
+\|{{PDCFlag\|Gian van Veen\|avg=100.15\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Robert Owen\|avg=84.60}}
+\|
+\|{{PDCFlag\|James Richardson\|txt=(Q)\|avg=93.24\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Thibault Tricole\|txt=(CT)\|avg=90.96}}
+\|-
+\|{{PDCFlag\|Lukas Wenig\|txt=(CT)\|avg=88.62}}
+\|align=center\| 3–'''6'''
+\|{{PDCFlag\|Jeffrey de Zwaan\|avg=94.04\|b=1}}
+\|
+\|{{PDCFlag\|Sebastian Bialecki\|txt=(DT)\|avg=79.59}}
+\|align=center\| 4–'''6'''
+\|{{PDCFlag\|Joshua Richardson\|txt=(DT)\|avg=82.70\|b=1}}
+\|-
+\|{{PDCFlag\|Jurjen van der Velde\|avg=96.69\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Brett Claydon\|txt=(Q)\|avg=96.72}}
+\|
+\|{{PDCFlag\|Geert Nentjes\|avg=95.48\|b=1}}
+\|align=center\| '''6'''–5
+\|{{PDCFlag\|Christian Kist\|txt=(CT)\|avg=97.02}}
+\|-
+\|{{PDCFlag\|Arron Monk\|avg=84.72\|b=1}}
+\|align=center\| '''6'''–5
+\|{{PDCFlag\|Vladimir Andersen\|avg=81.37}}
+\|
+\|{{PDCFlag\|Dan Read\|txt=(Q)\|avg=84.53\|b=1}}
+\|align=center\| '''6'''–5
+\|{{PDCFlag\|Callum Loose\|txt=(Q)\|avg=77.68}}
+\|-
+\|{{PDCFlag\|Conor Heneghan\|txt=(DT)\|avg=93.12\|b=1}}
+\|align=center\| '''6'''–2
+\|{{PDCFlag\|Daniel Lee\|txt=(Q)\|avg=89.43}}
+\|
+\|{{PDCFlag\|Graham Hall\|avg=86.19\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Jeffrey Sparidaans\|avg=79.30}}
+\|-
+\|{{PDCFlag\|Jacques Labre\|avg=89.90}}
+\|align=center\| 3–'''6'''
+\|{{PDCFlag\|Daniel Klose\|avg=87.70\|b=1}}
+\|
+\|{{PDCFlag\|Karel Sedlacek\|avg=91.82\|b=1}}
+\|align=center\| '''6'''–2
+\|{{PDCFlag\|Harry Lane\|txt=(Q)\|avg=88.19}}
+\|-
+\|{{PDCFlag\|Andy Jenkins\|txt=(CT)\|avg=87.61}}
+\|align=center\| 2–'''6'''
+\|{{PDCFlag\|Adam Warner\|avg=91.62\|b=1}}
+\|
+\|{{PDCFlag\|Noel Grant\|txt=(Q)\|avg=82.91}}
+\|align=center\| 4–'''6'''
+\|{{PDCFlag\|Graham Usher\|avg=89.83\|b=1}}
+\|-
+\|{{PDCFlag\|Nathan Girvan\|txt=(DT)\|avg=85.53}}
+\|align=center\| 2–'''6'''
+\|{{PDCFlag\|Niels Zonneveld\|avg=96.37\|b=1}}
+\|
+\|{{PDCFlag\|Michael Flynn\|txt=(CT)\|avg=90.45\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Jonathan Wynn\|txt=(Q)\|avg=84.09}}
+\|-
+\|{{PDCFlag\|Callum Goffin\|avg=80.91}}
+\|align=center\| 2–'''6'''
+\|{{PDCFlag\|Robbie Knops\|avg=82.83\|b=1}}
+\|
+\|{{PDCFlag\|Pascal Rupprecht\|avg=93.16}}
+\|align=center\| 5–'''6'''
+\|{{PDCFlag\|Nick Kenny\|avg=86.97\|b=1}}
+\|-
+\|{{PDCFlag\|Jarred Cole\|txt=(DT)\|avg=80.56}}
+\|align=center\| 5–'''6'''
+\|{{PDCFlag\|Jitse Van der Wal\|txt=(DT)\|avg=83.21\|b=1}}
+\|
+\|{{PDCFlag\|Jim McEwan\|txt=(CT)\|avg=92.87\|b=1}}
+\|align=center\| '''6'''–1
+\|{{PDCFlag\|Danny Lauby\|txt=(Q)\|avg=88.97}}
+\|-
+\|{{PDCFlag\|Jim Moston\|txt=(Q)\|b=1\|avg=88.59}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Kenny Neyens\|txt=(CT)\|avg=81.94}}
+\|
+\|{{PDCFlag\|Dylan Slevin\|avg=94.93\|b=1}}
+\|align=center\| '''6'''–0
+\|{{PDCFlag\|Maik Kuivenhoven\|avg=73.17}}
+\|-
+\|{{PDCFlag\|Gary Davey\|txt=(Q)\|avg=94.47\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Lee Evans\|avg=85.95}}
+\|
+\|{{PDCFlag\|Danny van Trijp\|avg=92.59}}
+\|align=center\| 3–'''6'''
+\|{{PDCFlag\|Christopher Holt\|txt=(DT)\|avg=82.64\|b=1}}
+\|-
+\|{{PDCFlag\|Dom Taylor\|txt=(DT)\|avg=90.48}}
+\|align=center\| 4–'''6'''
+\|{{PDCFlag\|Darren Webster\|avg=87.52\|b=1}}
+\|
+\|{{PDCFlag\|Lewis Gurney\|txt=(Q)\|avg=91.04\|b=1}}
+\|align=center\| '''6'''–5
+\|{{PDCFlag\|Darryl Pilgrim\|txt=(Q)\|avg=102.14}}
+\|-
+\|{{PDCFlag\|Stuart White\|txt=(Q)\|avg=80.54}}
+\|align=center\| 3–'''6'''
+\|{{PDCFlag\|Owen Roelofs\|avg=87.44\|b=1}}
+\|
+\|{{PDCFlag\|Stephen Burton\|avg=83.71\|b=1}}
+\|align=center\| '''6'''–5
+\|{{PDCFlag\|Adam Smith-Neale\|avg=83.17}}
+\|-
+\|{{PDCFlag\|Ronny Huybrechts\|b=1\|avg=}}
+\|Colspan=2\| '''bye'''
+\|
+\|{{PDCFlag\|Thomas Banks\|b=1\|txt=(Q)\|avg=}}
+\|Colspan=2\| '''bye'''
+\|-
+\|}
+
+====Second round (best of eleven legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+\|-
+\|{{PDCFlag\|Danny Jansen\|avg=84.75\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Bradley Brooks\|avg=82.76}}
+\|
+\|{{PDCFlag\|Connor Scutt\|avg=91.51\|b=1}}
+\|align=center\| '''6'''–3
+\|{{PDCFlag\|Jimmy Hendriks\|avg=94.38}}
+\|-
+\|{{PDCFlag\|James Richardson\|txt=(Q)\|avg=81.98}}
+\|align=center\| 2–'''6'''
+\|{{PDCFlag\|Richie Burnett\|avg=92.09\|b=1}}
+\|
+\|{{PDCFlag\|Keegan Brown\|avg=92.48}}
+\|align=center\| 3–'''6'''
+\|{{PDCFlag\|Niels Zonneveld\|avg=98.42\|b=1}}
+\|-
+\|{{PDCFlag\|Jules van Dongen\|avg=85.92}}
+\|align=center\| 4–'''6'''
+\|{{PDCFlag\|Kevin Doets\|avg=89.72\|b=1}}
+\|
+\|{{PDCFlag\|Rusty-Jake Rodriguez\|avg=88.03}}
+\|align=center\| 2–'''6'''
+\|{{PDCFlag\|Luke Littler\|txt=(Q)\|avg=96.69\|b=1}}
+\|-
+\|{{PDCFlag\|Matt Campbell\|avg=77.82\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Christopher Holt\|avg=77.08}}
+\|
+\|{{PDCFlag\|Daniel Klose\|avg=91.79}}
+\|align=center\| 3–'''6'''
+\|{{PDCFlag\|Mario Vandenbogaerde\|avg=96.18\|b=1}}
+\|-
+\|{{PDCFlag\|Jose Justicia\|avg=99.04}}
+\|align=center\| 4–'''6'''
+\|{{PDCFlag\|Mickey Mansell\|avg=95.09\|b=1}}
+\|
+\|{{PDCFlag\|Cameron Menzies\|avg=99.08\|b=1}}
+\|align=center\| '''6'''–2
+\|{{PDCFlag\|Jim Moston\|txt=(Q)\|avg=89.70}}
+\|-
+\|{{PDCFlag\|Ted Evetts\|avg=88.79\|b=1}}
+\|align=center\| '''6'''–2
+\|{{PDCFlag\|Jim McEwan\|avg=79.27}}
+\|
+\|{{PDCFlag\|Lewis Gurney\|txt=(Q)\|avg=85.47\|b=1}}
+\|align=center\| '''6'''–5
+\|{{PDCFlag\|Stephen Burton\|avg=86.91}}
+\|-
+\|{{PDCFlag\|Luc Peters\|avg=65.66}}
+\|align=center\| 0–'''6'''
+\|{{PDCFlag\|James Wilson\|avg=77.08\|b=1}}
+\|
+\|{{PDCFlag\|Damian Mol\|avg=83.98\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Gary Davey\|txt=(Q)\|avg=79.15}}
+\|-
+\|{{PDCFlag\|Dan Read\|txt=(Q)\|avg=90.84\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Brian Raman\|avg=92.46}}
+\|
+\|{{PDCFlag\|Joshua Richardson\|avg=81.43}}
+\|align=center\| 3–'''6'''
+\|{{PDCFlag\|Owen Roelofs\|avg=91.79\|b=1}}
+\|-
+\|{{PDCFlag\|Richard Veenstra\|avg=104.02\|b=1}}
+\|align=center\| '''6'''–1
+\|{{PDCFlag\|Jamie Clark\|avg=88.85}}
+\|
+\|{{PDCFlag\|Darren Webster\|avg=92.51\|b=1}}
+\|align=center\| '''6'''–5
+\|{{PDCFlag\|Tony Martinez\|avg=89.49}}
+\|-
+\|{{PDCFlag\|Conor Heneghan\|avg=87.22\|b=1}}
+\|align=center\| '''6'''–5
+\|{{PDCFlag\|Nick Kenny\|avg=94.48}}
+\|
+\|{{PDCFlag\|Graham Hall\|avg=83.31}}
+\|align=center\| 3–'''6'''
+\|{{PDCFlag\|Thomas Banks\|txt=(Q)\|avg=85.34\|b=1}}
+\|-
+\|{{PDCFlag\|Kevin Burness\|avg=91.85}}
+\|align=center\| 2–'''6'''
+\|{{PDCFlag\|Nathan Rafferty\|avg=93.34\|b=1}}
+\|
+\|{{PDCFlag\|Graham Usher\|avg=93.55\|b=1}}
+\|align=center\| '''6'''–5
+\|{{PDCFlag\|John O'Shea\|avg=83.95}}
+\|-
+\|{{PDCFlag\|Jeffrey de Zwaan\|avg=90.78\|b=1}}
+\|align=center\| '''6'''–3
+\|{{PDCFlag\|Geert Nentjes\|avg=90.45}}
+\|
+\|{{PDCFlag\|Jelle Klaasen\|avg=94.54\|b=1}}
+\|align=center\| '''6'''–1
+\|{{PDCFlag\|Ricardo Pietreczko\|avg=76.89}}
+\|-
+\|{{PDCFlag\|Radek Szaganski\|avg=86.92\|b=1}}
+\|align=center\| '''6'''–3
+\|{{PDCFlag\|Krzysztof Kciuk\|avg=84.61}}
+\|
+\|{{PDCFlag\|Gian Van Veen\|avg=100.67\|b=1}}
+\|align=center\| '''6'''–5
+\|{{PDCFlag\|Scott Waites\|avg=89.80}}
+\|-
+\|{{PDCFlag\|Jurjen van der Velde\|avg=91.65\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Ronny Huybrechts\|avg=93.91}}
+\|
+\|{{PDCFlag\|Michael Flynn\|avg=98.29}}
+\|align=center\| 1–'''6'''
+\|{{PDCFlag\|Karel Sedlacek\|avg=107.56\|b=1}}
+\|-
+\|{{PDCFlag\|Ross Montgomery\|avg=86.55\|b=1}}
+\|align=center\| '''6'''–5
+\|{{PDCFlag\|Adam Warner\|avg=80.59}}
+\|
+\|{{PDCFlag\|Dylan Slevin\|avg=93.64\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Shaun Wilkinson\|avg=84.18}}
+\|-
+\|{{PDCFlag\|Jitse Van der Wal\|avg=69.51}}
+\|align=center\| 1–'''6'''
+\|{{PDCFlag\|George Killington\|avg=81.91\|b=1}}
+\|
+\|{{PDCFlag\|Arron Monk\|avg=87.77}}
+\|align=center\| 0–'''6'''
+\|{{PDCFlag\|Robbie Knops\|avg=94.93\|b=1}}
+\|-
+\|}
+
+====Third round (best of eleven legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=40\| Score
+! width=230\|Player
+\|-
+\|{{PDCFlag\|Adrian Lewis\|avg=96.97\|b=1}}
+\|align=center\| '''6'''–0
+\|{{PDCFlag\|Joe Murnan\|avg=87.10}}
+\|
+\|{{PDCFlag\|Josh Rock\|avg=90.51}}
+\|align=center\| 2–'''6'''
+\|{{PDCFlag\|Luke Woodhouse\|b=1\|avg=103.30}}
+\|-
+\|{{PDCFlag\|Ross Montgomery\|avg=90.71}}
+\|align=center\| 3–'''6'''
+\|{{PDCFlag\|Simon Whitlock\|avg=89.63\|b=1}}
+\|
+\|{{PDCFlag\|Florian Hempel\|avg=89.98\|b=1}}
+\|align=center\| '''6'''–3
+\|{{PDCFlag\|Jamie Hughes\|avg=89.70}}
+\|-
+\|{{PDCFlag\|Boris Krcmar\|avg=89.34}}
+\|align=center\| 4–'''6'''
+\|{{PDCFlag\|Jermaine Wattimena\|avg=89.92\|b=1}}
+\|
+\|{{PDCFlag\|Steve Beaton\|b=1\|avg=88.00}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Connor Scutt\|avg=88.03}}
+\|-
+\|{{PDCFlag\|Scott Williams\|avg=90.09}}
+\|align=center\| 5–'''6'''
+\|{{PDCFlag\|Jelle Klaasen\|avg=98.27\|b=1}}
+\|
+\|{{PDCFlag\|William O'Connor\|avg=99.91\|b=1}}
+\|align=center\| '''6'''–2
+\|{{PDCFlag\|Devon Petersen\|avg=90.34}}
+\|-
+\|{{PDCFlag\|Lewy Williams\|avg=85.29}}
+\|align=center\| 1–'''6'''
+\|{{PDCFlag\|Danny Jansen\|avg=96.31\|b=1}}
+\|
+\|{{PDCFlag\|Kevin Doets\|avg=90.19\|b=1}}
+\|align=center\| '''6'''–3
+\|{{PDCFlag\|flag=POL\|Radek Szaganski\|avg=84.24}}
+\|-
+\|{{PDCFlag\|Mario Vandenbogaerde\|avg=99.02}}
+\|align=center\| 4–'''6'''
+\|{{PDCFlag\|Adam Gawlas\|avg=97.65\|b=1}}
+\|
+\|{{PDCFlag\|Luke Littler\|txt=(Q)\|avg=93.57\|b=1}}
+\|align=center\| '''6'''–5
+\|{{PDCFlag\|Ritchie Edhouse\|avg=90.38}}
+\|-
+\|{{PDCFlag\|Ryan Joyce\|avg=90.85}}
+\|align=center\| 5–'''6'''
+\|{{PDCFlag\|Mike De Decker\|avg=96.47\|b=1}}
+\|
+\|{{PDCFlag\|Cameron Menzies\|avg=94.24}}
+\|align=center\| 2–'''6'''
+\|{{PDCFlag\|Ian White\|avg=98.58\|b=1}}
+\|-
+\|{{PDCFlag\|Jim Williams\|avg=102.36\|b=1}}
+\|align=center\| '''6'''–3
+\|{{PDCFlag\|Gian Van Veen\|avg=101.68}}
+\|
+\|{{PDCFlag\|Dylan Slevin\|avg=84.35\|b=1}}
+\|align=center\| '''6'''–2
+\|{{PDCFlag\|Robbie Knops\|avg=75.00}}
+\|-
+\|{{PDCFlag\|Martijn Kleermaker\|avg=93.02\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Steve Lennon\|avg=91.10}}
+\|
+\|{{PDCFlag\|Martin Lukeman\|avg=90.14\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|Dan Read\|txt=(Q)\|avg=86.46}}
+\|-
+\|{{PDCFlag\|Madars Razma\|avg=90.05}}
+\|align=center\| 5–'''6'''
+\|{{PDCFlag\|George Killington\|avg=84.19\|b=1}}
+\|
+\|{{PDCFlag\|Richie Burnett\|avg=93.05\|b=1}}
+\|align=center\| '''6'''–1
+\|{{PDCFlag\|Jurjen Van der Velde\|avg=66.44}}
+\|-
+\|{{PDCFlag\|Mensur Suljovic\|avg=89.82\|b=1}}
+\|align=center\| '''6'''–3
+\|{{PDCFlag\|Mickey Mansell\|avg=79.10}}
+\|
+\|{{PDCFlag\|Keane Barry\|avg=87.91\|b=1}}
+\|align=center\| '''6'''–3
+\|{{PDCFlag\|Damian Mol\|avg=84.08}}
+\|-
+\|{{PDCFlag\|Jeff Smith\|avg=90.39}}
+\|align=center\| 1–'''6'''
+\|{{PDCFlag\|Matt Campbell\|avg=92.44\|b=1}}
+\|
+\|{{PDCFlag\|Karel Sedlacek\|avg=86.28\|b=1}}
+\|align=center\| '''6'''–1
+\|{{PDCFlag\|Lewis Gurney\|txt=(Q)\|avg=82.74}}
+\|-
+\|{{PDCFlag\|Ryan Meikle\|avg=86.98}}
+\|align=center\| 5–'''6'''
+\|{{PDCFlag\|Nathan Rafferty\|avg=91.62\|b=1}}
+\|
+\|{{PDCFlag\|Andrew Gilding\|avg=94.75\|b=1}}
+\|align=center\| '''6'''–2
+\|{{PDCFlag\|Darren Webster\|avg=92.53}}
+\|-
+\|{{PDCFlag\|Niels Zonneveld\|avg=90.29}}
+\|align=center\| 3–'''6'''
+\|{{PDCFlag\|Darius Labanauskas\|avg=87.55\|b=1}}
+\|
+\|{{PDCFlag\|Ted Evetts\|avg=90.79\|b=1}}
+\|align=center\| '''6'''–3
+\|{{PDCFlag\|Owen Roelofs\|avg=87.28}}
+\|-
+\|{{PDCFlag\|Richard Veenstra\|avg=93.79}}
+\|align=center\| 2–'''6'''
+\|{{PDCFlag\|Rowby-John Rodriguez\|avg=92.42\|b=1}}
+\|
+\|{{PDCFlag\|Ricky Evans\|avg=89.61\|b=1}}
+\|align=center\| '''6'''–5
+\|{{PDCFlag\|Graham Usher\|avg=92.48}}
+\|-
+\|{{PDCFlag\|Jeffrey De Zwaan\|avg=87.30\|b=1}}
+\|align=center\| '''6'''–4
+\|{{PDCFlag\|James Wilson\|avg=86.81}}
+\|
+\|{{PDCFlag\|Thomas Banks\|txt=(Q)\|avg=81.35\|b=1}}
+\|align=center\| '''6'''–2
+\|{{PDCFlag\|Conor Heneghan\|avg=76.94}}
+\|-
+\|}
+
+====Fourth round (best of nineteen legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+\|-
+\|{{PDCFlag\|Darius Labanauskas\|avg=90.36}}
+\|align=center\| {{nowrap\|1=8 – '''10'''}}
+\|{{PDCFlag\|Jose de Sousa\|avg=91.36\|b=1}}
+\|
+\|{{PDCFlag\|Luke Woodhouse\|avg=102.83\|b=1}}
+\|align=center\| '''10''' – 2
+\|{{PDCFlag\|Jelle Klaasen\|avg=93.32}}
+\|-
+\|{{PDCFlag\|George Killington\|avg=96.70}}
+\|align=center\| 6 – '''10'''
+\|{{PDCFlag\|Martijn Kleermaker\|avg=93.72\|b=1}}
+\|
+\|{{PDCFlag\|Mensur Suljovic\|avg=93.03}}
+\|align=center\| 4 – '''10'''
+\|{{PDCFlag\|Karel Sedlacek\|avg=93.69\|b=1}}
+\|-
+\|{{PDCFlag\|Adam Gawlas\|avg=97.00\|b=1}}
+\|align=center\| '''10''' – 8
+\|{{PDCFlag\|Luke Littler\|txt=(Q)\|avg=100.20}}
+\|
+\|{{PDCFlag\|James Wade\|avg=96.41}}
+\|align=center\| {{nowrap\|1=8 – '''10'''}}
+\|{{PDCFlag\|Gary Anderson\|avg=104.88\|b=1}}
+\|-
+\|{{PDCFlag\|Matt Campbell\|avg=92.22}}
+\|align=center\| 4 – '''10'''
+\|{{PDCFlag\|Adrian Lewis\|avg=102.61\|b=1}}
+\|
+\|{{PDCFlag\|Michael van Gerwen\|avg=98.14\|b=1}}
+\|align=center\| '''10''' – 8
+\|{{PDCFlag\|Dave Chisnall\|avg=94.65}}
+\|-
+\|{{PDCFlag\|William O'Connor\|avg=97.20\|b=1}}
+\|align=center\| '''10''' – 1
+\|{{PDCFlag\|Jermaine Wattimena\|avg=89.50}}
+\|
+\|{{PDCFlag\|Gerwyn Price\|avg=103.40\|b=1}}
+\|align=center\| '''10''' – 3
+\|{{PDCFlag\|Thomas Banks\|txt=(Q)\|avg=90.75}}
+\|-
+\|{{PDCFlag\|Luke Humphries\|avg=95.34\|b=1}}
+\|align=center\| '''10''' – 9
+\|{{PDCFlag\|Damon Heta\|avg=94.73}}
+\|
+\|{{PDCFlag\|Krzysztof Ratajski\|avg=98.49}}
+\|align=center\| 8 – '''10'''
+\|{{PDCFlag\|Dirk van Duijvenbode\|avg=92.93\|b=1}}
+\|-
+\|{{PDCFlag\|Raymond van Barneveld\|avg=92.10}}
+\|align=center\| 9 – '''10'''
+\|{{PDCFlag\|Rob Cross\|avg=99.23\|b=1}}
+\|
+\|{{PDCFlag\|Jeffrey de Zwaan\|avg=90.96\|b=1}}
+\|align=center\| '''10''' – 9
+\|{{PDCFlag\|Danny Jansen\|avg=86.44}}
+\|-
+\|{{PDCFlag\|Mervyn King\|avg=90.41\|b=1}}
+\|align=center\| '''10''' – 7
+\|{{PDCFlag\|Keane Barry\|avg=92.43}}
+\|
+\|{{PDCFlag\|Nathan Rafferty\|avg=90.68}}
+\|align=center\| 8 – '''10'''
+\|{{PDCFlag\|Ted Evetts\|avg=89.15\|b=1}}
+\|-
+\|{{PDCFlag\|Martin Schindler\|avg=95.80\|b=1}}
+\|align=center\| '''10''' – 7
+\|{{PDCFlag\|Simon Whitlock\|avg=92.53}}
+\|
+\|{{PDCFlag\|Kim Huybrechts\|avg=86.55\|b=1}}
+\|align=center\| '''10''' – 8
+\|{{PDCFlag\|Mike De Decker\|avg=87.15}}
+\|-
+\|{{PDCFlag\|Dylan Slevin\|avg=87.94}}
+\|align=center\| 7 – '''10'''
+\|{{PDCFlag\|Joe Cullen\|avg=97.11\|b=1}}
+\|
+\|{{PDCFlag\|Danny Noppert\|avg=99.89\|b=1}}
+\|align=center\| '''10''' – 8
+\|{{PDCFlag\|Jim Williams\|avg=99.85}}
+\|-
+\|{{PDCFlag\|Callan Rydz\|avg=99.01\|b=1}}
+\|align=center\| '''10''' – 7
+\|{{PDCFlag\|Daryl Gurney\|avg=91.32}}
+\|
+\|{{PDCFlag\|Dimitri Van den Bergh\|avg=99.75\|b=1}}
+\|align=center\| '''10''' – 5
+\|{{PDCFlag\|Gabriel Clemens\|avg=97.38}}
+\|-
+\|{{PDCFlag\|Kevin Doets\|avg=91.89\|b=1}}
+\|align=center\| '''10''' – 9
+\|{{PDCFlag\|Martin Lukeman\|avg=91.81}}
+\|
+\|{{PDCFlag\|Richie Burnett\|avg=79.95\|b=1}}
+\|align=center\| '''10''' – 9
+\|{{PDCFlag\|Florian Hempel\|avg=82.57}}
+\|-
+\|{{PDCFlag\|Rowby-John Rodriguez\|avg=80.34}}
+\|align=center\| 4 – '''10'''
+\|{{PDCFlag\|Steve Beaton\|avg=87.79\|b=1}}
+\|
+\|{{PDCFlag\|Vincent van der Voort\|avg=94.85}}
+\|align=center\| 9 – '''10'''
+\|{{PDCFlag\|Brendan Dolan\|avg=92.79\|b=1}}
+\|-
+\|{{PDCFlag\|Michael Smith\|avg=101.19\|b=1}}
+\|align=center\| '''10''' – 4
+\|{{PDCFlag\|Ian White\|avg=93.38}}
+\|
+\|{{PDCFlag\|Stephen Bunting\|avg=92.92}}
+\|align=center\| 9 – '''10'''
+\|{{PDCFlag\|Peter Wright\|avg=96.44\|b=1}}
+\|-
+\|{{PDCFlag\|Alan Soutar\|avg=96.37}}
+\|align=center\| 9 – '''10'''
+\|{{PDCFlag\|Nathan Aspinall\|avg=99.65\|b=1}}
+\|
+\|{{PDCFlag\|Ryan Searle\|avg=94.76}}
+\|align=center\| 6 – '''10'''
+\|{{PDCFlag\|Chris Dobey\|avg=102.19\|b=1}}
+\|-
+\|{{PDCFlag\|Ricky Evans\|avg=89.38}}
+\|align=center\| 5 – '''10'''
+\|{{PDCFlag\|Andrew Gilding\|avg=99.68\|b=1}}
+\|
+\|{{PDCFlag\|Ross Smith\|avg=96.76}}
+\|align=center\| 9 – '''10'''
+\|{{PDCFlag\|Jonny Clayton\|avg=94.79\|b=1}}
+\|-
+\|}
+
+===Saturday 4 March===
+
+====Fifth round (best of nineteen legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+\|-
+\|{{PDCFlag\|Michael Smith\|avg=96.37}}
+\|align=center\|{{Nowrap\|9 – '''10'''}}
+\|{{PDCFlag\|Luke Humphries\|avg=99.66\|b=1}}
+\|
+\|{{PDCFlag\|Kim Huybrechts\|avg=86.87}}
+\|align=center\|{{Nowrap\| 2 – '''10'''}}
+\|{{PDCFlag\|Gary Anderson\|avg=93.54\|b=1}}
+\|-
+\|{{PDCFlag\|William O'Connor\|avg=100.85\|b=1}}
+\|align=center\| '''10''' – 9
+\|{{PDCFlag\|Danny Noppert\|avg=99.21}}
+\|
+\|{{PDCFlag\|Richie Burnett\|avg=87.98\|b=1}}
+\|align=center\| '''10''' – 9
+\|{{PDCFlag\|Ted Evetts\|avg=87.77}}
+\|-
+\|{{PDCFlag\|Gerwyn Price\|avg=101.49}}
+\|align=center\| 8 – '''10'''
+\|{{PDCFlag\|Jeffrey de Zwaan\|avg=105.20\|b=1}}
+\|
+\|{{PDCFlag\|Peter Wright\|avg=92.03\|b=1}}
+\|align=center\| '''10''' – 8
+\|{{PDCFlag\|Callan Rydz\|avg=93.11}}
+\|-
+\|{{PDCFlag\|Joe Cullen\|avg=95.35\|b=1}}
+\|align=center\| '''10''' – 5
+\|{{PDCFlag\|Karel Sedlacek\|avg=92.06}}
+\|
+\|{{PDCFlag\|Chris Dobey\|avg=96.10}}
+\|align=center\| 6 – '''10'''
+\|{{PDCFlag\|Brendan Dolan\|avg=94.83\|b=1}}
+\|-
+\|{{PDCFlag\|Adrian Lewis\|avg=96.29}}
+\|align=center\| 5 – '''10'''
+\|{{PDCFlag\|Martin Schindler\|avg=101.24\|b=1}}
+\|
+\|{{PDCFlag\|Jonny Clayton\|avg=96.60\|b=1}}
+\|align=center\| '''10''' – 3
+\|{{PDCFlag\|Jose de Sousa\|avg=93.72}}
+\|-
+\|{{PDCFlag\|Steve Beaton\|avg=87.34}}
+\|align=center\| 3 – '''10'''
+\|{{PDCFlag\|Rob Cross\|avg=101.54\|b=1}}
+\|
+\|{{PDCFlag\|Adam Gawlas\|avg=87.24\|b=1}}
+\|align=center\| '''10''' – 8
+\|{{PDCFlag\|Kevin Doets\|avg=84.46}}
+\|-
+\|{{PDCFlag\|Dirk van Duijvenbode\|avg=98.04}}
+\|align=center\| 8 – '''10'''
+\|{{PDCFlag\|Nathan Aspinall\|avg=95.32\|b=1}}
+\|
+\|{{PDCFlag\|Mervyn King\|avg=92.01}}
+\|align=center\| 8 – '''10'''
+\|{{PDCFlag\|Dimitri Van den Bergh\|avg=95.24\|b=1}}
+\|-
+\|{{PDCFlag\|Luke Woodhouse\|avg=91.89}}
+\|align=center\| 5 – '''10'''
+\|{{PDCFlag\|Andrew Gilding\|avg=90.89\|b=1}}
+\|
+\|{{PDCFlag\|Martijn Kleermaker\|avg=90.91}}
+\|align=center\| 6 – '''10'''
+\|{{PDCFlag\|Michael van Gerwen\|avg=98.15\|b=1}}
+\|-
+\|}
+
+====Sixth round (best of nineteen legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+! width=10\|
+! width=230\|Player
+! width=50\| Score
+! width=230\|Player
+\|-
+\|{{PDCFlag\|Michael van Gerwen\|avg=103.98\|b=1}}
+\|align=center\| {{nowrap\|'''10''' – 4}}
+\|{{PDCFlag\|Luke Humphries\|avg=97.05}}
+\|
+\|{{PDCFlag\|Peter Wright\|avg=94.89}}
+\|align=center\| 8 – '''10'''
+\|{{PDCFlag\|Richie Burnett\|avg=86.96\|b=1}}
+\|-
+\|{{PDCFlag\|Jonny Clayton\|avg=94.47}}
+\|align=center\| 8 – '''10'''
+\|{{PDCFlag\|Martin Schindler\|avg=94.42\|b=1}}
+\|
+\|{{PDCFlag\|Jeffrey De Zwaan\|avg=95.42}}
+\|align=center\| 7 – '''10'''
+\|{{PDCFlag\|Rob Cross\|avg=95.76\|b=1}}
+\|-
+\|{{PDCFlag\|Gary Anderson\|avg=99.23}}
+\|align=center\| 8 – '''10'''
+\|{{PDCFlag\|Dimitri van den Bergh\|avg=97.45\|b=1}}
+\|
+\|{{PDCFlag\|Brendan Dolan\|avg=87.49}}
+\|align=center\|{{Nowrap\| 8 – '''10'''}}
+\|{{PDCFlag\|Andrew Gilding\|avg=88.82\|b=1}}
+\|-
+\|{{PDCFlag\|William O'Connor\|avg=96.65}}
+\|align=center\| 3 – '''10'''
+\|{{PDCFlag\|Adam Gawlas\|avg=100.17\|b=1}}
+\|
+\|{{PDCFlag\|Nathan Aspinall\|avg=93.42\|b=1}}
+\|align=center\| '''10''' – 2
+\|{{PDCFlag\|Joe Cullen\|avg=87.16}}
+\|-
+\|}
+
+===Sunday 5 March===
+
+====Quarter-finals (best of nineteen legs)====
+{\| class="wikitable"
+\|\- style="font-size:10pt;font-weight:bold"
+! width=230\|Player
+! Score
+! width=230\|Player
+\|-
+\|{{PDCFlag\|Andrew Gilding\|avg=93.90\|b=1}}
+\|align=center\| '''10''' – 4
+\|{{PDCFlag\|Martin Schindler\|avg=87.87}}
+\|-
+\|{{PDCFlag\|Michael van Gerwen\|avg=99.62\|b=1}}
+\|align=center\| '''10''' – 6
+\|{{PDCFlag\|Nathan Aspinall\|avg=98.16}}
+\|-
+\|{{PDCFlag\|Rob Cross\|avg=92.17}}
+\|align=center\| 8 – '''10'''
+\|{{PDCFlag\|Adam Gawlas\|avg=96.54\|b=1}}
+\|-
+\|{{PDCFlag\|Richie Burnett\|avg=83.85}}
+\|align=center\| 2 – '''10'''
+\|{{PDCFlag\|Dimitri van den Bergh\|avg=93.75\|b=1}}
+\|}
+
+====Semi-finals and Final====
+{{4TeamBracket
+\| RD1='''Semi-finals'''
+
+''(best of 21 legs)''
+\| RD2='''Final'''
+
+''(best of 21 legs)''
+\|team-width=180
+\| RD1-seed1 =
+\| RD1-team1 = {{PDCFlag\|Adam Gawlas\|avg=85.90}}
+\| RD1-score1= 6
+\| RD1-seed2 =
+\| RD1-team2 = {{PDCFlag\|Andrew Gilding\|avg=95.86\|b=1}}
+\| RD1-score2= '''11'''
+\| RD1-seed3 =
+\| RD1-team3 = {{PDCFlag\|Dimitri van den Bergh\|avg=89.63}}
+\| RD1-score3= 6
+\| RD1-seed4 =
+\| RD1-team4 = {{PDCFlag\|Michael van Gerwen\|avg=94.47\|b=1}}
+\| RD1-score4= '''11'''
+\| RD2-seed1 =
+\| RD2-team1 = {{PDCFlag\|Andrew Gilding\|avg=95.46\|b=1}}
+\| RD2-score1= '''11'''
+\| RD2-seed2 =
+\| RD2-team2 = {{PDCFlag\|Michael van Gerwen\|avg=96.74}}
+\| RD2-score2= 10
+}}
+
+==References==
+{{reflist}}
+
+{{UK Open Darts}}
+{{2023 in PDC darts}}
+
+\[\[Category:UK Open\]\]
+\[\[Category:2023 in darts\|UK Open\]\]
+\[\[Category:2023 in English sport\|UK Open\]\]
+\[\[Category:March 2023 sports events in the United Kingdom\|UK Open\]\]
+\[\[Category:Minehead\]\]
+\[\[Category:Sports competitions in Somerset\]\]
+\[\[Category:2020s in Somerset\]\]

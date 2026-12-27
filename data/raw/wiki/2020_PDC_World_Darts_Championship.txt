@@ -1,0 +1,2931 @@
+{{short description\|27th edition of the PDC's World Championship event}}
+{{Use dmy dates\|date=January 2020}}
+{{Infobox individual darts tournament
+\|tournament\_name = 2019/20 William Hill World Darts Championship
+\|image =
+\|dates = 13 December 2019 –
+
+1 January 2020
+\|venue = \[\[Alexandra Palace\]\]
+\|location = London, England
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Set (darts)\|Sets\]\]
+
+Final – first to 7 sets
+\|prize\_fund = £2,500,000
+\|winners\_share = £500,000
+\|winner = '''{{flagathlete\|\[\[Peter Wright (darts player)\|Peter Wright\]\]\|SCO}}'''
+\|prev = \[\[2019 PDC World Darts Championship\|2019\]\]
+\|next = \[\[2021 PDC World Darts Championship\|2021\]\]
+\|high\_checkout = {{ubl\|'''170'''\|\[\[Gary Anderson (darts player)\|Gary Anderson\]\]\|\[\[Steve Beaton\]\]\|\[\[Glen Durrant\]\]\|\[\[Ricky Evans (darts player)\|Ricky Evans\]\]\|\[\[Ben Robb\]\]\|\[\[Ryan Searle (darts player)\|Ryan Searle\]\]\|\[\[Michael van Gerwen\]\]\|\[\[Peter Wright (darts player)\|Peter Wright\]\]}}
+}}
+\[\[File:Peter Wright Darts Actueel 2022 (2).jpg\|thumb\|Seventh seed \[\[Peter Wright (darts player)\|Peter Wright\]\] won the World Championship for the first time in his career.\]\]
+\[\[File:Michael van Gerwen, 2017 (cropped).jpg\|right\|thumb\|\[\[Michael van Gerwen\]\], the number one seed and reigning champion, reached the fifth World Championship final of his career.\]\]
+
+The '''2020 PDC World Darts Championship''' (known for sponsorship reasons as the '''2019/20 William Hill World Darts Championship''') was the twenty-seventh \[\[PDC World Darts Championship\|World Championship\]\] organised by the \[\[Professional Darts Corporation\]\] since it \[\[Split in darts\|separated\]\] from the \[\[British Darts Organisation\]\]. The event took place at \[\[Alexandra Palace\]\] in London from 13 December 2019 to 1 January 2020.{{cite web \|last1=Phillips \|first1=Josh \|date=10 July 2019 \|title=World Championship Ticket Sale Windows Confirmed \|url=https://www.pdc.tv/news/2019/07/10/world-championship-ticket-sale-windows-confirmed \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|access-date=10 July 2019 \|archive-url=https://web.archive.org/web/20190710130404/https://www.pdc.tv/news/2019/07/10/world-championship-ticket-sale-windows-confirmed \|archive-date=10 July 2019 \|url-status=dead }}
+
+\[\[Michael van Gerwen\]\] was the defending champion, after defeating \[\[Michael Smith (darts player)\|Michael Smith\]\] 7–3 in the \[\[2019 PDC World Darts Championship\|2019 final\]\].
+
+\[\[Raymond van Barneveld\]\] announced his intention to retire from professional darts with this tournament, playing his planned last match in the first round against \[\[Darin Young\]\]. He subsequently reversed this decision after a year out.
+
+\[\[Fallon Sherrock\]\] became the first female player to win a match at a PDC World Championship, beating \[\[Ted Evetts\]\] 3–2 in the first round. She then went on to beat \[\[Mensur Suljović\]\] 3–1 in the second round, before losing 2–4 to \[\[Chris Dobey\]\].
+
+\[\[Peter Wright (darts player)\|Peter Wright\]\] won his first World Championship, beating Van Gerwen 7–3 in the final.
+
+==Format==
+All matches were played as single in, double out; requiring the players to score 501 points to win a \[\[Leg (darts)\|leg\]\], finishing on either a double or the \[\[bullseye (target)\|bullseye\]\]. Matches were played to \[\[Set (darts)\|set\]\] format, with each set being the best of five legs (first to three). For all rounds except the first, the final set had to be won by two clear legs, unless the set score went to 5–5, in which case a deciding leg would be played with the players \[\[Glossary of darts#Diddle\|throwing for the bull\]\] to decide who threw first.
+
+The matches got longer as the tournament progressed:
+\*First round: Best of five sets (no tie-break)
+\*Second round: Best of five sets
+\*Third round: Best of seven sets
+\*Fourth round: Best of seven sets
+\*Quarter-finals: Best of nine sets
+\*Semi-finals: Best of eleven sets
+\*Finals: Best of thirteen sets{{cite web \|title=William Hill World Championship \|url=https://www.pdc.tv/tournament/william-hill-world-championship \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=31 December 2019 \|archive-url=https://web.archive.org/web/20200102101634/https://www.pdc.tv/tournament/william-hill-world-championship \|archive-date=2 January 2020 \|url-status=live }}
+
+==Prize money==
+The prize money for the tournament was £2,500,000 in total – the same as in the previous year. The winner's share was £500,000.{{cite web \|last1=Allen \|first1=Dave \|title=Prize Money Soars Above £14m in 2019 \|url=https://www.pdc.tv/news/2019/01/09/prize-money-soars-above-ps14m-2019 \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|access-date=25 November 2019 \|archive-url=https://web.archive.org/web/20200102155302/https://www.pdc.tv/news/2019/01/09/prize-money-soars-above-ps14m-2019 \|archive-date=2 January 2020 \|url-status=dead }} A special prize of £100,000 was available to any player who hits two \[\[nine-dart finish\]\]es, a feat which has never previously been achieved at any World Championship.{{cite web \|last1=Allen \|first1=Dave \|title=£100,000 for TWO nine-darters at Ally Pally \|url=https://www.pdc.tv/news/2019/12/10/ps100000-two-nine-darters-ally-pally \|website=pdc.tv \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=10 December 2019 \|archive-url=https://web.archive.org/web/20191210172046/https://www.pdc.tv/news/2019/12/10/ps100000-two-nine-darters-ally-pally \|archive-date=10 December 2019 \|url-status=dead }}
+
+{\| class="wikitable"
+! colspan=2 \| Position (num. of players)
+! Prize money
+
+(Total: £2,500,000)
+\|-
+\|'''Winner'''
+\| align=center \| (1)
+\| align=center \| £500,000
+\|-
+\|'''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £200,000
+\|-
+\|'''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £100,000
+\|-
+\|'''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £50,000
+\|-
+\|'''Fourth round losers'''
+\| align=center \| (8)
+\| align=center \| £35,000
+\|-
+\|'''Third round losers'''
+\| align=center \| (16)
+\| align=center \| £25,000
+\|-
+\|'''Second round losers'''
+\| align=center \| (32)
+\| align=center \| £15,000
+\|-
+\|'''First round losers'''
+\| align=center \| (32)
+\| align=center \| £7,500
+\|-
+\|}
+
+==Qualification==
+
+===Qualifiers===
+The top 32 from the \[\[PDC Order of Merit\]\] began the competition in the second round. The 32 highest ranked players on the PDC Pro Tour Order of Merit (not already qualified) and 32 qualifiers from around the world, including two female players, began in the first round.{{cite web \|last1=PDC \|date=24 November 2019 \|title=Seeds and ProTour Qualifiers confirmed for World Championship \|url=https://www.pdc.tv/news/2019/11/24/seeds-and-protour-qualifiers-confirmed-world-championship \|archive-url=https://web.archive.org/web/20191211062135/https://www.pdc.tv/news/2019/11/24/seeds-and-protour-qualifiers-confirmed-world-championship \|url-status=dead \|archive-date=11 December 2019 \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|access-date=25 November 2019}}
+{{col-begin}}
+{{col-break}}
+'''Order of Merit'''
+
+''Second round (seeded)''
+\# {{nowrap\|{{flagicon\|NED}} \[\[Michael van Gerwen\]\] ''(runner-up)''}}
+\# {{flagicon\|ENG}} \[\[Rob Cross\]\] ''(second round)''
+\# {{flagicon\|WAL}} \[\[Gerwyn Price\]\] ''(semi-finals)''
+\# {{flagicon\|ENG}} \[\[Michael Smith (darts player)\|Michael Smith\]\] ''(second round)''
+\# {{flagicon\|SCO}} \[\[Gary Anderson (darts player)\|Gary Anderson\]\] ''(fourth round)''
+\# {{flagicon\|NIR}} \[\[Daryl Gurney\]\] ''(third round)''
+\# {{flagicon\|SCO}} '''\[\[Peter Wright (darts player)\|Peter Wright\]\] (champion)'''
+\# {{flagicon\|ENG}} \[\[James Wade\]\] ''(third round)''
+\# {{flagicon\|ENG}} \[\[Ian White (darts player)\|Ian White\]\] ''(second round)''
+\# {{flagicon\|ENG}} \[\[Dave Chisnall\]\] ''(third round)''
+\# {{flagicon\|AUT}} \[\[Mensur Suljović\]\] ''(second round)''
+\# {{flagicon\|ENG}} \[\[Nathan Aspinall\]\] ''(semi-finals)''
+\# {{flagicon\|ENG}} \[\[Adrian Lewis\]\] ''(fourth round)''
+\# {{flagicon\|AUS}} \[\[Simon Whitlock\]\] ''(fourth round)''
+\# {{flagicon\|ENG}} \[\[Joe Cullen (darts player)\|Joe Cullen\]\] ''(second round)''
+\# {{flagicon\|WAL}} \[\[Jonny Clayton\]\] ''(third round)''
+\# {{flagicon\|ENG}} \[\[Stephen Bunting\]\] ''(fourth round)''
+\# {{nowrap\|{{flagicon\|NED}} \[\[Jermaine Wattimena\]\] ''(second round)''}}
+\# {{flagicon\|ENG}} \[\[Mervyn King (darts player)\|Mervyn King\]\] ''(third round)''
+\# {{flagicon\|ENG}} \[\[Darren Webster\]\] ''(third round)''
+\# {{flagicon\|POL}} \[\[Krzysztof Ratajski\]\] ''(third round)''
+\# {{flagicon\|ENG}} \[\[Chris Dobey\]\] ''(fourth round)''
+\# {{flagicon\|NED}} \[\[Jeffrey de Zwaan\]\] ''(fourth round)''
+\# {{flagicon\|GER}} \[\[Max Hopp\]\] ''(third round)''
+\# {{flagicon\|ENG}} \[\[Steve Beaton\]\] ''(fourth round)''
+\# {{flagicon\|ENG}} \[\[Keegan Brown\]\] ''(second round)''
+\# {{flagicon\|ENG}} \[\[Glen Durrant\]\] ''(quarter-finals)''
+\# {{flagicon\|ENG}} \[\[Steve West (darts player)\|Steve West\]\] ''(second round)''
+\# {{nowrap\|{{flagicon\|BEL}} \[\[Dimitri Van den Bergh\]\] ''(quarter-finals)''}}
+\# {{flagicon\|SCO}} \[\[John Henderson (darts player)\|John Henderson\]\] ''(third round)''
+\# {{flagicon\|NED}} \[\[Danny Noppert\]\] ''(third round)''
+\# {{flagicon\|ENG}} \[\[Ricky Evans (darts player)\|Ricky Evans\]\] ''(third round)''
+{{col-break}}
+'''Pro Tour Order of Merit'''
+
+''First round''
+\# {{flagicon\|ENG}} \[\[Jamie Hughes (darts player)\|Jamie Hughes\]\] ''(first round)''
+\# {{flagicon\|POR}} \[\[José de Sousa\]\] ''(first round)''
+\# {{nowrap\|{{flagicon\|NED}} \[\[Vincent van der Voort\]\] ''(second round)''}}
+\# {{flagicon\|NIR}} \[\[Brendan Dolan\]\] ''(second round)''
+\# {{flagicon\|GER}} \[\[Gabriel Clemens\]\] ''(first round)''
+\# {{flagicon\|ENG}} \[\[Justin Pipe\]\] ''(second round)''
+\# {{flagicon\|IRL}} \[\[William O'Connor (darts player)\|William O'Connor\]\] ''(second round)''
+\# {{flagicon\|NED}} \[\[Ron Meulenkamp\]\] ''(second round)''
+\# {{flagicon\|ENG}} \[\[Harry Ward (darts player)\|Harry Ward\]\] ''(second round)''
+\# {{flagicon\|ENG}} \[\[Ross Smith (darts player)\|Ross Smith\]\] ''(first round)''
+\# {{flagicon\|AUS}} \[\[Kyle Anderson (darts player)\|Kyle Anderson\]\] ''(second round)''
+\# {{flagicon\|BEL}} \[\[Kim Huybrechts\]\] ''(fourth round)''
+\# {{flagicon\|ENG}} \[\[Ted Evetts\]\] ''(first round)''
+\# {{flagicon\|ENG}} \[\[Andy Boulton\]\] ''(first round)''
+\# {{flagicon\|ENG}} \[\[Ryan Joyce\]\] ''(first round)''
+\# {{nowrap\|{{flagicon\|NED}} \[\[Raymond van Barneveld\]\] ''(first round)''}}
+\# {{flagicon\|ENG}} \[\[Luke Humphries\]\] ''(quarter-finals)''
+\# {{nowrap\|{{flagicon\|LIT}} \[\[Darius Labanauskas\]\] ''(quarter-finals)''}}
+\# {{flagicon\|ENG}} \[\[Ryan Searle (darts player)\|Ryan Searle\]\] ''(third round)''
+\# {{flagicon\|ENG}} \[\[Arron Monk\]\] ''(first round)''
+\# {{flagicon\|ENG}} \[\[Ritchie Edhouse\]\] ''(second round)''
+\# {{flagicon\|ENG}} \[\[Mark McGeeney\]\] ''(second round)''
+\# {{flagicon\|ENG}} \[\[Josh Payne (darts player)\|Josh Payne\]\] ''(second round)''
+\# {{flagicon\|ESP}} \[\[Cristo Reyes\]\] ''(second round)''
+\# {{nowrap\|{{flagicon\|ENG}} \[\[James Richardson (darts player)\|James Richardson\]\] ''(second round)''}}
+\# {{flagicon\|NED}} \[\[Jelle Klaasen\]\] ''(second round)''
+\# {{flagicon\|ENG}} \[\[James Wilson (darts player)\|James Wilson\]\] ''(first round)''
+\# {{flagicon\|ENG}} \[\[Luke Woodhouse\]\] ''(third round)''
+\# {{flagicon\|IRL}} \[\[Steve Lennon\]\] ''(first round)''
+\# {{nowrap\|{{flagicon\|AUT}} \[\[Rowby-John Rodriguez\]\] ''(first round)''}}
+\# {{flagicon\|ENG}} \[\[Ryan Meikle\]\] ''(first round)''
+\# {{flagicon\|NIR}} \[\[Mickey Mansell\]\] ''(first round)''
+{{col-break}}
+'''International Qualifiers'''{{cite web\|title=William Hill World Championship – Event Information\|url=https://www.pdc.tv/tournament/william-hill-world-championship\|publisher=\[\[Professional Darts Corporation\|PDC\]\]\|access-date=3 September 2019\|archive-url=https://web.archive.org/web/20200102101634/https://www.pdc.tv/tournament/william-hill-world-championship\|archive-date=2 January 2020\|url-status=live}}
+
+''First round''
+\\* {{flagicon\|JPN}} \[\[Seigo Asada\]\] ''(third round)''
+\\* {{nowrap\|{{flagicon\|USA}} \[\[Danny Baggish\]\] ''(second round)''}}
+\\* {{flagicon\|IRL}} \[\[Keane Barry\]\] ''(first round)''
+\\* {{flagicon\|NIR}} \[\[Kevin Burness\]\] ''(first round)''
+\\* {{flagicon\|CAN}} \[\[Matt Campbell (darts player)\|Matt Campbell\]\] ''(first round)''
+\\* {{flagicon\|NED}} \[\[Jan Dekker\]\] ''(second round)''
+\\* {{flagicon\|ENG}} \[\[Matthew Edgar\]\] ''(first round)''
+\\* {{flagicon\|AUS}} \[\[Damon Heta\]\] ''(second round)''
+\\* {{flagicon\|PHI}} \[\[Lourence Ilagan\]\] ''(first round)''
+\\* {{PDCFlag\|Jose Justicia}} ''(second round)''
+\\* {{flagicon\|FIN}} \[\[Marko Kantele\]\] ''(first round)''
+\\* {{flagicon\|AUS}} \[\[Robbie King (darts player)\|Robbie King\]\] ''(first round)''
+\\* {{flagicon\|RUS}} \[\[Boris Koltsov\]\] ''(first round)''
+\\* {{flagicon\|IND}} \[\[Nitin Kumar\]\] ''(first round)''
+\\* {{flagicon\|GER}} \[\[Nico Kurz\]\] ''(third round)''
+\\* {{nowrap\|{{flagicon\|AUT}} \[\[Zoran Lerchbacher\]\] ''(second round)''}}
+\\* {{flagicon\|SIN}} \[\[Paul Lim\]\] ''(first round)''
+\\* {{flagicon\|PHI}} \[\[Noel Malicdem\]\] ''(second round)''
+\\* {{flagicon\|NED}} \[\[Geert Nentjes\]\] ''(first round)''
+\\* {{flagicon\|RSA}} \[\[Devon Petersen\]\] ''(first round)''
+\\* {{flagicon\|BRA}} \[\[Diogo Portela\]\] ''(first round)''
+\\* {{nowrap\|{{flagicon\|SVN}} \[\[Benjamin Pratnemer\]\] ''(first round)''}}
+\\* {{flagicon\|LAT}} \[\[Madars Razma\]\] ''(first round)''
+\\* {{flagicon\|NZL}} \[\[Ben Robb\]\] ''(first round)''
+\\* {{flagicon\|ENG}} \[\[Callan Rydz\]\] ''(second round)''
+\\* {{flagicon\|ENG}} \[\[Fallon Sherrock\]\] ''(third round)''
+\\* {{flagicon\|JPN}} \[\[Mikuru Suzuki\]\] ''(first round)''
+\\* {{flagicon\|IRE}} \[\[Ciarán Teehan\]\] ''(second round)''
+\\* {{nowrap\|{{flagicon\|NED}} \[\[Benito van de Pas\]\] ''(second round)''}}
+\\* {{flagicon\|JPN}} \[\[Yuki Yamada (darts player)\|Yuki Yamada\]\] ''(second round)''
+\\* {{flagicon\|USA}} \[\[Darin Young\]\] ''(second round)''
+\\* {{flagicon\|CHN}} \[\[Zong Xiao Chen\|Xiaochen Zong\]\] ''(first round)''
+{{col-end}}
+
+===Background===
+\[\[Michael van Gerwen\]\], the reigning champion from the \[\[2019 PDC World Darts Championship\|2019\]\] championship, who also won the \[\[2014 PDC World Darts Championship\|2014\]\] and \[\[2017 PDC World Darts Championship\|2017\]\] championship, was top of the two-year \[\[PDC Order of Merit\]\] and number one seed going into the tournament, having won six of the ten premier singles events held since the previous championship.{{cite web\|title=Seeds and ProTour Qualifiers confirmed for World Championship\|url=https://www.pdc.tv/news/2019/11/24/seeds-and-protour-qualifiers-confirmed-world-championship\|archive-url=https://web.archive.org/web/20191211062135/https://www.pdc.tv/news/2019/11/24/seeds-and-protour-qualifiers-confirmed-world-championship\|url-status=dead\|archive-date=11 December 2019\|publisher=\[\[Professional Darts Corporation\|PDC\]\]\|access-date=9 December 2018\|date=25 November 2018}} \[\[2018 PDC World Darts Championship\|2018 world champion\]\] and reigning \[\[2019 World Matchplay\|World Matchplay\]\] and \[\[2019 European Championship (darts)\|European\]\] champion \[\[Rob Cross\]\] took the second seeding. As well as Van Gerwen and Cross, two other previous PDC world champions qualified as seeds, two-time champions \[\[Gary Anderson (darts player)\|Gary Anderson\]\] (5th seed) and \[\[Adrian Lewis\]\] (13th seed). Three-time consecutive reigning \[\[BDO World Darts Championship\|BDO world darts champion\]\] \[\[Glen Durrant\]\] took the 27th seeding on his PDC debut. As well as Durrant, 17th seed \[\[Stephen Bunting\]\] and 25th seed \[\[Steve Beaton\]\] were also previous champions of the \[\[BDO World Darts Championship\]\].
+
+The top seeds below Van Gerwen and Cross were two-time \[\[Grand Slam of Darts\]\] winner \[\[Gerwyn Price\]\], \[\[2019 PDC World Darts Championship\|2019 World Championship\]\] runner-up \[\[Michael Smith (darts player)\|Michael Smith\]\], Gary Anderson, \[\[2018 Players Championship Finals\]\] winner \[\[Daryl Gurney\]\] and \[\[2019 German Darts Masters\]\] champion \[\[Peter Wright (darts player)\|Peter Wright\]\]. \[\[2019 UK Open\]\] champion \[\[Nathan Aspinall\]\] was the 12th seed.
+
+\[\[2019 Czech Darts Open\]\] champion \[\[Jamie Hughes (darts player)\|Jamie Hughes\]\], in his first year as a full PDC tour card holder, was the highest-ranked non-seed on the 2019 PDC Pro Tour Order of Merit. As well as Hughes, five other qualifiers from the Pro Tour made their PDC World Championship debuts; \[\[Harry Ward (darts player)\|Harry Ward\]\], \[\[Ritchie Edhouse\]\], \[\[Mark McGeeney\]\], \[\[Luke Woodhouse\]\] and \[\[Ryan Meikle\]\].{{cite web \|last1=Phillips \|first1=Josh \|title=Who are the Ally Pally debutants? \|url=https://www.pdc.tv/news/2019/12/10/who-are-ally-pally-debutants \|website=pdc.tv \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=10 December 2019 \|archive-url=https://web.archive.org/web/20191210172148/https://www.pdc.tv/news/2019/12/10/who-are-ally-pally-debutants \|archive-date=10 December 2019 \|url-status=dead }}
+
+\[\[2007 PDC World Darts Championship\|2007 PDC world champion\]\] \[\[Raymond van Barneveld\]\] qualified via the Pro Tour in his final year before retirement.{{cite news \|title=Darts: Raymond van Barneveld to retire after 2020 PDC World Championship \|url=https://www.bbc.co.uk/sport/darts/46261332 \|publisher=\[\[BBC\]\] \|date=19 November 2018 \|access-date=10 December 2019 \|archive-url=https://web.archive.org/web/20191210172022/https://www.bbc.co.uk/sport/darts/46261332 \|archive-date=10 December 2019 \|url-status=live }} Both Van Barneveld and fellow Dutchman \[\[Jelle Klaasen\]\] were former champions of the \[\[BDO World Darts Championship\]\] who qualified via the Pro Tour. Other players to qualify through the Pro Tour included \[\[2019 World Grand Prix (darts)\|2019 World Grand Prix\]\] semi-finalist \[\[Chris Dobey\]\], \[\[2019 PDC World Youth Championship\|2019 PDC World Youth Champion\]\] \[\[Luke Humphries\]\] and the \[\[2019 PDC World Cup of Darts\]\] finalists from Ireland, \[\[William O'Connor (darts player)\|William O'Connor\]\] and \[\[Steve Lennon\]\].
+
+The final group of 32 qualifiers was determined by a series of \[\[2019 PDC Pro Tour#World Championship International Qualifiers\|international qualifiers\]\] and secondary tours. \[\[2019 Brisbane Darts Masters\]\] champion \[\[Damon Heta\]\], the first player to win a \[\[World Series of Darts\]\] event in their own country,{{cite web \|title=Heta Shocks Cross to Claim Brisbane Title \|url=https://www.pdc.tv/news/2019/08/10/heta-shocks-cross-claim-brisbane-title \|website=pdc.tv \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=10 December 2019 \|archive-url=https://web.archive.org/web/20200102155407/https://www.pdc.tv/news/2019/08/10/heta-shocks-cross-claim-brisbane-title \|archive-date=2 January 2020 \|url-status=dead }} topped the \[\[2019 PDC Pro Tour#Dartplayers Australia (DPA) Pro Tour\|Dartplayers Australia\]\] rankings, while \[\[Keane Barry\]\] won the Tom Kirby Memorial Irish Matchplay to qualify, having already qualified to play in the Junior Darts Corporation World Championship final held during the tournament.{{cite web \|title=Keane Barry and Adam Gawlas make the JDC World Final \|url=http://www.juniordarts.com/index.php/news/291-keane-barry-and-adam-gawlas-make-the-jdc-world-final \|website=Junior Darts Corporation \|access-date=10 December 2019 \|archive-url=https://web.archive.org/web/20200102155301/http://www.juniordarts.com/index.php/news/291-keane-barry-and-adam-gawlas-make-the-jdc-world-final \|archive-date=2 January 2020 \|url-status=live }} Barry was the youngest player at the 2020 championships and the third youngest all-time.{{cite web \|last1=Allen \|first1=Dave \|title=Teenager Barry to become third youngest at World Championship \|url=https://www.pdc.tv/news/2019/12/06/teenager-barry-become-third-youngest-world-championship \|website=pdc.tv \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=10 December 2019 \|archive-url=https://web.archive.org/web/20191206174651/https://www.pdc.tv/news/2019/12/06/teenager-barry-become-third-youngest-world-championship \|archive-date=6 December 2019 \|url-status=dead }}
+
+Two qualifiers were held for female players. The UK & Ireland qualifier was won by \[\[Fallon Sherrock\]\], the \[\[2015 BDO World Darts Championship\|2015 BDO Women's World Championship\]\] runner-up,{{cite web \|last1=Gorton \|first1=Josh \|url=https://www.skysports.com/darts/news/12288/11870144/fallon-sherrock-becomes-final-player-to-qualify-for-world-championship \|title=Fallon Sherrock becomes final player to qualify for World Championship \|publisher=\[\[Sky Sports\]\] \|access-date=10 December 2019 \|archive-url=https://web.archive.org/web/20200102155421/https://www.skysports.com/darts/news/12288/11870144/fallon-sherrock-becomes-final-player-to-qualify-for-world-championship \|archive-date=2 January 2020 \|url-status=live }} while the Rest of the World Qualifier was won by \[\[Mikuru Suzuki\]\], the reigning women's champion from the \[\[2019 BDO World Darts Championship\]\].{{cite web \|title=PDC World Championship: Mikuru Suzuki qualifies for first time \|url=https://www.skysports.com/darts/news/12288/11862847/pdc-world-championship-mikuru-suzuki-qualifies-for-first-time \|publisher=\[\[Sky Sports\]\] \|access-date=10 December 2019 \|archive-url=https://web.archive.org/web/20200102155301/https://www.skysports.com/darts/news/12288/11862847/pdc-world-championship-mikuru-suzuki-qualifies-for-first-time \|archive-date=2 January 2020 \|url-status=live }} The final three places went to the three winners of a tournament between unqualified Tour Card holders, the winners being \[\[Benito van de Pas\]\], \[\[Kevin Burness\]\] and \[\[Matthew Edgar\]\].{{cite web \|last1=Murphy \|first1=Chris \|title=World Championship Tour Card Holder & UK/Ire Women's Qualifier \|url=https://www.pdc.tv/news/2019/11/25/world-championship-tour-card-holder-ukire-womens-qualifier \|website=pdc.tv \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=10 December 2019 \|archive-url=https://web.archive.org/web/20191210172021/https://www.pdc.tv/news/2019/11/25/world-championship-tour-card-holder-ukire-womens-qualifier \|archive-date=10 December 2019 \|url-status=dead }}
+
+Fifteen international qualifiers made their debuts; \[\[Danny Baggish\]\], Keane Barry, Matt Campbell, Damon Heta, \[\[José Justicia\]\], \[\[Robbie King (darts player)\|Robbie King\]\], \[\[Nico Kurz\]\], \[\[Benjamin Pratnemer\]\], \[\[Madars Razma\]\], \[\[Ben Robb\]\], \[\[Callan Rydz\]\], Fallon Sherrock, Mikuru Suzuki, \[\[Ciarán Teehan\]\] & \[\[Yuki Yamada (darts player)\|Yuki Yamada\]\]. Razma was the first Latvian ever to qualify for the PDC World Championship.
+
+==Summary==
+\[\[File:Raymond van Barneveld.jpg\|right\|thumb\|2007 champion \[\[Raymond van Barneveld\]\] (pictured in 2006) lost in the first round to Darin Young. He retired after the match, subsequently reversing the decision.\]\]
+The top quarter of the draw saw number one seed & reigning champion \[\[Michael van Gerwen\]\] easily reach the quarter-final, recovering from losing the first set to \[\[Jelle Klaasen\]\] in the second round to win,{{cite web\|title=Michael van Gerwen survives scare from Jelle Klaasen on PDC opening night\|url=https://www.theguardian.com/sport/2019/dec/13/pdc-world-darts-championship-michael-van-gerwen-survives-scare-jelle-klaasen\|publisher=\[\[The Guardian\]\]\|access-date=30 December 2019\|archive-url=https://web.archive.org/web/20191224125444/https://www.theguardian.com/sport/2019/dec/13/pdc-world-darts-championship-michael-van-gerwen-survives-scare-jelle-klaasen\|archive-date=24 December 2019\|url-status=live}} before consecutive 4–0 victories over \[\[Ricky Evans (darts player)\|Ricky Evans\]\]{{cite web \|title=PDC Darts: Michael van Gerwen booked his place in the fourth round with a win over Ricky Evans \|url=https://www.skysports.com/darts/news/12288/11893679/pdc-darts-michael-van-gerwen-booked-his-place-in-the-fourth-round-with-a-win-over-ricky-evans \|website=\[\[Sky Sports\]\] \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20200102155303/https://www.skysports.com/darts/news/12288/11893679/pdc-darts-michael-van-gerwen-booked-his-place-in-the-fourth-round-with-a-win-over-ricky-evans \|archive-date=2 January 2020 \|url-status=live }} and former \[\[BDO World Darts Championship\|BDO World Champion\]\] \[\[Stephen Bunting\]\].{{cite web \|last1=Prenderville \|first1=Paul \|title=Michael van Gerwen runs riot as Gary Anderson exits the World Darts Championship \|url=https://www.skysports.com/darts/news/12288/11896114/michael-van-gerwen-runs-riot-as-gary-anderson-exits-the-world-darts-championship \|website=\[\[Sky Sports\]\] \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191228053016/https://www.skysports.com/darts/news/12288/11896114/michael-van-gerwen-runs-riot-as-gary-anderson-exits-the-world-darts-championship \|archive-date=28 December 2019 \|url-status=live }} Lithuanian \[\[Darius Labanauskas\]\] reached the quarter-final stage for the first time, knocking out seeds including world number 9 \[\[Ian White (darts player)\|Ian White\]\] and former BDO Champion \[\[Steve Beaton\]\].{{cite web \|last1=Haigh \|first1=Phil \|title=Darius Labanauskas ready for 'good fight' with Michael van Gerwen at PDC World Darts Championship \|url=https://metro.co.uk/2019/12/29/darius-labanauskas-ready-good-fight-michael-van-gerwen-pdc-world-darts-championship-11973517/ \|website=\[\[Metro (British newspaper)\|Metro\]\] \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191230163532/https://metro.co.uk/2019/12/29/darius-labanauskas-ready-good-fight-michael-van-gerwen-pdc-world-darts-championship-11973517/ \|archive-date=30 December 2019 \|url-status=live }} In the quarter-final, Van Gerwen triumphed over Labanauskas, 5–2, to qualify for the semi-final for the seventh time in eight championships.{{cite web \|title=PDC Darts Championship: Michael van Gerwen and Gerwyn Price into semi-finals \|url=https://www.bbc.co.uk/sport/darts/50940902 \|website=\[\[BBC Sport\]\] \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191231213153/https://www.bbc.co.uk/sport/darts/50940902 \|archive-date=31 December 2019 \|url-status=live }}
+
+In the second quarter, fourth seed and 2019 runner-up \[\[Michael Smith (darts player)\|Michael Smith\]\] was eliminated in the second round following a 3–1 defeat to debutant \[\[Luke Woodhouse\]\].{{cite web \|title=PDC World Championship: Mikuru Suzuki loses 3-2, Luke Woodhouse beats Michael Smith \|url=https://www.bbc.co.uk/sport/darts/50801995 \|website=\[\[BBC Sport\]\] \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191231213151/https://www.bbc.co.uk/sport/darts/50801995 \|archive-date=31 December 2019 \|url-status=live }} Reigning UK Open champion \[\[Nathan Aspinall\]\] reached the quarter-final with wins over \[\[Krzysztof Ratajski\]\]{{cite web \|last1=Gill \|first1=Samuel \|title=Aspinall battles through against Ratajski in World Championship thriller \|url=https://dartsnews.com/aspinall-battles-through-against-ratajski-in-world-championship-thriller/ \|website=Darts News \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191230163536/https://dartsnews.com/aspinall-battles-through-against-ratajski-in-world-championship-thriller/ \|archive-date=30 December 2019 \|url-status=live }} and two-time World Champion \[\[Gary Anderson (darts player)\|Gary Anderson\]\], while two-time World Youth Champion \[\[Dimitri Van den Bergh\]\] defeated Woodhouse and two-time World Champion \[\[Adrian Lewis\]\]{{cite web \|last1=Phillips \|first1=Josh \|title=William Hill World Darts Championship Day 13 \|url=https://www.pdc.tv/news/2019/12/28/william-hill-world-darts-championship-day-13 \|archive-url=https://web.archive.org/web/20200913065252/https://www.pdc.tv/news/2019/12/28/william-hill-world-darts-championship-day-13 \|url-status=dead \|archive-date=13 September 2020 \|publisher=\[\[Professional Darts Corporation\]\]\|access-date=30 December 2019}} to also reach the quarter-final. In that quarter-final, Aspinall won 5–3 to reach his second semi-final in two attempts at the World Championship.
+
+In the third quarter, \[\[2018 PDC World Darts Championship\|2018 champion\]\] \[\[Rob Cross\]\] was an early exit, losing to \[\[Kim Huybrechts\]\] in the second round without winning a set.{{cite web \|last1=Prenderville \|first1=Paul \|title=PDC Darts: Rob Cross joins Raymond van Barneveld in early World Championship exit \|url=https://www.skysports.com/darts/news/12288/11887005/pdc-darts-rob-cross-joins-raymond-van-barneveld-in-early-world-championship-exit \|website=\[\[Sky Sports\]\] \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191230193454/https://www.skysports.com/darts/news/12288/11887005/pdc-darts-rob-cross-joins-raymond-van-barneveld-in-early-world-championship-exit \|archive-date=30 December 2019 \|url-status=live }} \[\[2007 PDC World Darts Championship\|2007 champion\]\] \[\[Raymond van Barneveld\]\] was another early faller, crashing out to American \[\[Darin Young\]\] 3–1 in the first round. Van Barneveld had planned to retire after this tournament, but after sitting out the 2020 season announced his intention to return for 2021.{{cite web \|last1=Philips \|first1=Josh \|title=Raymond van Barneveld to make comeback at Q School 2021 \|url=https://www.pdc.tv/news/2020/09/23/raymond-van-barneveld-make-comeback-q-school-2021 \|archive-url=https://web.archive.org/web/20201006141149/https://www.pdc.tv/news/2020/09/23/raymond-van-barneveld-make-comeback-q-school-2021 \|url-status=dead \|archive-date=6 October 2020 \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=23 September 2020}} Reigning World Youth Champion \[\[Luke Humphries\]\] came through a sudden-death leg against \[\[Jermaine Wattimena\]\] in the second round before defeating \[\[Nico Kurz\]\]{{cite web \|last1=Headd \|first1=Liam \|title=Luke storms into round four \|url=https://www.newburytoday.co.uk/news/home/28988/luke-storms-into-round-four.html \|website=Newbury Today \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191230143343/https://www.newburytoday.co.uk/news/home/28988/luke-storms-into-round-four.html \|archive-date=30 December 2019 \|url-status=live }} and Huybrechts to reach consecutive quarter-finals. \[\[2014 PDC World Darts Championship\|2014 runner-up\]\] \[\[Peter Wright (darts player)\|Peter Wright\]\] survived a match dart at bullseye to win a sudden-death leg against \[\[Noel Malicdem\]\]{{cite web \|title=PDC Darts Championship: Peter Wright beats Noel Malicdem in sudden death \|url=https://www.bbc.co.uk/sport/darts/50872849 \|website=\[\[BBC Sport\]\] \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191231213148/https://www.bbc.co.uk/sport/darts/50872849 \|archive-date=31 December 2019 \|url-status=live }} in the second round, before beating \[\[Seigo Asada\]\]{{cite web \|title=Peter Wright lights up PDC World Championship after power cut \|url=https://www.theguardian.com/sport/2019/dec/24/peter-wright-pdc-world-darts-championships-seigo-asada-power-cut-alexandra-palace-gary-anderson \|publisher=\[\[The Guardian\]\] \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191227113726/https://www.theguardian.com/sport/2019/dec/24/peter-wright-pdc-world-darts-championships-seigo-asada-power-cut-alexandra-palace-gary-anderson \|archive-date=27 December 2019 \|url-status=live }} and \[\[Jeffrey de Zwaan\]\] to reach the quarter-finals, where he triumphed 5–3 over Humphries to reach the semi-final for the first time since the \[\[2017 PDC World Darts Championship\|2017 tournament\]\].
+
+In the fourth quarter, \[\[Fallon Sherrock\]\] defeated \[\[Ted Evetts\]\] in the first round, becoming the first female player to win a match at the World Championships,{{cite web \|last1=Guy \|first1=Jack \|title=Fallon Sherrock makes history as first woman to win World Darts Championship match \|url=https://edition.cnn.com/2019/12/18/sport/fallon-sherrock-darts-scli-intl-spt-itl/index.html \|website=\[\[CNN\]\] \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191230163531/https://edition.cnn.com/2019/12/18/sport/fallon-sherrock-darts-scli-intl-spt-itl/index.html \|archive-date=30 December 2019 \|url-status=live }} before following that win with a 3–1 victory over 11th seed \[\[Mensur Suljović\]\] in the second round.{{cite web \|last1=Ramsay \|first1=George \|title=Fallon Sherrock wins second game at World Darts Championships, targets overall title \|url=https://edition.cnn.com/2019/12/22/sport/fallon-sherrock-darts-world-championship-gbr-spt-intl/index.html \|website=\[\[CNN\]\] \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191230163532/https://edition.cnn.com/2019/12/22/sport/fallon-sherrock-darts-world-championship-gbr-spt-intl/index.html \|archive-date=30 December 2019 \|url-status=live }} Sherrock's run, which PDC chairman \[\[Barry Hearn\]\] said could be the "dawn of a new era" for darts,{{cite web \|last1=Allen \|first1=Dave \|title=Global opportunity following Sherrock victory \|url=https://www.pdc.tv/news/2019/12/19/global-opportunity-following-sherrock-victory \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191222125835/https://www.pdc.tv/news/2019/12/19/global-opportunity-following-sherrock-victory \|archive-date=22 December 2019 \|url-status=dead }} was ended in the third round by \[\[Chris Dobey\]\].{{cite web \|last1=Burnton \|first1=Simon \|title=Fallon Sherrock's PDC world darts run ended by Chris Dobey \|url=https://www.theguardian.com/sport/2019/dec/27/fallon-sherrock-pdc-world-darts-run-ended-chris-dobey \|website=\[\[The Guardian\]\] \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191228014233/https://www.theguardian.com/sport/2019/dec/27/fallon-sherrock-pdc-world-darts-run-ended-chris-dobey \|archive-date=28 December 2019 \|url-status=live }} Third seed \[\[Gerwyn Price\]\] beat \[\[John Henderson (darts player)\|John Henderson\]\]{{cite web \|last1=Gill \|first1=Samuel \|title=Price produces brilliant display to defeat Henderson in straight sets \|url=https://dartsnews.com/price-produces-brilliant-display-to-defeat-henderson-in-straight-sets/ \|website=Darts News \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191230163534/https://dartsnews.com/price-produces-brilliant-display-to-defeat-henderson-in-straight-sets/ \|archive-date=30 December 2019 \|url-status=live }} and \[\[Simon Whitlock\]\] to reach his first World Championship quarter-final, while three-time reigning BDO World Champion \[\[Glen Durrant\]\] joined him in the quarter-final on his PDC debut with wins over sixth seed \[\[Daryl Gurney\]\]{{cite web \|title=PDC World Darts Championship: Gurney beaten by Durrant in third round \|url=https://www.bbc.co.uk/sport/darts/50926551 \|website=\[\[BBC Sport\]\] \|access-date=30 December 2019 \|archive-url=https://web.archive.org/web/20191231065434/https://www.bbc.co.uk/sport/darts/50926551 \|archive-date=31 December 2019 \|url-status=live }} and Dobey. In the quarter-final Price dominated Durrant, winning 5–1 to reach his first semi-final.
+
+The first of the semi-finals, between Price and Wright, was a bad-tempered affair. Wright won the first set against the darts, tapping his opponent on the arm and making comments to him as they went off for the break. Price levelled the match after the second set and celebrated exuberantly.{{cite web \|title=PDC World Championship: Gerwyn Price apologises for spat with Peter Wright \|url=https://www.bbc.co.uk/sport/darts/50954971 \|website=\[\[BBC Sport\]\] \|access-date=31 December 2019 \|archive-url=https://web.archive.org/web/20200101011123/https://www.bbc.co.uk/sport/darts/50954971 \|archive-date=1 January 2020 \|url-status=live }} Each player won two of the next four sets before Wright won three sets in a row to win the match and reach the second world championship final of his career.{{cite web \|last1=Phillips \|first1=Josh \|title=William Hill World Darts Championship Semi-finals \|url=https://www.pdc.tv/news/2019/12/30/william-hill-world-darts-championship-semi-finals \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=31 December 2019}}{{dead link\|date=February 2026\|bot=medic}}{{cbignore\|bot=medic}} There was no handshake between the two players after the match, and Price said on \[\[Twitter\]\] that he had thought Wright's actions after the first set were out of order; later apologizing for his remarks.
+
+In the second semi-final, between Van Gerwen and Aspinall, the reigning champion took the first set against the darts, before Aspinall levelled in the second. Van Gerwen broke again in the third set only for Aspinall to win the fourth set in a decider. Aspinall missed a dart to win the fifth set and Van Gerwen took the lead again, before winning the sixth set 3–0 to take a two-set lead in the match. Aspinall won the seventh set, but Van Gerwen took the next two to secure his place in the final against Wright, a repeat of the \[\[2014 PDC World Darts Championship\]\] final.
+
+In the final, held on \[\[New Year's Day\]\] 2020, Wright held the first set with a 3–2 win after Van Gerwen missed bullseye for a set-winning 170 checkout. Wright then took a two-set lead with a 3–1 set win, before Van Gerwen broke back in the third set with a 3–0 win, and won the fourth by 3–2. Wright regained the lead in the fifth and then took a 3–0 win in the sixth set to go back to two legs clear. Again, Van Gerwen broke back with a 3–1 in the seventh; but Wright quickly regained the advantage, winning the eight set 3–2. Wright went one away from the win with a 3–2 win in the ninth set. In the tenth set, Wright won the first leg. Van Gerwen missed double-12 for a perfect \[\[nine-dart finish\]\] in the second leg, but took the leg regardless. Wright won the third leg to throw for the match; and took out double-10 to win the world championship for the first time.{{cite web \|last=Oscroft \|first=Tim \|date=1 January 2020 \|title=Wright beats Van Gerwen to win his first PDC World Darts title \|url=https://www.bbc.co.uk/sport/live/darts/50870528 \|publisher=\[\[BBC Sport\]\] \|access-date=1 January 2020 \|archive-url=https://web.archive.org/web/20200101211014/https://www.bbc.co.uk/sport/live/darts/50870528 \|archive-date=1 January 2020 \|url-status=live}}
+
+==Schedule==
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Friday, 13 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;"
+\| 01 \|\| 1 \|\| {{nowrap\|1={{flagicon\|NED}} '''\[\[Jelle Klaasen\]\]'''}} \|\| '''3''' – 1 \|\| {{nowrap\|1=\[\[Kevin Burness\]\] {{flagicon\|NIR}}}} \|\| 2 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 02 \|\| 1 \|\| {{nowrap\|1={{flagicon\|BEL}} '''\[\[Kim Huybrechts\]\]'''}} \|\| '''3''' – 2 \|\| {{nowrap\|1=\[\[Geert Nentjes\]\] {{flagicon\|NED}}}} \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| 2 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 1
+\|\- style=text-align:center;"
+\| 03 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Luke Humphries\]\]'''}} \|\| '''3''' – 1 \|\| {{nowrap\|1=\[\[Devon Petersen\]\] {{flagicon\|RSA}}}} \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 04 \|\| 2 \|\| {{nowrap\|1={{flagicon\|NED}} '''\[\[Michael van Gerwen\]\]'''}} \|\| '''3''' – 1 \|\| {{nowrap\|1=\[\[Jelle Klaasen\]\] {{flagicon\|NED}}}} \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| {{N/A}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Saturday, 14 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;"
+\| 05 \|\| 1 \|\| {{nowrap\|1={{flagicon\|LTU}} '''\[\[Darius Labanauskas\]\]'''}} \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[Matthew Edgar\]\] {{flagicon\|ENG}}}} \|\| '''3''' – 0 \|\| '''3''' – 0 \|\| '''3''' – 2 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 06 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[Ryan Meikle\]\]}} \|\| 1 – '''3''' \|\| {{nowrap\|1='''\[\[Yuki Yamada (darts player)\|Yuki Yamada\]\]''' {{flagicon\|JPN}}}} \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 07 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Luke Woodhouse\]\]'''}} \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[Paul Lim\]\] {{flagicon\|SIN}}}} \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 08 \|\| 2 \|\| {{nowrap\|1={{flagicon\|NED}} \[\[Jermaine Wattimena\]\]}} \|\| 2 – '''3''' \|\| {{nowrap\|1='''\[\[Luke Humphries\]\]''' {{flagicon\|ENG}}}} \|\| '''3''' – 0 \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| 1 – '''3''' \|\| 5 – '''6'''
+\|\- style=text-align:center;"
+\| 09 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Mark McGeeney\]\]'''}} \|\| '''3''' – 1 \|\| \[\[Matt Campbell (darts player)\|Matt Campbell\]\] {{flagicon\|CAN}} \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| 1 – '''3''' \|\| '''3''' – 2 \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 10 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[Jamie Hughes (darts player)\|Jamie Hughes\]\]}} \|\| 2 – '''3''' \|\| {{nowrap\|1='''\[\[Zoran Lerchbacher\]\]''' {{flagicon\|AUT}}}} \|\| 2 – '''3''' \|\| '''3''' – 1 \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| 2 – '''3'''
+\|\- style=text-align:center;"
+\| 11 \|\| 1 \|\| {{nowrap\|1={{flagicon\|NED}} \[\[Raymond van Barneveld\]\]}} \|\| 1 – '''3''' \|\| {{nowrap\|1='''\[\[Darin Young\]\]''' {{flagicon\|USA}}}} \|\| 1 – '''3''' \|\| '''3''' – 0 \|\| 2 – '''3''' \|\| 2 – '''3''' \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 12 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[Rob Cross (darts player)\|Rob Cross\]\]}} \|\| 0 – '''3''' \|\| '''\[\[Kim Huybrechts\]\]''' {{flagicon\|BEL}} \|\| 1 – '''3''' \|\| 0 – '''3''' \|\| 1 – '''3''' \|\| {{N/A}} \|\| {{N/A}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Sunday, 15 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;"
+\| 13 \|\| 1 \|\| {{nowrap\|1={{flagicon\|AUS}} '''\[\[Kyle Anderson (darts player)\|Kyle Anderson\]\] '''}} \|\| '''3''' – 2 \|\| {{nowrap\|1=\[\[Zong Xiao Chen\|Xiaochen Zong\]\]}} {{flagicon\|CHN}} \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| '''3''' – 1
+\|\- style=text-align:center;"
+\| 14 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[Ross Smith (darts player)\|Ross Smith\]\]}} \|\| 0 – '''3''' \|\| {{nowrap\|1='''\[\[Ciarán Teehan\]\]''' {{flagicon\|IRL}}}} \|\| 2 – '''3''' \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 15 \|\| 1 \|\| {{nowrap\|1={{flagicon\|NIR}} '''\[\[Brendan Dolan\]\]'''}} \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[Nitin Kumar\]\] {{flagicon\|IND}}}} \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 16 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[Ian White (darts player)\|Ian White\]\]}} \|\| 1 – '''3''' \|\| {{nowrap\|1='''\[\[Darius Labanauskas\]\]''' {{flagicon\|LTU}}}} \|\| 2 – '''3''' \|\| '''3''' – 0 \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 17 \|\| 1 \|\| {{flagicon\|ENG}} \[\[Arron Monk\]\] \|\| 0 – '''3''' \|\| {{PDCFlagR\|Jose Justicia\|b=1}} \|\| 1 – '''3''' \|\| 2 – '''3''' \|\| 0 – '''3''' \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 18 \|\| 1 \|\| {{flagicon\|ENG}} \[\[Andy Boulton\]\] \|\| 2 – '''3''' \|\| '''\[\[Danny Baggish\]\]''' {{flagicon\|USA}} \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| 1 – '''3'''
+\|\- style=text-align:center;"
+\| 19 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[James Richardson (darts player)\|James Richardson\]\]'''}} \|\| '''3''' – 2 \|\| \[\[Mikuru Suzuki\]\] {{flagicon\|JPN}} \|\| '''3''' – 2 \|\| '''3''' – 0 \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 2
+\|\- style=text-align:center;"
+\| 20 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[Michael Smith (darts player)\|Michael Smith\]\]}} \|\| 1 – '''3''' \|\| '''\[\[Luke Woodhouse\]\]''' {{flagicon\|ENG}} \|\| 1 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| {{N/A}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Monday, 16 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;"
+\| 21 \|\| 1 \|\| {{flagicon\|IRL}} \[\[Steve Lennon\]\] \|\| 2 – '''3''' \|\| '''\[\[Callan Rydz\]\]''' {{flagicon\|ENG}} \|\| '''3''' – 0 \|\| 0 – '''3''' \|\| 0 – '''3''' \|\| '''3''' – 0 \|\| 2 – '''3'''
+\|\- style=text-align:center;"
+\| 22 \|\| 1 \|\| {{nowrap\|1={{flagicon\|IRL}} '''\[\[William O'Connor (darts player)\|William O'Connor\]\]'''}} \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[Marko Kantele\]\] {{flagicon\|FIN}}}} \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 23 \|\| 1 \|\| {{nowrap\|1={{flagicon\|NED}} '''\[\[Vincent van der Voort\]\]'''}} \|\| '''3''' – 0 \|\| \[\[Keane Barry\]\] {{flagicon\|IRL}} \|\| '''3''' – 2 \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 24 \|\| 2 \|\| {{nowrap\|1={{flagicon\|SCO}} '''\[\[Gary Anderson (darts player)\|Gary Anderson\]\]'''}} \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[Brendan Dolan\]\] {{flagicon\|NIR}}}} \|\| '''3''' – 0 \|\| '''3''' – 1 \|\| '''3''' – 0 \|\| {{N/A}} \|\| {{N/A}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Tuesday, 17 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;"
+\| 25 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Ryan Searle (darts player)\|Ryan Searle\]\]'''}} \|\| '''3''' – 2 \|\| {{nowrap\|1=\[\[Robbie King (darts player)\|Robbie King\]\] {{flagicon\|AUS}}}} \|\| 2 – '''3''' \|\| '''3''' – 1 \|\| 2 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 2
+\|\- style=text-align:center;"
+\| 26 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ESP}} '''\[\[Cristo Reyes\]\]'''}} \|\| '''3''' – 2 \|\| {{nowrap\|1=\[\[Lourence Ilagan\]\] {{flagicon\|PHI}}}} \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| '''3''' – 0
+\|\- style=text-align:center;"
+\| 27 \|\| 1 \|\| {{nowrap\|1={{flagicon\|AUT}} \[\[Rowby-John Rodriguez\]\]}} \|\| 0 – '''3''' \|\| {{nowrap\|1='''\[\[Noel Malicdem\]\]''' {{flagicon\|PHI}}}} \|\| 1 – '''3''' \|\| 2 – '''3''' \|\| 0 – '''3''' \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 28 \|\| 2 \|\| {{nowrap\|1={{flagicon\|POL}} '''\[\[Krzysztof Ratajski\]\]'''}} \|\| '''3''' – 1 \|\| {{nowrap\|1=\[\[Zoran Lerchbacher\]\] {{flagicon\|AUT}}}} \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 29 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Ritchie Edhouse\]\]'''}} \|\| '''3''' – 1 \|\| {{nowrap\|1=\[\[Boris Koltsov\]\] {{flagicon\|RUS}}}} \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 30 \|\| 1 \|\| {{nowrap\|1={{flagicon\|POR}} \[\[José de Sousa\]\]}} \|\| 0 – '''3''' \|\| {{nowrap\|1='''\[\[Damon Heta\]\]''' {{flagicon\|AUS}}}} \|\| 2 – '''3''' \|\| 2 – '''3''' \|\| 2 – '''3''' \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 31 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[Ted Evetts\]\]}} \|\| 2 – '''3''' \|\| {{nowrap\|1='''\[\[Fallon Sherrock\]\]''' {{flagicon\|ENG}}}} \|\| '''3''' – 1 \|\| 1 – '''3''' \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| 1 – '''3'''
+\|\- style=text-align:center;"
+\| 32 \|\| 2 \|\| {{nowrap\|1={{flagicon\|NED}} '''\[\[Jeffrey de Zwaan\]\]'''}} \|\| '''3''' – 2 \|\| {{nowrap\|1=\[\[Darin Young\]\] {{flagicon\|USA}}}} \|\| 1 – '''3''' \|\| '''3''' – 0 \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| '''3''' – 1
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Wednesday, 18 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;"
+\| 33 \|\| 1 \|\| {{nowrap\|1={{flagicon\|NED}} '''\[\[Ron Meulenkamp\]\]'''}} \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[Ben Robb\]\] {{flagicon\|NZL}}}} \|\| '''3''' – 2 \|\| '''3''' – 0 \|\| '''3''' – 2 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 34 \|\| 1 \|\| {{nowrap\|1={{flagicon\|NIR}} \[\[Mickey Mansell\]\]}} \|\| 0 – '''3''' \|\| {{nowrap\|1='''\[\[Seigo Asada\]\]''' {{flagicon\|JPN}}}} \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| 0 – '''3''' \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 35 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Harry Ward (darts player)\|Harry Ward\]\]'''}} \|\| '''3''' – 2 \|\| {{nowrap\|1=\[\[Madars Razma\]\] {{flagicon\|LVA}}}} \|\| '''3''' – 0 \|\| 0 – '''3''' \|\| 0 – '''3''' \|\| '''3''' – 2 \|\| '''3''' – 0
+\|\- style=text-align:center;"
+\| 36 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Stephen Bunting\]\]'''}} \|\| '''3''' – 2 \|\| {{PDCFlagR\|Jose Justicia}} \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 2 \|\| 1 – '''3''' \|\| '''6''' – 4
+\|\- style=text-align:center;"
+\| 37 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[James Wilson (darts player)\|James Wilson\]\]}} \|\| 1 – '''3''' \|\| {{nowrap\|1='''\[\[Nico Kurz\]\]''' {{flagicon\|GER}}}} \|\| 0 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| 0 – '''3''' \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 38 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Josh Payne (darts player)\|Josh Payne\]\]'''}} \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[Diogo Portela\]\] {{flagicon\|BRA}}}} \|\| '''3''' – 0 \|\| '''3''' – 2 \|\| '''3''' – 0 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 39 \|\| 1 \|\| {{nowrap\|1={{flagicon\|GER}} \[\[Gabriel Clemens\]\]}} \|\| 2 – '''3''' \|\| {{nowrap\|1='''\[\[Benito van de Pas\]\]''' {{flagicon\|NED}}}} \|\| 2 – '''3''' \|\| '''3''' – 0 \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| 2 – '''3'''
+\|\- style=text-align:center;"
+\| 40 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[James Wade\]\]'''}} \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[Ritchie Edhouse\]\] {{flagicon\|ENG}}}} \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| '''3''' – 2 \|\| {{N/A}} \|\| {{N/A}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Thursday, 19 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;"
+\| 41 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Justin Pipe\]\]'''}} \|\| '''3''' – 2 \|\| {{nowrap\|1=\[\[Benjamin Pratnemer\]\] {{flagicon\|SVN}}}} \|\| 2 – '''3''' \|\| '''3''' – 1 \|\| 1 – '''3''' \|\| '''3''' – 2 \|\| '''3''' – 1
+\|\- style=text-align:center;"
+\| 42 \|\| 1 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[Ryan Joyce\]\]}} \|\| 2 – '''3''' \|\| {{nowrap\|1='''\[\[Jan Dekker\]\]''' {{flagicon\|NED}}}} \|\| 1 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| 2 – '''3'''
+\|\- style=text-align:center;"
+\| 43 \|\| 2 \|\| {{nowrap\|1={{flagicon\|SCO}} '''\[\[John Henderson (darts player)\|John Henderson\]\]'''}} \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[James Richardson (darts player)\|James Richardson\]\] {{flagicon\|ENG}}}} \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| '''3''' – 0 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 44 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Steve Beaton\]\]'''}} \|\| '''3''' – 1 \|\| {{nowrap\|1=\[\[Kyle Anderson (darts player)\|Kyle Anderson\]\] {{flagicon\|AUS}}}} \|\| '''3''' – 1 \|\| 2 – '''3''' \|\| '''3''' – 0 \|\| '''3''' – 2 \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 45 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Chris Dobey\]\]'''}} \|\| '''3''' – 2 \|\| {{nowrap\|1=\[\[Ron Meulenkamp\]\] {{flagicon\|NED}}}} \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| 0 – '''3''' \|\| 1 – '''3''' \|\| '''4''' – 2
+\|\- style=text-align:center;"
+\| 46 \|\| 2 \|\| {{nowrap\|1={{flagicon\|NED}} '''\[\[Danny Noppert\]\]'''}} \|\| '''3''' – 2 \|\| {{nowrap\|1=\[\[Callan Rydz\]\] {{flagicon\|ENG}}}} \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| '''3''' – 0 \|\| '''3''' – 1
+\|\- style=text-align:center;"
+\| 47 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Dave Chisnall\]\]'''}} \|\| '''3''' – 1 \|\| {{nowrap\|1=\[\[Vincent van der Voort\]\] {{flagicon\|NED}}}} \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| 0 – '''3''' \|\| '''3''' – 1 \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 48 \|\| 2 \|\| {{nowrap\|1={{flagicon\|WAL}} '''\[\[Gerwyn Price\]\]'''}} \|\| '''3''' – 2 \|\| {{nowrap\|1=\[\[William O'Connor (darts player)\|William O'Connor\]\] {{flagicon\|IRL}}}} \|\| '''3''' – 2 \|\| 1 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 2 \|\| '''4''' – 2
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Friday, 20 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;"
+\| 49 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Darren Webster\]\]'''}} \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[Yuki Yamada (darts player)\|Yuki Yamada\]\] {{flagicon\|JPN}}}} \|\| '''3''' – 1 \|\| '''3''' – 0 \|\| '''3''' – 0 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 50 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Mervyn King (darts player)\|Mervyn King\]\]'''}} \|\| '''3''' – 2 \|\| {{nowrap\|1=\[\[Ciarán Teehan\]\] {{flagicon\|IRL}}}} \|\| '''3''' – 0 \|\| '''3''' – 1 \|\| 1 – '''3''' \|\| 2 – '''3''' \|\| '''4''' – 2
+\|\- style=text-align:center;"
+\| 51 \|\| 2 \|\| {{nowrap\|1={{flagicon\|WAL}} '''\[\[Jonny Clayton\]\]'''}} \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[Jan Dekker\]\] {{flagicon\|NED}}}} \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| '''3''' – 0 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 52 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Ricky Evans (darts player)\|Ricky Evans\]\]'''}} \|\| '''3''' – 1 \|\| {{nowrap\|1=\[\[Mark McGeeney\]\] {{flagicon\|ENG}}}} \|\| '''3''' – 0 \|\| '''3''' – 0 \|\| 2 – '''3''' \|\| '''3''' – 0 \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 53 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Nathan Aspinall\]\]'''}} \|\| '''3''' – 1 \|\| {{nowrap\|1=\[\[Danny Baggish\]\] {{flagicon\|USA}}}} \|\| 1 – '''3''' \|\| '''3''' – 0 \|\| '''3''' – 2 \|\| '''3''' – 2 \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 54 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[Joe Cullen (darts player)\|Joe Cullen\]\]}} \|\| 1 – '''3''' \|\| {{nowrap\|1='''\[\[Nico Kurz\]\]''' {{flagicon\|GER}}}} \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| 2 – '''3''' \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 55 \|\| 2 \|\| {{nowrap\|1={{flagicon\|GER}} '''\[\[Max Hopp\]\]'''}} \|\| '''3''' – 2 \|\| {{nowrap\|1=\[\[Benito van de Pas\]\] {{flagicon\|NED}}}} \|\| '''3''' – 2 \|\| 1 – '''3''' \|\| '''3''' – 2 \|\| 1 – '''3''' \|\| '''3''' – 0
+\|\- style=text-align:center;"
+\| 56 \|\| 2 \|\| {{nowrap\|1={{flagicon\|SCO}} '''\[\[Peter Wright (darts player)\|Peter Wright\]\]'''}} \|\| '''3''' – 2 \|\| {{nowrap\|1=\[\[Noel Malicdem\]\] {{flagicon\|PHI}}}} \|\| '''3''' – 0 \|\| 2 – '''3''' \|\| '''3''' – 1 \|\| 2 – '''3''' \|\| '''6''' – 5
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Saturday, 21 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;"
+\| 57 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[Keegan Brown\]\]}} \|\| 2 – '''3''' \|\| {{nowrap\|1='''\[\[Seigo Asada\]\]''' {{flagicon\|JPN}}}} \|\| '''3''' – 0 \|\| '''3''' – 0 \|\| 1 – '''3''' \|\| 1 – '''3''' \|\| 2 – '''4'''
+\|\- style=text-align:center;"
+\| 58 \|\| 2 \|\| {{nowrap\|1={{flagicon\|AUS}} '''\[\[Simon Whitlock\]\]'''}} \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[Harry Ward (darts player)\|Harry Ward\]\] {{flagicon\|ENG}}}} \|\| '''3''' – 1 \|\| '''3''' – 0 \|\| '''3''' – 1 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 59 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[Steve West (darts player)\|Steve West\]\]}} \|\| 0 – '''3''' \|\| {{nowrap\|1='''\[\[Ryan Searle (darts player)\|Ryan Searle\]\]''' {{flagicon\|ENG}}}} \|\| 2 – '''3''' \|\| 2 – '''3''' \|\| 2 – '''3''' \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 60 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Adrian Lewis\]\]'''}} \|\| '''3''' – 2 \|\| {{nowrap\|1=\[\[Cristo Reyes\]\] {{flagicon\|ESP}}}} \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| '''5''' – 3
+\|\- style=text-align:center;"
+\| 61 \|\| 2 \|\| {{nowrap\|1={{flagicon\|NIR}} '''\[\[Daryl Gurney\]\]'''}} \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[Justin Pipe\]\] {{flagicon\|ENG}}}} \|\| '''3''' – 1 \|\| '''3''' – 0 \|\| '''3''' – 1 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 62 \|\| 2 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Glen Durrant\]\]'''}} \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[Damon Heta\]\] {{flagicon\|AUS}}}} \|\| '''3''' – 0 \|\| '''3''' – 1 \|\| '''3''' – 2 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 63 \|\| 2 \|\| {{nowrap\|1={{flagicon\|AUT}} \[\[Mensur Suljović\]\]}} \|\| 1 – '''3''' \|\| {{nowrap\|1='''\[\[Fallon Sherrock\]\]''' {{flagicon\|ENG}}}} \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| 2 – '''3''' \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 64 \|\| 2 \|\| '''{{nowrap\|1={{flagicon\|BEL}} \[\[Dimitri Van den Bergh\]\]}}''' \|\| '''3''' – 0 \|\| {{nowrap\|1=\[\[Josh Payne (darts player)\|Josh Payne\]\] {{flagicon\|ENG}}}} \|\| '''3''' – 2 \|\| '''3''' – 0 \|\| '''3''' – 2 \|\| {{n/a}} \|\| {{n/a}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Sunday, 22 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+! width="3%" \| Set 6
+! width="3%" \| Set 7
+\|\- style=text-align:center;"
+\| 65 \|\| 3 \|\| {{nowrap\|1={{flagicon\|WAL}} \[\[Jonny Clayton\]\]}} \|\| 0 – '''4''' \|\| {{nowrap\|1='''\[\[Stephen Bunting\]\]''' {{flagicon\|ENG}}}} \|\| 0 – '''3''' \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| 2 – '''3''' \|\| {{N/A}} \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 66 \|\| 3 \|\| {{nowrap\|1={{flagicon\|LTU}} '''\[\[Darius Labanauskas\]\]'''}} \|\| '''4''' – 2 \|\| {{nowrap\|1=\[\[Max Hopp\]\] {{flagicon\|GER}}}} \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 0 \|\| '''3''' – 2 \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 67 \|\| 3 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Nathan Aspinall\]\]'''}} \|\| '''4''' – 3 \|\| {{nowrap\|1=\[\[Krzysztof Ratajski\]\] {{flagicon\|POL}}}} \|\| '''3''' – 1 \|\| 2 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| 2 – '''3''' \|\| '''3''' – 0
+\|\- style=text-align:center;"
+\| 68 \|\| 3 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[James Wade\]\]}} \|\| 2 – '''4''' \|\| {{nowrap\|1='''\[\[Steve Beaton\]\]''' {{flagicon\|ENG}}}} \|\| 1 – '''3''' \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| 1 – '''3''' \|\| '''3''' – 0 \|\| 1 – '''3''' \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 69 \|\| 3 \|\| {{nowrap\|1={{flagicon\|BEL}} '''\[\[Kim Huybrechts\]\]'''}} \|\| '''4''' – 2 \|\| {{nowrap\|1=\[\[Danny Noppert\]\] {{flagicon\|NED}}}} \|\| 1 – '''3''' \|\| '''3''' – 2 \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| '''3''' – 0 \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 70 \|\| 3 \|\| {{nowrap\|1={{flagicon\|NED}} '''\[\[Michael van Gerwen\]\]'''}} \|\| '''4''' – 0 \|\| {{nowrap\|1=\[\[Ricky Evans (darts player)\|Ricky Evans\]\] {{flagicon\|ENG}}}} \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| '''3''' – 2 \|\| '''3''' – 2 \|\| {{N/A}} \|\| {{N/A}} \|\| {{N/A}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Monday, 23 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+! width="3%" \| Set 6
+! width="3%" \| Set 7
+\|\- style=text-align:center;"
+\| 71 \|\| 3 \|\| {{nowrap\|1={{flagicon\|GER}} \[\[Nico Kurz\]\]}} \|\| 2 – '''4''' \|\| {{nowrap\|1='''\[\[Luke Humphries\]\]''' {{flagicon\|ENG}}}} \|\| 1 – '''3''' \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| 0 – '''3''' \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 72 \|\| 3 \|\| {{nowrap\|1={{flagicon\|ENG}} '''\[\[Adrian Lewis\]\]'''}} \|\| '''4''' – 3 \|\| {{nowrap\|1=\[\[Darren Webster\]\] {{flagicon\|ENG}}}} \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 2 \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| '''4''' – 2
+\|\- style=text-align:center;"
+\| 73 \|\| 3 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[Luke Woodhouse\]\]}} \|\| 2 – '''4''' \|\| {{nowrap\|1='''\[\[Dimitri Van den Bergh\]\]''' {{flagicon\|BEL}}}} \|\| 1 − '''3''' \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| 2 – '''3''' \|\| '''3''' – 1 \|\| 2 – '''3''' \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 74 \|\| 3 \|\| {{nowrap\|1={{flagicon\|ENG}} \[\[Dave Chisnall\]\]}} \|\| 3 – '''4''' \|\| {{nowrap\|1='''\[\[Jeffrey de Zwaan\]\]''' {{flagicon\|NED}}}} \|\| 1 – '''3''' \|\| '''3''' – 2 \|\| 0 – '''3''' \|\| '''3''' – 0 \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| 0 – '''3'''
+\|\- style=text-align:center;"
+\| 75 \|\| 3 \|\| {{nowrap\|1={{flagicon\|SCO}} '''\[\[Gary Anderson (darts player)\|Gary Anderson\]\]'''}} \|\| '''4''' – 3 \|\| {{nowrap\|1=\[\[Ryan Searle (darts player)\|Ryan Searle\]\] {{flagicon\|ENG}}}} \|\| '''3''' – 2 \|\| 1 – '''3''' \|\| 1 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| '''3''' – 0
+\|\- style=text-align:center;"
+\| 76 \|\| 3 \|\| {{flagicon\|SCO}} '''\[\[Peter Wright (darts player)\|Peter Wright\]\]''' \|\| '''4''' – 2 \|\| {{nowrap\|1=\[\[Seigo Asada\]\] {{flagicon\|JPN}}}} \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| '''3''' – 1 \|\| {{N/A}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Friday, 27 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+! width="3%" \| Set 6
+! width="3%" \| Set 7
+\|\- style=text-align:center;"
+\| 77 \|\| 3 \|\| {{nowrap\|1={{flagicon\|AUS}} '''\[\[Simon Whitlock\]\]'''}} \|\| '''4''' – 1 \|\| \[\[Mervyn King (darts player)\|Mervyn King\]\] {{flagicon\|ENG}} \|\| 0 – '''3''' \|\| '''3''' – 2 \|\| '''3''' – 2 \|\| '''3''' – 0 \|\| '''3''' – 2 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 78 \|\| 3 \|\| {{flagicon\|NIR}} \[\[Daryl Gurney\]\] \|\| 2 – '''4''' \|\| '''\[\[Glen Durrant\]\]''' {{flagicon\|ENG}} \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| 2 – '''3''' \|\| '''3''' – 1 \|\| 2 – '''3''' \|\| 2 – '''3''' \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 79 \|\| 3 \|\| {{flagicon\|ENG}} \[\[Fallon Sherrock\]\] \|\| 2 – '''4''' \|\| '''\[\[Chris Dobey\]\]''' {{flagicon\|ENG}} \|\| '''3''' – 1 \|\| 2 – '''3''' \|\| '''3''' – 1 \|\| 0 – '''3''' \|\| 1 – '''3''' \|\| 0 – '''3''' \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 80 \|\| 3 \|\| {{flagicon\|WAL}} '''\[\[Gerwyn Price\]\]''' \|\| '''4''' – 0 \|\| {{nowrap\|1=\[\[John Henderson (darts player)\|John Henderson\]\] {{flagicon\|SCO}}}} \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| {{N/A}} \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 81 \|\| 4 \|\| {{flagicon\|SCO}} \[\[Gary Anderson (darts player)\|Gary Anderson\]\] \|\| 2 – '''4''' \|\| '''\[\[Nathan Aspinall\]\]''' {{flagicon\|ENG}} \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 82 \|\| 4 \|\| {{nowrap\|1={{flagicon\|NED}} '''\[\[Michael van Gerwen\]\]'''}} \|\| '''4''' – 0 \|\| {{nowrap\|1=\[\[Stephen Bunting\]\] {{flagicon\|ENG}}}} \|\| '''3''' – 2 \|\| '''3''' – 0 \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| {{N/A}} \|\| {{N/A}} \|\| {{N/A}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Saturday, 28 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+! width="3%" \| Set 6
+! width="3%" \| Set 7
+\|\- style=text-align:center;"
+\| 83 \|\| 4 \|\| {{flagicon\|ENG}} \[\[Steve Beaton\]\] \|\| 2 – '''4''' \|\| {{nowrap\|1='''\[\[Darius Labanauskas\]\]''' {{flagicon\|LTU}}}} \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| 1 – '''3''' \|\| '''3''' – 0 \|\| 0 – '''3''' \|\| 1 – '''3''' \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 84 \|\| 4 \|\| {{flagicon\|BEL}} \[\[Kim Huybrechts\]\] \|\| 1 – '''4''' \|\| '''\[\[Luke Humphries\]\]''' {{flagicon\|ENG}} \|\| '''3''' – 2 \|\| 0 – '''3''' \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| 0 – '''3''' \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 85 \|\| 4 \|\| {{nowrap\|1={{flagicon\|BEL}} '''\[\[Dimitri Van den Bergh\]\]'''}} \|\| '''4''' – 3 \|\| \[\[Adrian Lewis\]\] {{flagicon\|ENG}} \|\| 1 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| 2 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| '''3''' – 1
+\|\- style=text-align:center;"
+\| 86 \|\| 4 \|\| {{flagicon\|SCO}} '''\[\[Peter Wright (darts player)\|Peter Wright\]\]''' \|\| '''4''' – 3 \|\| {{nowrap\|1=\[\[Jeffrey de Zwaan\]\] {{flagicon\|NED}}}} \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| '''3''' – 0 \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| 2 – '''3''' \|\| '''5''' – 3
+\|\- style=text-align:center;"
+\| 87 \|\| 4 \|\| {{flagicon\|ENG}} '''\[\[Glen Durrant\]\]''' \|\| '''4''' – 3 \|\| \[\[Chris Dobey\]\] {{flagicon\|ENG}} \|\| 1 – '''3''' \|\| '''3''' – 0 \|\| '''3''' – 2 \|\| '''3''' – 2 \|\| 1 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 0
+\|\- style=text-align:center;"
+\| 88 \|\| 4 \|\| {{flagicon\|WAL}} '''\[\[Gerwyn Price\]\]''' \|\| '''4''' – 2 \|\| {{nowrap\|1=\[\[Simon Whitlock\]\] {{flagicon\|AUS}}}} \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| 0 – '''3''' \|\| '''3''' – 1 \|\| 0 – '''3''' \|\| '''3''' – 0 \|\| {{N/A}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Sunday, 29 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+! width="3%" \| Set 6
+! width="3%" \| Set 7
+! width="3%" \| Set 8
+! width="3%" \| Set 9
+\|\- style=text-align:center;"
+\| 89 \|\| QF \|\| {{flagicon\|ENG}} '''\[\[Nathan Aspinall\]\]''' \|\| '''5''' – 3\|\|{{nowrap\|1=\[\[Dimitri Van den Bergh\]\] {{flagicon\|BEL}}}} \|\| 0 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 1 \|\| '''3''' – 2 \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 2 \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 90 \|\| QF \|\| {{flagicon\|ENG}} \[\[Luke Humphries\]\] \|\| 3 – '''5''' \|\| '''\[\[Peter Wright (darts player)\|Peter Wright\]\]''' {{flagicon\|SCO}} \|\| 1 – '''3''' \|\| 0 – '''3''' \|\| '''3''' – 2 \|\| 1 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| '''3''' – 0 \|\| 1 – '''3''' \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 91 \|\| QF \|\| {{nowrap\|1={{flagicon\|NED}} '''\[\[Michael van Gerwen\]\]'''}} \|\| '''5''' – 2 \|\| {{nowrap\|1=\[\[Darius Labanauskas\]\] {{flagicon\|LTU}}}} \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| '''3''' – 0 \|\| '''3''' – 1 \|\| 1 – '''3''' \|\| '''3''' – 0 \|\| '''3''' – 2 \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 92 \|\| QF \|\| {{flagicon\|ENG}} \[\[Glen Durrant\]\] \|\| 1 – '''5''' \|\| '''\[\[Gerwyn Price\]\]''' {{flagicon\|WAL}} \|\| 2 – '''3''' \|\| 1 – '''3''' \|\| '''3''' – 1 \|\| 1 – '''3''' \|\| 1 – '''3''' \|\| 1 – '''3''' \|\| {{N/A}} \|\| {{N/A}} \|\| {{N/A}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Monday, 30 December}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+! width="3%" \| Set 6
+! width="3%" \| Set 7
+! width="3%" \| Set 8
+! width="3%" \| Set 9
+! width="3%" \| Set 10
+! width="3%" \| Set 11
+\|\- style=text-align:center;"
+\| 93 \|\| SF \|\| {{nowrap\|1={{flagicon\|SCO}} '''\[\[Peter Wright (darts player)\|Peter Wright\]\]'''}} \|\| '''6''' – 3 \|\| \[\[Gerwyn Price\]\] {{flagicon\|WAL}} \|\| {{nowrap\|1='''3''' – 2}} \|\| {{nowrap\|1=2 – '''3'''}} \|\| {{nowrap\|1=1 – '''3'''}} \|\| {{nowrap\|1='''3''' – 0}} \|\| {{nowrap\|1='''3''' – 2}} \|\| {{nowrap\|1=1 – '''3'''}} \|\| {{nowrap\|1='''3''' – 2}} \|\| {{nowrap\|1='''3''' – 1}} \|\| {{nowrap\|1='''3''' – 2}} \|\| {{N/A}} \|\| {{N/A}}
+\|\- style=text-align:center;"
+\| 94 \|\| SF \|\| {{nowrap\|1={{flagicon\|NED}} '''\[\[Michael van Gerwen\]\]'''}} \|\| '''6''' – 3 \|\| {{nowrap\|1=\[\[Nathan Aspinall\]\] {{flagicon\|ENG}}}} \|\| '''3''' – 2 \|\| 1 – '''3''' \|\| '''3''' – 2 \|\| 2 – '''3''' \|\| '''3''' – 2 \|\| '''3''' – 0 \|\| 0 – '''3''' \|\| '''3''' – 2 \|\| '''3''' – 1 \|\| {{N/A}} \|\| {{N/A}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Wednesday, 1 January}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+! width="3%" \| Set 6
+! width="3%" \| Set 7
+! width="3%" \| Set 8
+! width="3%" \| Set 9
+! width="3%" \| Set 10
+! width="3%" \| Set 11
+! width="3%" \| Set 12
+! width="3%" \| Set 13
+\|\- style=text-align:center;"
+\| 95 \|\| F \|\| {{flagicon\|NED}} \[\[Michael van Gerwen\]\] \|\| 3 – '''7''' \|\| '''\[\[Peter Wright (darts player)\|Peter Wright\]\]''' {{flagicon\|SCO}} \|\| {{nowrap\|1=2 – '''3'''}} \|\| {{nowrap\|1=1 – '''3'''}} \|\| {{nowrap\|1='''3''' – 0}} \|\| {{nowrap\|1='''3''' – 2}} \|\| {{nowrap\|1=1 – '''3'''}} \|\| {{nowrap\|1=0 – '''3'''}} \|\| {{nowrap\|1='''3''' – 1}} \|\| {{nowrap\|1=2 – '''3'''}} \|\| {{nowrap\|1=2 – '''3'''}} \|\| {{nowrap\|1=1 – '''3'''}} \|\| {{N/A}} \|\| {{N/A}} \|\| {{N/A}}
+\|}{{hidden end}}
+
+==Draw==
+The draw took place on 25 November 2019 on \[\[Sky Sports News\]\].{{cite web\|title=2019/2020 William Hill World Championship draw\|url=https://www.pdc.tv/news/2019/11/25/20192020-william-hill-world-championship-draw\|publisher=\[\[Professional Darts Corporation\|PDC\]\]\|date=25 November 2018\|first1=Josh\|last1=Phillips\|access-date=26 November 2019\|archive-url=https://web.archive.org/web/20200102155302/https://www.pdc.tv/news/2019/11/25/20192020-william-hill-world-championship-draw\|archive-date=2 January 2020\|url-status=dead}}
+
+===Finals===
+{{8TeamBracket
+\| RD1= {{nowrap\|'''Quarter-finals''' ''(best of 9 sets)''
+
+ 29 December}}
+
+{{cite news\|title=William Hill World Darts Championship Quarter-finals\|publisher=\[\[Professional Darts Corporation\|PDC\]\]\|date=29 December 2019\|url=https://www.pdc.tv/news/2019/12/29/william-hill-world-darts-championship-quarter-finals\|access-date=29 December 2019\|archive-url=https://web.archive.org/web/20191229165411/https://www.pdc.tv/news/2019/12/29/william-hill-world-darts-championship-quarter-finals\|archive-date=29 December 2019\|url-status=dead}}
+\| RD2= {{nowrap\|'''Semi-finals''' ''(best of 11 sets)''
+
+ 30 December}}
+
+{{cite news \|title=William Hill World Darts Championship Semi-finals\|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|date=30 December 2019 \|url=https://www.pdc.tv/news/2019/12/30/william-hill-world-darts-championship-semi-finals}}{{dead link\|date=February 2026\|bot=medic}}{{cbignore\|bot=medic}}
+\| RD3= {{nowrap\|'''Final''' ''(best of 13 sets)''
+
+1 January}}
+
+\| seed-width = 30
+\| team-width = 200
+\| score-width = 50
+
+\| RD1-seed1 = 1
+\| RD1-team1 = {{nowrap\|1={{flagicon\|NED}} '''\[\[Michael van Gerwen\]\]''' 99.50}}
+\| RD1-score1 = '''5'''
+\| RD1-seed2 =
+\| RD1-team2 = {{nowrap\|1={{flagicon\|LIT}} \[\[Darius Labanauskas\]\] 90.25}}
+\| RD1-score2 = 2
+
+\| RD1-seed3 = 12
+\| RD1-team3 = {{flagicon\|ENG}} '''\[\[Nathan Aspinall\]\]''' 95.31
+\| RD1-score3 = '''5'''
+\| RD1-seed4 = 29
+\| RD1-team4 = {{nowrap\|1={{flagicon\|BEL}} \[\[Dimitri Van den Bergh\]\] 91.12}}
+\| RD1-score4 = 3
+
+\| RD1-seed5 =
+\| RD1-team5 = {{nowrap\|1={{flagicon\|ENG}} \[\[Luke Humphries\]\] 98.65}}
+\| RD1-score5 = 3
+\| RD1-seed6 = 7
+\| RD1-team6 = {{flagicon\|SCO}} '''\[\[Peter Wright (darts player)\|Peter Wright\]\]''' 105.86
+\| RD1-score6 = '''5'''
+
+\| RD1-seed7 = 27
+\| RD1-team7 = {{flagicon\|ENG}} \[\[Glen Durrant\]\] 94.42
+\| RD1-score7 = 1
+\| RD1-seed8 = 3
+\| RD1-team8 = {{flagicon\|WAL}} '''\[\[Gerwyn Price\]\]''' 99.69
+\| RD1-score8 = '''5'''
+
+\| RD2-seed1 = 1
+\| RD2-team1 = {{nowrap\|1={{flagicon\|NED}} '''\[\[Michael van Gerwen\]\]''' 96.34}}
+\| RD2-score1 = '''6'''
+\| RD2-seed2 = 12
+\| RD2-team2 = {{nowrap\|1={{flagicon\|ENG}} \[\[Nathan Aspinall\]\] 92.04}}
+\| RD2-score2 = 3
+
+\| RD2-seed3 = 7
+\| RD2-team3 = {{flagicon\|SCO}} '''\[\[Peter Wright (darts player)\|Peter Wright\]\]''' 98.39
+\| RD2-score3 = '''6'''
+\| RD2-seed4 = 3
+\| RD2-team4 = {{flagicon\|WAL}} \[\[Gerwyn Price\]\] 89.94
+\| RD2-score4 = 3
+
+\| RD3-seed1 = 1
+\| RD3-team1 = {{nowrap\|1={{flagicon\|NED}} \[\[Michael van Gerwen\]\] 102.88}}
+\| RD3-score1 = 3
+\| RD3-seed2 = 7
+\| RD3-team2 = {{nowrap\|1={{flagicon\|SCO}} '''\[\[Peter Wright (darts player)\|Peter Wright\]\]''' 102.79}}
+\| RD3-score2 = '''7'''
+}}
+
+===Top half===
+
+====Section 1====
+{{24TeamBracket-Byes
+\| RD1-shift = -1
+\| RD1={{nowrap\|'''First round''' ''(best of 5 sets)''
+
+13–19 December}}
+
+{{cite news \|title=William Hill World Darts Championship Day One \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|date=13 December 2019 \|url=https://www.pdc.tv/news/2019/12/13/william-hill-world-darts-championship-day-one \|access-date=14 December 2019 \|archive-url=https://web.archive.org/web/20191214034702/https://www.pdc.tv/news/2019/12/13/william-hill-world-darts-championship-day-one \|archive-date=14 December 2019 \|url-status=dead }}{{cite news \|title=William Hill World Darts Championship Day Two \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|date=14 December 2019 \|url=https://www.pdc.tv/news/2019/12/14/william-hill-world-darts-championship-day-two \|access-date=14 December 2019 \|archive-url=https://web.archive.org/web/20191214182153/https://www.pdc.tv/news/2019/12/14/william-hill-world-darts-championship-day-two \|archive-date=14 December 2019 \|url-status=dead }}{{cite news \|title=William Hill World Darts Championship Day Three \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|date=15 December 2019 \|url=https://www.pdc.tv/news/2019/12/15/william-hill-world-darts-championship-day-three \|access-date=15 December 2019 \|archive-url=https://web.archive.org/web/20191215155720/https://www.pdc.tv/news/2019/12/15/william-hill-world-darts-championship-day-three \|archive-date=15 December 2019 \|url-status=dead }}{{cite news \|title=William Hill World Darts Championship Day Four \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|date=16 December 2019 \|url=https://www.pdc.tv/news/2019/12/16/william-hill-world-darts-championship-day-four \|access-date=16 December 2019 \|archive-url=https://web.archive.org/web/20200102155348/https://www.pdc.tv/news/2019/12/16/william-hill-world-darts-championship-day-four \|archive-date=2 January 2020 \|url-status=dead }}{{cite news \|title=William Hill World Darts Championship Day Five \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|date=17 December 2019 \|url=https://www.pdc.tv/news/2019/12/17/william-hill-world-darts-championship-day-five \|access-date=17 December 2019 \|archive-url=https://web.archive.org/web/20191217170037/https://www.pdc.tv/news/2019/12/17/william-hill-world-darts-championship-day-five \|archive-date=17 December 2019 \|url-status=dead }}{{cite news \|title=William Hill World Darts Championship Day Six \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|date=18 December 2019 \|url=https://www.pdc.tv/news/2019/12/18/william-hill-world-darts-championship-day-six \|access-date=18 December 2019 \|archive-url=https://web.archive.org/web/20191218155119/https://www.pdc.tv/news/2019/12/18/william-hill-world-darts-championship-day-six \|archive-date=18 December 2019 \|url-status=dead }}{{cite news \|title=William Hill World Darts Championship Day Seven \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|date=19 December 2019 \|url=https://www.pdc.tv/news/2019/12/19/william-hill-world-darts-championship-day-seven\|archive-url=https://web.archive.org/web/20200804120114/https://www.pdc.tv/news/2019/12/19/william-hill-world-darts-championship-day-seven\|url-status=dead\|archive-date=4 August 2020}}{{cite news \|title=William Hill World Darts Championship Day Eight \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|date=20 December 2019 \|url=https://www.pdc.tv/news/2019/12/20/william-hill-world-darts-championship-day-eight \|access-date=21 December 2019 \|archive-url=https://web.archive.org/web/20191221232053/https://www.pdc.tv/news/2019/12/20/william-hill-world-darts-championship-day-eight \|archive-date=21 December 2019 \|url-status=dead }}{{cite news \|title=William Hill World Darts Championship Day Nine \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|date=21 December 2019 \|url=https://www.pdc.tv/news/2019/12/21/william-hill-world-darts-championship-day-nine \|access-date=21 December 2019 \|archive-url=https://web.archive.org/web/20191221232012/https://www.pdc.tv/news/2019/12/21/william-hill-world-darts-championship-day-nine \|archive-date=21 December 2019 \|url-status=dead }}
+\| RD2={{nowrap\|'''Second round''' ''(best of 5 sets)''
+
+13–21 December}}
+
+\| RD3={{nowrap\|'''Third round''' ''(best of 7 sets)''
+
+22–27 December}}
+
+{{cite news \|title=William Hill World Darts Championship Day Ten \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|date=22 December 2019 \|url=https://www.pdc.tv/news/2019/12/22/william-hill-world-darts-championship-day-ten \|access-date=21 December 2019 \|archive-url=https://web.archive.org/web/20200102155302/https://www.pdc.tv/news/2019/12/22/william-hill-world-darts-championship-day-ten \|archive-date=2 January 2020 \|url-status=dead }}{{cite news \|title=William Hill World Darts Championship Day Eleven \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|date=23 December 2019 \|url=https://www.pdc.tv/news/2019/12/23/william-hill-world-darts-championship-day-11 \|archive-url=https://web.archive.org/web/20191223221823/https://www.pdc.tv/news/2019/12/23/william-hill-world-darts-championship-day-11 \|url-status=dead \|archive-date=23 December 2019 }}{{cite news\|title=William Hill World Darts Championship Day Twelve\|publisher=\[\[Professional Darts Corporation\|PDC\]\]\|date=27 December 2019\|url=https://www.pdc.tv/news/2019/12/27/william-hill-world-darts-championship-day-12\|access-date=27 December 2019\|archive-url=https://web.archive.org/web/20191227224008/https://www.pdc.tv/news/2019/12/27/william-hill-world-darts-championship-day-12\|archive-date=27 December 2019\|url-status=dead}}
+\| RD4={{nowrap\|'''Fourth round''' ''(best of 7 sets)''
+
+27–28 December}}
+
+{{cite news \|title=William Hill World Darts Championship Day Thirteen\|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|date=28 December 2019 \|url=https://www.pdc.tv/news/2019/12/28/william-hill-world-darts-championship-day-13\|archive-url=https://web.archive.org/web/20200913065252/https://www.pdc.tv/news/2019/12/28/william-hill-world-darts-championship-day-13\|url-status=dead\|archive-date=13 September 2020}}
+\| RD5={{nowrap\|'''Quarter-finals''' ''(best of 9 sets)''
+
+29 December}}
+
+{{cite news\|title=William Hill World Darts Championship Quarter-finals\|publisher=\[\[Professional Darts Corporation\|PDC\]\]\|date=29 December 2019\|url=https://www.pdc.tv/news/2019/12/29/william-hill-world-darts-championship-quarter-finals\|access-date=29 December 2019\|archive-url=https://web.archive.org/web/20191229165411/https://www.pdc.tv/news/2019/12/29/william-hill-world-darts-championship-quarter-finals\|archive-date=29 December 2019\|url-status=dead}}
+
+\| team-width=200
+\| score-width=50
+
+\| RD1-team01 = {{nowrap\|1={{flagicon\|NED}} '''\[\[Jelle Klaasen\]\]''' 96.02}}
+\| RD1-score01= '''3'''
+\| RD1-team02 = {{nowrap\|1={{flagicon\|NIR}} \[\[Kevin Burness\]\] 92.41}}
+\| RD1-score02= 1
+\| RD1-team03 = {{flagicon\|ENG}} '''\[\[Mark McGeeney\]\]''' 93.66
+\| RD1-score03= '''3'''
+\| RD1-team04 = {{flagicon\|CAN}} \[\[Matt Campbell (darts player)\|Matt Campbell\]\] 88.33
+\| RD1-score04= 1
+\| RD1-team05 = {{flagicon\|ENG}} \[\[Ryan Joyce\]\] 83.37
+\| RD1-score05= 2
+\| RD1-team06 = {{flagicon\|NED}} '''\[\[Jan Dekker\]\]''' 84.07
+\| RD1-score06= '''3'''
+\| RD1-team07 = {{flagicon\|ENG}} \[\[Arron Monk\]\] 82.56
+\| RD1-score07= 0
+\| RD1-team08 = {{PDCFlag\|Jose Justicia\|avg=88.64\|b=1}}
+\| RD1-score08= '''3'''
+\| RD1-team09 = {{flagicon\|ENG}} '''\[\[Ritchie Edhouse\]\]''' 87.83
+\| RD1-score09= '''3'''
+\| RD1-team10 = {{flagicon\|RUS}} \[\[Boris Koltsov\]\] 84.53
+\| RD1-score10= 1
+\| RD1-team11 = '''{{flagicon\|AUS}} \[\[Kyle Anderson (darts player)\|Kyle Anderson\]\]''' 89.56
+\| RD1-score11= '''3'''
+\| RD1-team12 = {{flagicon\|CHN}} \[\[Zong Xiao Chen\|Xiaochen Zong\]\] 83.16
+\| RD1-score12= 2
+\| RD1-team13 = {{nowrap\|1={{flagicon\|LTU}} '''\[\[Darius Labanauskas\]\]''' 94.73}}
+\| RD1-score13= '''3'''
+\| RD1-team14 = {{flagicon\|ENG}} \[\[Matthew Edgar\]\] 84.78
+\| RD1-score14= 0
+\| RD1-team15 = {{flagicon\|GER}} \[\[Gabriel Clemens\]\] 93.57
+\| RD1-score15= 2
+\| RD1-team16 = {{nowrap\|1={{flagicon\|NED}} '''\[\[Benito van de Pas\]\]''' 88.64}}
+\| RD1-score16= '''3'''
+\| RD2-seed01 = 1
+\| RD2-team01 = {{nowrap\|1={{flagicon\|NED}} '''\[\[Michael van Gerwen\]\]''' 96.28}}
+\| RD2-score01= '''3'''
+\| RD2-seed02 =
+\| RD2-team02 = {{flagicon\|NED}} \[\[Jelle Klaasen\]\] 95.06
+\| RD2-score02= 1
+\| RD2-seed03 = 32
+\| RD2-team03 = {{flagicon\|ENG}} '''\[\[Ricky Evans (darts player)\|Ricky Evans\]\]''' 95.46
+\| RD2-score03= '''3'''
+\| RD2-seed04 =
+\| RD2-team04 = {{flagicon\|ENG}} \[\[Mark McGeeney\]\] 87.10
+\| RD2-score04= 1
+\| RD2-seed05 = 16
+\| RD2-team05 = {{flagicon\|WAL}} '''\[\[Jonny Clayton\]\]''' 95.16
+\| RD2-score05= '''3'''
+\| RD2-seed06 =
+\| RD2-team06 = {{flagicon\|NED}} \[\[Jan Dekker\]\] 85.10
+\| RD2-score06= 0
+\| RD2-seed07 = 17
+\| RD2-team07 = {{nowrap\|1={{flagicon\|ENG}} '''\[\[Stephen Bunting\]\]'''}} 93.49
+\| RD2-score07= '''3'''
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Jose Justicia\|avg=91.87}}
+\| RD2-score08= 2
+\| RD2-seed09 = 8
+\| RD2-team09 = {{flagicon\|ENG}} '''\[\[James Wade\]\]''' 92.43
+\| RD2-score09= '''3'''
+\| RD2-seed10 =
+\| RD2-team10 = {{flagicon\|ENG}} \[\[Ritchie Edhouse\]\] 93.48
+\| RD2-score10= 0
+\| RD2-seed11 = 25
+\| RD2-team11 = {{flagicon\|ENG}} '''\[\[Steve Beaton\]\]''' 91.92
+\| RD2-score11= '''3'''
+\| RD2-seed12 =
+\| RD2-team12 = {{flagicon\|AUS}} \[\[Kyle Anderson (darts player)\|Kyle Anderson\]\] 89.31
+\| RD2-score12= 1
+\| RD2-seed13 = 9
+\| RD2-team13 = {{flagicon\|ENG}} \[\[Ian White (darts player)\|Ian White\]\] 100.33
+\| RD2-score13= 1
+\| RD2-seed14 =
+\| RD2-team14 = {{nowrap\|1={{flagicon\|LTU}} '''\[\[Darius Labanauskas\]\]''' 96.31}}
+\| RD2-score14= '''3'''
+\| RD2-seed15 = 24
+\| RD2-team15 = {{flagicon\|GER}} '''\[\[Max Hopp\]\]''' 90.03
+\| RD2-score15= '''3'''
+\| RD2-seed16 =
+\| RD2-team16 = {{nowrap\|1={{flagicon\|NED}} \[\[Benito van de Pas\]\] 84.73}}
+\| RD2-score16= 2
+\| RD3-seed01 = 1
+\| RD3-team01 = {{nowrap\|1={{flagicon\|NED}} '''\[\[Michael van Gerwen\]\]''' 96.75}}
+\| RD3-score01= '''4'''
+\| RD3-seed02 = 32
+\| RD3-team02 = {{flagicon\|ENG}} \[\[Ricky Evans (darts player)\|Ricky Evans\]\] 95.81
+\| RD3-score02= 0
+\| RD3-seed03 = 16
+\| RD3-team03 = {{flagicon\|WAL}} \[\[Jonny Clayton\]\] 91.49
+\| RD3-score03= 0
+\| RD3-seed04 = 17
+\| RD3-team04 = {{nowrap\|1={{flagicon\|ENG}} '''\[\[Stephen Bunting\]\]''' 95.70}}
+\| RD3-score04= '''4'''
+\| RD3-seed05 = 8
+\| RD3-team05 = {{flagicon\|ENG}} \[\[James Wade\]\] 94.56
+\| RD3-score05= 2
+\| RD3-seed06 = 25
+\| RD3-team06 = {{flagicon\|ENG}} '''\[\[Steve Beaton\]\]''' 92.95
+\| RD3-score06= '''4'''
+\| RD3-seed07 =
+\| RD3-team07 = {{nowrap\|1={{flagicon\|LTU}} '''\[\[Darius Labanauskas\]\]''' 91.03}}
+\| RD3-score07= '''4'''
+\| RD3-seed08 = 24
+\| RD3-team08 = {{flagicon\|GER}} \[\[Max Hopp\]\] 92.16
+\| RD3-score08= 2
+\| RD4-seed01 = 1
+\| RD4-team01 = {{nowrap\|1={{flagicon\|NED}} '''\[\[Michael van Gerwen\]\]''' 104.09}}
+\| RD4-score01= '''4'''
+\| RD4-seed02 = 17
+\| RD4-team02 = {{flagicon\|ENG}} \[\[Stephen Bunting\]\] 84.71
+\| RD4-score02= 0
+\| RD4-seed03 = 25
+\| RD4-team03 = {{flagicon\|ENG}} \[\[Steve Beaton\]\] 90.44
+\| RD4-score03= 2
+\| RD4-seed04 =
+\| RD4-team04 = {{nowrap\|1={{flagicon\|LTU}} '''\[\[Darius Labanauskas\]\]''' 94.25}}
+\| RD4-score04= '''4'''
+\| RD5-seed01 = 1
+\| RD5-team01 = {{nowrap\|1={{flagicon\|NED}} '''\[\[Michael van Gerwen\]\]''' 99.50}}
+\| RD5-score01= '''5'''
+\| RD5-seed02 =
+\| RD5-team02 = {{nowrap\|1={{flagicon\|LTU}} \[\[Darius Labanauskas\]\] 90.25}}
+\| RD5-score02= 2
+}}
+
+====Section 2====
+{{24TeamBracket-Byes
+\| RD1-shift = -1
+\| RD1={{nowrap\|'''First round''' ''(best of 5 sets)''
+
+13–19 December}}
+\| RD2={{nowrap\|'''Second round''' ''(best of 5 sets)''
+
+13–21 December}}
+\| RD3={{nowrap\|'''Third round''' ''(best of 7 sets)''
+
+22–27 December}}
+\| RD4={{nowrap\|'''Fourth round''' ''(best of 7 sets)''
+
+27–28 December}}
+\| RD5={{nowrap\|'''Quarter-finals''' ''(best of 9 sets)''
+
+29 December}}
+\| team-width=200
+\| score-width=50
+
+\| RD1-team01 = {{flagicon\|NIR}} '''\[\[Brendan Dolan\]\]''' 97.35
+\| RD1-score01= '''3'''
+\| RD1-team02 = {{flagicon\|IND}} \[\[Nitin Kumar\]\] 90.17
+\| RD1-score02= 0
+\| RD1-team03 = {{flagicon\|ENG}} '''\[\[Ryan Searle (darts player)\|Ryan Searle\]\]''' 87.00
+\| RD1-score03= '''3'''
+\| RD1-team04 = {{flagicon\|AUS}} \[\[Robbie King (darts player)\|Robbie King\]\] 80.50
+\| RD1-score04= 2
+\| RD1-team05 = {{flagicon\|ENG}} \[\[Andy Boulton\]\] 85.12
+\| RD1-score05= 2
+\| RD1-team06 = {{flagicon\|USA}} '''\[\[Danny Baggish\]\]''' 84.94
+\| RD1-score06= '''3'''
+\| RD1-team07 = {{flagicon\|ENG}} \[\[Jamie Hughes (darts player)\|Jamie Hughes\]\] 95.47
+\| RD1-score07= 2
+\| RD1-team08 = {{nowrap\|1={{flagicon\|AUT}} '''\[\[Zoran Lerchbacher\]\]''' 94.22}}
+\| RD1-score08= '''3'''
+\| RD1-team09 = {{nowrap\|1={{flagicon\|ENG}} '''\[\[Luke Woodhouse\]\]''' 96.02}}
+\| RD1-score09= '''3'''
+\| RD1-team10 = {{flagicon\|SGP}} \[\[Paul Lim\]\] 93.14
+\| RD1-score10= 0
+\| RD1-team11 = {{flagicon\|ENG}} '''\[\[Josh Payne (darts player)\|Josh Payne\]\]''' 96.49
+\| RD1-score11= '''3'''
+\| RD1-team12 = {{flagicon\|BRA}} \[\[Diogo Portela\]\] 90.46
+\| RD1-score12= 0
+\| RD1-team13 = {{flagicon\|ESP}} '''\[\[Cristo Reyes\]\]''' 85.62
+\| RD1-score13= '''3'''
+\| RD1-team14 = {{flagicon\|PHI}} \[\[Lourence Ilagan\]\] 84.36
+\| RD1-score14= 2
+\| RD1-team15 = {{flagicon\|ENG}} \[\[Ryan Meikle\]\] 81.00
+\| RD1-score15= 1
+\| RD1-team16 = {{nowrap\|1={{flagicon\|JPN}} '''\[\[Yuki Yamada (darts player)\|Yuki Yamada\]\]''' 85.77}}
+\| RD1-score16= '''3'''
+\| RD2-seed01 = 5
+\| RD2-team01 = {{flagicon\|SCO}} '''\[\[Gary Anderson (darts player)\|Gary Anderson\]\]''' 93.77
+\| RD2-score01= '''3'''
+\| RD2-seed02 =
+\| RD2-team02 = {{flagicon\|NIR}} \[\[Brendan Dolan\]\] 90.96
+\| RD2-score02= 0
+\| RD2-seed03 = 28
+\| RD2-team03 = {{flagicon\|ENG}} \[\[Steve West (darts player)\|Steve West\]\] 95.12
+\| RD2-score03= 0
+\| RD2-seed04 =
+\| RD2-team04 = {{flagicon\|ENG}} '''\[\[Ryan Searle (darts player)\|Ryan Searle\]\]''' 101.54
+\| RD2-score04= '''3'''
+\| RD2-seed05 = 12
+\| RD2-team05 = {{flagicon\|ENG}} '''\[\[Nathan Aspinall\]\]''' 95.38
+\| RD2-score05= '''3'''
+\| RD2-seed06 =
+\| RD2-team06 = {{flagicon\|USA}} \[\[Danny Baggish\]\] 90.92
+\| RD2-score06= 1
+\| RD2-seed07 = 21
+\| RD2-team07 = {{nowrap\|1={{flagicon\|POL}} '''\[\[Krzysztof Ratajski\]\]''' 91.35}}
+\| RD2-score07= '''3'''
+\| RD2-seed08 =
+\| RD2-team08 = {{nowrap\|1={{flagicon\|AUT}} \[\[Zoran Lerchbacher\]\] 92.30}}
+\| RD2-score08= 1
+\| RD2-seed09 = 4
+\| RD2-team09 = {{nowrap\|1={{flagicon\|ENG}} \[\[Michael Smith (darts player)\|Michael Smith\]\] 95.69}}
+\| RD2-score09= 1
+\| RD2-seed10 =
+\| RD2-team10 = {{nowrap\|1={{flagicon\|ENG}} '''\[\[Luke Woodhouse\]\]''' 97.81}}
+\| RD2-score10= '''3'''
+\| RD2-seed11 = 29
+\| RD2-team11 = {{nowrap\|1={{flagicon\|BEL}} '''\[\[Dimitri Van den Bergh\]\]''' 103.81}}
+\| RD2-score11= '''3'''
+\| RD2-seed12 =
+\| RD2-team12 = {{flagicon\|ENG}} \[\[Josh Payne (darts player)\|Josh Payne\]\] 97.52
+\| RD2-score12= 0
+\| RD2-seed13 = 13
+\| RD2-team13 = {{flagicon\|ENG}} '''\[\[Adrian Lewis\]\]''' 90.46
+\| RD2-score13= '''3'''
+\| RD2-seed14 =
+\| RD2-team14 = {{flagicon\|ESP}} \[\[Cristo Reyes\]\] 89.86
+\| RD2-score14= 2
+\| RD2-seed15 = 20
+\| RD2-team15 = {{flagicon\|ENG}} '''\[\[Darren Webster\]\]''' 91.28
+\| RD2-score15= '''3'''
+\| RD2-seed16 =
+\| RD2-team16 = {{nowrap\|1={{flagicon\|JPN}} \[\[Yuki Yamada (darts player)\|Yuki Yamada\]\] 82.34}}
+\| RD2-score16= 0
+\| RD3-seed01 = 5
+\| RD3-team01 = {{flagicon\|SCO}} '''\[\[Gary Anderson (darts player)\|Gary Anderson\]\]''' 99.85
+\| RD3-score01= '''4'''
+\| RD3-seed02 =
+\| RD3-team02 = {{flagicon\|ENG}} \[\[Ryan Searle (darts player)\|Ryan Searle\]\] 95.15
+\| RD3-score02= 3
+\| RD3-seed03 = 12
+\| RD3-team03 = {{flagicon\|ENG}} '''\[\[Nathan Aspinall\]\]''' 98.45
+\| RD3-score03= '''4'''
+\| RD3-seed04 = 21
+\| RD3-team04 = {{nowrap\|1={{flagicon\|POL}} \[\[Krzysztof Ratajski\]\] 97.00}}
+\| RD3-score04= 3
+\| RD3-seed05 =
+\| RD3-team05 = {{nowrap\|1={{flagicon\|ENG}} \[\[Luke Woodhouse\]\] 90.41}}
+\| RD3-score05= 2
+\| RD3-seed06 = 29
+\| RD3-team06 = {{nowrap\|1={{flagicon\|BEL}} '''\[\[Dimitri Van den Bergh\]\]''' 94.21}}
+\| RD3-score06= '''4'''
+\| RD3-seed07 = 13
+\| RD3-team07 = {{flagicon\|ENG}} '''\[\[Adrian Lewis\]\]''' 93.74
+\| RD3-score07= '''4'''
+\| RD3-seed08 = 20
+\| RD3-team08 = {{flagicon\|ENG}} \[\[Darren Webster\]\] 92.40
+\| RD3-score08= 3
+\| RD4-seed01 = 5
+\| RD4-team01 = {{flagicon\|SCO}} \[\[Gary Anderson (darts player)\|Gary Anderson\]\] 97.42
+\| RD4-score01= 2
+\| RD4-seed02 = 12
+\| RD4-team02 = {{nowrap\|1={{flagicon\|ENG}} '''\[\[Nathan Aspinall\]\]''' 97.97}}
+\| RD4-score02= '''4'''
+\| RD4-seed03 = 29
+\| RD4-team03 = {{nowrap\|1={{flagicon\|BEL}} '''\[\[Dimitri Van den Bergh\]\]''' 96.06}}
+\| RD4-score03= '''4'''
+\| RD4-seed04 = 13
+\| RD4-team04 = {{flagicon\|ENG}} \[\[Adrian Lewis\]\] 93.70
+\| RD4-score04= 3
+\| RD5-seed01 = 12
+\| RD5-team01 = {{flagicon\|ENG}} '''\[\[Nathan Aspinall\]\]''' 95.31
+\| RD5-score01= '''5'''
+\| RD5-seed02 = 29
+\| RD5-team02 = {{nowrap\|1={{flagicon\|BEL}} \[\[Dimitri Van den Bergh\]\] 91.12}}
+\| RD5-score02= 3
+}}
+
+===Bottom half===
+
+====Section 3====
+{{24TeamBracket-Byes
+\| RD1-shift = -1
+\| RD1={{nowrap\|'''First round''' ''(best of 5 sets)''
+
+13–19 December}}
+\| RD2={{nowrap\|'''Second round''' ''(best of 5 sets)''
+
+13–21 December}}
+\| RD3={{nowrap\|'''Third round''' ''(best of 7 sets)''
+
+22–27 December}}
+\| RD4={{nowrap\|'''Fourth round''' ''(best of 7 sets)''
+
+27–28 December}}
+\| RD5={{nowrap\|'''Quarter-finals''' ''(best of 9 sets)''
+
+29 December}}
+\| team-width=200
+\| score-width=50
+
+\| RD1-team01 = {{flagicon\|BEL}} '''\[\[Kim Huybrechts\]\]''' 89.94
+\| RD1-score01= '''3'''
+\| RD1-team02 = {{flagicon\|NED}} \[\[Geert Nentjes\]\] 87.03
+\| RD1-score02= 2
+\| RD1-team03 = {{flagicon\|IRL}} \[\[Steve Lennon\]\] 91.92
+\| RD1-score03= 2
+\| RD1-team04 = {{flagicon\|ENG}} '''\[\[Callan Rydz\]\]''' 89.28
+\| RD1-score04= '''3'''
+\| RD1-team05 = {{flagicon\|ENG}} \[\[James Wilson (darts player)\|James Wilson\]\] 89.89
+\| RD1-score05= 1
+\| RD1-team06 = {{flagicon\|GER}} '''\[\[Nico Kurz\]\]''' 95.67
+\| RD1-score06= '''3'''
+\| RD1-team07 = {{flagicon\|ENG}} '''\[\[Luke Humphries\]\]''' 91.05
+\| RD1-score07= '''3'''
+\| RD1-team08 = {{flagicon\|RSA}} \[\[Devon Petersen\]\] 92.60
+\| RD1-score08= 1
+\| RD1-team09 = {{nowrap\|1={{flagicon\|AUT}} \[\[Rowby-John Rodriguez\]\] 81.34}}
+\| RD1-score09= 0
+\| RD1-team10 = {{flagicon\|PHI}} '''\[\[Noel Malicdem\]\]''' 85.07
+\| RD1-score10= '''3'''
+\| RD1-team11 = {{flagicon\|NIR}} \[\[Mickey Mansell\]\] 80.15
+\| RD1-score11= 0
+\| RD1-team12 = {{flagicon\|JPN}} '''\[\[Seigo Asada\]\]''' 91.97
+\| RD1-score12= '''3'''
+\| RD1-team13 = {{nowrap\|1={{flagicon\|NED}} '''\[\[Vincent van der Voort\]\]''' 95.79}}
+\| RD1-score13= '''3'''
+\| RD1-team14 = {{flagicon\|IRL}} \[\[Keane Barry\]\] 91.72
+\| RD1-score14= 0
+\| RD1-team15 = {{nowrap\|1={{flagicon\|NED}} \[\[Raymond van Barneveld\]\] 96.13}}
+\| RD1-score15= 1
+\| RD1-team16 = {{flagicon\|USA}} '''\[\[Darin Young\]\]''' 87.92
+\| RD1-score16= '''3'''
+\| RD2-seed01 = 2
+\| RD2-team01 = {{flagicon\|ENG}} \[\[Rob Cross (darts player)\|Rob Cross\]\] 89.64
+\| RD2-score01= 0
+\| RD2-seed02 =
+\| RD2-team02 = {{flagicon\|BEL}} '''\[\[Kim Huybrechts\]\]''' 89.44
+\| RD2-score02= '''3'''
+\| RD2-seed03 = 31
+\| RD2-team03 = {{flagicon\|NED}} '''\[\[Danny Noppert\]\]''' 92.85
+\| RD2-score03= '''3'''
+\| RD2-seed04 =
+\| RD2-team04 = {{flagicon\|ENG}} \[\[Callan Rydz\]\] 87.09
+\| RD2-score04= 2
+\| RD2-seed05 = 15
+\| RD2-team05 = {{flagicon\|ENG}} \[\[Joe Cullen (darts player)\|Joe Cullen\]\] 92.47
+\| RD2-score05= 1
+\| RD2-seed06 =
+\| RD2-team06 = {{flagicon\|GER}} '''\[\[Nico Kurz\]\]''' 93.05
+\| RD2-score06= '''3'''
+\| RD2-seed07 = 18
+\| RD2-team07 = {{nowrap\|1={{flagicon\|NED}} \[\[Jermaine Wattimena\]\] 95.14}}
+\| RD2-score07= 2
+\| RD2-seed08 =
+\| RD2-team08 = {{flagicon\|ENG}} '''\[\[Luke Humphries\]\]''' 97.70
+\| RD2-score08= '''3'''
+\| RD2-seed09 = 7
+\| RD2-team09 = {{flagicon\|SCO}} '''\[\[Peter Wright (darts player)\|Peter Wright\]\]''' 96.53
+\| RD2-score09= '''3'''
+\| RD2-seed10 =
+\| RD2-team10 = {{flagicon\|PHI}} \[\[Noel Malicdem\]\] 93.77
+\| RD2-score10= 2
+\| RD2-seed11 = 26
+\| RD2-team11 = {{flagicon\|ENG}} \[\[Keegan Brown\]\] 90.99
+\| RD2-score11= 2
+\| RD2-seed12 =
+\| RD2-team12 = {{flagicon\|JPN}} '''\[\[Seigo Asada\]\]''' 91.96
+\| RD2-score12= '''3'''
+\| RD2-seed13 = 10
+\| RD2-team13 = {{flagicon\|ENG}} '''\[\[Dave Chisnall\]\]''' 93.10
+\| RD2-score13= '''3'''
+\| RD2-seed14 =
+\| RD2-team14 = {{nowrap\|1={{flagicon\|NED}} \[\[Vincent van der Voort\]\] 91.99}}
+\| RD2-score14= 1
+\| RD2-seed15 = 23
+\| RD2-team15 = {{nowrap\|1={{flagicon\|NED}} '''\[\[Jeffrey de Zwaan\]\]''' 93.47}}
+\| RD2-score15= '''3'''
+\| RD2-seed16 =
+\| RD2-team16 = {{flagicon\|USA}} \[\[Darin Young\]\] 90.59
+\| RD2-score16= 2
+\| RD3-seed01 =
+\| RD3-team01 = {{nowrap\|1={{flagicon\|BEL}} '''\[\[Kim Huybrechts\]\]''' 95.84}}
+\| RD3-score01= '''4'''
+\| RD3-seed02 = 31
+\| RD3-team02 = {{flagicon\|NED}} \[\[Danny Noppert\]\] 91.58
+\| RD3-score02= 2
+\| RD3-seed03 =
+\| RD3-team03 = {{flagicon\|GER}} \[\[Nico Kurz\]\] 96.16
+\| RD3-score03= 2
+\| RD3-seed04 =
+\| RD3-team04 = {{nowrap\|1={{flagicon\|ENG}} '''\[\[Luke Humphries\]\]''' 94.80}}
+\| RD3-score04= '''4'''
+\| RD3-seed05 = 7
+\| RD3-team05 = {{flagicon\|SCO}} '''\[\[Peter Wright (darts player)\|Peter Wright\]\]''' 94.42
+\| RD3-score05= '''4'''
+\| RD3-seed06 =
+\| RD3-team06 = {{flagicon\|JPN}} \[\[Seigo Asada\]\] 95.56
+\| RD3-score06= 2
+\| RD3-seed07 = 10
+\| RD3-team07 = {{flagicon\|ENG}} \[\[Dave Chisnall\]\] 101.75
+\| RD3-score07= 3
+\| RD3-seed08 = 23
+\| RD3-team08 = {{nowrap\|1={{flagicon\|NED}} '''\[\[Jeffrey de Zwaan\]\]''' 106.09}}
+\| RD3-score08= '''4'''
+\| RD4-seed01 =
+\| RD4-team01 = {{flagicon\|BEL}} \[\[Kim Huybrechts\]\] 89.11
+\| RD4-score01= 1
+\| RD4-seed02 =
+\| RD4-team02 = {{nowrap\|1={{flagicon\|ENG}} '''\[\[Luke Humphries\]\]''' 95.11}}
+\| RD4-score02= '''4'''
+\| RD4-seed03 = 7
+\| RD4-team03 = {{flagicon\|SCO}} '''\[\[Peter Wright (darts player)\|Peter Wright\]\]''' 96.39
+\| RD4-score03= '''4'''
+\| RD4-seed04 = 23
+\| RD4-team04 = {{nowrap\|1={{flagicon\|NED}} \[\[Jeffrey de Zwaan\]\] 94.80}}
+\| RD4-score04= 3
+\| RD5-seed01 =
+\| RD5-team01 = {{nowrap\|1={{flagicon\|ENG}} \[\[Luke Humphries\]\] 98.65}}
+\| RD5-score01= 3
+\| RD5-seed02 = 7
+\| RD5-team02 = {{flagicon\|SCO}} '''\[\[Peter Wright (darts player)\|Peter Wright\]\]''' 105.86
+\| RD5-score02= '''5'''
+}}
+
+====Section 4====
+{{24TeamBracket-Byes
+\| RD1-shift = -1
+\| RD1={{nowrap\|'''First round''' ''(best of 5 sets)''
+
+13–19 December}}
+\| RD2={{nowrap\|'''Second round''' ''(best of 5 sets)''
+
+13–21 December}}
+\| RD3={{nowrap\|'''Third round''' ''(best of 7 sets)''
+
+22–27 December}}
+\| RD4={{nowrap\|'''Fourth round''' ''(best of 7 sets)''
+
+27–28 December}}
+\| RD5={{nowrap\|'''Quarter-finals''' ''(best of 9 sets)''
+
+29 December}}
+\| team-width=200
+\| score-width=50
+
+\| RD1-team01 = {{flagicon\|ENG}} '''\[\[Justin Pipe\]\]''' 92.26
+\| RD1-score01= '''3'''
+\| RD1-team02 = {{nowrap\|1={{flagicon\|SVN}} \[\[Benjamin Pratnemer\]\] 87.45}}
+\| RD1-score02= 2
+\| RD1-team03 = {{flagicon\|POR}} \[\[José de Sousa\]\] 90.01
+\| RD1-score03= 0
+\| RD1-team04 = {{flagicon\|AUS}} '''\[\[Damon Heta\]\]''' 93.89
+\| RD1-score04= '''3'''
+\| RD1-team05 = {{flagicon\|ENG}} \[\[Ted Evetts\]\] 91.50
+\| RD1-score05= 2
+\| RD1-team06 = {{flagicon\|ENG}} '''\[\[Fallon Sherrock\]\]''' 91.12
+\| RD1-score06= '''3'''
+\| RD1-team07 = {{flagicon\|NED}} '''\[\[Ron Meulenkamp\]\]''' 91.90
+\| RD1-score07= '''3'''
+\| RD1-team08 = {{flagicon\|NZL}} \[\[Ben Robb\]\] 88.36
+\| RD1-score08= 0
+\| RD1-team09 = {{flagicon\|IRL}} '''\[\[William O'Connor (darts player)\|William O'Connor\]\]''' 88.23
+\| RD1-score09= '''3'''
+\| RD1-team10 = {{flagicon\|FIN}} \[\[Marko Kantele\]\] 83.91
+\| RD1-score10= 0
+\| RD1-team11 = {{nowrap\|1={{flagicon\|ENG}} '''\[\[James Richardson (darts player)\|James Richardson\]\]''' 85.78}}
+\| RD1-score11= '''3'''
+\| RD1-team12 = {{flagicon\|JPN}} \[\[Mikuru Suzuki\]\] 84.91
+\| RD1-score12= 2
+\| RD1-team13 = '''{{flagicon\|ENG}} \[\[Harry Ward (darts player)\|Harry Ward\]\]''' 84.04
+\| RD1-score13= '''3'''
+\| RD1-team14 = {{flagicon\|LVA}} \[\[Madars Razma\]\] 83.12
+\| RD1-score14= 2
+\| RD1-team15 = {{flagicon\|ENG}} \[\[Ross Smith (darts player)\|Ross Smith\]\] 87.67
+\| RD1-score15= 0
+\| RD1-team16 = {{nowrap\|1={{flagicon\|IRL}} '''\[\[Ciarán Teehan\]\]''' 90.08}}
+\| RD1-score16= '''3'''
+\| RD2-seed01 = 6
+\| RD2-team01 = {{flagicon\|NIR}} '''\[\[Daryl Gurney\]\]''' 96.02
+\| RD2-score01= '''3'''
+\| RD2-seed02 =
+\| RD2-team02 = {{flagicon\|ENG}} \[\[Justin Pipe\]\] 90.41
+\| RD2-score02= 0
+\| RD2-seed03 = 27
+\| RD2-team03 = {{flagicon\|ENG}} '''\[\[Glen Durrant\]\]''' 95.36
+\| RD2-score03= '''3'''
+\| RD2-seed04 =
+\| RD2-team04 = {{flagicon\|AUS}} \[\[Damon Heta\]\] 87.63
+\| RD2-score04= 0
+\| RD2-seed05 = 11
+\| RD2-team05 = {{flagicon\|AUT}} \[\[Mensur Suljović\]\] 92.31
+\| RD2-score05= 1
+\| RD2-seed06 =
+\| RD2-team06 = {{flagicon\|ENG}} '''\[\[Fallon Sherrock\]\]''' 90.67
+\| RD2-score06= '''3'''
+\| RD2-seed07 = 22
+\| RD2-team07 = {{flagicon\|ENG}} '''\[\[Chris Dobey\]\]''' 96.33
+\| RD2-score07= '''3'''
+\| RD2-seed08 =
+\| RD2-team08 = {{flagicon\|NED}} \[\[Ron Meulenkamp\]\] 94.71
+\| RD2-score08= 2
+\| RD2-seed09 = 3
+\| RD2-team09 = {{flagicon\|WAL}} '''\[\[Gerwyn Price\]\]''' 90.98
+\| RD2-score09= '''3'''
+\| RD2-seed10 =
+\| RD2-team10 = {{flagicon\|IRL}} \[\[William O'Connor (darts player)\|William O'Connor\]\] 93.22
+\| RD2-score10= 2
+\| RD2-seed11 = 30
+\| RD2-team11 = {{flagicon\|SCO}} '''\[\[John Henderson (darts player)\|John Henderson\]\]''' 93.34
+\| RD2-score11= '''3'''
+\| RD2-seed12 =
+\| RD2-team12 = {{nowrap\|1={{flagicon\|ENG}} \[\[James Richardson (darts player)\|James Richardson\]\] 83.77}}
+\| RD2-score12= 0
+\| RD2-seed13 = 14
+\| RD2-team13 = {{flagicon\|AUS}} '''\[\[Simon Whitlock\]\]''' 93.87
+\| RD2-score13= '''3'''
+\| RD2-seed14 =
+\| RD2-team14 = {{flagicon\|ENG}} \[\[Harry Ward (darts player)\|Harry Ward\]\] 84.74
+\| RD2-score14= 0
+\| RD2-seed15 = 19
+\| RD2-team15 = {{nowrap\|1={{flagicon\|ENG}} '''\[\[Mervyn King (darts player)\|Mervyn King\]\]''' 88.36}}
+\| RD2-score15= '''3'''
+\| RD2-seed16 =
+\| RD2-team16 = {{flagicon\|IRL}} \[\[Ciarán Teehan\]\] 86.40
+\| RD2-score16= 2
+\| RD3-seed01 = 6
+\| RD3-team01 = {{flagicon\|NIR}} \[\[Daryl Gurney\]\] 96.84
+\| RD3-score01= 2
+\| RD3-seed02 = 27
+\| RD3-team02 = {{flagicon\|ENG}} '''\[\[Glen Durrant\]\]''' 97.94
+\| RD3-score02= '''4'''
+\| RD3-seed03 =
+\| RD3-team03 = {{flagicon\|ENG}} \[\[Fallon Sherrock\]\] 90.45
+\| RD3-score03= 2
+\| RD3-seed04 = 22
+\| RD3-team04 = {{flagicon\|ENG}} '''\[\[Chris Dobey\]\]''' 101.09
+\| RD3-score04= '''4'''
+\| RD3-seed05 = 3
+\| RD3-team05 = {{flagicon\|WAL}} '''\[\[Gerwyn Price\]\]''' 104.20
+\| RD3-score05= '''4'''
+\| RD3-seed06 = 30
+\| RD3-team06 = {{nowrap\|1={{flagicon\|SCO}} \[\[John Henderson (darts player)\|John Henderson\]\] 94.59}}
+\| RD3-score06= 0
+\| RD3-seed07 = 14
+\| RD3-team07 = {{nowrap\|1={{flagicon\|AUS}} '''\[\[Simon Whitlock\]\]''' 90.94}}
+\| RD3-score07= '''4'''
+\| RD3-seed08 = 19
+\| RD3-team08 = {{nowrap\|1={{flagicon\|ENG}} \[\[Mervyn King (darts player)\|Mervyn King\]\] 89.51}}
+\| RD3-score08= 1
+\| RD4-seed01 = 27
+\| RD4-team01 = {{flagicon\|ENG}} '''\[\[Glen Durrant\]\]''' 94.16
+\| RD4-score01= '''4'''
+\| RD4-seed02 = 22
+\| RD4-team02 = {{flagicon\|ENG}} \[\[Chris Dobey\]\] 94.01
+\| RD4-score02= 3
+\| RD4-seed03 = 3
+\| RD4-team03 = {{flagicon\|WAL}} '''\[\[Gerwyn Price\]\]''' 92.47
+\| RD4-score03= '''4'''
+\| RD4-seed04 = 14
+\| RD4-team04 = {{nowrap\|1={{flagicon\|AUS}} \[\[Simon Whitlock\]\] 90.85}}
+\| RD4-score04= 2
+\| RD5-seed01 = 27
+\| RD5-team01 = {{flagicon\|ENG}} \[\[Glen Durrant\]\] 94.42
+\| RD5-score01= 1
+\| RD5-seed02 = 3
+\| RD5-team02 = {{nowrap\|1={{flagicon\|WAL}} '''\[\[Gerwyn Price\]\]''' 99.69}}
+\| RD5-score02= '''5'''
+}}
+
+==Final==
+{\| class="wikitable" style="font-size: 90%; margin: 1em auto 1em auto;"
+\|-
+\| colspan="3" align="center" bgcolor="#ffd700" \| '''Final:''' Best of 13 sets.
+
+ Referee: {{flagicon\|ENG}} \[\[Russ Bray\]\]
+
+\[\[Alexandra Palace\]\], \[\[London\]\], England, 1 January 2020.
+\|-
+\| width="230" align="right" \| (1) \[\[Michael van Gerwen\]\] {{flagicon\|NED}}
+\| width="100" align="center" \| 3 – '''7'''
+\| width="230" \| '''{{flagicon\|SCO}} \[\[Peter Wright (darts player)\|Peter Wright\]\]''' (7)
+\|-
+\| colspan="3" align="center" style="font-size: 100%" \| 2–'''3''', 1–'''3''', '''3'''–0, '''3'''–2, 1–'''3''', 0–'''3''', '''3'''–1, 2–'''3''', 2–'''3''', 1–'''3'''
+\|-
+\| align="right" \| '''102.88'''
+\| align="center" \| Average (3 darts)
+\|102.79
+\|-
+\| align="right" \| 42
+\| align="center" \| 100+ scores
+\| '''62'''
+\|-
+\| align="right" \| 24
+\| align="center" \| 140+ scores
+\| '''34'''
+\|-
+\| align="right" \| '''16'''
+\| align="center" \| 180 scores
+\| 11
+\|-
+\| align="right" \| 128
+\| align="center" \| Highest checkout
+\| '''140'''
+\|-
+\| align="right" \| '''2'''
+\| align="center" \| 100+ Checkouts
+\| 1
+\|-
+\| align="right" \| 40.00% (18/45)
+\| align="center" \| Checkout summary
+\| '''53.33%''' (24/45)
+\|}
+
+==Statistics==
+
+{\|class="wikitable sortable" style="font-size: 80%; text-align: right"
+! Player
+! Eliminated
+! Played
+! Sets Won
+! Sets Lost
+! Legs Won{{Cite web \| url=http://live.dartsdata.com/ \| title=PDC Live Scores \| access-date=15 December 2019 \| archive-url=https://web.archive.org/web/20191221040559/http://live.dartsdata.com/ \| archive-date=21 December 2019 \| url-status=live }}
+! Legs Lost
+! 100+
+! 140+
+! 180s
+! High checkout{{Cite web \| url=http://www.dartsdatabase.co.uk/FixtureList.aspx?EventKey=8810 \| title=2020 PDC World Championship Statistics}}
+! Checkout Av.%
+! Average
+{{efn\|Please note this is not calculated properly for players playing more than one match and is not indicative of actual tournament averages.}}
+\|-
+\|align="left"\| {{PDCFlag\|Peter Wright}}
+\|{{sort\|1\|Winner}}
+\| 6
+\| {{#expr: 3+4+4+5+6+7}}
+\| {{#expr: 2+2+3+3+3+3 }}
+\| {{#expr: 16+16+19+18+22+24}}
+\| {{#expr: 12+12+15+13+18+18}}
+\| {{#expr: 34+30+38+41+56+62}}
+\| {{#expr: 19+20+22+27+31+34 }}
+\| {{#expr: 7+8+12+12+16+11 }}
+\| 170
+\| 44.39
+\| 99.18
+\|-
+\|align="left"\| {{PDCFlag\|Michael van Gerwen}}
+\| {{Nowrap\|1={{sort\|2\|Runner up}}}}
+\| 6
+\| {{#expr:3+4+4+5+6+3}}
+\| {{#expr:1+0+0+2+3+7}}
+\| {{#expr:11+12+12+18+21+18}}
+\| {{#expr:7+7+4+11+12+24}}
+\| {{#expr:25+18+19+33+46+42}}
+\| {{#expr:11+8+11+18+26+24}}
+\| {{#expr:1+10+7+6+3+16}}
+\| 170
+\| 43.53
+\| 99.29
+\|-
+\|align="left"\| {{PDCFlag\|Nathan Aspinall}}
+\| {{Nowrap\|1={{sort\|4\|Semi-final}}}}
+\| 5
+\| {{#expr: 3+4+4+5+3 }}
+\| {{#expr: 1+3+2+3+6 }}
+\| {{#expr: 10+18+16+18+18}}
+\| {{#expr: 7+13+13+17+21 }}
+\| {{#expr: 19+38+41+41+46}}
+\| {{#expr: 12+24+17+25+26}}
+\| {{#expr: 5+8+11+11+9}}
+\| 124
+\| 38.46
+\| 96.87
+\|-
+\|align="left"\| {{PDCFlag\|Gerwyn Price}}
+\| {{Nowrap\|1={{sort\|3\|Semi-final}}}}
+\| 5
+\| {{#expr: 3+4+4+5+3}}
+\| {{#expr: 2+0+2+1+6}}
+\| {{#expr: 12+12+12+16+18}}
+\| {{#expr: 12+4+10+9+22}}
+\| {{#expr: 31+18+22+25+43}}
+\| {{#expr: 14+11+20+17+16}}
+\| {{#expr: 3+7+3+8+9}}
+\| 136
+\| 40.94
+\| 95.46
+\|-
+\|align="left"\| {{PDCFlag\|Dimitri Van den Bergh}}
+\| {{Nowrap\|1={{sort\|5\|Quarter-final}}}}
+\| 4
+\| {{#expr: 3+4+4+3}}
+\| {{#expr: 0+2+3+5}}
+\| {{#expr: 9+14+16+17}}
+\| {{#expr: 4+12+13+18}}
+\| {{#expr: 16+33+36+36}}
+\| {{#expr: 13+17+20+18}}
+\| {{#expr: 3+6+6+13}}
+\| 128
+\| 40.29
+\| 95.83
+\|-
+\|align="left"\| {{PDCFlag\|Glen Durrant}}
+\|{{sort\|5\|Quarter-final}}
+\| 4
+\| {{#expr: 3+4+4+1 }}
+\| {{#expr: 0+2+3+5 }}
+\| {{#expr: 9+14+15+9 }}
+\| {{#expr: 3+13+13+16}}
+\| {{#expr: 10+37+25+29 }}
+\| {{#expr: 6+16+21+14}}
+\| {{#expr: 5+5+4+5 }}
+\| 170
+\| 43.52
+\| 95.49
+\|-
+\|align="left"\| {{PDCFlag\|Luke Humphries}}
+\| {{sort\|5\|Quarter-final}}
+\| 5
+\| {{#expr: 3+3+4+4+3 }}
+\| {{#expr: 1+2+2+1+5 }}
+\| {{#expr: 11+13+15+14+13}}
+\| {{#expr: 8+13+10+6+18}}
+\| {{#expr: 26+24+30+26+42}}
+\| {{#expr: 17+19+17+11+18}}
+\| {{#expr: 4+9+8+10+7 }}
+\| 160
+\| 44.30
+\| 95.46
+\|-
+\|align="left"\| {{PDCFlag\|Darius Labanauskas}}
+\|{{sort\|5\|Quarter-final}}
+\| 5
+\| {{#expr:3+3+4+4+2}}
+\| {{#expr:0+1+2+2+5}}
+\| {{#expr:9+9+14+14+11}}
+\| {{#expr:2+10+10+10+18}}
+\| {{#expr:13+20+32+34+31}}
+\| {{#expr:8+15+13+12+16}}
+\| {{#expr:3+3+3+3+7}}
+\| 114
+\| 39.58
+\| 93.30
+\|-
+\|align="left"\| {{PDCFlag\|Jeffrey de Zwaan}}
+\|{{Nowrap\|1= {{sort\|9\|Fourth round}}}}
+\| 3
+\| {{#expr: 3+4+3}}
+\| {{#expr: 2+3+4}}
+\| {{#expr: 12+15+15}}
+\| {{#expr: 9+11+19 }}
+\| {{#expr: 26+27+43}}
+\| {{#expr: 10+31+24}}
+\| {{#expr: 8+7+4}}
+\| 98
+\| 45.65
+\| 98.12
+\|-
+\|align="left"\| {{PDCFlag\|Gary Anderson}}
+\| {{sort\|9\|Fourth round}}
+\| 3
+\| {{#expr: 3+4+2 }}
+\| {{#expr: 0+3+4 }}
+\| {{#expr: 9+15+13 }}
+\| {{#expr: 4+13+16}}
+\| {{#expr: 10+41+32 }}
+\| {{#expr: 6+20+28}}
+\| {{#expr: 7+5+6 }}
+\| 170
+\| 37.00
+\| 97.01
+\|-
+\|align="left"\| {{PDCFlag\|Chris Dobey}}
+\|{{sort\|9\|Fourth round}}
+\| 3
+\| {{#expr: 3+4+3 }}
+\| {{#expr: 2+2+4 }}
+\| {{#expr: 11+14+13}}
+\| {{#expr: 10+9+15}}
+\| {{#expr: 23+18+30}}
+\| {{#expr: 17+23+16 }}
+\| {{#expr: 6+ 11+8}}
+\| 110
+\| 36.67
+\| 96.90
+\|-
+\|align="left"\| {{PDCFlag\|Adrian Lewis}}
+\| {{sort\|9\|Fourth round}}
+\| 3
+\| {{#expr: 3+4+3 }}
+\| {{#expr: 2+ 3+4}}
+\| {{#expr: 14+18+13}}
+\| {{#expr: 12+17+16}}
+\| {{#expr: 26+45+34}}
+\| {{#expr: 15+19+19}}
+\| {{#expr: 7+ 7+5}}
+\| 138
+\| 39.13
+\| 92.63
+\|-
+\|align="left"\| {{PDCFlag\|Simon Whitlock}}
+\|{{sort\|9\|Fourth round}}
+\| 3
+\| {{#expr: 3+4+2 }}
+\| {{#expr: 0+1+4 }}
+\| {{#expr: 9+12+10}}
+\| {{#expr: 2+9+12}}
+\| {{#expr: 17+23+24}}
+\| {{#expr: 6+10+15 }}
+\| {{#expr: 3+6+5}}
+\| 148
+\| 39.13
+\| 91.89
+\|-
+\|align="left"\| {{PDCFlag\|Steve Beaton}}
+\| {{sort\|9\|Fourth round}}
+\| 3
+\| {{#expr: 3+4+2}}
+\| {{#expr: 0+2+4}}
+\| {{#expr: 11+14+10}}
+\| {{#expr: 6+11+14 }}
+\| {{#expr: 20+26+22}}
+\| {{#expr: 6+15+ 13}}
+\| {{#expr: 7+4+7}}
+\| 170
+\| 51.85
+\| 91.77
+\|-
+\|align="left"\| {{PDCFlag\|Stephen Bunting}}
+\| {{sort\|9\|Fourth round}}
+\| 3
+\| {{#expr: 3+4+0 }}
+\| {{#expr: 2+0+4 }}
+\| {{#expr: 14+12+4}}
+\| {{#expr: 13+5+12}}
+\| {{#expr: 32+22+18}}
+\| {{#expr: 11+11+7 }}
+\| {{#expr: 10+5+1 }}
+\| 148
+\| 38.46
+\| 91.30
+\|-
+\|align="left"\| {{PDCFlag\|Kim Huybrechts}}
+\| {{sort\|9\|Fourth round}}
+\| 4
+\| {{#expr:3+3+4+1}}
+\| {{#expr:2+0+2+4}}
+\| {{#expr:13+9+14+6}}
+\| {{#expr:10+2+10+14}}
+\| {{#expr:28+15+32+26}}
+\| {{#expr:15+6+13+11}}
+\| {{#expr:3+2+4+1}}
+\| 164
+\| 45.83
+\| 91.08
+\|-
+\|align="left"\| {{PDCFlag\|Dave Chisnall}}
+\| {{sort\|17\|Third round}}
+\| 2
+\| {{#expr: 3+3 }}
+\| {{#expr: 1+4}}
+\| {{#expr: 9+11}}
+\| {{#expr: 7+15}}
+\| {{#expr: 20+34}}
+\| {{#expr: 9+15 }}
+\| {{#expr: 4+10}}
+\| 161
+\| 50.00
+\| 97.42
+\|-
+\|align="left"\| {{PDCFlag\|Daryl Gurney}}
+\| {{sort\|17\|Third round}}
+\| 2
+\| {{#expr: 3+2 }}
+\| {{#expr: 0+4 }}
+\| {{#expr: 9+13 }}
+\| {{#expr: 2+14}}
+\| {{#expr: 15+28 }}
+\| {{#expr: 7+22 }}
+\| {{#expr: 2+6 }}
+\| 87
+\| 45.83
+\| 96.43
+\|-
+\|align="left"\| {{PDCFlag\|Ricky Evans}}
+\| {{sort\|17\|Third round}}
+\| 2
+\| {{#expr: 3+0}}
+\| {{#expr: 1+4 }}
+\| {{#expr: 11+7}}
+\| {{#expr: 3+12 }}
+\| {{#expr: 19+25}}
+\| {{#expr: 10+14 }}
+\| {{#expr: 3+3 }}
+\| 170
+\| 46.15
+\| 95.65
+\|-
+\|align="left"\| {{PDCFlag\|Nico Kurz}}
+\| {{sort\|17\|Third round}}
+\| 3
+\| {{#expr: 3+3+2 }}
+\| {{#expr: 1+1+4 }}
+\| {{#expr: 10+11+10}}
+\| {{#expr: 4+8+ 15}}
+\| {{#expr: 19+23+41}}
+\| {{#expr: 12+17+21 }}
+\| {{#expr: 3+2+2 }}
+\| 131
+\| 40.00
+\| 95.00
+\|-
+\|align="left"\| {{PDCFlag\|Ryan Searle}}
+\|{{sort\|17\|Third round}}
+\| 3
+\| {{#expr: 3+3+3 }}
+\| {{#expr: 2+0+4 }}
+\| {{#expr: 13+9+13}}
+\| {{#expr: 10+6+15}}
+\| {{#expr: 22+15+35}}
+\| {{#expr: 13+14+16}}
+\| {{#expr: 9+5+9}}
+\| 170
+\| 36.11
+\| 94.56
+\|-
+\|align="left"\| {{PDCFlag\|Krzysztof Ratajski}}
+\| {{sort\|17\|Third round}}
+\| 2
+\| {{#expr: 3+3 }}
+\| {{#expr: 1+4 }}
+\| {{#expr: 11+13}}
+\| {{#expr: 8+ 18}}
+\| {{#expr: 25+45}}
+\| {{#expr: 12+15 }}
+\| {{#expr: 2+5}}
+\| 123
+\| 34.29
+\| 94.18
+\|-
+
+\|align="left"\| {{PDCFlag\|John Henderson}}
+\| {{sort\|17\|Third round}}
+\| 2
+\| {{#expr: 3+0 }}
+\| {{#expr: 0+4 }}
+\| {{#expr: 9+4}}
+\| {{#expr: 5+12 }}
+\| {{#expr: 16+22}}
+\| {{#expr: 12+12 }}
+\| {{#expr: 1+5}}
+\| 102
+\| 26.53
+\| 93.97
+\|-
+\|align="left"\| {{PDCFlag\|James Wade}}
+\| {{sort\|17\|Third round}}
+\| 2
+\| {{#expr: 3+2 }}
+\| {{#expr: 0+4 }}
+\| {{#expr: 9+11}}
+\| {{#expr: 5+14 }}
+\| {{#expr: 16+45 }}
+\| {{#expr: 12+19 }}
+\| {{#expr: 1+2 }}
+\| 125
+\| 41.67
+\| 93.50
+\|-
+\|align="left"\| {{PDCFlag\|Jonny Clayton}}
+\| {{sort\|17\|Third round}}
+\| 2
+\| {{#expr: 3+0 }}
+\| {{#expr: 0+4 }}
+\| {{#expr: 9+5}}
+\| {{#expr: 3+12}}
+\| {{#expr: 21+20}}
+\| {{#expr: 6+11 }}
+\| {{#expr: 3+3}}
+\| 138
+\| 51.85
+\| 93.33
+\|-
+\|align="left"\| {{PDCFlag\|Seigo Asada}}
+\| {{sort\|17\|Third round}}
+\| 3
+\| {{#expr: 3+3+3}}
+\| {{#expr: 0+2+4}}
+\| {{#expr: 9+10+12}}
+\| {{#expr: 3+10+16}}
+\| {{#expr: 16+20+42}}
+\| {{#expr: 6+15+17}}
+\| {{#expr: 1+3+2}}
+\| 130
+\| 38.71
+\| 93.16
+\|-
+\|align="left"\| {{PDCFlag\|Darren Webster}}
+\| {{sort\|17\|Third round}}
+\| 2
+\| {{#expr: 3+3 }}
+\| {{#expr: 0+ 4}}
+\| {{#expr: 9+17}}
+\| {{#expr: 1+18}}
+\| {{#expr: 12+45}}
+\| {{#expr: 8+24 }}
+\| {{#expr: 1+7}}
+\| 142
+\| 44.74
+\| 92.40
+\|-
+\|align="left"\| {{PDCFlag\|Danny Noppert}}
+\| {{sort\|17\|Third round}}
+\| 2
+\| {{#expr: 3+2 }}
+\| {{#expr: 2+4 }}
+\| {{#expr: 13+10}}
+\| {{#expr: 9+14 }}
+\| {{#expr: 27+26}}
+\| {{#expr: 14+11 }}
+\| {{#expr: 4+4 }}
+\| 110
+\| 46.00
+\| 92.22
+\|-
+\|align="left"\| {{PDCFlag\|Max Hopp}}
+\| {{sort\|17\|Third round}}
+\| 2
+\| {{#expr: 3+2}}
+\| {{#expr: 2+4}}
+\| {{#expr: 11+10}}
+\| {{#expr: 10+14}}
+\| {{#expr: 29+33}}
+\| {{#expr: 15+21}}
+\| {{#expr: 3+4}}
+\| 148
+\| 38.18
+\| 91.10
+\|-
+\|align="left"\| {{PDCFlag\|Fallon Sherrock}}
+\| {{sort\|17\|Third round}}
+\| 3
+\| {{#expr: 3+3+2 }}
+\| {{#expr: 2+1+4}}
+\| {{#expr: 13+11+9}}
+\| {{#expr: 10+9+14 }}
+\| {{#expr: 27+25+27}}
+\| {{#expr: 19+12+14 }}
+\| {{#expr: 6+4+8}}
+\| 142
+\| 51.61
+\| 90.75
+\|-
+\|align="left"\| {{PDCFlag\|Luke Woodhouse}}
+\|{{Nowrap\|1={{sort\|17\|Third round}}}}
+\| 3
+\| {{#expr: 3+3+2 }}
+\| {{#expr: 0+1+4}}
+\| {{#expr: 9+11+12}}
+\| {{#expr: 3+7+14}}
+\| {{#expr: 19+20+38}}
+\| {{#expr: 7+13+17 }}
+\| {{#expr: 3+5+4}}
+\| 126
+\| 35.29
+\| 90.41
+\|-
+\|align="left"\| {{PDCFlag\|Mervyn King}}
+\|{{sort\|17\|Third round}}
+\| 2
+\| {{#expr: 3+1}}
+\| {{#expr: 0+4 }}
+\| {{#expr: 9+9}}
+\| {{#expr: 1+12 }}
+\| {{#expr: 12+29}}
+\| {{#expr: 8+11 }}
+\| {{#expr: 1+5 }}
+\| 106
+\| 45.83
+\| 88.94
+\|-
+\|align="left"\| {{PDCFlag\|Ian White}}
+\|{{Nowrap\|1={{sort\|33\|Second round}}}}
+\| 1
+\| 1
+\| 3
+\| 8
+\| 9
+\| 15
+\| 12
+\| 8
+\| 136
+\| 57.14
+\| 100.33
+\|-
+\|align="left"\| {{PDCFlag\|Josh Payne}}
+\|{{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+0 }}
+\| {{#expr: 0+3 }}
+\| {{#expr: 10+4}}
+\| {{#expr: 4+9 }}
+\| {{#expr: 14+18}}
+\| {{#expr: 7+8}}
+\| {{#expr: 2+1 }}
+\| 130
+\| 44.82
+\| 97.02
+\|-
+\|align="left"\| {{PDCFlag\|Michael Smith}}
+\| {{sort\|33\|Second round}}
+\| 1
+\| 1
+\| 3
+\| 7
+\| 11
+\| 27
+\| 13
+\| 2
+\| 82
+\| 25.93
+\| 95.69
+\|-
+\|align="left"\| {{PDCFlag\|Jelle Klaasen}}
+\|{{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+1}}
+\| {{#expr: 1+3}}
+\| {{#expr: 12+7}}
+\| {{#expr: 6+12}}
+\| {{#expr: 18+20}}
+\| {{#expr: 3+10}}
+\| {{#expr: 2+7}}
+\| 152
+\| 50.00
+\| 95.54
+\|-
+\|align="left"\| {{PDCFlag\|Jermaine Wattimena}}
+\|{{sort\|33\|Second round}}
+\| 1
+\| 2
+\| 3
+\| 13
+\| 13
+\| 36
+\| 14
+\| 3
+\| 110
+\| 36.43
+\| 95.14
+\|-
+\|align="left"\| {{PDCFlag\|Steve West}}
+\| {{sort\|33\|Second round}}
+\| 1
+\| 0
+\| 3
+\| 6
+\| 9
+\| 16
+\| 14
+\| 3
+\| 120
+\| 35.29
+\| 95.12
+\|-
+\|align="left"\| {{PDCFlag\|Brendan Dolan}}
+\|{{sort\|33\|Second round}}
+\| 2
+\| {{#expr:3+0}}
+\| {{#expr:0+3}}
+\| {{#expr:9+1}}
+\| {{#expr:4+9}}
+\| {{#expr:22+19}}
+\| {{#expr:10+4}}
+\| {{#expr:1+0}}
+\| 110
+\| 45.45
+\| 94.16
+\|-
+\|align="left"\| {{PDCFlag\|Vincent van der Voort}}
+\|{{sort\|33\|Second round}}
+\| 2
+\| {{#expr:3+1}}
+\| {{#expr:1+3}}
+\| {{#expr:9+7}}
+\| {{#expr:5+9}}
+\| {{#expr:20+18}}
+\| {{#expr:6+15}}
+\| {{#expr:4+2}}
+\| 96
+\| 32.65
+\| 93.89
+\|-
+\|align="left"\| {{PDCFlag\|Zoran Lerchbacher}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+1}}
+\| {{#expr: 2+3}}
+\| {{#expr: 12+8}}
+\| {{#expr: 12+11}}
+\| {{#expr: 38+36}}
+\| {{#expr: 17+9}}
+\| {{#expr: 5+5}}
+\| 131
+\| 28.57
+\| 93.36
+\|-
+\|align="left"\| {{PDCFlag\|Ron Meulenkamp}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr:3+2}}
+\| {{#expr:0+3}}
+\| {{#expr:9+10}}
+\| {{#expr:4+11}}
+\| {{#expr:14+28}}
+\| {{#expr:7+15}}
+\| {{#expr:4+7}}
+\| 120
+\| 33.33
+\| 93.31
+\|-
+\|align="left"\| {{PDCFlag\|Mensur Suljović}}
+\| {{sort\|33\|Second round}}
+\| 1
+\| 1
+\| 3
+\| 9
+\| 11
+\| 23
+\| 16
+\| 4
+\| 71
+\| 33.33
+\| 92.31
+\|-
+\|align="left"\| {{PDCFlag\|Joe Cullen}}
+\| {{sort\|33\|Second round}}
+\| 1
+\| 1
+\| 3
+\| 8
+\| 11
+\| 20
+\| 12
+\| 2
+\| 116
+\| 42.11
+\| 92.17
+\|-
+\|align="left"\| {{PDCFlag\|Justin Pipe}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+0 }}
+\| {{#expr: 2+3 }}
+\| {{#expr: 12+2}}
+\| {{#expr: 10+9 }}
+\| {{#expr: 34+10}}
+\| {{#expr: 7+8}}
+\| {{#expr: 2+2}}
+\| 118
+\| 35.00
+\| 91.34
+\|-
+\|align="left"\| {{PDCFlag\|Keegan Brown}}
+\| {{sort\|33\|Second round}}
+\| 1
+\| 2
+\| 3
+\| 10
+\| 10
+\| 23
+\| 9
+\| 5
+\| 99
+\| 37.04
+\| 90.99
+\|-
+\|align="left"\| {{PDCFlag\|Damon Heta}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+0}}
+\| {{#expr: 2+3}}
+\| {{#expr: 9+3}}
+\| {{#expr: 3+9}}
+\| {{#expr: 31+17}}
+\| {{#expr: 1+6}}
+\| {{#expr: 1+2}}
+\| 100
+\| 30.00
+\| 90.76
+\|-
+\|align="left"\| {{PDCFlag\|William O'Connor}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+2 }}
+\| {{#expr: 0+3 }}
+\| {{#expr: 9+12}}
+\| {{#expr: 3+12}}
+\| {{#expr: 11+26}}
+\| {{#expr: 8+12}}
+\| {{#expr: 6+8}}
+\| 128
+\| 37.50
+\| 90.73
+\|-
+\|align="left"\| {{PDCFlag\|Ritchie Edhouse}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+0}}
+\| {{#expr: 1+3}}
+\| {{#expr: 11+5}}
+\| {{#expr: 7+9}}
+\| {{#expr: 25+15}}
+\| {{#expr: 14+12}}
+\| {{#expr: 3+2}}
+\| 106
+\| 28.57
+\| 90.66
+\|-
+\|align="left"\| {{PDCFlag\|Mark McGeeney}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr:3+1}}
+\| {{#expr:1+3}}
+\| {{#expr:10+3}}
+\| {{#expr:7+11}}
+\| {{#expr:25+12}}
+\| {{#expr:11+9}}
+\| {{#expr:2+2}}
+\| 126
+\| 38.24
+\| 90.38
+\|-
+\|align="left"\| {{PDCFlag\|Jose Justicia}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr:3+2}}
+\| {{#expr:0+3}}
+\| {{#expr:9+13}}
+\| {{#expr:3+14}}
+\| {{#expr:16+35}}
+\| {{#expr:11+20}}
+\| {{#expr:1+2}}
+\| 128
+\| 42.31
+\| 90.26
+\|-
+\|align="left"\| {{PDCFlag\|Rob Cross}}
+\| {{sort\|33\|Second round}}
+\| 1
+\| 0
+\| 3
+\| 2
+\| 9
+\| 15
+\| 5
+\| 3
+\| 36
+\| 15.38
+\| 89.64
+\|-
+\|align="left"\| {{PDCFlag\|Kyle Anderson}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr:3+1}}
+\| {{#expr:2+3}}
+\| {{#expr:12+6}}
+\| {{#expr:9+11}}
+\| {{#expr:29+22}}
+\| {{#expr:14+7}}
+\| {{#expr:5+6}}
+\| 142
+\| 28.57
+\| 89.44
+\|-
+\|align="left"\| {{PDCFlag\|Noel Malicdem}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+2 }}
+\| {{#expr: 0+3 }}
+\| {{#expr: 9+12}}
+\| {{#expr: 3+16}}
+\| {{#expr: 14+36 }}
+\| {{#expr: 5+19 }}
+\| {{#expr: 3+7 }}
+\| 107
+\| 39.62
+\| 89.42
+\|-
+\|align="left"\| {{PDCFlag\|Darin Young}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+2 }}
+\| {{#expr: 1+3 }}
+\| {{#expr: 9+9 }}
+\| {{#expr: 8+12 }}
+\| {{#expr: 21+26 }}
+\| {{#expr: 10+18 }}
+\| {{#expr: 2+9 }}
+\| 160
+\| 40.00
+\| 89.26
+\|-
+\|align="left"\| {{PDCFlag\|Ciaran Teehan}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+2 }}
+\| {{#expr: 0+3 }}
+\| {{#expr: 9+9 }}
+\| {{#expr: 5+12 }}
+\| {{#expr: 9+18 }}
+\| {{#expr: 11+11 }}
+\| {{#expr: 5+6 }}
+\| 91
+\| 33.33
+\| 88.24
+\|-
+\|align="left"\| {{PDCFlag\|Callan Rydz}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+2 }}
+\| {{#expr: 2+3 }}
+\| {{#expr: 9+9 }}
+\| {{#expr: 8+13 }}
+\| {{#expr: 21+17 }}
+\| {{#expr: 10+12 }}
+\| {{#expr: 4+4 }}
+\| 160
+\| 38.30
+\| 88.19
+\|-
+\|align="left"\| {{PDCFlag\|Danny Baggish}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+1 }}
+\| {{#expr: 2+3}}
+\| {{#expr: 13+7 }}
+\| {{#expr: 11+10 }}
+\| {{#expr: 30+19 }}
+\| {{#expr: 16+12 }}
+\| {{#expr: 2+4 }}
+\| 100
+\| 42.55
+\| 87.93
+\|-
+\|align="left"\| {{PDCFlag\|Cristo Reyes}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+2 }}
+\| {{#expr: 2+3 }}
+\| {{#expr: 12+11 }}
+\| {{#expr: 9+ 14}}
+\| {{#expr: 15+28 }}
+\| {{#expr: 11+12 }}
+\| {{#expr: 7+5 }}
+\| 80
+\| 30.67
+\| 87.74
+\|-
+\|align="left"\| {{PDCFlag\|Benito van de Pas}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+2}}
+\| {{#expr: 2+3}}
+\| {{#expr: 10+10}}
+\| {{#expr: 11+11}}
+\| {{#expr: 24+23}}
+\| {{#expr: 10+11}}
+\| {{#expr: 3+3}}
+\| 158
+\| 39.22
+\| 86.69
+\|-
+\|align="left"\| {{PDCFlag\|James Richardson}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+0 }}
+\| {{#expr: 2+3}}
+\| {{#expr: 12+3 }}
+\| {{#expr: 10+9 }}
+\| {{#expr: 22+14}}
+\| {{#expr: 17+8}}
+\| {{#expr: 4+1}}
+\| 106
+\| 32.61
+\| 84.78
+\|-
+\|align="left"\| {{PDCFlag\|Jan Dekker}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr:3+0}}
+\| {{#expr:1+3}}
+\| {{#expr:11+3}}
+\| {{#expr:10+9}}
+\| {{#expr:20+13}}
+\| {{#expr:11+5}}
+\| {{#expr:3+2}}
+\| 118
+\| 32.56
+\| 84.59
+\|-
+\|align="left"\| {{PDCFlag\|Harry Ward}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+0 }}
+\| {{#expr: 2+3 }}
+\| {{#expr: 9+2}}
+\| {{#expr: 8+9}}
+\| {{#expr: 17+11}}
+\| {{#expr: 12+6}}
+\| {{#expr: 3+1}}
+\| 76
+\| 42.31
+\| 84.39
+\|-
+\|align="left"\| {{PDCFlag\|Yuki Yamada}}
+\| {{sort\|33\|Second round}}
+\| 2
+\| {{#expr: 3+0 }}
+\| {{#expr: 1+3 }}
+\| {{#expr: 11+1 }}
+\| {{#expr: 8+9 }}
+\| {{#expr: 23+9 }}
+\| {{#expr: 14+4 }}
+\| {{#expr: 2+0 }}
+\| 124
+\| 26.09
+\| 84.06
+\|-
+\|align="left"\| {{PDCFlag\|Raymond van Barneveld}}
+\| {{Nowrap\|1= {{sort\|65\|First round}}}}
+\| 1
+\| 1
+\| 3
+\| 8
+\| 9
+\| 17
+\| 16
+\| 5
+\| 96
+\| 30.77
+\| 96.13
+\|-
+\|align="left"\| {{PDCFlag\|Jamie Hughes}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 2
+\| 3
+\| 12
+\| 12
+\| 24
+\| 22
+\| 5
+\| 130
+\| 38.71
+\| 95.47
+\|-
+\|align="left"\| {{PDCFlag\|Gabriel Clemens}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 2
+\| 3
+\| 11
+\| 10
+\| 29
+\| 14
+\| 5
+\| 106
+\| 31.43
+\| 93.57
+\|-
+\|align="left"\| {{PDCFlag\|Paul Lim}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 0
+\| 3
+\| 3
+\| 9
+\| 9
+\| 8
+\| 5
+\| 160
+\| 42.86
+\| 93.14
+\|-
+\|align="left"\| {{PDCFlag\|Devon Petersen}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 1
+\| 3
+\| 8
+\| 12
+\| 25
+\| 17
+\| 5
+\| 94
+\| 28.57
+\| 92.60
+\|-
+\|align="left"\| {{PDCFlag\|Kevin Burness}}
+\|{{Nowrap\|1={{sort\|65\|First round}}}}
+\| 1
+\| 1
+\| 3
+\| 6
+\| 9
+\| 31
+\| 9
+\| 2
+\| 102
+\| 37.5
+\| 92.41
+\|-
+\|align="left"\| {{PDCFlag\|Steve Lennon}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 2
+\| 3
+\| 8
+\| 9
+\| 17
+\| 16
+\| 4
+\| 128
+\| 25.00
+\| 91.92
+\|-
+\|align="left"\| {{PDCFlag\|Keane Barry}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 0
+\| 3
+\| 5
+\| 9
+\| 19
+\| 15
+\| 3
+\| 72
+\| 33.33
+\| 91.72
+\|-
+\|align="left"\| {{PDCFlag\|Ted Evetts}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 2
+\| 3
+\| 12
+\| 13
+\| 24
+\| 16
+\| 4
+\| 86
+\| 33.33
+\| 90.50
+\|-
+\|align="left"\| {{PDCFlag\|Diogo Portela}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 0
+\| 3
+\| 2
+\| 9
+\| 12
+\| 9
+\| 0
+\| 51
+\| 66.67
+\| 90.46
+\|-
+\|align="left"\| {{PDCFlag\|Nitin Kumar}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 0
+\| 3
+\| 4
+\| 9
+\| 15
+\| 11
+\| 3
+\| 80
+\| 66.67
+\| 90.14
+\|-
+\|align="left"\| {{PDCFlag\|José de Sousa}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 0
+\| 3
+\| 9
+\| 21
+\| 9
+\| 0
+\| 3
+\| 84
+\| 34.29
+\| 90.01
+\|-
+\|align="left"\| {{PDCFlag\|James Wilson}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 1
+\| 3
+\| 4
+\| 10
+\| 13
+\| 10
+\| 4
+\| 101
+\| 15.38
+\| 89.89
+\|-
+\|align="left"\| {{PDCFlag\|Ben Robb}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 0
+\| 3
+\| 4
+\| 9
+\| 14
+\| 8
+\| 2
+\| 170
+\| 30.77
+\| 88.36
+\|-
+\|align="left"\| {{PDCFlag\|Matt Campbell}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 1
+\| 3
+\| 7
+\| 10
+\| 16
+\| 3
+\| 3
+\| 147
+\| 41.18
+\| 88.33
+\|-
+\|align="left"\| {{PDCFlag\|Ross Smith}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 0
+\| 3
+\| 5
+\| 9
+\| 16
+\| 7
+\| 5
+\| 154
+\| 25.00
+\| 87.67
+\|-
+\|align="left"\| {{PDCFlag\|Benjamin Pratnemer}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 2
+\| 3
+\| 10
+\| 12
+\| 36
+\| 12
+\| 2
+\| 100
+\| 37.45
+\| 87.45
+\|-
+\|align="left"\| {{PDCFlag\|Geert Nentjes}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 2
+\| 3
+\| 10
+\| 12
+\| 26
+\| 10
+\| 5
+\| 111
+\| 32.26
+\| 87.03
+\|-
+\|align="left"\| {{PDCFlag\|Andy Boulton}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 2
+\| 3
+\| 11
+\| 13
+\| 23
+\| 9
+\| 9
+\| 130
+\| 44.00
+\| 85.12
+\|-
+\|align="left"\| {{PDCFlag\|Mikuru Suzuki}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 2
+\| 3
+\| 10
+\| 12
+\| 40
+\| 15
+\| 2
+\| 151
+\| 33.33
+\| 84.91
+\|-
+\|align="left"\| {{PDCFlag\|Matthew Edgar}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 0
+\| 3
+\| 2
+\| 9
+\| 14
+\| 3
+\| 0
+\| 75
+\| 40.00
+\| 84.78
+\|-
+\|align="left"\| {{PDCFlag\|Boris Koltsov\|flag=RUS}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 1
+\| 3
+\| 7
+\| 11
+\| 20
+\| 10
+\| 2
+\| 85
+\| 31.82
+\| 84.53
+\|-
+\|align="left"\| {{PDCFlag\|Lourence Ilagan}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 2
+\| 3
+\| 9
+\| 12
+\| 22
+\| 14
+\| 3
+\| 96
+\| 30.00
+\| 84.36
+\|-
+\|align="left"\| {{PDCFlag\|Marko Kantele}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 0
+\| 3
+\| 3
+\| 9
+\| 16
+\| 8
+\| 1
+\| 52
+\| 20.00
+\| 83.91
+\|-
+\|align="left"\|{{PDCFlag\|Ryan Joyce}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 2
+\| 3
+\| 10
+\| 11
+\| 22
+\| 9
+\| 3
+\| 116
+\| 27.03
+\| 83.37
+\|-
+\|align="left"\| {{PDCFlag\|Xiaochen Zong}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 2
+\| 3
+\| 9
+\| 12
+\| 25
+\| 9
+\| 2
+\| 80
+\| 32.14
+\| 83.16
+\|-
+\|align="left"\| {{PDCFlag\|Madars Razma}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 2
+\| 3
+\| 8
+\| 9
+\| 13
+\| 7
+\| 3
+\| 105
+\| 36.36
+\| 83.12
+\|-
+\|align="left"\| {{PDCFlag\|Arron Monk}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 0
+\| 3
+\| 3
+\| 9
+\| 12
+\| 10
+\| 0
+\| 74
+\| 23.08
+\| 82.56
+\|-
+\|align="left"\| {{PDCFlag\|Rowby-John Rodriguez}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 0
+\| 3
+\| 3
+\| 9
+\| 17
+\| 2
+\| 1
+\| 80
+\| 14.29
+\| 81.34
+\|-
+\|align="left"\| {{PDCFlag\|Ryan Meikle}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 1
+\| 3
+\| 8
+\| 11
+\| 18
+\| 10
+\| 2
+\| 102
+\| 28.57
+\| 81.00
+\|-
+\|align="left"\| {{PDCFlag\|Robbie King}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 2
+\| 3
+\| 11
+\| 13
+\| 20
+\| 9
+\| 5
+\| 77
+\| 34.48
+\| 80.50
+\|-
+\|align="left"\| {{PDCFlag\|Mickey Mansell}}
+\| {{sort\|65\|First round}}
+\| 1
+\| 0
+\| 3
+\| 3
+\| 9
+\| 18
+\| 3
+\| 1
+\| 120
+\| 30.00
+\| 80.15
+\|-
+\|}
+
+{{notelist}}
+
+==Top averages==
+This table shows the highest averages achieved by players throughout the tournament.
+{\| class ="wikitable sortable"
+\|-
+! #
+! Player
+! Round
+! Average
+! Result
+\|-
+\|1 \|\|{{PDCFlag\|Jeffrey de Zwaan}}\|\| R3 \|\| 106.09 \|\| Won
+\|-
+\|2 \|\|{{PDCFlag\|Peter Wright}}\|\| QF \|\| 105.86 \|\| Won
+\|-
+\|3 \|\|{{PDCFlag\|Gerwyn Price}}\|\| R3 \|\| 104.20 \|\| Won
+\|-
+\|4 \|\|{{PDCFlag\|Michael van Gerwen}}\|\| R4 \|\| 104.09 \|\| Won
+\|-
+\|5 \|\|{{PDCFlag\|Dimitri Van den Bergh}} \|\| R2 \|\| 103.81 \|\| Won
+\|-
+\|6 \|\|{{PDCFlag\|Michael van Gerwen}}\|\| F \|\| 102.88 \|\| Lost
+\|-
+\|7 \|\|{{PDCFlag\|Peter Wright}}\|\| F \|\| 102.79 \|\| Won
+\|-
+\|8 \|\|{{PDCFlag\|Dave Chisnall}}\|\| R3 \|\| 101.75 \|\| Lost
+\|-
+\|9 \|\|{{PDCFlag\|Ryan Searle}}\|\| R2 \|\| 101.54 \|\| Won
+\|-
+\|10 \|\|{{PDCFlag\|Chris Dobey}}\|\| R3 \|\| 101.09 \|\| Won
+\|}
+
+==Representation==
+This table shows the number of players by country in the 2020 PDC World Championship. A total of 28 nationalities were represented, sharing the record of the \[\[2019 PDC World Darts Championship\|2019\]\] edition.
+
+{\| class="wikitable"
+\|-
+!
+!{{Flagicon\|SCO}}
+
+SCO
+!{{Flagicon\|NED}}
+
+NED
+!{{Flagicon\|ENG}}
+
+ENG
+!{{Flagicon\|WAL}}
+
+WAL
+!{{Flagicon\|BEL}}
+
+BEL
+!{{Flagicon\|LIT}}
+
+LIT
+!{{Flagicon\|AUS}}
+
+AUS
+!{{Flagicon\|GER}}
+
+GER
+!{{Flagicon\|NIR}}
+
+NIR
+!{{Flagicon\|JPN}}
+
+JPN
+!{{Flagicon\|POL}}
+
+POL
+!{{Flagicon\|AUT}}
+
+AUT
+!{{Flagicon\|PHI}}
+
+PHI
+!{{Flagicon\|ESP}}
+
+SPA
+!{{Flagicon\|USA}}
+
+USA
+!{{Flagicon\|IRL}}
+
+IRL
+!{{Flagicon\|BRA}}
+
+BRA
+!{{Flagicon\|CAN}}
+
+CAN
+!{{Flagicon\|CHN}}
+
+CHN
+!{{Flagicon\|FIN}}
+
+FIN
+!{{Flagicon\|IND}}
+
+IND
+!{{Flagicon\|LAT}}
+
+LAT
+!{{Flagicon\|NZL}}
+
+NZL
+!{{Flagicon\|POR}}
+
+POR
+!{{Flagicon\|RSA}}
+
+RSA
+!{{Flagicon\|RUS}}
+
+RUS
+!{{Flagicon\|SIN}}
+
+SIN
+!{{Flagicon\|SVN}}
+
+SVN
+
+! Total
+\|-align="center"
+! Final
+\| 1 \|\| 1 \|\|0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 2
+\|-align="center"
+! {{Nowrap\|1=Semi-final}}
+\| 1 \|\| 1 \|\| 1 \|\| 1 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 4
+\|-align="center"
+! {{Nowrap\|1=Quarter-final}}
+\| 1 \|\| 1 \|\| 3 \|\| 1 \|\| 1 \|\| 1 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 8
+\|-align="center"
+! {{Nowrap\|1=Round 4}}
+\| 2 \|\| 2 \|\| 7 \|\| 1 \|\| 2 \|\| 1 \|\| 1 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 16
+\|-align="center"
+! Round 3
+\| 3 \|\| 3 \|\| 15 \|\| 2 \|\| 2 \|\| 1 \|\| 1 \|\| 2 \|\| 1 \|\| 1 \|\| 1 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 32
+\|-align="center"
+! Round 2
+\| 3 \|\| 9 \|\| 28 \|\| 2 \|\| 2 \|\| 1 \|\| 3 \|\| 2 \|\| 2 \|\| 2 \|\| 1 \|\| 2 \|\| 1 \|\| 2 \|\| 2 \|\| 2 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 0 \|\| 64
+
+\|-align="center"
+! Round 1
+\| 0 \|\| 7 \|\| 20 \|\| 0 \|\| 1 \|\| 1 \|\| 3 \|\| 2 \|\| 3 \|\| 3 \|\| 0 \|\| 2 \|\| 2 \|\| 2 \|\| 2 \|\| 4 \|\| 1 \|\| 1 \|\| 1 \|\| 1 \|\| 1 \|\| 1 \|\| 1 \|\| 1 \|\| 1 \|\| 1 \|\| 1 \|\| 1 \|\| 64
+\|-align="center"
+! Total
+! 3 !! 11 !! 37 !! 2 !! 2 !! 1 !! 4 !! 3 !! 4 !! 3 !! 1 !! 3 !! 2 !! 2 !! 2 !! 4 !! 1 !! 1 !! 1 !! 1 !! 1 !! 1 !! 1 !! 1 !! 1 !! 1 !! 1 !! 1 !! 96
+\|}
+
+==Media coverage==
+As with every previous PDC World Darts Championship, \[\[Sky Sports\]\] provided live coverage to the UK and Ireland. Sky Sports Darts, a \[\[Sky Sports#Temporary services\|temporary channel\]\], broadcast all the games, with certain days \[\[simulcast\]\] on Sky Sports Main Event. \[\[British Darts Organisation\|BDO\]\] Ladies player \[\[Laura Turner (darts player)\|Laura Turner\]\] and \[\[Professional Darts Corporation\|PDC\]\] player \[\[Devon Petersen\]\] joined the commentary team, alongside former players \[\[Wayne Mardle\]\], \[\[John Part\]\], \[\[Mark Webster (darts player)\|Mark Webster\]\] and \[\[Rod Harrington\]\], and commentators Rod Studd, \[\[Stuart Pyke\]\], Nigel Pearson and \[\[David Croft (broadcaster)\|David Croft\]\]. \[\[Dave Clark (television presenter)\|Dave Clark\]\] served as lead presenter, with \[\[Laura Woods (English presenter)\|Laura Woods\]\] and David Croft also hosting sessions.{{Cite web \| url=https://www.skysports.com/darts/news/31789/11870220/pdc-darts-sky-sports-darts-channel-returns-for-next-months-world-championship \| title=PDC Darts: Sky Sports Darts channel returns for next month's World Championship \| access-date=12 December 2019 \| archive-url=https://web.archive.org/web/20191212120114/https://www.skysports.com/darts/news/31789/11870220/pdc-darts-sky-sports-darts-channel-returns-for-next-months-world-championship \| archive-date=12 December 2019 \| url-status=live }}
+
+\[\[Talksport\]\] held the national radio rights to the tournament, with the majority of their coverage to be held on talksport 2. The coverage was presented by \[\[Andy Goldstein\]\] & \[\[Ray Stubbs\]\]. Commentary was provided by Nigel Pearson, \[\[John Gwynne (commentator)\|John Gwynne\]\], Ian Danter, \[\[Chris Mason (darts player)\|Chris Mason\]\], \[\[Paul Nicholson (darts player)\|Paul Nicholson\]\] and Chris Murphy.{{Cite web\|url = https://talksport.com/sport/darts/637819/talksport-2-live-coverage-2019-20-world-darts-championship/\|title = TalkSPORT 2 to bring you live coverage of the 2019/20 World Darts Championship\|date = 3 December 2019\|access-date = 12 December 2019\|archive-url = https://web.archive.org/web/20191212120119/https://talksport.com/sport/darts/637819/talksport-2-live-coverage-2019-20-world-darts-championship/\|archive-date = 12 December 2019\|url-status = live}}
+
+International broadcasters included \[\[DAZN\]\] in the United States and \[\[RTL Nederland\|RTL\]\] in the Netherlands.{{cite web \|last1=Phillips \|first1=Josh \|title=How to watch: William Hill World Darts Championship \|url=https://www.pdc.tv/news/2019/12/12/how-watch-william-hill-world-darts-championship \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|access-date=31 December 2019 \|archive-url=https://web.archive.org/web/20200102155414/https://www.pdc.tv/news/2019/12/12/how-watch-william-hill-world-darts-championship \|archive-date=2 January 2020 \|url-status=dead }}
+
+==References==
+{{reflist}}
+
+{{World Darts Championship}}
+{{2019 in PDC darts}}
+{{2020 in PDC darts}}
+{{World championships in 2020}}
+
+{{DEFAULTSORT:Pdc World Darts Championship 2020}}
+\[\[Category:2019 in darts\|World Championship\]\]
+\[\[Category:2020 in darts\|World Championship\]\]
+\[\[Category:2019 in sport in London\]\]
+\[\[Category:2020 in sport in London\]\]
+\[\[Category:International sports competitions in London\]\]
+\[\[Category:PDC World Darts Championships\|2020\]\]
+\[\[Category:Alexandra Palace\]\]
+\[\[Category:Sport in the London Borough of Haringey\]\]
+\[\[Category:December 2019 sports events in the United Kingdom\]\]
+\[\[Category:January 2020 sports events in the United Kingdom\]\]

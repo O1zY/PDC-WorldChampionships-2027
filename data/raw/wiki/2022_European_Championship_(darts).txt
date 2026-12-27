@@ -1,0 +1,326 @@
+{{Infobox individual darts tournament
+\|tournament\_name = 2022 Cazoo European Championship
+\|image =
+\|dates = 27–30 October 2022
+\|venue = \[\[Westfalenhallen\]\]
+\|location = \[\[Dortmund\]\], Germany
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = Legs
+\|prize\_fund = £500,000
+\|winners\_share = £120,000
+\|nine\_dart =
+\|high\_checkout = '''170''' \[\[Damon Heta\]\]
+
+ ''(first round)''
+\|winner = '''{{PDCFlag\|Ross Smith}}'''
+\|prev=\[\[2021 European Championship (darts)\|2021\]\]
+\|next=\[\[2023 European Championship (darts)\|2023\]\]
+}}
+
+The '''2022 \[\[Cazoo\]\] European Championship''' was the fifteenth edition of the \[\[Professional Darts Corporation\]\]'s \[\[European Championship (darts)\|European Championship\]\] tournament, which saw the top players from the \[\[2022 PDC Pro Tour#European Tour\|thirteen European tour events\]\] compete against each other. The tournament took place from 27–30 October 2022 at the \[\[Westfalenhallen\]\] in \[\[Dortmund\]\], \[\[Germany\]\].{{cite web\|last1=Phillips\|first1=Josh\|title=2022 PDC calendar confirmed up to end of October\|url=https://www.pdc.tv/news/2021/11/12/2022-pdc-calendar-confirmed-end-october\|archive-url=https://web.archive.org/web/20211112175201/https://www.pdc.tv/news/2021/11/12/2022-pdc-calendar-confirmed-end-october\|url-status=dead\|archive-date=November 12, 2021\|publisher=\[\[Professional Darts Corporation\]\]\|access-date=12 November 2021}}
+
+\[\[Rob Cross\]\] was the defending champion, having won the tournament for the second time with an 11–8 win over \[\[Michael van Gerwen\]\] in the \[\[2021 European Championship (darts)\|2021 final\]\].{{cite web\|last1=Phillips\|first1=Josh\|title=Cross denies Van Gerwen to end title drought at Cazoo European Championship\|url=https://www.pdc.tv/news/2021/10/17/cross-denies-van-gerwen-end-title-drought-cazoo-european-championship\|archive-url=https://web.archive.org/web/20211018055711/https://www.pdc.tv/news/2021/10/17/cross-denies-van-gerwen-end-title-drought-cazoo-european-championship\|url-status=dead\|archive-date=October 18, 2021\|publisher=\[\[Professional Darts Corporation\]\]\|access-date=17 October 2021}} However, he became the fourth consecutive defending champion to be eliminated in the first round after losing 6–5 to \[\[James Wade\]\].{{cite web\|title=Wade dumps out reigning champion Cross on thrilling night in Dortmund \|url=https://www.pdc.tv/news/2022/10/27/wade-dumps-out-reigning-champion-cross-thrilling-night-dortmund\|archive-url=https://web.archive.org/web/20221027212912/https://www.pdc.tv/news/2022/10/27/wade-dumps-out-reigning-champion-cross-thrilling-night-dortmund\|url-status=dead\|archive-date=October 27, 2022\|publisher=\[\[Professional Darts Corporation\]\]\|access-date=27 October 2022}}
+
+\[\[Ross Smith (darts player)\|Ross Smith\]\] won his first major title, defeating \[\[Michael Smith (darts player)\|Michael Smith\]\] 11–8 in the final.{{cite web \|date=30 October 2022 \|title=Ross Smith sensationally wins first TV title at Cazoo European Championship \|url=https://www.pdc.tv/news/2022/10/30/ross-smith-sensationally-wins-first-tv-title-cazoo-european-championship \|archive-url=https://web.archive.org/web/20221030222936/https://www.pdc.tv/news/2022/10/30/ross-smith-sensationally-wins-first-tv-title-cazoo-european-championship \|url-status=dead \|archive-date=October 30, 2022 \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=30 October 2022}}
+
+==Prize money==
+The 2022 European Championship had a total prize fund of £500,000, the same as its previous edition.{{cite web\|last1=Gorton\|first1=Josh\|title=2022 Cazoo European Championship preview\|url=https://www.pdc.tv/news/2022/10/26/2022-cazoo-european-championship-preview\|archive-url=https://web.archive.org/web/20221026164823/https://www.pdc.tv/news/2022/10/26/2022-cazoo-european-championship-preview\|url-status=dead\|archive-date=October 26, 2022\|publisher=\[\[Professional Darts Corporation\]\]\|access-date=27 October 2022}}
+
+The following is the breakdown of the fund:
+
+{\| class="wikitable"
+! colspan=2 \| Position (no. of players)
+! Prize money
+
+(Total: £500,000)
+\|-
+\|Winner
+\| align=center \| (1)
+\| align=center \| £120,000
+\|-
+\|Runner-up
+\| align=center \| (1)
+\| align=center \| £60,000
+\|-
+\|Semi-finalists
+\| align=center \| (2)
+\| align=center \| £32,000
+\|-
+\|Quarter-finalists
+\| align=center \| (4)
+\| align=center \| £20,000
+\|-
+\|Last 16  (second round)
+\| align=center \| (8)
+\| align=center \| £10,000
+\|-
+\|Last 32  (first round)
+\| align=center \| 16)
+\| align=center \| £6,000
+\|}
+
+==Qualification==
+The 2022 tournament continued the established qualification system whereby the top 32 players from the European Tour Order of Merit qualified for the tournament.{{cite web \|title=2020 European Tour Order of Merit \|url=https://www.pdc.tv/2020-european-tour-order-merit \|website=PDC \|access-date=18 November 2020 \|archive-url=https://web.archive.org/web/20201118171739/https://www.pdc.tv/2020-european-tour-order-merit \|archive-date=18 November 2020}} The Order of Merit is solely based on prize money won in the \[\[2022 PDC Pro Tour#European Tour\|thirteen European tour events\]\] during the season.
+
+As with the previous editions, players were drawn in a fixed bracket by their seeded order with the top qualifier playing the 32nd, the second playing the 31st and so on.
+
+The following players qualified for the tournament:
+{{columns-list\|colwidth=30em\|
+\# {{PDCFlag\|Luke Humphries}} (quarter-finals)
+\# {{PDCFlag\|Michael van Gerwen}} (first round)
+\# {{PDCFlag\|Peter Wright}} (quarter-finals)
+\# {{PDCFlag\|Rob Cross}} (first round)
+\# {{PDCFlag\|Damon Heta}} (first round)
+\# {{PDCFlag\|Joe Cullen}} (first round)
+\# {{PDCFlag\|Dave Chisnall}} (quarter-finals)
+\# {{PDCFlag\|Michael Smith}} (runner-up)
+\# {{PDCFlag\|Nathan Aspinall}} (first round)
+\# {{PDCFlag\|Jonny Clayton}} (second round)
+\# {{PDCFlag\|Dimitri Van den Bergh}} (second round)
+\# {{PDCFlag\|Danny Noppert}} (quarter-finals)
+\# {{PDCFlag\|Dirk van Duijvenbode}} (semi-finals)
+\# {{PDCFlag\|Gerwyn Price}} (first round)
+\# {{PDCFlag\|Jose de Sousa}} (second round)
+\# {{PDCFlag\|Ryan Searle}} (second round)
+\# {{PDCFlag\|Martin Lukeman}} (first round)
+\# {{PDCFlag\|Martin Schindler}} (first round)
+\# {{PDCFlag\|Rowby-John Rodriguez}} (second round)
+\# {{PDCFlag\|Madars Razma}} (first round)
+\# {{PDCFlag\|Andrew Gilding}} (first round)
+\# {{PDCFlag\|Daryl Gurney}} (first round)
+\# {{PDCFlag\|Gabriel Clemens}} (first round)
+\# {{PDCFlag\|Josh Rock}} (second round)
+\# {{PDCFlag\|Karel Sedlacek}} (first round)
+\# {{PDCFlag\|Stephen Bunting}} (first round)
+\# {{PDCFlag\|Ross Smith\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Vincent van der Voort}} (second round)
+\# {{PDCFlag\|James Wade}} (second round)
+\# {{PDCFlag\|Ryan Meikle}} (first round)
+\# {{PDCFlag\|Chris Dobey\|}} (semi-finals)
+\# {{PDCFlag\|Krzysztof Ratajski}} (first round)
+}}
+
+==Draw==
+{{32TeamBracket
+\| RD1 ='''First round''' ''(best of 11 legs)''
+
+27–28 October
+\| RD2 ='''Second round''' ''(best of 19 legs)''
+
+29 October
+\| RD3 ='''Quarter-finals''' ''(best of 19 legs)''
+
+30 October
+\| RD4 ='''Semi-finals''' ''(best of 21 legs)''
+
+30 October
+\| RD5 ='''Final''' ''(best of 21 legs)''
+
+30 October
+\| score-width=20
+\| team-width=220
+\| boldwinner=high
+
+\| RD1-seed01 = 1
+\| RD1-team01 = {{PDCFlag\|Luke Humphries\|avg=102.15}}
+\| RD1-score01= 6
+\| RD1-seed02 = 32
+\| RD1-team02 = {{PDCFlag\|Krzysztof Ratajski\|avg=96.42}}
+\| RD1-score02= 4
+\| RD1-seed03 = 16
+\| RD1-team03 = {{PDCFlag\|Ryan Searle\|avg=102.43}}
+\| RD1-score03= 6
+\| RD1-seed04 = 17
+\| RD1-team04 = {{PDCFlag\|Martin Lukeman\|avg=96.26}}
+\| RD1-score04= 5
+\| RD1-seed05 = 8
+\| RD1-team05 = {{PDCFlag\|Michael Smith\|avg=94.01}}
+\| RD1-score05= 6
+\| RD1-seed06 = 25
+\| RD1-team06 = {{PDCFlag\|Karel Sedlacek\|avg=91.18}}
+\| RD1-score06= 4
+\| RD1-seed07 = 9
+\| RD1-team07 = {{PDCFlag\|Nathan Aspinall\|avg=92.20}}
+\| RD1-score07= 5
+\| RD1-seed08 = 24
+\| RD1-team08 = {{PDCFlag\|Josh Rock\|avg=96.61}}
+\| RD1-score08= 6
+\| RD1-seed09 = 4
+\| RD1-team09 = {{PDCFlag\|Rob Cross\|avg=83.85}}
+\| RD1-score09= 5
+\| RD1-seed10 = 29
+\| RD1-team10 = {{PDCFlag\|James Wade\|avg=86.22}}
+\| RD1-score10= 6
+\| RD1-seed11 = 13
+\| RD1-team11 = {{PDCFlag\|Dirk van Duijvenbode\|avg=102.58}}
+\| RD1-score11= 6
+\| RD1-seed12 = 20
+\| RD1-team12 = {{PDCFlag\|Madars Razma\|avg=89.93}}
+\| RD1-score12= 3
+\| RD1-seed13 = 5
+\| RD1-team13 = {{PDCFlag\|Damon Heta\|avg=94.04}}
+\| RD1-score13= 2
+\| RD1-seed14 = 28
+\| RD1-team14 = {{PDCFlag\|Vincent van der Voort\|avg=86.90}}
+\| RD1-score14= 6
+\| RD1-seed15 = 12
+\| RD1-team15 = {{PDCFlag\|Danny Noppert\|avg=99.09}}
+\| RD1-score15= 6
+\| RD1-seed16 = 21
+\| RD1-team16 = {{PDCFlag\|Andrew Gilding\|avg=90.98}}
+\| RD1-score16= 3
+\| RD1-seed17 = 2
+\| RD1-team17 = {{PDCFlag\|Michael van Gerwen\|avg=94.35}}
+\| RD1-score17= 5
+\| RD1-seed18 = 31
+\| RD1-team18 = {{PDCFlag\|Chris Dobey\|avg=100.01}}
+\| RD1-score18= 6
+\| RD1-seed19 = 15
+\| RD1-team19 = {{PDCFlag\|Jose de Sousa\|avg=105.28}}
+\| RD1-score19= 6
+\| RD1-seed20 = 18
+\| RD1-team20 = {{PDCFlag\|Martin Schindler\|avg=101.15}}
+\| RD1-score20= 1
+\| RD1-seed21 = 7
+\| RD1-team21 = {{PDCFlag\|Dave Chisnall\|avg=107.36}}
+\| RD1-score21= 6
+\| RD1-seed22 = 26
+\| RD1-team22 = {{PDCFlag\|Stephen Bunting\|avg=82.52}}
+\| RD1-score22= 0
+\| RD1-seed23 = 10
+\| RD1-team23 = {{PDCFlag\|Jonny Clayton\|avg=97.69}}
+\| RD1-score23= 6
+\| RD1-seed24 = 23
+\| RD1-team24 = {{PDCFlag\|Gabriel Clemens\|avg=97.15}}
+\| RD1-score24= 4
+\| RD1-seed25 = 3
+\| RD1-team25 = {{PDCFlag\|Peter Wright\|avg=103.41}}
+\| RD1-score25= 6
+\| RD1-seed26 = 30
+\| RD1-team26 = {{PDCFlag\|Ryan Meikle\|avg=96.17}}
+\| RD1-score26= 2
+\| RD1-seed27 = 14
+\| RD1-team27 = {{PDCFlag\|Gerwyn Price\|avg=94.71}}
+\| RD1-score27= 4
+\| RD1-seed28 = 19
+\| RD1-team28 = {{PDCFlag\|Rowby-John Rodriguez\|avg=90.36}}
+\| RD1-score28= 6
+\| RD1-seed29 = 6
+\| RD1-team29 = {{PDCFlag\|Joe Cullen\|avg=94.07}}
+\| RD1-score29= 4
+\| RD1-seed30 = 27
+\| RD1-team30 = {{PDCFlag\|Ross Smith\|avg=101.63}}
+\| RD1-score30= 6
+\| RD1-seed31 = 11
+\| RD1-team31 = {{PDCFlag\|Dimitri Van den Bergh\|avg=101.53}}
+\| RD1-score31= 6
+\| RD1-seed32 = 22
+\| RD1-team32 = {{PDCFlag\|Daryl Gurney\|avg=89.51}}
+\| RD1-score32= 2
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Luke Humphries\|avg=93.13}}
+\| RD2-score01= 10
+\| RD2-seed02 = 16
+\| RD2-team02 = {{PDCFlag\|Ryan Searle\|avg=90.96}}
+\| RD2-score02= 6
+\| RD2-seed03 = 8
+\| RD2-team03 = {{PDCFlag\|Michael Smith\|avg=106.07\|b=1}}
+\| RD2-score03= 10
+\| RD2-seed04 = 24
+\| RD2-team04 = {{PDCFlag\|Josh Rock\|avg=101.69}}
+\| RD2-score04= 8
+\| RD2-seed05 = 29
+\| RD2-team05 = {{PDCFlag\|James Wade\|avg=97.70}}
+\| RD2-score05= 7
+\| RD2-seed06 = 13
+\| RD2-team06 = {{PDCFlag\|Dirk van Duijvenbode\|avg=95.06\|b=1}}
+\| RD2-score06= 10
+\| RD2-seed07 = 28
+\| RD2-team07 = {{PDCFlag\|Vincent van der Voort\|avg=94.45}}
+\| RD2-score07= 9
+\| RD2-seed08 = 12
+\| RD2-team08 = {{PDCFlag\|Danny Noppert\|avg=92.05\|b=1}}
+\| RD2-score08= 10
+\| RD2-seed09 = 31
+\| RD2-team09 = {{PDCFlag\|Chris Dobey\|avg=95.97\|b=1}}
+\| RD2-score09= 10
+\| RD2-seed10 = 15
+\| RD2-team10 = {{PDCFlag\|Jose de Sousa\|avg=92.89}}
+\| RD2-score10= 5
+\| RD2-seed11 = 7
+\| RD2-team11 = {{PDCFlag\|Dave Chisnall\|avg=92.99}}
+\| RD2-score11= 10
+\| RD2-seed12 = 10
+\| RD2-team12 = {{PDCFlag\|Jonny Clayton\|avg=97.29}}
+\| RD2-score12= 6
+\| RD2-seed13 = 3
+\| RD2-team13 = {{PDCFlag\|Peter Wright\|avg=95.72\|b=}}
+\| RD2-score13= 10
+\| RD2-seed14 = 19
+\| RD2-team14 = {{PDCFlag\|Rowby-John Rodriguez\|avg=85.74}}
+\| RD2-score14= 4
+\| RD2-seed15 = 27
+\| RD2-team15 = {{PDCFlag\|Ross Smith\|avg=100.75}}
+\| RD2-score15= 10
+\| RD2-seed16 = 11
+\| RD2-team16 = {{PDCFlag\|Dimitri Van den Bergh\|avg=100.89}}
+\| RD2-score16= 8
+\| RD3-seed01 = 1
+\| RD3-team01 = {{PDCFlag\|Luke Humphries\|avg=94.19}}
+\| RD3-score01= 7
+\| RD3-seed02 = 8
+\| RD3-team02 = {{PDCFlag\|Michael Smith\|avg=99.16\|b=1}}
+\| RD3-score02= 10
+\| RD3-seed03 = 13
+\| RD3-team03 = {{PDCFlag\|Dirk van Duijvenbode\|avg=104.15\|b=1}}
+\| RD3-score03= 10
+\| RD3-seed04 = 12
+\| RD3-team04 = {{PDCFlag\|Danny Noppert\|avg=89.64}}
+\| RD3-score04= 3
+\| RD3-seed05 = 31
+\| RD3-team05 = {{PDCFlag\|Chris Dobey\|avg=104.63\|b=1}}
+\| RD3-score05= 10
+\| RD3-seed06 = 7
+\| RD3-team06 = {{PDCFlag\|Dave Chisnall\|avg=98.74}}
+\| RD3-score06= 7
+\| RD3-seed07 = 3
+\| RD3-team07 = {{PDCFlag\|Peter Wright\|avg=96.05}}
+\| RD3-score07= 8
+\| RD3-seed08 = 27
+\| RD3-team08 = {{PDCFlag\|Ross Smith\|avg=95.00\|b=1}}
+\| RD3-score08= 10
+\| RD4-seed01 = 8
+\| RD4-team01 = {{PDCFlag\|Michael Smith\|avg=103.61\|b=1}}
+\| RD4-score01= 11
+\| RD4-seed02 = 13
+\| RD4-team02 = {{PDCFlag\|Dirk van Duijvenbode\|avg=101.43}}
+\| RD4-score02= 7
+\| RD4-seed03 = 31
+\| RD4-team03 = {{PDCFlag\|Chris Dobey\|avg=94.56}}
+\| RD4-score03= 9
+\| RD4-seed04 = 27
+\| RD4-team04 = {{PDCFlag\|Ross Smith\|avg=95.27\|b=1}}
+\| RD4-score04= 11
+\| RD5-seed01 = 8
+\| RD5-team01 = {{PDCFlag\|Michael Smith\|avg=100.47}}
+\| RD5-score01= 8
+\| RD5-seed02 = 27
+\| RD5-team02 = {{PDCFlag\|Ross Smith\|avg=101.32\|b=1}}
+\| RD5-score02= 11
+}}
+
+==References==
+{{reflist}}
+
+{{European Championship Darts}}
+{{2022 in PDC darts}}
+{{European championships in 2022}}
+
+{{DEFAULTSORT:European Championship (darts)}}
+\[\[Category:European Championship (darts)\|2022\]\]
+\[\[Category:2022 in darts\]\]
+\[\[Category:2020s in North Rhine-Westphalia\]\]
+\[\[Category:October 2022 sports events in Germany\]\]
+\[\[Category:21st century in Dortmund\]\]
+\[\[Category:Sports competitions in Dortmund\]\]
+\[\[Category:International sports competitions hosted by Germany\]\]

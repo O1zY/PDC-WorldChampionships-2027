@@ -1,0 +1,999 @@
+{{Short description\|Darts competition}}
+{{Infobox individual darts tournament
+\|tournament\_name = 2021 Betfred World Matchplay
+\|image =
+\|dates = 17–25 July 2021
+\|venue = \[\[Winter Gardens, Blackpool\|Winter Gardens\]\]
+\|location = \[\[Blackpool\]\], England
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = Legs
+\|prize\_fund = \[\[Pound sterling\|£\]\]700,000
+\|winners\_share = £150,000
+\|nine\_dart =
+\|high\_checkout = '''170''' \[\[Callan Rydz\]\]
+\|winner = '''{{flagathlete\|\[\[Peter Wright (darts player)\|Peter Wright\]\]\|SCO}}'''
+\|prev = \[\[2020 World Matchplay\|2020\]\]
+\|next = \[\[2022 World Matchplay\|2022\]\]
+}}
+The '''2021 \[\[Betfred\]\] World Matchplay''' was the 28th annual staging of the \[\[World Matchplay (darts)\|World Matchplay\]\], organised by the \[\[Professional Darts Corporation\]\]. The tournament returned to the \[\[Winter Gardens, Blackpool\|Winter Gardens\]\], from 17 to 25 July 2021, with the 2020 staging of the event having been moved to the \[\[Marshall Arena\]\], \[\[Milton Keynes\]\] due to the disruption caused by the \[\[COVID-19 pandemic\]\].
+
+\[\[Dimitri Van den Bergh\]\] was the defending champion, after beating \[\[Gary Anderson (darts player)\|Gary Anderson\]\] 18–10 in the \[\[2020 World Matchplay\|2020 final\]\].{{cite web\|url=https://www.pdc.tv/news/2020/07/26/dimitri-van-den-bergh-wins-2020-betfred-world-matchplay\|archive-url=https://web.archive.org/web/20200728232005/https://www.pdc.tv/news/2020/07/26/dimitri-van-den-bergh-wins-2020-betfred-world-matchplay\|url-status=dead\|archive-date=July 28, 2020\|title=Dimitri van den Bergh wins 2020 Betfred World Matchplay\|date=26 July 2020\|work=PDC.tv\|accessdate=14 August 2020}} However he was defeated by \[\[Peter Wright (darts player)\|Peter Wright\]\] 18–9 in the final. Wright won his first World Matchplay, and became the fifth player to win both the PDC World Championship and the World Matchplay.{{cite web\|url=https://www.pdc.tv/news/2021/07/25/wright-outplays-van-den-bergh-claim-first-world-matchplay-title\|archive-url=https://web.archive.org/web/20210728093347/https://www.pdc.tv/news/2021/07/25/wright-outplays-van-den-bergh-claim-first-world-matchplay-title\|url-status=dead\|archive-date=July 28, 2021\|title=Wright outplays Van den Bergh to claim first World Matchplay title\|date=25 July 2021\|work=PDC.tv\|accessdate=25 July 2021}}
+
+==Prize money==
+The prize fund remained at £700,000, with the winner's earnings being £150,000.{{cite web \|title=PDC Order of Merit Rules \|url=https://www.pdc.tv/pdc-order-merit-rules \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|accessdate=6 June 2020}}
+
+{\| class="wikitable"
+\|-
+! colspan=2 \| Position (no. of players)
+! Prize money
+
+(Total: £700,000)
+\|-
+\|'''Winner'''
+\| align=center \| (1)
+\| align=center \| £150,000
+\|-
+\|'''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £70,000
+\|-
+\|'''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £50,000
+\|-
+\|'''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £25,000
+\|-
+\|'''Second round'''
+\| align=center \| (8)
+\| align=center \| £15,000
+\|-
+\|'''First round'''
+\| align=center \| (16)
+\| align=center \| £10,000
+\|}
+
+==Format==
+All games have to be won by two clear legs, with a game being extended if necessary for a maximum of six extra legs before a tie-break leg is required. For example, in a first to 10 legs first round match, if the score reaches 12–12 then the 25th leg will be the decider.
+
+The first round is played first to 10 legs, second round first to 11 legs, quarter-finals first to 16 legs, semi-finals first to 17 legs and final first to 18 legs.
+
+==Qualification==
+The top 16 players on the \[\[PDC Order of Merit\]\] at the cut-off point on 10 July were seeded for the tournament. The top 16 players on the \[\[2021 PDC Pro Tour\|ProTour Order of Merit\]\], not to have already qualified on the cut-off date were unseeded. The ProTour Order of Merit took all events from the 2020 Players Championship 14 on 11 September 2020 up until 2021 Players Championship 20 on 9 July 2021.{{cite web\|url=https://www.pdc.tv/news/2021/04/29/further-eight-players-championships-confirmed-june-july\|archive-url=https://web.archive.org/web/20210429101434/https://www.pdc.tv/news/2021/04/29/further-eight-players-championships-confirmed-june-july\|url-status=dead\|archive-date=April 29, 2021\|title=Further eight Players Championships confirmed for June & July\|date=29 April 2021\|work=PDC.tv\|accessdate=13 May 2021}}
+
+\[\[Mensur Suljović\]\] originally qualified through the ProTour Order of Merit, but withdrew for medical reasons. \[\[Jermaine Wattimena\]\] replaced him.{{cite web\|url=https://www.pdc.tv/news/2021/07/12/suljovic-replaced-wattimena-betfred-world-matchplay\|archive-url=https://web.archive.org/web/20210712100104/https://www.pdc.tv/news/2021/07/12/suljovic-replaced-wattimena-betfred-world-matchplay\|url-status=dead\|archive-date=July 12, 2021\|title=Suljovic replaced by Wattimena for Betfred World Matchplay\|date=12 July 2021\|work=PDC.tv\|accessdate=12 July 2021}}
+
+The following players qualified for the tournament:
+{{col-begin}}
+{{col-2}}
+===PDC Order of Merit===
+\# {{PDCFlag\|Gerwyn Price}} ''(quarter-finals)''
+\# {{PDCFlag\|Peter Wright\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Michael van Gerwen}} ''(semi-finals)''
+\# {{PDCFlag\|James Wade}} ''(first round)''
+\# {{PDCFlag\|Rob Cross}} ''(second round)''
+\# {{PDCFlag\|Gary Anderson}} ''(second round)''
+\# {{PDCFlag\|Michael Smith}} ''(quarter-finals)''
+\# {{PDCFlag\|Dimitri Van den Bergh}} ''(runner-up)''
+\# {{PDCFlag\|Dave Chisnall}} ''(second round)''
+\# {{PDCFlag\|José de Sousa}} ''(second round)''
+\# {{PDCFlag\|Nathan Aspinall}} ''(quarter-finals)''
+\# {{PDCFlag\|Glen Durrant}} ''(first round)''
+\# {{PDCFlag\|Krzysztof Ratajski}} ''(semi-finals)''
+\# {{PDCFlag\|Daryl Gurney}} ''(first round)''
+\# {{PDCFlag\|Joe Cullen}} ''(second round)''
+\# {{PDCFlag\|Jonny Clayton}} ''(second round)''
+{{col-2}}
+===PDC ProTour qualifiers===
+\# {{PDCFlag\|Brendan Dolan}} ''(first round)''
+\# {{PDCFlag\|Devon Petersen}} ''(first round)''
+\# {{PDCFlag\|Damon Heta}} ''(first round)''
+\# {{PDCFlag\|Danny Noppert}} ''(first round)''
+\# {{PDCFlag\|Dirk van Duijvenbode}} ''(first round)''
+\# {{PDCFlag\|Ross Smith}} ''(first round)''
+\# {{strikethrough\|{{PDCFlag\|Mensur Suljovic}} ''(withdrew)''}}
+\# {{PDCFlag\|Stephen Bunting}} ''(first round)''
+\# {{PDCFlag\|Mervyn King}} ''(first round)''
+\# {{PDCFlag\|Luke Humphries}} ''(second round)''
+\# {{PDCFlag\|Gabriel Clemens}} ''(first round)''
+\# {{PDCFlag\|Vincent van der Voort}} ''(first round)''
+\# {{PDCFlag\|Ryan Searle}} ''(first round)''
+\# {{PDCFlag\|Ian White\|}} ''(second round)''
+\# {{PDCFlag\|Callan Rydz\|}} ''(quarter-finals)''
+\# {{PDCFlag\|Chris Dobey}} ''(first round)''
+\# {{PDCFlag\|Jermaine Wattimena}} ''(first round)''
+
+{{col end}}
+
+==Schedule==
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Saturday, 17 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+\|\- style=text-align:center;
+\| 01 \|\| 1 \|\| '''{{PDCFlag\|Dave Chisnall}}''' \|\| '''10''' – 8 \|\| {{PDCFlagR\|Vincent van der Voort}} \|\| 3 – 2 \|\| 6 – 4
+\|\- style=text-align:center;
+\| 02 \|\| 1 \|\| '''{{PDCFlag\|Jonny Clayton}}''' \|\| '''10''' – 7 \|\| {{PDCFlagR\|Dirk van Duijvenbode}} \|\| 3 – 2 \|\| 5 – 5
+\|\- style=text-align:center;
+\| 03 \|\| 1 \|\| '''{{PDCFlag\|Gerwyn Price}}''' \|\| '''10''' – 4 \|\| {{PDCFlagR\|Jermaine Wattimena}} \|\| 3 – 2 \|\| 6 – 4
+\|\- style=text-align:center;
+\| 04 \|\| 1 \|\| '''{{PDCFlag\|Dimitri Van den Bergh}}''' \|\| '''10''' – 5 \|\| {{PDCFlagR\|Devon Petersen}} \|\| 3 – 2 \|\| 7 – 3
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Sunday, 18 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+\|\- style=text-align:center;
+\| 05 \|\| 1 \|\| '''{{PDCFlag\|Krzysztof Ratajski}}''' \|\| '''10''' – 4 \|\| {{PDCFlagR\|Brendan Dolan}} \|\| 3 – 2 \|\| 7 – 3
+\|\- style=text-align:center;
+\| 06 \|\| 1 \|\| {{PDCFlag\|Glen Durrant}} \|\| 6 – '''10''' \|\| '''{{PDCFlagR\|Callan Rydz}}''' \|\| 0 – 5 \|\| 3 – 7
+\|\- style=text-align:center;
+\| 07 \|\| 1 \|\| '''{{PDCFlag\|Rob Cross}}''' \|\| '''10''' – 8 \|\| {{PDCFlagR\|Ross Smith}} \|\| 2 – 3 \|\| 7 – 3
+\|\- style=text-align:center;
+\| 08 \|\| 1 \|\| {{PDCFlag\|James Wade}} \|\| 3 – '''10''' \|\| '''{{PDCFlagR\|Luke Humphries}}''' \|\| 1 – 4 \|\| 2 – 8
+\|\- style=text-align:center;
+\| 09 \|\| 1 \|\| '''{{PDCFlag\|Joe Cullen}}''' \|\| '''10''' – 8 \|\| {{PDCFlagR\|Chris Dobey}} \|\| 3 – 2 \|\| 5 – 5
+\|\- style=text-align:center;
+\| 10 \|\| 1 \|\| '''{{PDCFlag\|Michael Smith}}''' \|\| '''10''' – 7\|\| {{PDCFlagR\|Ryan Searle}} \|\| 3 – 2 \|\| 7 – 3
+\|\- style=text-align:center;
+\| 11 \|\| 1 \|\| '''{{PDCFlag\|Peter Wright}}''' \|\| '''10''' – 2 \|\| {{PDCFlagR\|Danny Noppert}} \|\| 4 – 1 \|\| 8 – 2
+\|\- style=text-align:center;
+\| 12 \|\| 1 \|\| '''{{PDCFlag\|José de Sousa}}''' \|\| '''10''' – 2\|\| {{PDCFlagR\|Gabriel Clemens}} \|\| 5 – 0 \|\| 9 – 1
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Monday, 19 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+\|\- style=text-align:center;
+\| 13 \|\| 1 \|\| {{PDCFlag\|Daryl Gurney}} \|\| 7 – '''10''' \|\| '''{{PDCFlagR\|Ian White}}''' \|\| 2 – 3 \|\| 3 – 7
+\|\- style=text-align:center;
+\| 14 \|\| 1 \|\| '''{{PDCFlag\|Nathan Aspinall}}''' \|\| '''10''' – 6 \|\| {{PDCFlagR\|Mervyn King}} \|\| 4 – 1 \|\| 6 – 4
+\|\- style=text-align:center;
+\| 15 \|\| 1 \|\| '''{{PDCFlag\|Michael van Gerwen}}''' \|\| '''10''' – 7 \|\| {{PDCFlagR\|Damon Heta}} \|\| 3 – 2 \|\| 4 – 6
+\|\- style=text-align:center;
+\| 16 \|\| 1 \|\| '''{{PDCFlag\|Gary Anderson}}''' \|\| '''10''' – 5\|\| {{PDCFlagR\|Stephen Bunting}} \|\| 3 – 2 \|\| 7 – 3
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Tuesday, 20 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+\|\- style=text-align:center;
+\| 17 \|\| 2 \|\| {{PDCFlag\|Rob Cross}} \|\| 8 – '''11''' \|\| '''{{PDCFlagR\|Callan Rydz}}''' \|\| 3 – 2 \|\| 5 – 5
+\|\- style=text-align:center;
+\| 18 \|\| 2 \|\| {{PDCFlag\|Luke Humphries}} \|\| 5 – '''11''' \|\| '''{{PDCFlagR\|Krzysztof Ratajski}}''' \|\| 1 – 4 \|\| 4 – 6
+\|\- style=text-align:center;
+\| 19 \|\| 2 \|\| '''{{PDCFlag\|Gerwyn Price}}''' \|\| '''11''' – 3 \|\| {{PDCFlagR\|Jonny Clayton}} \|\| 3 – 2 \|\| 7 – 3
+\|\- style=text-align:center;
+\| 20 \|\| 2 \|\| '''{{PDCFlag\|Dimitri Van den Bergh}}''' \|\| '''11''' – 8 \|\| {{PDCFlagR\|Dave Chisnall}} \|\| 3 – 2 \|\| 6 – 4
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Wednesday, 21 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+! width="3%" \| {{tooltip\|Break 3\|Score after the third break}}
+\|\- style=text-align:center;
+\| 21 \|\| 2 \|\| '''{{PDCFlag\|Michael Smith}}''' \|\| '''13''' – 11 \|\| {{PDCFlagR\|José de Sousa}} \|\| 3 – 2 \|\| 5 – 5 \|\| 10 – 10
+\|\- style=text-align:center;
+\| 22 \|\| 2 \|\| {{PDCFlag\|Gary Anderson}} \|\| 9 – '''11''' \|\| '''{{PDCFlagR\|Nathan Aspinall}}''' \|\| 2 – 3 \|\| 4 – 6 \|\| {{N/A}}
+\|\- style=text-align:center;
+\| 23 \|\| 2 \|\| '''{{PDCFlag\|Michael van Gerwen}}''' \|\| '''11''' – 8 \|\| {{PDCFlagR\|Ian White}} \|\| 2 – 3 \|\| 5 – 5 \|\| {{N/A}}
+\|\- style=text-align:center;
+\| 24 \|\| 2 \|\| '''{{PDCFlag\|Peter Wright}}''' \|\| '''11''' – 5 \|\| {{PDCFlagR\|Joe Cullen}} \|\| 3 – 2 \|\| 7 – 3 \|\| {{N/A}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Thursday, 22 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+! width="3%" \| {{tooltip\|Break 3\|Score after the third break}}
+! width="3%" \| {{tooltip\|Break 4\|Score after the fourth break}}
+\|\- style=text-align:center;
+\| 25 \|\| QF \|\| '''{{PDCFlag\|Krzysztof Ratajski}}''' \|\| '''16''' – 8 \|\| {{PDCFlagR\|Callan Rydz}} \|\| 3 – 2 \|\| 7 – 3 \|\| 10 – 5 \|\| 13 – 7
+\|\- style=text-align:center;
+\| 26 \|\| QF \|\| {{PDCFlag\|Gerwyn Price}} \|\| 9 – '''16''' \|\| '''{{PDCFlagR\|Dimitri Van den Bergh}}''' \|\| 2 – 3 \|\| 4 – 6 \|\| 7 – 8 \|\| 8 – 12
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Friday, 23 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+! width="3%" \| {{tooltip\|Break 3\|Score after the third break}}
+! width="3%" \| {{tooltip\|Break 4\|Score after the fourth break}}
+\|\- style=text-align:center;
+\| 27 \|\| QF \|\| '''{{PDCFlag\|Peter Wright}}''' \|\| '''16''' – 7 \|\| {{PDCFlagR\|Michael Smith}} \|\| 3 – 2 \|\| 6 – 4 \|\| 11 – 4 \|\| 13 – 7
+\|\- style=text-align:center;
+\| 28 \|\| QF \|\| '''{{PDCFlag\|Michael van Gerwen}}''' \|\| '''16''' – 9 \|\| {{PDCFlagR\|Nathan Aspinall}} \|\| 3 – 2 \|\| 6 – 4 \|\| 10 – 5 \|\| 13 – 7
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Saturday, 24 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+! width="3%" \| {{tooltip\|Break 3\|Score after the third break}}
+! width="3%" \| {{tooltip\|Break 4\|Score after the fourth break}}
+\|\- style=text-align:center;
+\| 29 \|\| SF \|\| '''{{PDCFlag\|Dimitri Van den Bergh}}''' \|\| '''17''' – 9 \|\| {{PDCFlagR\|Krzysztof Ratajski}} \|\| 1 – 4 \|\| 4 – 6 \|\| 9 – 6 \|\| 11 – 9
+\|\- style=text-align:center;
+\| 30 \|\| SF \|\| '''{{PDCFlag\|Peter Wright}}''' \|\| '''17''' – 10 \|\| {{PDCFlagR\|Michael van Gerwen}} \|\| 4 – 1 \|\| 6 – 4 \|\| 10 – 5 \|\| 11 – 9
+\|}{{hidden end}}
+{{hidden begin\|expanded=true\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Sunday, 25 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Game #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+! width="3%" \| {{tooltip\|Break 3\|Score after the third break}}
+! width="3%" \| {{tooltip\|Break 4\|Score after the fourth break}}
+! width="3%" \| {{tooltip\|Break 5\|Score after the fifth break}}
+\|\- style=text-align:center;
+\| 31 \|\| F \|\| {{PDCFlag\|Dimitri Van den Bergh}} \|\| 9 – '''18''' \|\| '''{{PDCFlagR\|Peter Wright}}''' \|\| 1 – 4 \|\| 2 – 8 \|\| 5 – 10 \|\| 8 – 12 \|\| 8 – 17
+\|}{{hidden end}}
+
+==Draw==
+{{32TeamBracket
+\| RD1= {{nowrap\|1='''First round''' ''(best of 19 legs)''
+
+ 17–19 July}}
+
+{{Cite web\|url=https://www.pdc.tv/news/2020/12/15/wright-begins-title-defence-opening-night-win-over-west\|archive-url=https://web.archive.org/web/20210514093440/https://www.pdc.tv/news/2020/12/15/wright-begins-title-defence-opening-night-win-over-west\|url-status=dead\|archive-date=May 14, 2021\|title=Wright begins title defence with opening night win over West}}
+\| RD2= {{nowrap\|1='''Second round''' ''(best of 21 legs)''
+
+ 20–21 July}}
+\| RD3= {{nowrap\|1='''Quarter-finals''' ''(best of 31 legs)''
+
+ 22–23 July}}
+\| RD4= {{nowrap\|1='''Semi-finals''' ''(best of 33 legs)''
+
+ 24 July}}
+\| RD5= {{nowrap\|1='''Final''' ''(best of 35 legs)''
+
+ 25 July}}
+\| seed-width=
+\| team-width=200
+\| score-width=
+
+\| RD1-seed01 = 1
+\| RD1-team01 = {{PDCFlag\|Gerwyn Price\|avg=96.57\|b=1}}
+\| RD1-score01= '''10'''
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Jermaine Wattimena\|avg=84.90\|b=}}
+\| RD1-score02= 4
+\| RD1-seed03 = 16
+\| RD1-team03 = {{PDCFlag\|Jonny Clayton\|avg=96.00\|b=1}}
+\| RD1-score03= '''10'''
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Dirk van Duijvenbode\|avg=92.72\|b=}}
+\| RD1-score04= 7
+\| RD1-seed05 = 8
+\| RD1-team05 = {{PDCFlag\|Dimitri Van den Bergh\|avg=94.60\|b=1}}
+\| RD1-score05= '''10'''
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Devon Petersen\|avg=84.05\|b=}}
+\| RD1-score06= 5
+\| RD1-seed07 = 9
+\| RD1-team07 = {{PDCFlag\|Dave Chisnall\|avg=97.72\|b=1}}
+\| RD1-score07= '''10'''
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|Vincent van der Voort\|avg=94.37\|b=}}
+\| RD1-score08= 8
+\| RD1-seed09 = 4
+\| RD1-team09 = {{PDCFlag\|James Wade\|avg=93.48\|b=}}
+\| RD1-score09= 3
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Luke Humphries\|avg=101.08\|b=1}}
+\| RD1-score10= '''10'''
+\| RD1-seed11 = 13
+\| RD1-team11 = {{PDCFlag\|Krzysztof Ratajski\|avg=101.57\|b=1}}
+\| RD1-score11= '''10'''
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|Brendan Dolan\|avg=96.08\|b=}}
+\| RD1-score12= 4
+\| RD1-seed13 = 5
+\| RD1-team13 = {{PDCFlag\|Rob Cross\|avg=100.22\|b=1}}
+\| RD1-score13= '''10'''
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Ross Smith\|avg=91.48\|b=}}
+\| RD1-score14= 8
+\| RD1-seed15 = 12
+\| RD1-team15 = {{PDCFlag\|Glen Durrant\|avg=84.03\|b=}}
+\| RD1-score15= 6
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Callan Rydz\|avg=82.04\|b=1}}
+\| RD1-score16= '''10'''
+\| RD1-seed17 = 2
+\| RD1-team17 = {{PDCFlag\|Peter Wright\|avg=99.75\|b=1}}
+\| RD1-score17= '''10'''
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Danny Noppert\|avg=92.14\|b=}}
+\| RD1-score18= 2
+\| RD1-seed19 = 15
+\| RD1-team19 = {{PDCFlag\|Joe Cullen\|avg=98.07\|b=1}}
+\| RD1-score19= '''10'''
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Chris Dobey\|avg=97.06\|b=}}
+\| RD1-score20= 8
+\| RD1-seed21 = 7
+\| RD1-team21 = {{PDCFlag\|Michael Smith\|avg=92.46\|b=1}}
+\| RD1-score21= '''10'''
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Ryan Searle\|avg=92.00\|b=}}
+\| RD1-score22= 7
+\| RD1-seed23 = 10
+\| RD1-team23 = {{PDCFlag\|Jose de Sousa\|avg=97.45\|b=1}}
+\| RD1-score23= '''10'''
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Gabriel Clemens\|avg=92.08\|b=}}
+\| RD1-score24= 2
+\| RD1-seed25 = 3
+\| RD1-team25 = {{PDCFlag\|Michael van Gerwen\|avg=95.69\|b=1}}
+\| RD1-score25= '''10'''
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Damon Heta\|avg=90.22\|b=}}
+\| RD1-score26= 7
+\| RD1-seed27 = 14
+\| RD1-team27 = {{PDCFlag\|Daryl Gurney\|avg=94.34\|b=}}
+\| RD1-score27= 7
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Ian White\|avg=94.06\|b=1}}
+\| RD1-score28= '''10'''
+\| RD1-seed29 = 6
+\| RD1-team29 = {{PDCFlag\|Gary Anderson\|avg=94.42\|b=1}}
+\| RD1-score29= '''10'''
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Stephen Bunting\|avg=84.42\|b=}}
+\| RD1-score30= 5
+\| RD1-seed31 = 11
+\| RD1-team31 = {{PDCFlag\|Nathan Aspinall\|avg=94.59\|b=1}}
+\| RD1-score31= '''10'''
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Mervyn King\|avg=92.38\|b=}}
+\| RD1-score32= 6
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Gerwyn Price\|avg=101.11\|b=1}}
+\| RD2-score01= '''11'''
+\| RD2-seed02 = 16
+\| RD2-team02 ={{PDCFlag\|Jonny Clayton\|avg=96.91\|b=}}
+\| RD2-score02= 3
+\| RD2-seed03 = 8
+\| RD2-team03 = {{PDCFlag\|Dimitri Van den Bergh\|avg=103.68\|b=1}}
+\| RD2-score03= '''11'''
+\| RD2-seed04 = 9
+\| RD2-team04 = {{PDCFlag\|Dave Chisnall\|avg=95.88\|b=}}
+\| RD2-score04= 8
+\| RD2-seed05 =
+\| RD2-team05 = {{PDCFlag\|Luke Humphries\|avg=98.23\|b=}}
+\| RD2-score05= 5
+\| RD2-seed06 = 13
+\| RD2-team06 = {{PDCFlag\|Krzysztof Ratajski\|avg=99.94\|b=1}}
+\| RD2-score06= '''11'''
+\| RD2-seed07 = 5
+\| RD2-team07 = {{PDCFlag\|Rob Cross\|avg=94.73\|b=}}
+\| RD2-score07= 8
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Callan Rydz\|avg=92.42\|b=1}}
+\| RD2-score08= '''11'''
+\| RD2-seed09 = 2
+\| RD2-team09 = {{PDCFlag\|Peter Wright\|avg=105.46\|b=1}}
+\| RD2-score09= '''11'''
+\| RD2-seed10 = 15
+\| RD2-team10 = {{PDCFlag\|Joe Cullen\|avg=90.12}}
+\| RD2-score10= 5
+\| RD2-seed11 = 7
+\| RD2-team11 = {{PDCFlag\|Michael Smith\|avg=99.73\|b=1}}
+\| RD2-score11= '''13'''
+\| RD2-seed12 = 10
+\| RD2-team12 = {{PDCFlag\|Jose de Sousa\|avg=97.72}}
+\| RD2-score12= 11
+\| RD2-seed13 = 3
+\| RD2-team13 = {{PDCFlag\|Michael van Gerwen\|avg=100.68\|b=1}}
+\| RD2-score13= '''11'''
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Ian White\|avg=93.83}}
+\| RD2-score14= 8
+\| RD2-seed15 = 6
+\| RD2-team15 = {{PDCFlag\|Gary Anderson\|avg=97.38}}
+\| RD2-score15= 9
+\| RD2-seed16 = 11
+\| RD2-team16 = {{PDCFlag\|Nathan Aspinall\|avg=98.98\|b=1}}
+\| RD2-score16= '''11'''
+\| RD3-seed01 = 1
+\| RD3-team01 = {{PDCFlag\|Gerwyn Price\|avg=98.19}}
+\| RD3-score01= 9
+\| RD3-seed02 = 8
+\| RD3-team02 ={{PDCFlag\|Dimitri Van den Bergh\|avg=102.27\|b=1}}
+\| RD3-score02= '''16'''
+\| RD3-seed03 = 13
+\| RD3-team03 = {{PDCFlag\|Krzysztof Ratajski\|avg=97.34\|b=1}}
+\| RD3-score03= '''16'''
+\| RD3-seed04 =
+\| RD3-team04 = {{PDCFlag\|Callan Rydz\|avg=88.11}}
+\| RD3-score04= 8
+\| RD3-seed05 = 2
+\| RD3-team05 = {{PDCFlag\|Peter Wright\|avg=100.37\|b=1}}
+\| RD3-score05= '''16'''
+\| RD3-seed06 = 7
+\| RD3-team06 = {{PDCFlag\|Michael Smith\|avg=99.23}}
+\| RD3-score06= 7
+\| RD3-seed07 = 3
+\| RD3-team07 = {{PDCFlag\|Michael van Gerwen\|avg=94.72\|b=1}}
+\| RD3-score07= '''16'''
+\| RD3-seed08 = 11
+\| RD3-team08 = {{PDCFlag\|Nathan Aspinall\|avg=90.21}}
+\| RD3-score08= 9
+\| RD4-seed01 = 8
+\| RD4-team01 = {{PDCFlag\|Dimitri Van den Bergh\|avg=98.51\|b=1}}
+\| RD4-score01= '''17'''
+\| RD4-seed02 = 13
+\| RD4-team02 = {{PDCFlag\|Krzysztof Ratajski\|avg=96.56\|b=}}
+\| RD4-score02= 9
+\| RD4-seed03 = 2
+\| RD4-team03 = {{PDCFlag\|Peter Wright\|avg=110.37\|b=1}}
+\| RD4-score03= '''17'''
+\| RD4-seed04 = 3
+\| RD4-team04 = {{PDCFlag\|Michael van Gerwen\|avg=101.34\|b=}}
+\| RD4-score04= 10
+\| RD5-seed01 = 8
+\| RD5-team01 = {{PDCFlag\|Dimitri Van den Bergh\|avg=100.88\|b=}}
+\| RD5-score01= 9
+\| RD5-seed02 = 2
+\| RD5-team02 = {{PDCFlag\|Peter Wright\|avg=105.90\|b=yes}}
+\| RD5-score02= '''18'''
+}}
+
+==Statistics==
+===General===
+{\|class="wikitable sortable" style="font-size: 95%; text-align: right"
+\|-
+! Player
+! Eliminated
+! Played
+! Legs Won
+! Legs Lost
+! 100+
+! 140+
+! 180s
+! High checkout
+! Checkout Av.%
+! Average
+\|-
+\|align="left"\|'''{{PDCFlag\|Peter Wright}}'''
+\|'''Winner'''
+\| 5
+\| {{#expr: 10+11+16+17+18}}
+\| {{#expr: 2+5+7+10+9}}
+\| {{#expr: 16+25+30+43+31 }}
+\| {{#expr: 13+11+17+24+25 }}
+\| {{#expr: 3+7+9+12+10 }}
+\|149
+\|48.00
+\|104.37
+\|-
+\|align="left"\|{{PDCFlag\|Dimitri van den Bergh}}
+\|Runner-up
+\| 5
+\| {{#expr: 10+11+16+17+9}}
+\| {{#expr: 5+8+9+9+18}}
+\| {{#expr: 16+18+26+25+35 }}
+\| {{#expr: 12+11+17+20+20 }}
+\| {{#expr: 6+14+10+8+11 }}
+\|128
+\|35.59
+\|99.99
+\|-
+\|align="left"\|{{PDCFlag\|Krzysztof Ratajski}}
+\|Semi-final
+\| 4
+\| {{#expr: 10+11+16+9}}
+\| {{#expr: 4+5+8+17}}
+\| {{#expr: 13+24+24+41 }}
+\| {{#expr: 11+11+20+12 }}
+\| {{#expr: 5+3+9+5 }}
+\|140
+\|36.80
+\|98.85
+\|-
+\|align="left"\|{{PDCFlag\|Michael van Gerwen}}
+\|Semi-final
+\| 4
+\| {{#expr: 10+11+16+10}}
+\| {{#expr: 7+8+9+17}}
+\| {{#expr: 21+14+28+32 }}
+\| {{#expr: 9+21+16+18 }}
+\| {{#expr: 4+3+5+6 }}
+\|127
+\|41.23
+\|98.11
+\|-
+\|align="left"\|{{PDCFlag\|Michael Smith}}
+\|{{Nowrap\|1= Quarter-finals}}
+\| 3
+\| {{#expr: 10+13+ 7}}
+\| {{#expr: 7+11+16}}
+\| {{#expr: 23+32+31 }}
+\| {{#expr: 13+22+16 }}
+\| {{#expr: 0+7+5 }}
+\|136
+\|43.48
+\|97.14
+\|-
+\|align="left"\|{{PDCFlag\|Nathan Aspinall}}
+\|{{Nowrap\|1= Quarter-finals}}
+\| 3
+\| {{#expr: 10+11+9}}
+\| {{#expr: 6+9+16}}
+\| {{#expr: 21+29+30 }}
+\| {{#expr: 8+14+19 }}
+\| {{#expr: 5+8+4 }}
+\|130
+\|25.00
+\|94.59
+\|-
+\|align="left"\| {{PDCFlag\|Gerwyn Price}}
+\|{{Nowrap\|1= Quarter-finals}}
+\| 3
+\| {{#expr: 10+11+ 9}}
+\| {{#expr: 4+3+ 16}}
+\| {{#expr: 29+21+36 }}
+\| {{#expr: 9+7+14 }}
+\| {{#expr: 4+3+6 }}
+\|132
+\|38.96
+\|98.62
+\|-
+\|align="left"\| {{PDCFlag\|Callan Rydz}}
+\| Quarter-finals
+\| 3
+\| {{#expr: 10+ 11+8}}
+\| {{#expr:6+8+16 }}
+\| {{#expr: 19+23+21 }}
+\| {{#expr:7+7+10 }}
+\| {{#expr:3+2+4 }}
+\|170
+\|45.31
+\|87.52
+\|-
+
+\|align="left"\| {{PDCFlag\|Luke Humphries}}
+\| Second round
+\| 2
+\| {{#expr:15}}
+\| {{#expr:14}}
+\| {{#expr:24}}
+\| {{#expr:27}}
+\| {{#expr:14}}
+\| 121
+\| 30.61
+\| 99.66
+\|-
+\| align="left"\| {{PDCFlag\|Jose De Sousa}}
+\| {{Nowrap\|1=Second round}}
+\| 2
+\| {{#expr: 21 }}
+\| {{#expr: 15 }}
+\| {{#expr: 43 }}
+\| {{#expr: 25 }}
+\| {{#expr: 12 }}
+\| 116
+\| 40.38
+\| 97.63
+\|-
+\|align="left"\| {{PDCFlag\|Rob Cross}}
+\| Second round
+\| 2
+\| {{#expr:18}}
+\| {{#expr:19}}
+\| {{#expr:55}}
+\| {{#expr:26}}
+\| {{#expr:6}}
+\| 132
+\| 33.33
+\| 97.48
+\|-
+\|align="left"\| {{PDCFlag\|Dave Chisnall}}
+\| Second round
+\| 2
+\| {{#expr: 18 }}
+\| {{#expr: 19 }}
+\| {{#expr: 37 }}
+\| {{#expr: 14 }}
+\| {{#expr: 9 }}
+\| 161
+\| 64.29
+\| 96.79
+\|-
+\|align="left"\| {{PDCFlag\|Jonny Clayton}}
+\| Second round
+\| 2
+\| {{#expr: 18 }}
+\| {{#expr: 19 }}
+\| {{#expr: 51 }}
+\| {{#expr: 30 }}
+\| {{#expr: 4 }}
+\| 161
+\| 35.14
+\| 96.39
+\|-
+\|align="left"\| {{PDCFlag\|Gary Anderson}}
+\| Second round
+\| 2
+\| {{#expr: 19 }}
+\| {{#expr: 16 }}
+\| {{#expr: 48 }}
+\| {{#expr: 27 }}
+\| {{#expr: 6 }}
+\| 149
+\| 37.25
+\| 96.07
+\|-
+\|align="left"\| {{PDCFlag\|Joe Cullen}}
+\| Second round
+\| 2
+\| {{#expr: 15 }}
+\| {{#expr: 19 }}
+\| {{#expr: 38 }}
+\| {{#expr: 19 }}
+\| {{#expr: 8 }}
+\| 92
+\| 51.72
+\| 94.43
+\|-
+\|align="left"\| {{PDCFlag\|Ian White}}
+\| Second round
+\| 2
+\| {{#expr: 18 }}
+\| {{#expr: 18 }}
+\| {{#expr: 54 }}
+\| {{#expr: 25 }}
+\| {{#expr: 5 }}
+\| 117
+\| 37.25
+\| 93.94
+\|-
+\|align="left"\| {{PDCFlag\|Chris Dobey}}
+\| First round
+\| 1
+\| {{#expr:8}}
+\| {{#expr:10}}
+\| {{#expr:38}}
+\| {{#expr:14}}
+\| {{#expr:8}}
+\| 78
+\| 40.00
+\| 97.06
+\|-
+\|align="left"\| {{PDCFlag\|Brendan Dolan}}
+\| First round
+\| 1
+\| {{#expr:4}}
+\| {{#expr:10}}
+\| {{#expr:31}}
+\| {{#expr:12}}
+\| {{#expr:1}}
+\| 121
+\| 33.33
+\| 96.08
+\|-
+\|align="left"\| {{PDCFlag\|Vincent van der Voort}}
+\| First round
+\| 1
+\| {{#expr:8}}
+\| {{#expr:10}}
+\| {{#expr:35}}
+\| {{#expr:17}}
+\| {{#expr:6}}
+\| 129
+\| 34.78
+\| 94.37
+\|-
+\|align="left"\| {{PDCFlag\|Daryl Gurney}}
+\| First round
+\| 1
+\| {{#expr:7}}
+\| {{#expr:10}}
+\| {{#expr:45}}
+\| {{#expr:17}}
+\| {{#expr:4}}
+\| 130
+\| 36.84
+\| 94.34
+\|-
+\|align="left"\| {{PDCFlag\|James Wade}}
+\| First round
+\| 1
+\| {{#expr:3}}
+\| {{#expr:10}}
+\| {{#expr:27}}
+\| {{#expr:14}}
+\| {{#expr:2}}
+\| 148
+\| 21.43
+\| 93.48
+\|-
+\|align="left"\| {{PDCFlag\|Dirk van Duijvenbode}}
+\| First round
+\| 1
+\| {{#expr:7}}
+\| {{#expr:10}}
+\| {{#expr:31}}
+\| {{#expr:13}}
+\| {{#expr:7}}
+\| 164
+\| 33.33
+\| 92.72
+\|-
+\|align="left"\| {{PDCFlag\|Mervyn King}}
+\| First round
+\| 1
+\| {{#expr:6}}
+\| {{#expr:10}}
+\| {{#expr:32}}
+\| {{#expr:17}}
+\| {{#expr:5}}
+\| 62
+\| 28.57
+\| 92.38
+\|-
+\|align="left"\| {{PDCFlag\|Danny Noppert}}
+\| First round
+\| 1
+\| {{#expr:2}}
+\| {{#expr:10}}
+\| {{#expr:24}}
+\| {{#expr:10}}
+\| {{#expr:2}}
+\| 40
+\| 15.38
+\| 92.14
+\|-
+\|align="left"\| {{PDCFlag\|Gabriel Clemens}}
+\| First round
+\| 1
+\| {{#expr:2}}
+\| {{#expr:10}}
+\| {{#expr:28}}
+\| {{#expr:9}}
+\| {{#expr:2}}
+\| 52
+\| 20.00
+\| 92.08
+\|-
+\|align="left"\| {{PDCFlag\|Ryan Searle}}
+\| First round
+\| 1
+\| {{#expr:7}}
+\| {{#expr:10}}
+\| {{#expr:32}}
+\| {{#expr:15}}
+\| {{#expr:3}}
+\| 98
+\| 38.89
+\| 92.00
+\|-
+\|align="left"\| {{PDCFlag\|Ross Smith}}
+\| First round
+\| 1
+\| {{#expr:8}}
+\| {{#expr:10}}
+\| {{#expr:33}}
+\| {{#expr:15}}
+\| {{#expr:7}}
+\| 81
+\| 47.06
+\| 91.48
+\|-
+\|align="left"\| {{PDCFlag\|Damon Heta}}
+\| First round
+\| 1
+\| {{#expr:7}}
+\| {{#expr:10}}
+\| {{#expr:39}}
+\| {{#expr:10}}
+\| {{#expr:2}}
+\| 84
+\| 43.75
+\| 90.22
+\|-
+\|align="left"\| {{PDCFlag\|Jermaine Wattimena}}
+\| First round
+\| 1
+\| {{#expr:4}}
+\| {{#expr:10}}
+\| {{#expr:20}}
+\| {{#expr:9}}
+\| {{#expr:1}}
+\| 116
+\| 33.33
+\| 84.90
+\|-
+\|align="left"\| {{PDCFlag\|Stephen Bunting}}
+\| {{Nowrap\|1=First round}}
+\| 1
+\| {{#expr:5}}
+\| {{#expr:10}}
+\| {{#expr:26}}
+\| {{#expr:10}}
+\| {{#expr:2}}
+\| 60
+\| 41.67
+\| 84.42
+\|-
+\|align="left"\| {{PDCFlag\|Devon Petersen}}
+\| First round
+\| 1
+\| {{#expr:5}}
+\| {{#expr:10}}
+\| {{#expr:30}}
+\| {{#expr:12}}
+\| {{#expr:0}}
+\| 72
+\| 35.71
+\| 84.05
+\|-
+\|align="left"\| {{PDCFlag\|Glen Durrant}}
+\| First round
+\| 1
+\| {{#expr:6}}
+\| {{#expr:10}}
+\| {{#expr:32}}
+\| {{#expr:12}}
+\| {{#expr:2}}
+\| 90
+\| 17.14
+\| 84.03
+\|-
+
+{{Fb cs footer\|s=Match reports from the \[\[#Draw\|draw\]\].\|date=July 2021}}
+
+===Top averages===
+This table shows the highest averages achieved by players throughout the tournament.
+{\| class ="wikitable sortable"
+\|-
+! #
+! Player
+! Round
+! Average
+! Result
+\|-
+\|1 \|\|{{PDCFlag\|Peter Wright}} \|\| SF \|\| 110.37 \|\| Won
+\|-
+\|2 \|\|{{PDCFlag\|Peter Wright}} \|\| F \|\| 105.90 \|\| Won
+\|-
+\|3 \|\|{{PDCFlag\|Peter Wright}} \|\| 2 \|\| 105.46 \|\| Won
+\|-
+\|4 \|\|{{PDCFlag\|Dimitri Van den Bergh}} \|\| 2 \|\| 103.29 \|\| Won
+\|-
+\|5 \|\|{{PDCFlag\|Dimitri Van den Bergh}} \|\| QF \|\| 102.27 \|\| Won
+\|-
+\|6 \|\|{{PDCFlag\|Krzysztof Ratajski}} \|\| 1 \|\| 101.57 \|\| Won
+\|-
+\|7 \|\|{{PDCFlag\|Michael van Gerwen}} \|\| SF \|\| 101.34 \|\| Lost
+\|-
+\|8 \|\|{{PDCFlag\|Gerwyn Price}} \|\| 2 \|\| 101.11 \|\| Won
+\|-
+\|9 \|\|{{PDCFlag\|Luke Humphries}} \|\| 1 \|\| 101.08 \|\| Won
+\|-
+\|10 \|\|{{PDCFlag\|Dimitri Van den Bergh}} \|\| F \|\| 100.88 \|\| Lost
+\|}
+
+==Representation==
+This table shows the number of players by country in the 2021 World Matchplay. A total of 11 nationalities are represented.
+
+{\| class="wikitable"
+\|-
+!
+!{{Flagicon\|SCO}}
+
+SCO
+!{{Flagicon\|BEL}}
+
+BEL
+!{{Flagicon\|NED}}
+
+NED
+!{{Flagicon\|POL}}
+
+POL
+!{{Flagicon\|ENG}}
+
+ENG
+!{{Flagicon\|WAL}}
+
+WAL
+!{{Flagicon\|POR}}
+
+POR
+!{{Flagicon\|NIR}}
+
+NIR
+!{{Flagicon\|AUS}}
+
+AUS
+!{{Flagicon\|GER}}
+
+GER
+!{{Flagicon\|RSA}}
+
+RSA
+! Total
+\|-align="center"
+! Final
+\| 1 \|\| 1 \|\| colspan=9 {{n/a}} \|\| 2
+\|-align="center"
+! {{Nowrap\|1=Semi-final}}
+\| 1 \|\| 1 \|\| 1 \|\| 1 \|\| colspan=7 {{n/a}} \|\| 4
+\|-align="center"
+! {{Nowrap\|1=Quarter-final}}
+\| 1 \|\| 1 \|\| 1 \|\| 1 \|\| 3 \|\| 1 \|\| colspan=5 {{n/a}} \|\| 8
+\|\- align="center"
+! Round 2
+\| 2 \|\| 1 \|\| 1 \|\| 1 \|\| 8 \|\| 2 \|\| 1 \|\| colspan=4 {{n/a}} \|\| 16
+\|\- align="center"
+! Round 1
+\| 2 \|\| 1 \|\| 5 \|\| 1 \|\| 15 \|\| 2 \|\| 1 \|\| 2 \|\| 1 \|\| 1 \|\| 1 \|\| 32
+\|\- align="center"
+! Total
+\| '''2''' \|\| '''1''' \|\| '''5''' \|\| '''1''' \|\| '''15''' \|\| '''2''' \|\| '''1''' \|\| '''2''' \|\| '''1''' \|\| '''1''' \|\| '''1'''
+! 32
+\|}
+
+==References==
+{{reflist}}
+
+{{World Matchplay (darts)}}
+{{2021 in PDC darts}}
+
+\[\[Category:World Matchplay (darts)\]\]
+\[\[Category:2020s in Lancashire\]\]
+\[\[Category:2021 in English sport\|World Matchplay\]\]
+\[\[Category:2021 in darts\|World Matchplay\]\]
+\[\[Category:July 2021 sports events in the United Kingdom\|World Matchplay\]\]

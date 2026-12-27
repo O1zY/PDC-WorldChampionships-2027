@@ -1,0 +1,285 @@
+{{short description\|Twelfth staging of the Masters darts tournament of the PDC}}
+{{Infobox individual darts tournament
+\| tournament\_name = 2024 Cazoo Masters
+\| image =
+\| dates = 2–4 February 2024
+\| venue = \[\[Arena MK\]\]
+\| location = \[\[Milton Keynes\]\], England
+\| organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\| format = \[\[Leg (darts)\|Legs\]\]
+
+Final: best of 21 legs
+\| prize\_fund = £275,000
+\| winners\_share = £65,000
+\| high\_checkout = '''160''' \[\[Dave Chisnall\]\]
+\| winner = '''{{flagathlete\|\[\[Stephen Bunting\]\]\|ENG}}'''
+\| prev = \[\[2023 Masters (darts)\|2023\]\]
+\| next = \[\[2025 PDC World Masters\|2025\]\]
+}}
+
+The '''2024 Masters''' (known for sponsorship reasons as the '''2024 \[\[Cazoo\]\] Masters''') was the twelfth staging of the \[\[PDC World Masters\|PDC Masters\]\] darts tournament, held by the \[\[Professional Darts Corporation\]\], from 2 to 4 February 2024, at \[\[Arena MK\]\] in \[\[Milton Keynes\]\]. It was the final staging of the tournament as a non-ranking event and using leg play.
+
+\[\[Chris Dobey\]\] was the defending champion after defeating \[\[Rob Cross\]\] 11–7 in the \[\[2023 Masters (darts)\|2023 final\]\].{{cite web \|last=Gorton \|first=Josh \|date=29 January 2023 \|title=Dobey defeats Cross to clinch first televised title at Cazoo Masters \|url=https://www.pdc.tv/news/2023/01/29/dobey-defeats-cross-clinch-first-televised-title-cazoo-masters \|archive-url=https://web.archive.org/web/20230129224930/https://www.pdc.tv/news/2023/01/29/dobey-defeats-cross-clinch-first-televised-title-cazoo-masters \|url-status=dead \|archive-date=January 29, 2023 \|access-date=29 January 2023 \|website=Professional Darts Corporation}} However, he lost to \[\[Michael van Gerwen\]\] 10–4 in the second round.
+
+\[\[File:Stephen Bunting 2024 2.png\|thumb\|\[\[Stephen Bunting\]\] won the Masters for the first time in his career.\]\]
+
+\[\[Stephen Bunting\]\] won his first PDC major televised title, beating van Gerwen 11–7 in the final.{{cite web \|last=Drury \|first=Sam \|date=5 February 2024 \|title=Cazoo Masters: Stephen Bunting beats Michael van Gerwen to win maiden televised PDC title \|url=https://www.bbc.com/sport/darts/68202432 \|access-date=7 February 2024 \|publisher=\[\[BBC Sport\]\]}}
+
+==Qualifiers==
+The Masters featured the top 24 players in the \[\[PDC Order of Merit\]\] after the \[\[2024 PDC World Darts Championship\]\], with the top 8 automatically qualifying for the second round.
+
+\[\[Gerwyn Price\]\] withdrew from the tournament on 1 February 2024 due to family reasons. \[\[José de Sousa\]\] (the next highest ranked player) was scheduled to replace Price, but he was unable to, so was replaced by the next highest ranked player who was available, which in this case, was \[\[Daryl Gurney\]\].{{cite web \|last=Gorton \|first=Josh \|date=1 February 2024 \|title=Price to miss Cazoo Masters as Gurney steps in \|url=https://www.pdc.tv/news/2024/02/01/price-miss-cazoo-masters-gurney-steps \|archive-url=https://web.archive.org/web/20240201142317/https://www.pdc.tv/news/2024/02/01/price-miss-cazoo-masters-gurney-steps \|url-status=dead \|archive-date=February 1, 2024 \|website=Professional Darts Corporation}}
+
+\[\[Martin Schindler\]\], \[\[Andrew Gilding\]\] and \[\[Josh Rock\]\] made their debuts in the event.
+
+The following players took part in the tournament:
+{{columns-list\|colwidth=30em\|
+\# {{PDCFlag\|Luke Humphries}} ''(second round)''
+\# {{PDCFlag\|Michael van Gerwen}} ''(runner-up)''
+\# {{PDCFlag\|Michael Smith}} ''(second round)''
+\# {{PDCFlag\|Nathan Aspinall}} ''(semi-finals)''
+\# ~~{{PDCFlag\|Gerwyn Price}}~~ ''(withdrew)''
+\# {{PDCFlag\|Rob Cross}} ''(second round)''
+\# {{PDCFlag\|Danny Noppert}} ''(second round)''
+\# {{PDCFlag\|Peter Wright}} ''(quarter-finals)''
+\# {{PDCFlag\|Jonny Clayton}} ''(first round)''
+\# {{PDCFlag\|Dave Chisnall}} ''(quarter-finals)''
+\# {{PDCFlag\|Damon Heta}} ''(quarter-finals)''
+\# {{PDCFlag\|Joe Cullen}} ''(second round)''
+\# {{PDCFlag\|Dirk van Duijvenbode}} ''(second round)''
+\# {{PDCFlag\|Dimitri van den Bergh}} ''(semi-finals)''
+\# {{PDCFlag\|Chris Dobey}} ''(second round)''
+\# {{PDCFlag\|Stephen bunting\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Ross Smith}} ''(first round)''
+\# {{PDCFlag\|Andrew Gilding}} ''(first round)''
+\# {{PDCFlag\|James Wade}} ''(first round)''
+\# {{PDCFlag\|Ryan Searle}} ''(first round)''
+\# {{PDCFlag\|Josh Rock}} ''(first round)''
+\# {{PDCFlag\|Gabriel Clemens}} ''(first round)''
+\# {{PDCFlag\|Martin Schindler}} ''(first round)''
+\# {{PDCFlag\|Krzysztof Ratajski}} ''(second round)''
+\\* Alt. {{PDCFlag\|Daryl Gurney}} ''(quarter-finals)''
+}}
+
+==Prize money==
+
+{\| class="wikitable"
+! colspan="2" \| Stage (no. of players)
+! Prize money
+
+(Total: £275,000)
+\|-
+\| '''Winner'''
+\| align="center" \| (1)
+\| align="center" \| £65,000
+\|-
+\| '''Runner-up'''
+\| align="center" \| (1)
+\| align="center" \| £30,000
+\|-
+\| '''Semi-finalists'''
+\| align="center" \| (2)
+\| align="center" \| £20,000
+\|-
+\| '''Quarter-finalists'''
+\| align="center" \| (4)
+\| align="center" \| £12,000
+\|-
+\| '''Second round losers'''
+\| align="center" \| (8)
+\| align="center" \| £7,500
+\|-
+\| '''First round losers'''
+\| align="center" \| (8)
+\| align="center" \| £4,000
+\|}
+
+==Draw==
+The schedule was confirmed on 22 January.{{Cite web \|last=Gorton \|first=Josh \|date=22 January 2024 \|title=2024 Cazoo Masters draw & schedule of play confirmed \|url=https://www.pdc.tv/news/2024/01/22/2024-cazoo-masters-schedule-play-confirmed \|archive-url=https://web.archive.org/web/20240122234710/https://www.pdc.tv/news/2024/01/22/2024-cazoo-masters-schedule-play-confirmed \|url-status=dead \|archive-date=January 22, 2024 \|website=Professional Darts Corporation}}
+
+{{24TeamBracket-Byes
+\| RD1-shift = -1
+\| RD1= {{nowrap\|1='''First round'''
+
+ ''(best of 11 legs)''
+
+ 2 February}}
+\| RD2= {{nowrap\|1='''Second round'''
+
+ ''(best of 19 legs)''
+
+ 3 February}}
+\| RD3= {{nowrap\|1='''Quarter-finals'''
+
+ ''(best of 19 legs)''
+
+ 4 February}}
+\| RD4= {{nowrap\|1='''Semi-finals'''
+
+ ''(best of 21 legs)''
+
+ 4 February}}
+\| RD5= {{nowrap\|1='''Final'''
+
+ ''(best of 21 legs)''
+
+ 4 February}}
+\| team-width=226
+\| boldwinner = high
+
+\| RD1-seed01 = 16
+\| RD1-team01 = {{PDCFlag\|Stephen Bunting\|avg=93.81}}
+\| RD1-score01 = 6
+\| RD1-seed02 = 17
+\| RD1-team02 = {{PDCFlag\|Ross Smith\|avg=99.58}}
+\| RD1-score02 = 5
+\| RD1-seed03 = 9
+\| RD1-team03 = {{PDCFlag\|Jonny Clayton\|avg=89.12}}
+\| RD1-score03 = 3
+\| RD1-seed04 = 24
+\| RD1-team04 = {{PDCFlag\|Krzysztof Ratajski\|avg=93.28}}
+\| RD1-score04 = 6
+\| RD1-seed05 = 13
+\| RD1-team05 = {{PDCFlag\|Dirk van Duijvenbode\|avg=88.47}}
+\| RD1-score05 = 6
+\| RD1-seed06 = 20
+\| RD1-team06 = {{PDCFlag\|Ryan Searle\|avg=92.58}}
+\| RD1-score06 = 5
+\| RD1-seed07 = 12
+\| RD1-team07 = {{PDCFlag\|Joe Cullen\|avg=99.32}}
+\| RD1-score07 = 6
+\| RD1-seed08 = 21
+\| RD1-team08 = {{PDCFlag\|Josh Rock\|avg=92.16}}
+\| RD1-score08 = 4
+\| RD1-seed09 = 15
+\| RD1-team09 = {{PDCFlag\|Chris Dobey\|avg=94.69}}
+\| RD1-score09 = 6
+\| RD1-seed10 = 18
+\| RD1-team10 = {{PDCFlag\|Andrew Gilding\|avg=86.33}}
+\| RD1-score10 = 3
+\| RD1-seed11 = 10
+\| RD1-team11 = {{PDCFlag\|Dave Chisnall\|avg=109.26}}
+\| RD1-score11 = 6
+\| RD1-seed12 = 23
+\| RD1-team12 = {{PDCFlag\|Martin Schindler\|avg=103.85}}
+\| RD1-score12 = 1
+\| RD1-seed13 = 14
+\| RD1-team13 = {{PDCFlag\|Dimitri Van den Bergh\|avg=90.65}}
+\| RD1-score13 = 6
+\| RD1-seed14 = 19
+\| RD1-team14 = {{PDCFlag\|James Wade\|avg=84.74}}
+\| RD1-score14 = 1
+\| RD1-seed15 = 11
+\| RD1-team15 = {{PDCFlag\|Damon Heta\|avg=102.96}}
+\| RD1-score15 = 6
+\| RD1-seed16 = 22
+\| RD1-team16 = {{PDCFlag\|Gabriel Clemens\|avg=99.05}}
+\| RD1-score16 = 2
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Luke Humphries\|avg=99.14}}
+\| RD2-score01 = 7
+\| RD2-seed02 = 16
+\| RD2-team02 = {{PDCFlag\|Stephen Bunting\|avg=97.36}}
+\| RD2-score02 = 10
+\| RD2-seed03 = 8
+\| RD2-team03 = {{PDCFlag\|Peter Wright\|avg=90.31}}
+\| RD2-score03 = 10
+\| RD2-seed04 = 24
+\| RD2-team04 = {{PDCFlag\|Krzysztof Ratajski\|avg=92.78}}
+\| RD2-score04 = 8
+\| RD2-seed05 = 4
+\| RD2-team05 = {{PDCFlag\|Nathan Aspinall\|avg=86.61}}
+\| RD2-score05 = 10
+\| RD2-seed06 = 13
+\| RD2-team06 = {{PDCFlag\|Dirk van Duijvenbode\|avg=82.73}}
+\| RD2-score06 = 5
+\| RD2-seed07 = Alt
+\| RD2-team07 = {{PDCFlag\|Daryl Gurney\|avg=92.30}}
+\| RD2-score07 = 10
+\| RD2-seed08 = 12
+\| RD2-team08 = {{PDCFlag\|Joe Cullen\|avg=92.27}}
+\| RD2-score08 = 8
+\| RD2-seed09 = 2
+\| RD2-team09 = {{PDCFlag\|Michael van Gerwen\|avg=96.29}}
+\| RD2-score09 = 10
+\| RD2-seed10 = 15
+\| RD2-team10 = {{PDCFlag\|Chris Dobey\|avg=87.32}}
+\| RD2-score10 = 4
+\| RD2-seed11 = 7
+\| RD2-team11 = {{PDCFlag\|Danny Noppert\|avg=94.85}}
+\| RD2-score11 = 8
+\| RD2-seed12 = 10
+\| RD2-team12 = {{PDCFlag\|Dave Chisnall\|avg=97.59}}
+\| RD2-score12 = 10
+\| RD2-seed13 = 3
+\| RD2-team13 = {{PDCFlag\|Michael Smith\|avg=95.31}}
+\| RD2-score13 = 6
+\| RD2-seed14 = 14
+\| RD2-team14 = {{PDCFlag\|Dimitri Van den Bergh\|avg=90.69}}
+\| RD2-score14 = 10
+\| RD2-seed15 = 6
+\| RD2-team15 = {{PDCFlag\|Rob Cross\|avg=99.04}}
+\| RD2-score15 = 8
+\| RD2-seed16 = 11
+\| RD2-team16 = {{PDCFlag\|Damon Heta\|avg=102.70}}
+\| RD2-score16 = 10
+
+\| RD3-seed01 = 16
+\| RD3-team01 = {{PDCFlag\|Stephen Bunting\|avg=100.92}}
+\| RD3-score01 = 10
+\| RD3-seed02 = 8
+\| RD3-team02 = {{PDCFlag\|Peter Wright\|avg=83.30}}
+\| RD3-score02 = 2
+\| RD3-seed03 = 4
+\| RD3-team03 = {{PDCFlag\|Nathan Aspinall\|avg=91.48}}
+\| RD3-score03 = 10
+\| RD3-seed04 = Alt
+\| RD3-team04 = {{PDCFlag\|Daryl Gurney\|avg=92.08}}
+\| RD3-score04 = 9
+\| RD3-seed05 = 2
+\| RD3-team05 = {{PDCFlag\|Michael van Gerwen\|avg=102.38}}
+\| RD3-score05 = 10
+\| RD3-seed06 = 10
+\| RD3-team06 = {{PDCFlag\|Dave Chisnall\|avg=96.65}}
+\| RD3-score06 = 4
+\| RD3-seed07 = 14
+\| RD3-team07 = {{PDCFlag\|Dimitri Van den Bergh\|avg=87.45}}
+\| RD3-score07 = 10
+\| RD3-seed08 = 11
+\| RD3-team08 = {{PDCFlag\|Damon Heta\|avg=90.39}}
+\| RD3-score08 = 7
+
+\| RD4-seed01 = 16
+\| RD4-team01 = {{PDCFlag\|Stephen Bunting\|avg=99.53}}
+\| RD4-score01 = 11
+\| RD4-seed02 = 4
+\| RD4-team02 = {{PDCFlag\|Nathan Aspinall\|avg=91.34}}
+\| RD4-score02 = 1
+\| RD4-seed03 = 2
+\| RD4-team03 = {{PDCFlag\|Michael van Gerwen\|avg=99.63}}
+\| RD4-score03 = 11
+\| RD4-seed04 = 14
+\| RD4-team04 = {{PDCFlag\|Dimitri Van den Bergh\|avg=91.04}}
+\| RD4-score04 = 2
+
+\| RD5-seed01 = 16
+\| RD5-team01 = {{PDCFlag\|Stephen Bunting\|avg=102.50}}
+\| RD5-score01 = 11
+\| RD5-seed02 = 2
+\| RD5-team02 = {{PDCFlag\|Michael van Gerwen\|avg=98.27}}
+\| RD5-score02 = 7
+}}
+
+==References==
+{{reflist}}
+
+{{Masters (darts)}}
+{{2024 in PDC darts}}
+
+\[\[Category:2024 in darts\|Masters\]\]
+\[\[Category:2024 in English sport\|Masters (darts)\]\]
+\[\[Category:Masters (darts)\]\]
+\[\[Category:February 2024 sports events in the United Kingdom\|Masters (darts)\]\]
+\[\[Category:Sports competitions in Milton Keynes\]\]
+\[\[Category:2020s in Buckinghamshire\]\]

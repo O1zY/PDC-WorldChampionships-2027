@@ -1,0 +1,283 @@
+{{short description\|Eleventh staging of the Masters darts tournament of the PDC}}
+{{Infobox individual darts tournament
+\| tournament\_name = 2023 Cazoo Masters
+\| image =
+\| dates = 27–29 January 2023
+\| venue = \[\[Arena MK\]\]
+\| location = \[\[Milton Keynes\]\], England
+\| organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\| format = \[\[Leg (darts)\|Legs\]\]
+
+Final: best of 21 legs
+\| prize\_fund = £275,000
+\| winners\_share = £65,000
+\| high\_checkout = '''170''' \[\[Gerwyn Price\]\]
+\| winner = '''{{flagathlete\|\[\[Chris Dobey\]\]\|ENG}}'''
+\| prev = \[\[2022 Masters (darts)\|2022\]\]
+\| next = \[\[2024 Masters (darts)\|2024\]\]
+}}
+
+The '''2023 PDC Masters''' (known for sponsorship reasons as the '''2023 \[\[Cazoo\]\] Masters''') was the eleventh staging of the non-ranking \[\[PDC World Masters\|Masters\]\] darts tournament, held by the \[\[Professional Darts Corporation\]\]. It was held from 27 to 29 January 2023 at \[\[Arena MK\]\] in \[\[Milton Keynes\]\], England.
+
+\[\[Joe Cullen (darts player)\|Joe Cullen\]\] was the defending champion after beating \[\[Dave Chisnall\]\] 11–9 in \[\[2022 Masters (darts)\|the 2022 final\]\],{{Cite web \|last=Allen \|first=Dave \|date=30 January 2022 \|title=Emotional Cullen secures maiden TV title at Ladbrokes Masters \|url=https://www.pdc.tv/news/2022/01/30/emotional-cullen-secures-maiden-tv-title-ladbrokes-masters \|archive-url=https://web.archive.org/web/20220131040317/https://www.pdc.tv/news/2022/01/30/emotional-cullen-secures-maiden-tv-title-ladbrokes-masters \|url-status=dead \|archive-date=January 31, 2022 \|website=Professional Darts Corporation}} but he lost to \[\[Chris Dobey\]\] 6–4 in the first round.
+
+\[\[Chris Dobey\]\] won his first televised title, defeating \[\[Rob Cross (darts player)\|Rob Cross\]\] 11–7 in the final.{{cite web \|last=Gorton \|first=Josh \|date=29 January 2023 \|title=Dobey defeats Cross to clinch first televised title at Cazoo Masters \|url=https://www.pdc.tv/news/2023/01/29/dobey-defeats-cross-clinch-first-televised-title-cazoo-masters \|archive-url=https://web.archive.org/web/20230129224930/https://www.pdc.tv/news/2023/01/29/dobey-defeats-cross-clinch-first-televised-title-cazoo-masters \|url-status=dead \|archive-date=January 29, 2023 \|access-date=29 January 2023 \|website=Professional Darts Corporation}}
+
+The second-round match between \[\[Rob Cross (darts player)\|Rob Cross\]\] and \[\[Gary Anderson (darts player)\|Gary Anderson\]\] produced the highest losing and highest combined average in Masters history, with Cross' setting the 2nd highest average at the tournament so far.{{Citation needed\|date=February 2023}}
+
+==Qualifiers==
+The Masters featured the top 24 players in the \[\[PDC Order of Merit\]\] after the \[\[2023 PDC World Darts Championship\]\], with the top 8 automatically qualifying for the second round.
+
+\[\[Danny Noppert\]\], \[\[Damon Heta\]\], \[\[Ross Smith (darts player)\|Ross Smith\]\], and \[\[Callan Rydz\]\] made their debuts in the event.
+
+The following players took part in the tournament:
+{{columns-list\|colwidth=30em\|
+\# {{PDCFlag\|Michael Smith}} ''(semi-finals)''
+\# {{PDCFlag\|Peter Wright}} ''(semi-finals)''
+\# {{PDCFlag\|Michael van Gerwen}} ''(quarter-finals)''
+\# {{PDCFlag\|Gerwyn Price}} ''(second round)''
+\# {{PDCFlag\|Luke Humphries}} ''(second round)''
+\# {{PDCFlag\|Rob Cross}} ''(runner-up)''
+\# {{PDCFlag\|Jonny Clayton}} ''(quarter-finals)''
+\# {{PDCFlag\|Danny Noppert}} ''(quarter-finals)''
+\# {{PDCFlag\|Nathan Aspinall}} ''(first round)''
+\# {{PDCFlag\|James Wade}} ''(second round)''
+\# {{PDCFlag\|Dimitri Van den Bergh}} ''(first round)''
+\# {{PDCFlag\|Joe Cullen}} ''(first round)''
+\# {{PDCFlag\|Dirk van Duijvenbode}} ''(quarter-finals)''
+\# {{PDCFlag\|Jose de Sousa\|}} ''(second round)''
+\# {{PDCFlag\|Ryan Searle}} ''(first round)''
+\# {{PDCFlag\|Damon Heta\|}} ''(first round)''
+\# {{PDCFlag\|Ross Smith}} ''(second round)''
+\# {{PDCFlag\|Dave Chisnall}} ''(second round)''
+\# {{PDCFlag\|Gabriel Clemens}} ''(first round)''
+\# {{PDCFlag\|Krzysztof Ratajski}} ''(first round)''
+\# {{PDCFlag\|Chris Dobey\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Gary Anderson}} ''(second round)''
+\# {{PDCFlag\|Callan Rydz}} ''(first round)''
+\# {{PDCFlag\|Stephen Bunting}} ''(second round)''
+}}
+
+==Prize money==
+The prize money was increased from £220,000 to £275,000 in total, with the winner earning £65,000.{{Cite web \|last=Gorton \|first=Josh \|date=17 January 2023 \|title=Prize money boost confirmed for 2023 Cazoo Masters \|url=https://www.pdc.tv/news/2023/01/17/prize-money-boost-confirmed-2023-cazoo-masters \|archive-url=https://web.archive.org/web/20230117160214/https://www.pdc.tv/news/2023/01/17/prize-money-boost-confirmed-2023-cazoo-masters \|url-status=dead \|archive-date=January 17, 2023 \|website=Professional Darts Corporation}}
+
+{\| class="wikitable"
+! colspan="2" \| Stage (no. of players)
+! Prize money
+
+(Total: £275,000)
+\|-
+\| '''Winner'''
+\| align="center" \| (1)
+\| align="center" \| £65,000
+\|-
+\| '''Runner-up'''
+\| align="center" \| (1)
+\| align="center" \| £30,000
+\|-
+\| '''Semi-finalists'''
+\| align="center" \| (2)
+\| align="center" \| £20,000
+\|-
+\| '''Quarter-finalists'''
+\| align="center" \| (4)
+\| align="center" \| £12,000
+\|-
+\| '''Second round losers'''
+\| align="center" \| (8)
+\| align="center" \| £7,500
+\|-
+\| '''First round losers'''
+\| align="center" \| (8)
+\| align="center" \| £4,000
+\|}
+
+==Draw==
+The schedule was confirmed on 18 January.{{Cite web \|last=Gorton \|first=Josh \|date=17 January 2023 \|title=2023 Cazoo Masters draw & schedule of play confirmed \|url=https://www.pdc.tv/news/2023/01/17/2023-cazoo-masters-draw-schedule-play-confirmed \|archive-url=https://web.archive.org/web/20230117154128/https://www.pdc.tv/news/2023/01/17/2023-cazoo-masters-draw-schedule-play-confirmed \|url-status=dead \|archive-date=January 17, 2023 \|website=Professional Darts Corporation}}
+
+{{24TeamBracket-Byes
+\| RD1-shift = -1
+\| RD1= {{nowrap\|1='''First round'''
+
+ ''(best of 11 legs)''
+
+ 27 January}}
+\| RD2= {{nowrap\|1='''Second round'''
+
+ ''(best of 19 legs)''
+
+ 28 January}}
+\| RD3= {{nowrap\|1='''Quarter-finals'''
+
+ ''(best of 19 legs)''
+
+ 29 January}}
+\| RD4= {{nowrap\|1='''Semi-finals'''
+
+ ''(best of 21 legs)''
+
+ 29 January}}
+\| RD5= {{nowrap\|1='''Final'''
+
+ ''(best of 21 legs)''
+
+ 29 January}}
+\| team-width=226
+\| boldwinner = high
+
+\| RD1-seed01 = 16
+\| RD1-team01 = {{PDCFlag\|Damon Heta\|avg=86.50}}
+\| RD1-score01 = 5
+\| RD1-seed02 = 17
+\| RD1-team02 = {{PDCFlag\|Ross Smith\|avg=88.72}}
+\| RD1-score02 = 6
+\| RD1-seed03 = 9
+\| RD1-team03 = {{PDCFlag\|Nathan Aspinall\|avg=92.67}}
+\| RD1-score03 = 5
+\| RD1-seed04 = 24
+\| RD1-team04 = {{PDCFlag\|Stephen Bunting\|avg=93.66}}
+\| RD1-score04 = 6
+\| RD1-seed05 = 13
+\| RD1-team05 = {{PDCFlag\|Dirk van Duijvenbode\|avg=92.01}}
+\| RD1-score05 = 6
+\| RD1-seed06 = 20
+\| RD1-team06 = {{PDCFlag\|Krzysztof Ratajski\|avg=83.58}}
+\| RD1-score06 = 3
+\| RD1-seed07 = 12
+\| RD1-team07 = {{PDCFlag\|Joe Cullen\|avg=95.17}}
+\| RD1-score07 = 4
+\| RD1-seed08 = 21
+\| RD1-team08 = {{PDCFlag\|Chris Dobey\|avg=96.89}}
+\| RD1-score08 = 6
+\| RD1-seed09 = 15
+\| RD1-team09 = {{PDCFlag\|Ryan Searle\|avg=92.01}}
+\| RD1-score09 = 5
+\| RD1-seed10 = 18
+\| RD1-team10 = {{PDCFlag\|Dave Chisnall\|avg=95.62}}
+\| RD1-score10 = 6
+\| RD1-seed11 = 10
+\| RD1-team11 = {{PDCFlag\|James Wade\|avg=98.82}}
+\| RD1-score11 = 6
+\| RD1-seed12 = 23
+\| RD1-team12 = {{PDCFlag\|Callan Rydz\|avg=93.38}}
+\| RD1-score12 = 2
+\| RD1-seed13 = 14
+\| RD1-team13 = {{PDCFlag\|Jose de Sousa\|avg=89.18}}
+\| RD1-score13 = 6
+\| RD1-seed14 = 19
+\| RD1-team14 = {{PDCFlag\|Gabriel Clemens\|avg=88.82}}
+\| RD1-score14 = 4
+\| RD1-seed15 = 11
+\| RD1-team15 = {{PDCFlag\|Dimitri Van den Bergh\|avg=90.37}}
+\| RD1-score15 = 4
+\| RD1-seed16 = 22
+\| RD1-team16 = {{PDCFlag\|Gary Anderson\|avg=92.10}}
+\| RD1-score16 = 6
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Michael Smith\|avg=98.72}}
+\| RD2-score01 = 10
+\| RD2-seed02 = 17
+\| RD2-team02 = {{PDCFlag\|Ross Smith\|avg=91.09}}
+\| RD2-score02 = 7
+\| RD2-seed03 = 8
+\| RD2-team03 = {{PDCFlag\|Danny Noppert\|avg=95.65}}
+\| RD2-score03 = 10
+\| RD2-seed04 = 24
+\| RD2-team04 = {{PDCFlag\|Stephen Bunting\|avg=99.92}}
+\| RD2-score04 = 9
+\| RD2-seed05 = 4
+\| RD2-team05 = {{PDCFlag\|Gerwyn Price\|avg=95.26}}
+\| RD2-score05 = 8
+\| RD2-seed06 = 13
+\| RD2-team06 = {{PDCFlag\|Dirk van Duijvenbode\|avg=96.28}}
+\| RD2-score06 = 10
+\| RD2-seed07 = 5
+\| RD2-team07 = {{PDCFlag\|Luke Humphries\|avg=95.66}}
+\| RD2-score07 = 8
+\| RD2-seed08 = 21
+\| RD2-team08 = {{PDCFlag\|Chris Dobey\|avg=94.56}}
+\| RD2-score08 = 10
+\| RD2-seed09 = 2
+\| RD2-team09 = {{PDCFlag\|Peter Wright\|avg=101.56}}
+\| RD2-score09 = 10
+\| RD2-seed10 = 18
+\| RD2-team10 = {{PDCFlag\|Dave Chisnall\|avg=94.32}}
+\| RD2-score10 = 7
+\| RD2-seed11 = 7
+\| RD2-team11 = {{PDCFlag\|Jonny Clayton\|avg=99.68}}
+\| RD2-score11 = 10
+\| RD2-seed12 = 10
+\| RD2-team12 = {{PDCFlag\|James Wade\|avg=90.16}}
+\| RD2-score12 = 3
+\| RD2-seed13 = 3
+\| RD2-team13 = {{PDCFlag\|Michael van Gerwen\|avg=104.74}}
+\| RD2-score13 = 10
+\| RD2-seed14 = 14
+\| RD2-team14 = {{PDCFlag\|Jose de Sousa\|avg=95.64}}
+\| RD2-score14 = 7
+\| RD2-seed15 = 6
+\| RD2-team15 = {{PDCFlag\|Rob Cross\|avg=112.32}}
+\| RD2-score15 = 10
+\| RD2-seed16 = 22
+\| RD2-team16 = {{PDCFlag\|Gary Anderson\|avg=111.17}}
+\| RD2-score16 = 6
+
+\| RD3-seed01 = 1
+\| RD3-team01 = {{PDCFlag\|Michael Smith\|avg=103.33}}
+\| RD3-score01 = 10
+\| RD3-seed02 = 8
+\| RD3-team02 = {{PDCFlag\|Danny Noppert\|avg=97.13}}
+\| RD3-score02 = 5
+\| RD3-seed03 = 13
+\| RD3-team03 = {{PDCFlag\|Dirk van Duijvenbode\|avg=94.58}}
+\| RD3-score03 = 5
+\| RD3-seed04 = 21
+\| RD3-team04 = {{PDCFlag\|Chris Dobey\|avg=94.88}}
+\| RD3-score04 = 10
+\| RD3-seed05 = 2
+\| RD3-team05 = {{PDCFlag\|Peter Wright\|avg=101.80}}
+\| RD3-score05 = 10
+\| RD3-seed06 = 7
+\| RD3-team06 = {{PDCFlag\|Jonny Clayton\|avg=97.87}}
+\| RD3-score06 = 6
+\| RD3-seed07 = 3
+\| RD3-team07 = {{PDCFlag\|Michael van Gerwen\|avg=99.02}}
+\| RD3-score07 = 7
+\| RD3-seed08 = 6
+\| RD3-team08 = {{PDCFlag\|Rob Cross\|avg=96.02}}
+\| RD3-score08 = 10
+
+\| RD4-seed01 = 1
+\| RD4-team01 = {{PDCFlag\|Michael Smith\|avg=90.02}}
+\| RD4-score01 = 7
+\| RD4-seed02 = 21
+\| RD4-team02 = {{PDCFlag\|Chris Dobey\|avg=95.05}}
+\| RD4-score02 = 11
+\| RD4-seed03 = 2
+\| RD4-team03 = {{PDCFlag\|Peter Wright\|avg=97.07}}
+\| RD4-score03 = 10
+\| RD4-seed04 = 6
+\| RD4-team04 = {{PDCFlag\|Rob Cross\|avg=98.91}}
+\| RD4-score04 = 11
+
+\| RD5-seed01 = 21
+\| RD5-team01 = {{PDCFlag\|Chris Dobey\|avg=94.05}}
+\| RD5-score01 = 11
+\| RD5-seed02 = 6
+\| RD5-team02 = {{PDCFlag\|Rob Cross\|avg=90.20}}
+\| RD5-score02 = 7
+}}
+
+==References==
+{{reflist}}
+
+{{Masters (darts)}}
+{{2023 in PDC darts}}
+
+\[\[Category:2023 in darts\|Masters\]\]
+\[\[Category:2023 in English sport\|Masters (darts)\]\]
+\[\[Category:Masters (darts)\]\]
+\[\[Category:January 2023 sports events in the United Kingdom\|Masters (darts)\]\]
+\[\[Category:Sports competitions in Milton Keynes\]\]
+\[\[Category:2020s in Buckinghamshire\]\]

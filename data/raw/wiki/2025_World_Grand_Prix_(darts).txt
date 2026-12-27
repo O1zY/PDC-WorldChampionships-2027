@@ -1,0 +1,636 @@
+{{short description\|Darts tournament}}
+{{Infobox individual darts tournament
+\|tournament\_name = 2025 BOYLE Sports World Grand Prix
+\|image =
+\|dates = 6–12 October 2025
+\|venue = \[\[Mattioli Arena\]\]
+\|location = \[\[Leicester\]\], England
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Set (darts)\|Sets\]\]
+
+"\[\[Glossary of darts#Double in\|Double in, double out\]\]"
+\|prize\_fund = £600,000
+\|winners\_share = £120,000
+\|nine\_dart =
+\|high\_checkout = '''170'''
+
+\[\[Nathan Aspinall\]\]
+
+\[\[Luke Littler\]\]
+\|winner = '''{{flagathlete\|\[\[Luke Littler\]\]\|ENG}}'''
+\|prev = \[\[2024 World Grand Prix (darts)\|2024\]\]
+\|next = \[\[2026 World Grand Prix (darts)\|2026\]\]
+}}
+
+The '''2025 World Grand Prix''' (known for sponsorship reasons as the '''2025 BOYLE Sports World Grand Prix''') was a professional \[\[darts\]\] tournament that was held at the \[\[Mattioli Arena\]\] in \[\[Leicester\]\], England, from 6 to 12 October 2025. It was the 28th staging of the \[\[World Grand Prix (darts)\|World Grand Prix\]\] by the \[\[Professional Darts Corporation\]\] (PDC). The total prize fund was £600,000, with the winner receiving £120,000.
+
+The tournament, sponsored by \[\[BoyleSports\]\] and played in the "\[\[Glossary of darts#Double in\|double in, double out\]\]" format, featured 32 players: the top 16 players on the two-year \[\[PDC Order of Merit\]\] and the top 16 players from the one-year \[\[PDC Pro Tour Order of Merit\]\] who had not yet qualified. \[\[Wessel Nijman\]\] and \[\[Niko Springer\]\] made their debuts at the event, while two-time runner-up \[\[Dave Chisnall\]\] missed out on qualification for the first time since 2011. \[\[Mike De Decker\]\] was the defending champion, having defeated \[\[Luke Humphries\]\] 6–4 in the \[\[2024 World Grand Prix (darts)\|2024 final\]\], but he lost 3–0 to \[\[Luke Littler\]\] in the second round.
+
+Littler won the tournament and the first World Grand Prix title of his career by defeating Humphries 6–1 in the final. \[\[Gian van Veen\]\] broke the record for the highest \[\[three-dart average\]\] in World Grand Prix history, averaging 106.47 in defeat as he lost 2–0 to Littler in the first round.
+
+==Overview==
+===Background===
+\[\[File:Leicester Community Sports Arena (geograph 5582162).jpg\|thumb\|The tournament was held at the \[\[Mattioli Arena\]\] ''(pictured in 2017)'' in \[\[Leicester\]\], England.\]\]
+The 2025 \[\[World Grand Prix (darts)\|World Grand Prix\]\] was the 28th edition of the tournament to be staged by the \[\[Professional Darts Corporation\]\] (PDC) since the \[\[1998 World Grand Prix (darts)\|1998 edition\]\]. The tournament is unique as it is the only event in the darts calendar that uses the "\[\[Glossary of darts#Double in\|double in, double out\]\]" format, in which players must start on a \[\[Glossary of darts#Double\|double\]\] or the \[\[Bullseye (target)\|bullseye\]\] to start scoring and do the same to win a \[\[Leg (darts)\|leg\]\].{{cite web \|last=Mardle \|first=Wayne \|author-link=Wayne Mardle \|date=7 October 2020 \|title=World Grand Prix is different from any other major tournament \|url=https://www.skysports.com/darts/news/31667/10578833/world-grand-prix-is-different-from-any-other-major-tournament-says-wayne-mardle \|website=Sky Sports \|access-date=31 August 2025}} The inaugural edition in 1998 featured matches consisting of \[\[Set (darts)\|sets\]\] played to the best of three legs, with \[\[Phil Taylor (darts player)\|Phil Taylor\]\] winning the final 13–8 against \[\[Rod Harrington\]\].{{cite web \|title=World Grand Prix 1998 \|url=https://mastercaller.com/tournaments/world-grand-prix/1998 \|website=mastercaller.com \|access-date=31 August 2025}} After first serving as host venue for the \[\[2001 World Grand Prix (darts)\|2001 event\]\], the \[\[Citywest\]\] Hotel in \[\[Dublin\]\] became the regular home of the tournament.{{cite web \|date=9 September 2009 \|title=New home for Grand Prix \|url=https://www.skysports.com/more-sports/news/5546157/new-home-for-grand-prix \|website=Sky Sports \|access-date=31 August 2025}} In 2020, amidst the \[\[COVID-19 pandemic\]\], the World Grand Prix was relocated to England due to the Citywest being used for health services, with the event being held in \[\[Leicester\]\] since 2021.{{cite web \|last=Glennon \|first=Michael \|date=27 August 2020 \|title=Dublin to miss out on World Grand Prix with HSE holding Citywest lease \|url=https://www.rte.ie/sport/darts/2020/0826/1161448-world-grand-prix-citywest-hse/ \|website=RTÉ \|access-date=31 August 2025}}{{cite web \|last=Phillips \|first=Josh \|date=5 July 2021 \|title=BoyleSports World Grand Prix heading to Leicester in October \|url=https://www.pdc.tv/news/2021/07/05/boylesports-world-grand-prix-heading-leicester-october \|archive-url=https://web.archive.org/web/20210705101324/https://www.pdc.tv/news/2021/07/05/boylesports-world-grand-prix-heading-leicester-october \|url-status=dead \|archive-date=July 5, 2021 \|website=Professional Darts Corporation \|access-date=31 August 2025}} \[\[Brendan Dolan\]\] became the first player to hit a double-start \[\[nine-dart finish\]\], achieving the feat in his match against \[\[James Wade\]\] at the \[\[2011 World Grand Prix (darts)\|2011 World Grand Prix\]\]; Wade and \[\[Robert Thornton (darts player)\|Robert Thornton\]\] both hit nine-darters in their match at the \[\[2014 World Grand Prix (darts)\|2014 event\]\].{{cite web \|last=Mirza \|first=Raz \|date=7 October 2020 \|title=Best nine-dart moments from the World Grand Prix Darts in Dublin \|url=https://www.skysports.com/darts/news/12288/11812205/best-nine-dart-moments-from-the-world-grand-prix-darts-in-dublin \|website=Sky Sports \|access-date=31 August 2025}}
+
+The 2025 edition took place from 6 to 12 October 2025 at the \[\[Mattioli Arena\]\] in Leicester.{{cite web \|title=PDC Darts 2025 season: Tournament calendar, fixtures and results \|url=https://www.sportinglife.com/darts/news/pdc-darts-2025-season-tournament-calendar-fixtures-and-results/222906 \|website=Sporting Life \|access-date=26 September 2025}} Irish gambling company \[\[BoyleSports\]\] continued its sponsorship of the event, having extended its partnership with the PDC until 2027.{{cite web \|last=Phillips \|first=Josh \|date=23 April 2025 \|title=BoyleSports extends World Grand Prix sponsorship to 2027 \|url=https://www.pdc.tv/news/2025/april/23/boylesports-extends-world-grand-prix-sponsorship-2027 \|website=Professional Darts Corporation \|access-date=31 August 2025}} \[\[Mike De Decker\]\] entered the tournament as defending champion after defeating \[\[Luke Humphries\]\] 6–4 in the \[\[2024 World Grand Prix (darts)\|2024 final\]\] to win his first PDC major title.{{cite web \|last=Keogh \|first=Frank \|date=13 October 2024 \|title=De Decker stuns Humphries to win World Grand Prix \|url=https://www.bbc.com/sport/darts/articles/cyvy2q7jnl9o \|website=BBC Sport \|access-date=31 August 2025}} De Decker looked to become the third player to retain the World Grand Prix, after \[\[Phil Taylor (darts player)\|Phil Taylor\]\] and \[\[Michael van Gerwen\]\].{{cite web \|last=Gorton \|first=Josh \|date=7 October 2025 \|title=De Decker aiming to emulate darting greats at World Grand Prix \|url=https://www.pdc.tv/news/2025/october/07/de-decker-aiming-emulate-darting-greats-world-grand-prix \|website=Professional Darts Corporation \|access-date=9 October 2025}} Reigning world champion \[\[Luke Littler\]\] and world number one Humphries were seen as the pre-tournament favourites to win the title.{{cite web \|last=Wilson \|first=Chris \|date=6 October 2025 \|title=World Grand Prix Darts 2025: Outright winner prediction, betting tips & odds \|url=https://www.independent.co.uk/sport/darts/world-grand-prix-darts-prediction-2025-b2839997.html \|website=The Independent \|access-date=9 October 2025}}{{cite web \|date=6 October 2025 \|title=World Grand Prix Darts: Luke Littler, Luke Humphries or Jonny Clayton to win double start tournament?\|url=https://www.skysports.com/darts/news/12288/13442986/world-grand-prix-darts-luke-littler-luke-humphries-or-jonny-clayton-to-win-double-start-tournament \|website=Sky Sports \|access-date=23 October 2025}}{{cite web \|last=Hammer \|first=Chris \|date=8 October 2025 \|title=World Grand Prix 2025: Darts betting tips, preview and predictions for the Sky Sports-televised major in Leicester \|url=https://www.sportinglife.com/darts/news/world-grand-prix-2025-darts-betting-tips-preview-and-predictions-for-the-sky-sports-televised-major-in-leicester/227915 \|website=Sporting Life \|access-date=23 October 2025}}
+
+===Format===
+The tournament featured 32 players; the top 16 players on the \[\[PDC Order of Merit\]\] were \[\[Seeding (sport)\|seeded\]\] and were drawn to compete against the 16 qualifiers from the \[\[PDC Pro Tour Order of Merit\]\] in the first round. All matches were in set play format, with each set being played to the best of five legs (first to three); it is one of three PDC tournaments that uses set play, along with the \[\[PDC World Darts Championship\|World Championship\]\] and the \[\[PDC World Masters\|World Masters\]\].{{cite web \|last=Nicholson \|first=Paul \|author-link=Paul Nicholson (darts player) \|date=30 January 2025 \|title=PDC World Masters: Season-opener gets a rebrand as the likes of Luke Littler prepare for the return of the most 'cut-throat' format in darts \|url=https://www.sportinglife.com/darts/news/pdc-world-masters-season-opener-gets-a-rebrand-as-the-likes-of-luke-littler-prepare-for-the-return-of-the-most-cut-throat-format-in-darts/223372 \|website=Sporting Life \|access-date=1 September 2025}} As per the "double in, double out" format, players had to begin a leg by hitting a double or the bullseye and do the same to win a leg. The amount of sets required to win a match increased as the tournament progressed:{{cite web \|last=Gorton \|first=Josh \|date=25 April 2024 \|title=Format expansion & ticket prices confirmed for BoyleSports World Grand Prix \|url=https://www.pdc.tv/news/2024/april/25/format-expansion-ticket-prices-confirmed-boylesports-world-grand-prix \|website=Professional Darts Corporation \|access-date=1 September 2025}}
+
+{\|class="wikitable" style="text-align:center"
+!Round
+!Best of (sets)
+!First to (sets)
+\|-
+\|First\|\| 3 \|\| 2
+\|-
+\|Second \|\| 5 \|\| 3
+\|-
+\|Quarter-finals \|\| 5 \|\| 3
+\|-
+\|Semi-finals \|\| 9 \|\| 5
+\|-
+\|Final \|\| 11 \|\| 6
+\|}
+
+===Prize money===
+The prize fund remained at £600,000, with £120,000 going to the winner. The prize fund breakdown was:{{cite web \|last=Colman \|first=Jonty \|date=2 October 2025 \|title=How does Darts' World Grand Prix work? \|url=https://www.bbc.com/sport/darts/articles/c749d12ze7wo \|website=BBC Sport \|access-date=5 October 2025}}
+
+{\| class="wikitable"
+! colspan=2 \| Position (num. of players)
+! Prize money
+
+(Total: £600,000)
+\|-
+\|'''Winner'''
+\| align=center \| (1)
+\| align=center \| £120,000
+\|-
+\|'''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £60,000
+\|-
+\|'''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £40,000
+\|-
+\|'''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £25,000
+\|-
+\|'''Second round'''
+\| align=center \| (8)
+\| align=center \| £15,000
+\|-
+\|'''First round'''
+\| align=center \| (16)
+\| align=center \| £7,500
+\|-
+\|}
+
+===Broadcasts===
+The tournament is broadcast on \[\[Sky Sports\]\] in the United Kingdom and Ireland. Other broadcasters include \[\[DAZN\]\] in Germany, Austria and Switzerland; \[\[Viaplay\]\] in the Netherlands and \[\[Scandinavia\]\]; \[\[Fox Sports (Australia)\|Fox Sports\]\] in Australia; \[\[Sky Sport (New Zealand)\|Sky Sport\]\] in New Zealand; \[\[VTM (TV channel)\|VTM\]\] in Belgium; \[\[Peacock (streaming service)\|Peacock\]\] in the United States; \[\[FanDuel Sports Network\|FanDuel\]\] in the United States, Canada, Puerto Rico, Mexico and Brazil; \[\[Nova Sport (Czech Republic and Slovakia)\|Nova\]\] in Czechia and Slovakia; \[\[L'Équipe (TV channel)\|L'Équipe\]\] in France; \[\[Sport1 (Eastern Europe)\|AMC Sport\]\] in Hungary; Zonasport in Croatia and \[\[Arena Sport\]\] in the \[\[Balkans\]\]. It was also available on the PDC's streaming service, PDCTV, for international subscribers.{{cite web \|last=Gorton \|first=Josh \|date=5 October 2025 \|title=Where to watch the 2025 BOYLE Sports World Grand Prix \|url=https://www.pdc.tv/news/2025/october/05/where-watch-2025-boyle-sports-world-grand-prix \|website=Professional Darts Corporation \|access-date=5 October 2025}}
+
+==Qualification==
+\[\[File:Mike de Decker 2024.png\|thumb\|200px\|\[\[Mike De Decker\]\] ''(pictured in 2024)'' entered the tournament as defending champion.\]\]
+The 32 participants comprised two qualification routes. The top 16 players on the two-year \[\[PDC Order of Merit\]\] at the cut-off point on 29 September were \[\[Seeding (sport)\|seeded\]\] for the tournament. The top 16 players on the one-year \[\[PDC Pro Tour Order of Merit\]\], not to have already qualified through the main ranking, were unseeded. The final tournament before the cut-off date for qualification was the \[\[2025 Swiss Darts Trophy\]\].{{cite web \|last=Gorton \|first=Josh \|date=25 September 2025 \|title=2025 BOYLE Sports World Grand Prix race ahead of the Swiss Darts Trophy \|url=https://www.pdc.tv/news/2025/september/25/2025-boyle-sports-world-grand-prix-race-ahead-swiss-darts-trophy \|publisher=Professional Darts Corporation \|access-date=27 September 2025}}
+
+Two-time runner-up \[\[Dave Chisnall\]\] failed to qualify for the event for the first time since 2011, having been overtaken by \[\[Raymond van Barneveld\]\] on the Pro Tour Order of Merit and by \[\[Martin Schindler\]\] on the PDC Order of Merit during the Swiss Darts Trophy. \[\[2023 PDC World Darts Championship\|2023\]\] world champion \[\[Michael Smith (darts player)\|Michael Smith\]\], \[\[2024 European Championship (darts)\|2024\]\] European champion \[\[Ritchie Edhouse\]\], \[\[2011 World Grand Prix (darts)\|2011 World Grand Prix\]\] runner-up \[\[Brendan Dolan\]\] and \[\[2024 World Grand Prix (darts)\|2024 World Grand Prix\]\] semi-finalist \[\[Dimitri Van den Bergh\]\] also missed out on qualification.{{cite web \|last=Gorton \|first=Josh \|date=28 September 2025 \|title=2025 BOYLE Sports World Grand Prix field confirmed \|url=https://www.pdc.tv/news/2025/september/28/2025-boyle-sports-world-grand-prix-field-confirmed \|publisher=Professional Darts Corporation \|access-date=29 September 2025}}{{cite web \|last=Wood \|first=Kieran \|date=30 September 2025 \|title=Six changes to World Grand Prix field for 2025: Dave Chisnall, Michael Smith & Dimitri Van den Bergh all absent \|url=https://dartsnews.com/pdc/six-changes-to-world-grand-prix-field-for-2025-dave-chisnall-michael-smith-dimitri-van-den-bergh-all-absent \|publisher=Darts News \|access-date=30 September 2025}} \[\[Wessel Nijman\]\] and \[\[Niko Springer\]\] made their tournament debuts, with the latter winning his first PDC ranking title at the \[\[2025 Hungarian Darts Trophy\]\] to enter the field in his first year as a professional player.{{cite web \|date=21 September 2025 \|title=Hungarian Darts Trophy: Niko Springer wins first Euro Tour title after Luke Littler exits in Budapest semi-finals \|url=https://www.skysports.com/darts/news/12288/13435422/hungarian-darts-trophy-niko-springer-enjoys-remarkable-run-to-win-first-euro-tour-title-beating-danny-noppert-in-budapest-final \|website=Sky Sports \|access-date=29 September 2025}} \[\[2007 World Grand Prix (darts)\|2007\]\] and \[\[2010 World Grand Prix (darts)\|2010\]\] champion \[\[James Wade\]\] qualified for his 21st consecutive World Grand Prix, a tournament record.{{cite web \|last=Gill \|first=Samuel \|date=5 October 2025 \|title=James Wade continues to make history at World Grand Prix, Michael van Gerwen only other active player in list \|url=https://dartsnews.com/pdc/james-wade-continues-to-make-history-at-world-grand-prix-michael-van-gerwen-only-other-active-player-in-list \|website=dartsnews.com \|access-date=7 October 2025}}
+
+The following players qualified for the tournament:
+
+{{col-begin\|width=75%}}
+{{col-2}}
+'''PDC Order of Merit'''
+\# {{flagathlete\|\[\[Luke Humphries\]\]\|ENG}} ''(runner-up)''
+\# '''{{flagathlete\|\[\[Luke Littler\]\]\|ENG}} (champion)'''
+\# {{nowrap\|{{flagathlete\|\[\[Michael van Gerwen\]\]\|NED}}}} ''(first round)''
+\# {{flagathlete\|\[\[Stephen Bunting\]\]\|ENG}} ''(second round)''
+\# {{flagathlete\|\[\[James Wade\]\]\|ENG}} ''(first round)''
+\# {{flagathlete\|\[\[Jonny Clayton\]\]\|WAL}} ''(semi-finals)''
+\# {{flagathlete\|\[\[Gerwyn Price\]\]\|WAL}} ''(quarter-finals)''
+\# {{flagathlete\|\[\[Chris Dobey\]\]\|ENG}} ''(first round)''
+\# {{flagathlete\|\[\[Rob Cross\]\]\|ENG}} ''(second round)''
+\# {{flagathlete\|\[\[Josh Rock\]\]\|NIR}} ''(second round)''
+\# {{flagathlete\|\[\[Damon Heta\]\]\|AUS}} ''(first round)''
+\# {{flagathlete\|\[\[Gary Anderson (darts player)\|Gary Anderson\]\]\|SCO}} ''(quarter-finals)''
+\# {{flagathlete\|\[\[Danny Noppert\]\]\|NED}} ''(semi-finals)''
+\# {{flagathlete\|\[\[Ross Smith (darts player)\|Ross Smith\]\]\|ENG}} ''(first round)''
+\# {{flagathlete\|\[\[Peter Wright (darts player)\|Peter Wright\]\]\|SCO}} ''(first round)''
+\# {{flagathlete\|\[\[Martin Schindler\]\]\|GER}} ''(first round)''
+{{col-2}}
+'''Pro Tour Order of Merit'''
+\# {{flagathlete\|\[\[Gian van Veen\]\]\|NED}} ''(first round)''
+\# {{flagathlete\|\[\[Wessel Nijman\]\]\|NED}} ''(first round)''
+\# {{flagathlete\|\[\[Cameron Menzies\]\]\|SCO}} ''(quarter-finals)''
+\# {{flagathlete\|\[\[Nathan Aspinall\]\]\|ENG}} ''(first round)''
+\# {{flagathlete\|\[\[Jermaine Wattimena\]\]\|NED}} ''(first round)''
+\# {{flagathlete\|\[\[Dirk van Duijvenbode\]\]\|NED}} ''(quarter-finals)''
+\# {{flagathlete\|\[\[Luke Woodhouse\]\]\|ENG}} ''(second round)''
+\# {{flagathlete\|\[\[Ryan Searle (darts player)\|Ryan Searle\]\]\|ENG}} ''(first round)''
+\# {{flagathlete\|\[\[Mike De Decker\]\]\|BEL}} ''(second round)''
+\# {{flagathlete\|\[\[Joe Cullen (darts player)\|Joe Cullen\]\]\|ENG}} ''(second round)''
+\# {{flagathlete\|\[\[Ryan Joyce\]\]\|ENG}} ''(first round)''
+\# {{flagathlete\|\[\[Niko Springer\]\]\|GER}} ''(first round)''
+\# {{flagathlete\|\[\[Daryl Gurney\]\]\|NIR}} ''(second round)''
+\# {{flagathlete\|\[\[Krzysztof Ratajski\]\]\|POL}} ''(second round)''
+\# {{nowrap\|{{flagathlete\|\[\[Raymond van Barneveld\]\]\|NED}} ''(first round)''}}
+\# {{flagathlete\|\[\[Andrew Gilding\]\]\|ENG}} ''(first round)''
+{{col-end}}
+
+==Summary==
+===First round===
+\[\[File:Gian van Veen.png\|thumb\|220px\|\[\[Gian van Veen\]\] ''(pictured in 2024)'' achieved the highest \[\[three-dart average\]\] in World Grand Prix history, averaging 106.47 despite losing 2–0 to \[\[Luke Littler\]\].\]\]
+The first round was played on 6 and 7 October.{{cite web \|last1=Gorton \|first1=Josh \|date=6 October 2025 \|title=Humphries opens World Grand Prix challenge with Aspinall victory \|url=https://www.pdc.tv/news/2025/october/06/humphries-opens-world-grand-prix-challenge-aspinall-victory \|website=Professional Darts Corporation \|access-date=7 October 2025}} World number one and \[\[2023 World Grand Prix (darts)\|2023 World Grand Prix\]\] champion \[\[Luke Humphries\]\] began his campaign with a victory against \[\[Nathan Aspinall\]\] by 2–0 in sets. Aspinall achieved a \[\[Glossary of darts#Maximum check\|170 checkout\]\] in the second leg of the match but went on to lose the first set 3–2. Humphries opened the next set with a 156 finish before claiming the next two legs to win the match.{{cite web \|last=Brotherton \|first=Alex \|date=6 October 2025 \|title=Humphries beats Aspinall in World Grand Prix opener \|url=https://www.bbc.com/sport/darts/articles/cx23zedgx8yo \|website=BBC Sport \|access-date=7 October 2025}}{{cite web \|date=6 October 2025 \|title=Luke Humphries beats Nathan Aspinall to reach second round of World Grand Prix \|url=https://www.rte.ie/sport/darts/2025/1006/1537190-humphries-advances-to-second-round-of-world-grand-prix/ \|website=RTÉ Sport \|access-date=7 October 2025 \|agency=Press Association}} Humphries commented afterwards that his starting \[\[Glossary of darts#Double\|doubles\]\] helped him, as his scoring was "a bit strange" and his darts "just didn't want to drop in".{{cite web \|last=Stafford \|first=Ali \|date=6 October 2025 \|title=World Grand Prix darts: Luke Humphries beats Nathan Aspinall as James Wade makes first-round exit in Leicester \|url=https://www.skysports.com/darts/news/12288/13446079/world-grand-prix-darts-luke-humphries-beats-nathan-aspinall-as-james-wade-makes-first-round-exit-in-leicester \|website=Sky Sports \|access-date=7 October 2025}} \[\[Krzysztof Ratajski\]\] set up a meeting with Humphries in the second round by defeating 16th seed \[\[Martin Schindler\]\] 2–0, only dropping one leg during the match. \[\[Stephen Bunting\]\] recorded the highest \[\[three-dart average\]\] of the opening night—97.02—in his 2–0 win over German debutant \[\[Niko Springer\]\]. \[\[Danny Noppert\]\] lost the first four legs of his match against Dutch compatriot \[\[Jermaine Wattimena\]\] but managed to take a 2–1 victory, surviving a \[\[Glossary of darts#Match dart\|match dart\]\] from Wattimena before completing the comeback with a 158 \[\[Glossary of darts#Checkout\|checkout\]\].{{cite web \|last=Mason \|first=Paul \|date=6 October 2025 \|title=Noppert wins Netherlands derby as World Grand Prix begins \|url=https://dartsworld.com/2025/10/noppert-wins-netherlands-derby-as-world-grand-prix-begins/ \|website=Darts World \|access-date=7 October 2025}} Debutant \[\[Wessel Nijman\]\] also missed a match dart to progress to the next round as he lost a \[\[Glossary of darts#Decider\|deciding leg\]\] to \[\[Rob Cross\]\]. Two-time champion and fifth seed \[\[James Wade\]\] was eliminated by \[\[Joe Cullen (darts player)\|Joe Cullen\]\] in a 2–0 defeat. \[\[Cameron Menzies\]\] earned his first World Grand Prix win by beating eighth seed \[\[Chris Dobey\]\] 2–0, while \[\[2016 World Grand Prix (darts)\|2016\]\] runner-up \[\[Gary Anderson (darts player)\|Gary Anderson\]\] held off a comeback from \[\[Raymond van Barneveld\]\] as he prevailed in a deciding leg.
+
+Reigning world champion \[\[Luke Littler\]\] achieved his first win at the World Grand Prix by defeating \[\[Gian van Veen\]\], the reigning \[\[2024 PDC World Youth Championship\|World Youth Champion\]\], 2–0.{{cite web \|date=7 October 2025 \|title=World Grand Prix darts: Luke Littler beats Gian van Veen in stunning match but Michael van Gerwen knocked out \|url=https://www.skysports.com/darts/news/12288/13446559/world-grand-prix-darts-luke-littler-through-to-round-two-after-beating-gian-van-veen-in-stunning-match-in-leicester \|website=Sky Sports \|access-date=7 October 2025}} Despite only winning two legs, Van Veen broke the record for the highest \[\[three-dart average\]\] in tournament history by averaging 106.47 in defeat, besting \[\[Alan Warriner-Little\]\]'s 106.45 average at the \[\[2001 World Grand Prix (darts)\|2001 event\]\].{{cite web \|date=8 October 2025 \|title=Luke Littler to look after own career following split from management group ahead of World Grand Prix \|url=https://www.skysports.com/darts/news/12040/13446735/luke-littler-to-look-after-own-career-following-split-from-management-group-ahead-of-world-grand-prix \|website=Sky Sports \|access-date=8 October 2025}}{{cite web \|last=Hammer \|first=Chris \|date=8 October 2025 \|title=Darts results: Luke Littler and Gian van Veen make history with record-breaking display at the World Grand Prix \|url=https://www.sportinglife.com/darts/news/darts-results-luke-littler-and-gian-van-veen-make-history-with-record-breaking-display-at-the-world-grand-prix/228022 \|website=Sporting Life \|access-date=8 October 2025}} On the match, Littler said that Van Veen "played his part in a brilliant game" and that getting his first win at the event "feels amazing".{{cite web \|last=Gorton \|first=Josh \|date=7 October 2025 \|title=Littler denies record-breaking Van Veen in World Grand Prix epic \|url=https://www.pdc.tv/news/2025/october/07/littler-denies-record-breaking-van-veen-world-grand-prix-epic \|website=Professional Darts Corporation \|access-date=8 October 2025}} World number three and six-time champion \[\[Michael van Gerwen\]\] exited in the first round for the second year in a row, losing 2–0 to \[\[Dirk van Duijvenbode\]\].{{cite web \|last=Brotherton \|first=Alex \|date=7 October 2025 \|title=Littler wins but Van Gerwen out of World Grand Prix \|url=https://www.bbc.com/sport/darts/articles/c33rxdn6xkeo \|website=BBC Sport \|access-date=8 October 2025}} Defending champion \[\[Mike De Decker\]\] came back from one set down to beat 15th seed \[\[Peter Wright (darts player)\|Peter Wright\]\] 2–1, while \[\[2017 World Grand Prix (darts)\|2017\]\] champion \[\[Daryl Gurney\]\] defeated 14th seed \[\[Ross Smith (darts player)\|Ross Smith\]\] 2–0. \[\[2020 World Grand Prix (darts)\|2020\]\] champion \[\[Gerwyn Price\]\] was \[\[Whitewash (sport)\|whitewashed\]\] in the first set of his match against \[\[Ryan Searle (darts player)\|Ryan Searle\]\] but rallied to take a 2–1 win. \[\[2021 World Grand Prix (darts)\|2021\]\] champion \[\[Jonny Clayton\]\] defeated \[\[Andrew Gilding\]\] 2–0 and \[\[Josh Rock\]\] beat \[\[Ryan Joyce\]\] in a deciding leg. \[\[Luke Woodhouse\]\] missed his first seven darts at starting doubles in the deciding leg of his match against \[\[Damon Heta\]\] but hit back-to-back \[\[Glossary of darts#Maximum\|maximums\]\] before winning the decider with a 90 checkout, extending Heta's streak of losses at the World Grand Prix to five matches.
+
+===Second round===
+\[\[File:Cameron Menzies 2024.png\|thumb\|220px\|\[\[Cameron Menzies\]\] ''(pictured in 2024)'' defeated ninth seed \[\[Rob Cross\]\] 3–1 with his ninth \[\[Glossary of darts#Match dart\|match dart\]\].\]\]
+The second round was played on 8 and 9 October.{{cite web \|last=Gorton \|first=Josh \|date=8 October 2025 \|title=Humphries & Anderson progress to World Grand Prix quarter-finals \|url=https://www.pdc.tv/news/2025/october/08/humphries-anderson-progress-world-grand-prix-quarter-finals \|website=Professional Darts Corporation \|access-date=9 October 2025}} Luke Humphries advanced to the quarter-finals by defeating Krzysztof Ratajski 3–1. Despite the scoreline, Humphries revealed that he went off stage at the interval unhappy with how he was playing and started throwing slower, which helped him improve. He explained: "On the practice board I am hitting everything and then I am going out there and not so I needed to change something."{{cite web \|date=8 October 2025 \|title=Luke Humphries eases into World Grand Prix quarter-finals \|url=https://www.rte.ie/sport/darts/2025/1008/1537571-humphries-eases-into-world-grand-prix-quarter-finals/ \|website=RTÉ Sport \|access-date=9 October 2025}} Cameron Menzies took the first set in his match against ninth seed Rob Cross in a deciding leg and whitewashed Cross in the second. Menzies missed a total of eight match darts before winning the match 3–1 with his ninth.{{cite web \|date=8 October 2025 \|title=World Grand Prix darts: Luke Humphries and Gary Anderson book quarter-final spots as Stephen Bunting crashes out in Leicester \|url=https://www.skysports.com/darts/news/12288/13447109/world-grand-prix-darts-luke-humphries-and-gary-anderson-book-quarter-final-spots-as-stephen-bunting-crashes-out-in-leicester \|website=Sky Sports \|access-date=9 October 2025}} Progressing to his second major quarter-final, having previously reached the last eight of the \[\[2024 Grand Slam of Darts\]\], Menzies lamented that his missed match darts "weren’t really badly thrown. They were all on the wire". Danny Noppert led fourth seed Stephen Bunting 2–1 when they went to a deciding leg in the fourth set, where Noppert converted a 100 checkout to win 3–1; Bunting disclosed on social media that he was suffering from an injured back. Gary Anderson eased his way into the quarter-finals with a 3–0 victory against Joe Cullen, who claimed one leg and ended the match with a three-dart average of 68.05. Anderson believed that Cullen was "miles off" his usual standard.{{cite web \|date=8 October 2025 \|title=Humphries & Anderson into World Grand Prix quarters \|url=https://www.bbc.com/sport/darts/articles/c3w5v2ggdg6o \|website=BBC Sport \|access-date=9 October 2025}}
+
+Luke Littler ended Mike De Decker's reign as World Grand Prix champion as he defeated the defending champion 3–0, winning the match with a 170 checkout.{{cite web \|date=9 October 2025 \|title=Littler beats De Decker at 'brutal' World Grand Prix \|url=https://www.bbc.com/sport/darts/articles/cvg92q27n42o \|website=BBC Sport \|access-date=10 October 2025}} De Decker missed 41 doubles in 11 legs, resulting in Littler calling the match "a bit boring at times" as he "expected something from the reigning champion".{{cite web \|last=Mirza \|first=Raz \|date=10 October 2025 \|title=Luke Littler: Teenager remains on course for maiden World Grand Prix title after demolishing Mike De Decker \|url=https://www.skysports.com/darts/news/12288/13447625/luke-littler-teenager-remains-on-course-for-maiden-world-grand-prix-title-after-demolishing-mike-de-decker \|website=Sky Sports \|access-date=10 October 2025}} Gerwyn Price, who won eight consecutive legs and completed a 10-dart leg, beat Josh Rock 3–0 to set up a quarter-final tie with Littler.{{cite web \|date=9 October 2025 \|title=Luke Littler cruises to World Grand Prix quarter-finals \|url=https://www.rte.ie/sport/darts/2025/1009/1537798-littler-cruises-to-world-grand-prix-quarter-finals/ \|website=RTÉ \|access-date=10 October 2025}} Price opted to start on double 13 during the match, explaining that he hit it "all the time" in practice and thought it, or double 6, was easier than going for double 20. Jonny Clayton reached his third World Grand Prix quarter-final by defeating Luke Woodhouse 3–1, while Dirk van Duijvenbode converted a 158 checkout to complete a 3–0 victory against Daryl Gurney, reaching the quarter-finals of the tournament for the first time since he made the final of the \[\[2020 World Grand Prix (darts)\|2020 edition\]\].
+
+===Quarter-finals===
+\[\[File:Dirk van Duijvenbode (cropped).jpg\|thumb\|200px\|\[\[Dirk van Duijvenbode\]\] ''(pictured in 2019)'' reached the quarter-finals of the event for the first time since reaching the final at the \[\[2020 World Grand Prix (darts)\|2020 edition\]\].\]\]
+The quarter-finals were played on 10 October.{{cite web \|last=Gorton \|first=Josh \|date=10 October 2025 \|title=Littler battles back from brink to sink Price in World Grand Prix thriller \|url=https://www.pdc.tv/news/2025/october/10/littler-battles-back-brink-sink-price-world-grand-prix-thriller \|website=Professional Darts Corporation \|access-date=11 October 2025}} Gerwyn Price took a 2–0 lead against Luke Littler to go one set away from eliminating the pre-tournament favourite.{{cite web \|last=Stafford \|first=Ali \|date=10 October 2025 \|title=World Grand Prix darts: Luke Littler beats Gerwyn Price in final-leg epic to book semi-final with Jonny Clayton in Leicester \|url=https://www.skysports.com/darts/news/12288/13448178/world-grand-prix-darts-luke-littler-beats-gerwyn-price-in-final-leg-epic-to-book-semi-final-with-jonny-clayton-in-leicester \|website=Sky Sports \|access-date=11 October 2025}} At 2–1, Littler landed a 154 checkout with Price on the brink of victory, with Price also missing three match darts to win the match, allowing Littler to level at 2–2 and send the match into a deciding set. Littler won the next two legs, but Price responded with a 15-dart \[\[Glossary of darts#Hold\|hold of throw\]\] followed by a 156 checkout to take the match to a last-leg decider. Both players had trouble on the starting doubles to begin the deciding leg, with neither scoring heavily during their next visits to the board.{{cite web \|last=Cartwright \|first=Phil \|date=10 October 2025 \|title='Now or never' - Littler fightback seals semi spot \|url=https://www.bbc.com/sport/darts/articles/cvgq2zp61p7o \|website=BBC Sport \|access-date=11 October 2025}} Price left a two-dart combination to win, but Littler converted a 152 checkout to triumph and complete his comeback.{{cite web \|date=10 October 2025 \|title=Littler survives match darts to make Grand Prix semi-final \|url=https://www.rte.ie/sport/darts/2025/1010/1537986-littler-survives-match-darts-to-make-grand-prix-semi/ \|website=RTÉ Sport \|access-date=11 October 2025 \|agency=Press Association}} Littler described the contest as "very, very strange", adding: "I just thought 'It’s now or never' after going 2–0 down. I had to switch on." \[\[Sky Sports\]\] pundit \[\[Wayne Mardle\]\] echoed Littler's sentiments, saying that the two players were "both so unreliable" and that the match was "so dramatic in a weird way".{{cite web \|last=Stafford \|first=Ali \|date=11 October 2025 \|title=World Grand Prix darts: Luke Littler delivers 'now or never' comeback win over Gerwyn Price as Luke Humphries eyes Luke vs Luke final \|url=https://www.skysports.com/darts/news/12288/13448181/world-grand-prix-darts-luke-littler-delivers-now-or-never-comeback-win-over-gerwyn-price-as-luke-humphries-eyes-luke-vs-luke-final \|website=Sky Sports \|access-date=12 October 2025}} Price responded to the defeat on \[\[Instagram\]\], stating that Littler played "great in patches" while also bringing attention to crowd behaviour: "This is why we need to play majors in neutral venues/countries." Luke Humphries overcame a mid-match resurgence from Cameron Menzies to win 3–1 and progress to a semi-final against Danny Noppert, who defeated Gary Anderson by the same scoreline. Anderson won the first set with a 158 checkout on the \[\[Bullseye (target)\|bullseye\]\], but Noppert claimed the next three to advance to his second World Grand Prix semi-final. Jonny Clayton lost the opening leg of his match with Dirk van Duijvenbode but won the next nine in a row for a 3–1 victory, progressing to a semi-final tie with Littler.
+
+===Semi-finals===
+\[\[File:Danny Noppert 2025.png\|thumb\|220px\|\[\[Danny Noppert\]\] ''(pictured)'' competed in his second World Grand Prix semi-final.\]\]
+The semi-finals were played on 11 October, with Luke Humphries facing Danny Noppert and Luke Littler facing Jonny Clayton.{{cite web \|last=Wood-Thompson \|first=Lewis \|date=11 October 2025 \|title=Humphries and Littler set up dream BOYLE Sports World Grand Prix final \|url=https://www.pdc.tv/news/2025/october/11/humphries-and-littler-set-dream-boyle-sports-world-grand-prix-final \|website=Professional Darts Corporation \|access-date=12 October 2025}} Humphries appeared in his third consecutive World Grand Prix semi-final, while Noppert and Clayton reached the last four for the first time since the 2021 edition. Littler competed in his first semi-final. Clayton's run meant that he had reached the semi-finals of every televised ranking event up to that point, after also reaching the final four of the \[\[2025 PDC World Masters\|World Masters\]\], the \[\[2025 UK Open\|UK Open\]\] and the \[\[2025 World Matchplay\|World Matchplay\]\]. Being interviewed after their quarter-final victories, Littler said, "I shouldn't be here, but I am," in reference to his comeback win against Gerwyn Price, also predicting that his tie against Clayton "should be another good game", while Humphries looked ahead to a clash with Littler in the final: "We \[Humphries and Littler\] find a way to win and hopefully maybe you'll see us here on Sunday."
+
+Humphries opened his semi-final match with Noppert by taking a 2–0 lead, including checkouts of 155 and 108 in the first set. Noppert maintained a three-dart average over 105 over the course of the first two sets, but a dip in performance during the third set allowed Humphries to extend his advantage to 3–0.{{cite web \|last=Stafford \|first=Ali \|date=12 October 2025 \|title=World Grand Prix darts: Luke Littler beats Jonny Clayton to book another final showdown with Luke Humphries \|url=https://www.skysports.com/darts/news/12288/13448556/world-grand-prix-darts-luke-littler-beats-jonny-clayton-to-book-another-final-showdown-with-luke-humphries \|website=Sky Sports \|access-date=12 October 2025}} Noppert earned his first set in a deciding leg and responded to Humphries going 4–1 ahead by winning the next two, pulling the score back to 4–3 and sparking a potential comeback, having won three of the last four sets.{{cite web \|last=Fletcher \|first=Alex \|date=11 October 2025 \|title=Littler to face Humphries in World Grand Prix final \|url=https://www.bbc.com/sport/darts/articles/cpvlv0rw0vno \|website=BBC Sport \|access-date=12 October 2025}}{{cite web \|date=11 October 2025 \|title=Luke Littler and Luke Humphries to meet in World Grand Prix final \|url=https://www.rte.ie/sport/darts/2025/1011/1538082-littler-and-humphries-to-meet-in-world-grand-prix-final/ \|website=RTÉ Sport \|access-date=12 October 2025}} However, Humphries opened the eighth set with a 135 checkout to \[\[Glossary of darts#Break\|break\]\] throw, followed by a 110 finish to hold, before eventually winning the match 5–3 by pinning double 12. "I knew it was going to be a battle but I'm proud of the resilience I showed tonight," Humphries said after the victory.
+
+Clayton broke Littler's throw to open their semi-final but Littler responded with a 161 checkout to break back, taking the first set with back-to-back 15-dart legs. He extended his lead to 2–0, but checkouts of 154 and 128 helped Clayton halve the deficit to 2–1. The two contested a close fourth set which entered a deciding leg, where Littler took out a 140 checkout on his favoured doubled 10 as Clayton left himself on 32, swinging the momentum in Littler's favour. Littler went on to win all of the remaining six legs, completing a 5–1 victory with a 13-dart break of throw on double 5. Speaking afterwards, Littler emphasised the importance of the 140 checkout in the fourth set in changing the match, remarking that it "felt like a 170 \[checkout\]" and that it "killed Jonny \[Clayton\] off a little".
+
+===Final===
+\[\[File:2025-04-03 Premier League Darts Berlin 2025 by Sandro Halank–081.jpg\|thumb\|World number one \[\[Luke Humphries\]\] ''(pictured)'' reached his third consecutive World Grand Prix final.\]\]
+The final between Luke Humphries and Luke Littler, the world numbers one and two, was played on 12 October.{{cite web \|last=Gorton \|first=Josh \|date=12 October 2025 \|title=Ruthless Littler races to BOYLE Sports World Grand Prix glory \|url=https://www.pdc.tv/news/2025/october/12/ruthless-littler-races-boyle-sports-world-grand-prix-glory \|website=Professional Darts Corporation \|access-date=12 October 2025}} Humphries contested his third consecutive World Grand Prix final, after winning the 2023 tournament, his first PDC major title,{{cite web \|date=8 October 2023 \|title=World Grand Prix: Luke Humphries wins biggest title of his career by stunning Gerwyn Price \|url=https://www.skysports.com/darts/news/12288/12980281/world-grand-prix-luke-humphries-wins-biggest-title-of-his-career-by-stunning-gerwyn-price \|website=Sky Sports \|access-date=12 October 2025}} and losing the \[\[2024 World Grand Prix (darts)\|2024 final\]\] to Mike De Decker. He became the third player to reach three consecutive finals at the event, joining \[\[Phil Taylor (darts player)\|Phil Taylor\]\] and Michael van Gerwen. Littler contested his first World Grand Prix final, having lost to Rob Cross in the first round in his debut the previous year.{{cite web \|date=8 October 2024 \|title=Luke Littler stunningly crashes out of World Grand Prix in first round \|url=https://www.independent.co.uk/sport/darts/luke-littler-result-rob-cross-world-grand-prix-b2625600.html \|website=The Independent \|access-date=12 October 2025 \|agency=PA Sport}} Littler entered the match having won 14 of the pair's 24 previous meetings. It was the third time in 2025—sixth overall—that the two players had met in a televised final, with Humphries claiming victory in the \[\[2025 Premier League Darts\|Premier League\]\] final while Littler triumphed at the \[\[2025 New Zealand Darts Masters\|New Zealand Darts Masters\]\]. "I owe him one for the Premier League \[final defeat\]," said Littler, who also hoped that he could "be on \[Humphries's\] back for that world number one spot". Humphries insisted that he was "going to make it tough for Luke \[Littler\]", adding: "I'm experienced enough to know that I can cope under pressure, and hopefully it goes my way."{{cite web \|last=Gorton \|first=Josh \|date=12 October 2025 \|title=Humphries & Littler set for BOYLE Sports World Grand Prix fireworks \|url=https://www.pdc.tv/news/2025/october/12/humphries-littler-set-boyle-sports-world-grand-prix-fireworks \|website=Professional Darts Corporation \|access-date=12 October 2025}}
+
+\[\[File:Luke Littler WGP Trophy 2025.png\|thumb\|Reigning world champion \[\[Luke Littler\]\] ''(pictured with the trophy)'' won the event for the first time in his second appearance.\]\]
+Littler opened the final by winning the first leg with a hold of throw, but struggled to double in during the second, beginning his scoring with his 13th dart. The pair exchanged breaks of throw in the third and fourth but Littler took the opening set in a deciding leg.{{cite web \|last=Matthews \|first=Callum \|date=12 October 2025 \|title=Littler demolishes Humphries to win World Grand Prix \|url=https://www.bbc.com/sport/darts/articles/cy7p7l5zpx0o \|website=BBC Sport \|access-date=12 October 2025}}{{cite web \|last=Stafford \|first=Ali \|date=12 October 2025 \|title=World Grand Prix darts: Luke Littler thrashes Luke Humphries 6–1 to claim another TV major title and close on world No 1 spot in Leicester \|url=https://www.skysports.com/darts/news/12040/13449073/world-grand-prix-darts-luke-littler-thrashes-luke-humphries-6-1-to-claim-another-tv-major-title-and-close-on-world-no-1-spot-in-leicester \|website=Sky Sports \|access-date=12 October 2025}} In the second set, Humphries went 2–0 down but found his way back with legs of 13 and 11 darts, only for Littler to score 177 to leave a 64 checkout, which he would take out to establish a two-set lead. Littler began the third set by missing the bullseye for a \[\[nine-dart finish\]\] that would have seen him become the fourth player to achieve the feat at the event, before winning the set with a 104 checkout. Humphries converted 149 and 110 finishes to come close to claiming the fourth set, but Littler fought back to steal it in a decider; Littler won all of the first four sets in last-leg deciders.{{cite web \|date=12 October 2025 \|title=Luke Littler thrashes Luke Humphries to claim World Grand Prix final \|url=https://www.theguardian.com/sport/2025/oct/12/luke-littler-thrashes-luke-humphries-to-claim-world-grand-prix-final \|website=The Guardian \|access-date=12 October 2025 \|agency=PA Media}} Humphries avoided a complete whitewash in sets as he converted a 154 checkout to make it 4–1. However, Littler restored his four-set lead by winning the sixth before securing the title in the seventh, pinning double 20 in another last-leg decider, meaning he won five out of his six sets in deciders. Humphries ended the match with a higher three-dart average and more maximums, averaging 93.61 with ten scores of 180, as opposed to Littler's average of 92.15 with eight 180s.{{cite web \|last=Hammer \|first=Chris \|date=12 October 2025 \|title=Darts results: Luke Littler thrashes Luke Humphries to win his first World Grand Prix title and seventh major overall \|url=https://www.sportinglife.com/darts/news/darts-results-luke-littler-thrashes-luke-humphries-to-win-his-first-world-grand-prix-title-and-seventh-major-overall/228110 \|website=Sporting Life \|access-date=12 October 2025}}
+
+Littler won the World Grand Prix for the first time, marking his fourth major title won in 2025—after the \[\[2025 PDC World Darts Championship\|2025 World Championship\]\], UK Open and World Matchplay—and his seventh PDC major title overall, while Humphries finished as runner-up for the second straight year. The pair won 15 of the last 21 major titles between them since Humphries won his first at the 2023 World Grand Prix. The victory meant that Littler closed in further on taking Humphries's world number one spot on the \[\[PDC Order of Merit\]\], taking him to within £70,000 of becoming the highest-ranked player in the organisation for the first time.{{cite web \|date=12 October 2025 \|title=Luke Littler closing in on world No 1 ranking for the first time – but he will have to wait a little longer \|url=https://www.independent.ie/sport/other-sports/darts/luke-littler-closing-in-on-world-no-1-ranking-for-the-first-time-but-he-will-have-to-wait-a-little-longer/a1966439584.html \|website=Irish Independent \|access-date=12 October 2025 \|agency=Press Association}} Littler, who revealed that he would be taking part in the \[\[PDC World Youth Championship\]\] the following day, expressed that he was "very happy to tick \[the World Grand Prix\] off" his list of achievements, leaving only the \[\[European Championship (darts)\|European Championship\]\], \[\[Players Championship Finals\]\] and \[\[PDC World Masters\|World Masters\]\] for him to win to complete the set of major singles titles in the PDC. Commenting on the race for world number one, Littler noted that £70,000 was "not a lot of prize money" to make up and that Humphries will know he would be "behind his back now". "Double 16 was my friend for the last three years and tonight it wasn’t," Humphries stated disappointingly, striving to practice harder to match his opponent's levels in the future.
+
+==Schedule==
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Monday, 6 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+\|\- style=text-align:center;
+\| 01 \|\| rowspan=8\| 1 \|\| {{PDCFlag\|Rob Cross\|avg=81.73\|b=1}} \|\| {{dart score\|2\|1}} \|\| {{PDCFlag\|Wessel Nijman\|avg=84.60}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|2}}
+\|\- style=text-align:center;
+\| 02 \|\| {{PDCFlag\|Martin Schindler\|avg=94.71}} \|\| {{dart score\|0\|2}} \|\| {{PDCFlag\|Krzysztof Ratajski\|avg=95.94\|b=1}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|1\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 03 \|\| {{PDCFlag\|Chris Dobey\|avg=74.45}} \|\| {{dart score\|0\|2}} \|\| {{PDCFlag\|Cameron Menzies\|avg=84.24\|b=1}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|2\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 04 \|\| {{PDCFlag\|James Wade\|avg=84.62}} \|\| {{dart score\|0\|2}} \|\| {{PDCFlag\|Joe Cullen\|avg=85.26\|b=1}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|2\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 05 \|\| {{PDCFlag\|Danny Noppert\|avg=85.94\|b=1}} \|\| {{dart score\|2\|1}} \|\| {{PDCFlag\|Jermaine Wattimena\|avg=81.97}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|2}}
+\|\- style=text-align:center;
+\| 06 \|\| {{PDCFlag\|Luke Humphries\|avg=87.64\|b=1}} \|\| {{dart score\|2\|0}} \|\| {{PDCFlag\|Nathan Aspinall\|avg=80.83}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|0}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 07 \|\| {{PDCFlag\|Gary Anderson\|avg=90.06\|b=1}} \|\| {{dart score\|2\|1}} \|\| {{PDCFlag\|Raymond van Barneveld\|avg=86.22}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|2}}
+\|\- style=text-align:center;
+\| 08 \|\| {{PDCFlag\|Stephen Bunting\|avg=97.02\|b=1}} \|\| {{dart score\|2\|0}} \|\| {{PDCFlag\|Niko Springer\|avg=91.22}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|2}} \|\| {{n/a}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Tuesday, 7 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+\|\- style=text-align:center;
+\| 09 \|\| rowspan=8\| 1 \|\| {{PDCFlag\|Damon Heta\|avg=84.98}} \|\| {{dart score\|1\|2}} \|\| {{PDCFlag\|Luke Woodhouse\|avg=80.98\|b=1}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|2\|3}}
+\|\- style=text-align:center;
+\| 10 \|\| {{PDCFlag\|Ross Smith\|avg=78.36}} \|\| {{dart score\|0\|2}} \|\| {{PDCFlag\|Daryl Gurney\|avg=84.86\|b=1}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|1\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 11 \|\| {{PDCFlag\|Jonny Clayton\|avg=88.37\|b=1}} \|\| {{dart score\|2\|0}} \|\| {{PDCFlag\|Andrew Gilding\|avg=86.49}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|2}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 12 \|\| {{PDCFlag\|Gerwyn Price\|avg=89.31\|b=1}} \|\| {{dart score\|2\|1}} \|\| {{PDCFlag\|Ryan Searle\|avg=88.34}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|1}}
+\|\- style=text-align:center;
+\| 13 \|\| {{PDCFlag\|Luke Littler\|avg=105.58\|b=1}} \|\| {{dart score\|2\|0}} \|\| {{PDCFlag\|Gian van Veen\|avg=106.47}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|0}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 14 \|\| {{PDCFlag\|Michael van Gerwen\|avg=88.67}} \|\| {{dart score\|0\|2}} \|\| {{PDCFlag\|Dirk van Duijvenbode\|avg=86.54\|b=1}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|2\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 15 \|\| {{PDCFlag\|Peter Wright\|avg=80.22}} \|\| {{dart score\|1\|2}} \|\| {{PDCFlag\|Mike De Decker\|avg=91.41\|b=1}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|1\|3}}
+\|\- style=text-align:center;
+\| 16 \|\| {{PDCFlag\|Josh Rock\|avg=85.21\|b=1}} \|\| {{dart score\|2\|1}} \|\| {{PDCFlag\|Ryan Joyce\|avg=84.69}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|2}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Wednesday, 8 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;
+\| 17 \|\| rowspan=4\| 2 \|\| {{PDCFlag\|Cameron Menzies\|avg=84.45\|b=1}} \|\| {{dart score\|3\|1}} \|\| {{PDCFlag\|Rob Cross\|avg=81.27}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|2}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 18 \|\| {{PDCFlag\|Stephen Bunting\|avg=85.67}} \|\| {{dart score\|1\|3}} \|\| {{PDCFlag\|Danny Noppert\|avg=85.55\|b=1}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|2\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 19 \|\| {{PDCFlag\|Luke Humphries\|avg=95.58\|b=1}} \|\| {{dart score\|3\|1}} \|\| {{PDCFlag\|Krzysztof Ratajski\|avg=90.21}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|1}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 20 \|\| {{PDCFlag\|Joe Cullen\|avg=68.05}} \|\| {{dart score\|0\|3}} \|\| {{PDCFlag\|Gary Anderson\|avg=87.54\|b=1}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|1\|3}} \|\| colspan=2{{n/a}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Thursday, 9 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;
+\| 21 \|\| rowspan=4\| 2 \|\| {{PDCFlag\|Dirk van Duijvenbode\|avg=96.40\|b=1}} \|\| {{dart score\|3\|0}} \|\| {{PDCFlag\|Daryl Gurney\|avg=82.69}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|2}} \|\| colspan=2{{n/a}}
+\|\- style=text-align:center;
+\| 22 \|\| {{PDCFlag\|Jonny Clayton\|avg=85.67\|b=1}} \|\| {{dart score\|3\|1}} \|\| {{PDCFlag\|Luke Woodhouse\|avg=80.28}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|1}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 23 \|\| {{PDCFlag\|Luke Littler\|avg=91.86\|b=1}} \|\| {{dart score\|3\|0}} \|\| {{PDCFlag\|Mike De Decker\|avg=74.22}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|0}} \|\| colspan=2{{n/a}}
+\|\- style=text-align:center;
+\| 24 \|\| {{PDCFlag\|Gerwyn Price\|avg=92.46\|b=1}} \|\| {{dart score\|3\|0}} \|\| {{PDCFlag\|Josh Rock\|avg=82.50}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|0}} \|\| colspan=2{{n/a}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Friday, 10 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;
+\| 25 \|\| rowspan=4\| QF \|\| {{PDCFlag\|Danny Noppert\|avg=91.91\|b=1}} \|\| {{dart score\|3\|1}} \|\| {{PDCFlag\|Gary Anderson\|avg=92.35}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|2}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 26 \|\| {{PDCFlag\|Dirk van Duijvenbode\|avg=84.14}} \|\| {{dart score\|0\|3}} \|\| {{PDCFlag\|Jonny Clayton\|avg=90.75\|b=1}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|0\|3}} \|\| colspan=2{{n/a}}
+\|\- style=text-align:center;
+\| 27 \|\| {{PDCFlag\|Luke Littler\|avg=84.68\|b=1}} \|\| {{dart score\|3\|2}} \|\| {{PDCFlag\|Gerwyn Price\|avg=83.40}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|2}}
+\|\- style=text-align:center;
+\| 28 \|\| {{PDCFlag\|Luke Humphries\|avg=91.50\|b=1}} \|\| {{dart score\|3\|1}} \|\| {{PDCFlag\|Cameron Menzies\|avg=87.44}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|0}} \|\| {{n/a}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Saturday, 11 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+! width="3%" \| Set 6
+! width="3%" \| Set 7
+! width="3%" \| Set 8
+! width="3%" \| Set 9
+\|\- style=text-align:center;
+\| 29 \|\| rowspan=2\| SF \|\| {{PDCFlag\|Luke Humphries\|avg=93.65\|b=1}} \|\| {{dart score\|5\|3}} \|\| {{PDCFlag\|Danny Noppert\|avg=87.71}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|1}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 30 \|\| {{PDCFlag\|Luke Littler\|avg=97.26\|b=1}} \|\| {{dart score\|5\|1}} \|\| {{PDCFlag\|Jonny Clayton\|avg=91.13}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|0}} \|\| colspan=3{{n/a}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Sunday, 12 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+! width="3%" \| Set 6
+! width="3%" \| Set 7
+! width="3%" \| Set 8
+! width="3%" \| Set 9
+! width="3%" \| Set 10
+! width="3%" \| Set 11
+\|\- style=text-align:center;
+\| 31 \|\| F \|\| {{PDCFlag\|Luke Humphries\|avg=93.61}} \|\| {{dart score\|1\|6}} \|\| {{PDCFlag\|Luke Littler\|avg=92.15\|b=1}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|2\|3}} \|\| colspan=4{{n/a}}
+\|}{{hidden end}}
+
+==Draw==
+The draw was confirmed on 29 September.{{cite web \|date=29 September 2025 \|title=World Grand Prix Darts: Gary Anderson faces old foe Raymond van Barneveld with Luke Littler up against rising Dutch star Gian van Veen \|url=https://www.skysports.com/darts/news/12288/13441148/world-grand-prix-darts-gary-anderson-faces-old-foe-raymond-van-barneveld-with-luke-littler-up-against-rising-dutch-star-gian-van-veen \|publisher=Sky Sports \|access-date=29 September 2025}}{{cite web \|last=Gorton \|first=Josh \|date=29 September 2025 \|title=2025 BOYLE Sports World Grand Prix draw & schedule confirmed \|url=https://www.pdc.tv/news/2025/september/29/2025-boyle-sports-world-grand-prix-draw-schedule-confirmed \|publisher=Professional Darts Corporation \|access-date=29 September 2025}} Numbers to the left of a player's name show the seedings for the top 16 in the tournament. The figures to the right of a player's name state their \[\[three-dart average\]\] in a match. Players in bold denote match winners.{{cite web \|title=Results of World Grand Prix 2025 \|url=https://mastercaller.com/tournaments/world-grand-prix/2025/results \|website=mastercaller.com \|access-date=7 October 2025}}
+{{32TeamBracket
+\| RD1='''First round''' ''(best of 3 sets)''
+
+6–7 October
+\| RD2='''Second round''' ''(best of 5 sets)''
+
+8–9 October
+\| RD3='''Quarter-finals''' ''(best of 5 sets)''
+
+10 October
+\| RD4='''Semi-finals''' ''(best of 9 sets)''
+
+11 October
+\| RD5='''Final''' ''(best of 11 sets)''
+
+12 October
+\| team-width=250
+\| boldwinner=high
+\| RD1-seed01 = 1
+\| RD1-team01 = {{PDCFlag\|Luke Humphries\|avg=87.64}}
+\| RD1-score01= 2
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Nathan Aspinall\|avg=80.83}}
+\| RD1-score02= 0
+\| RD1-seed03 = 16
+\| RD1-team03 = {{PDCFlag\|Martin Schindler\|avg=94.71}}
+\| RD1-score03= 0
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Krzysztof Ratajski\|avg=95.94}}
+\| RD1-score04= 2
+\| RD1-seed05 = 8
+\| RD1-team05 = {{PDCFlag\|Chris Dobey\|avg=74.45}}
+\| RD1-score05= 0
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Cameron Menzies\|avg=84.24}}
+\| RD1-score06= 2
+\| RD1-seed07 = 9
+\| RD1-team07 = {{PDCFlag\|Rob Cross\|avg=81.73}}
+\| RD1-score07= 2
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|Wessel Nijman\|avg=84.60}}
+\| RD1-score08= 1
+\| RD1-seed09 = 4
+\| RD1-team09 = {{PDCFlag\|Stephen Bunting\|avg=97.02}}
+\| RD1-score09= 2
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Niko Springer\|avg=91.22}}
+\| RD1-score10= 0
+\| RD1-seed11 = 13
+\| RD1-team11 = {{PDCFlag\|Danny Noppert\|avg=85.94}}
+\| RD1-score11= 2
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|Jermaine Wattimena\|avg=81.97}}
+\| RD1-score12= 1
+\| RD1-seed13 = 5
+\| RD1-team13 = {{PDCFlag\|James Wade\|avg=84.62}}
+\| RD1-score13= 0
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Joe Cullen\|avg=85.26}}
+\| RD1-score14= 2
+\| RD1-seed15 = 12
+\| RD1-team15 = {{PDCFlag\|Gary Anderson\|avg=90.06}}
+\| RD1-score15= 2
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Raymond van Barneveld\|avg=86.22}}
+\| RD1-score16= 1
+\| RD1-seed17 = 2
+\| RD1-team17 = {{PDCFlag\|Luke Littler\|avg=105.58}}
+\| RD1-score17= 2
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Gian van Veen\|avg=106.47}}
+\| RD1-score18= 0
+\| RD1-seed19 = 15
+\| RD1-team19 = {{PDCFlag\|Peter Wright\|avg=80.22}}
+\| RD1-score19= 1
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Mike De Decker\|avg=91.41}}
+\| RD1-score20= 2
+\| RD1-seed21 = 7
+\| RD1-team21 = {{PDCFlag\|Gerwyn Price\|avg=89.31}}
+\| RD1-score21= 2
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Ryan Searle\|avg=88.34}}
+\| RD1-score22= 1
+\| RD1-seed23 = 10
+\| RD1-team23 = {{PDCFlag\|Josh Rock\|avg=85.21}}
+\| RD1-score23= 2
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Ryan Joyce\|avg=84.69}}
+\| RD1-score24= 1
+\| RD1-seed25 = 3
+\| RD1-team25 = {{PDCFlag\|Michael van Gerwen\|avg=88.67}}
+\| RD1-score25= 0
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Dirk van Duijvenbode\|avg=86.54}}
+\| RD1-score26= 2
+\| RD1-seed27 = 14
+\| RD1-team27 = {{PDCFlag\|Ross Smith\|avg=78.36}}
+\| RD1-score27= 0
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Daryl Gurney\|avg=84.86}}
+\| RD1-score28= 2
+\| RD1-seed29 = 6
+\| RD1-team29 = {{PDCFlag\|Jonny Clayton\|avg=88.37}}
+\| RD1-score29= 2
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Andrew Gilding\|avg=86.49}}
+\| RD1-score30= 0
+\| RD1-seed31 = 11
+\| RD1-team31 = {{PDCFlag\|Damon Heta\|avg=84.98}}
+\| RD1-score31= 1
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Luke Woodhouse\|avg=80.98}}
+\| RD1-score32= 2
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Luke Humphries\|avg=95.58}}
+\| RD2-score01= 3
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Krzysztof Ratajski\|avg=90.21}}
+\| RD2-score02= 1
+\| RD2-seed03 =
+\| RD2-team03 = {{PDCFlag\|Cameron Menzies\|avg=84.45}}
+\| RD2-score03= 3
+\| RD2-seed04 = 9
+\| RD2-team04 = {{PDCFlag\|Rob Cross\|avg=81.27}}
+\| RD2-score04= 1
+\| RD2-seed05 = 4
+\| RD2-team05 = {{PDCFlag\|Stephen Bunting\|avg=85.67}}
+\| RD2-score05= 1
+\| RD2-seed06 = 13
+\| RD2-team06 = {{PDCFlag\|Danny Noppert\|avg=85.55}}
+\| RD2-score06= 3
+\| RD2-seed07 =
+\| RD2-team07 = {{PDCFlag\|Joe Cullen\|avg=68.05}}
+\| RD2-score07= 0
+\| RD2-seed08 = 12
+\| RD2-team08 = {{PDCFlag\|Gary Anderson\|avg=87.54}}
+\| RD2-score08= 3
+\| RD2-seed09 = 2
+\| RD2-team09 = {{PDCFlag\|Luke Littler\|avg=91.86}}
+\| RD2-score09= 3
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Mike De Decker\|avg=74.22}}
+\| RD2-score10= 0
+\| RD2-seed11 = 7
+\| RD2-team11 = {{PDCFlag\|Gerwyn Price\|avg=92.46}}
+\| RD2-score11= 3
+\| RD2-seed12 = 10
+\| RD2-team12 = {{PDCFlag\|Josh Rock\|avg=82.50}}
+\| RD2-score12= 0
+\| RD2-seed13 =
+\| RD2-team13 = {{PDCFlag\|Dirk van Duijvenbode\|avg=96.40}}
+\| RD2-score13= 3
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Daryl Gurney\|avg=82.69}}
+\| RD2-score14= 0
+\| RD2-seed15 = 6
+\| RD2-team15 = {{PDCFlag\|Jonny Clayton\|avg=85.67}}
+\| RD2-score15= 3
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Luke Woodhouse\|avg=80.28}}
+\| RD2-score16= 1
+
+\| RD3-seed01 = 1
+\| RD3-team01 = {{PDCFlag\|Luke Humphries\|avg=91.50}}
+\| RD3-score01= 3
+\| RD3-seed02 =
+\| RD3-team02 = {{PDCFlag\|Cameron Menzies\|avg=87.44}}
+\| RD3-score02= 1
+\| RD3-seed03 = 13
+\| RD3-team03 = {{PDCFlag\|Danny Noppert\|avg=91.91}}
+\| RD3-score03= 3
+\| RD3-seed04 = 12
+\| RD3-team04 = {{PDCFlag\|Gary Anderson\|avg=92.35}}
+\| RD3-score04= 1
+\| RD3-seed05 = 2
+\| RD3-team05 = {{PDCFlag\|Luke Littler\|avg=84.68}}
+\| RD3-score05= 3
+\| RD3-seed06 = 7
+\| RD3-team06 = {{PDCFlag\|Gerwyn Price\|avg=83.40}}
+\| RD3-score06= 2
+\| RD3-seed07 =
+\| RD3-team07 = {{PDCFlag\|Dirk van Duijvenbode\|avg=84.14}}
+\| RD3-score07= 0
+\| RD3-seed08 = 6
+\| RD3-team08 = {{PDCFlag\|Jonny Clayton\|avg=90.75}}
+\| RD3-score08= 3
+
+\| RD4-seed01 = 1
+\| RD4-team01 = {{PDCFlag\|Luke Humphries\|avg=93.65}}
+\| RD4-score01= 5
+\| RD4-seed02 = 13
+\| RD4-team02 = {{PDCFlag\|Danny Noppert\|avg=87.71}}
+\| RD4-score02= 3
+\| RD4-seed03 = 2
+\| RD4-team03 = {{PDCFlag\|Luke Littler\|avg=97.26}}
+\| RD4-score03= 5
+\| RD4-seed04 = 6
+\| RD4-team04 = {{PDCFlag\|Jonny Clayton\|avg=91.13}}
+\| RD4-score04= 1
+
+\| RD5-seed01 = 1
+\| RD5-team01 = {{PDCFlag\|Luke Humphries\|avg=93.61}}
+\| RD5-score01= 1
+\| RD5-seed02 = 2
+\| RD5-team02 = {{PDCFlag\|Luke Littler\|avg=92.15}}
+\| RD5-score02= 6
+}}
+
+===Final===
+{\| class="wikitable" style="font-size: 90%; margin: 1em auto 1em auto;"
+\|-
+\| colspan="3" align="center" bgcolor="#ffd700" \| Best of 11 sets
+
+ Referee: Kirk Bevins
+
+\[\[Mattioli Arena\]\], \[\[Leicester\]\], England, 12 October 2025
+\|-
+\| width="230" align="right" \| {{PDCFlag\|Luke Humphries}} (1)
+\| width="100" align="center" \| 1–'''6'''
+\| width="230" \| '''{{PDCFlag\|Luke Littler}}''' (2)
+\|-
+\| colspan="3" align="center" style="font-size: 100%" \| 2–'''3''', 2–'''3''', 2–'''3''', 2–'''3''', '''3'''–1, 1–'''3''', 2–'''3'''
+\|-
+\| align="right" \|93.61
+\| align="center" \| Three-dart average
+\| 92.15
+\|-
+\| align="right" \| 70
+\| align="center" \| 100+ scores
+\| 67
+\|-
+\| align="right" \| 32
+\| align="center" \| 140+ scores
+\| 31
+\|-
+\| align="right" \| 10
+\| align="center" \| 180 scores
+\| 8
+\|-
+\| align="right" \| 154
+\| align="center" \| Highest checkout
+\| 116
+\|-
+\| align="right" \| 3
+\| align="center" \| Checkouts 100+
+\| 3
+\|-
+\| align="right" \| 14/29 (48.3%)
+\| align="center" \| Checkout percentage
+\| 19/40 (47.5%)
+\|-
+\| align="right" \| 33/81 (40.7%)
+\| align="center" \| Double in percentage
+\| 33/85 (38.8%)
+\|-
+\| colspan="3" align="center" \| {{cite web \|title=HUM 1-6 LIT {{!}} Luke Humphries v Luke Littler 12/10/2025 \|url=https://www.flashscore.com/match/darts/humphries-luke-n34VOAWo/littler-luke-0URN6Xks/summary/stats/0/?mid=vaqDdS4L \|website=flashscore.com \|access-date=13 October 2025}}{{Cite tweet \|number=1977474397108924805 \|user=PremiumDartData \|title=PDC World Grand Prix Final}}
+\|}
+
+==Top averages==
+The table lists all players who achieved a \[\[three-dart average\]\] of at least 100 in a match.
+{\| class ="wikitable sortable"
+\|-
+! #
+! Player
+! Round
+! Average
+! Result
+! Ref
+\|-
+\|1 \|\|{{PDCFlag\|Gian van Veen}}\|\| 1 \|\| 106.47 \|\| style="background:#FFccCC;\|''Lost'' \|\|
+\|-
+\|2 \|\|{{PDCFlag\|Luke Littler}}\|\| 1 \|\| 105.58 \|\| style="background:#CCFFCC;\|'''Won''' \|\|
+\|-
+\|}
+
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{World Grand Prix Darts}}
+{{2025 in PDC darts}}
+
+\[\[Category:World Grand Prix (darts)\]\]
+\[\[Category:2020s in Leicester\]\]
+\[\[Category:Sport in Leicester\]\]
+\[\[Category:2025 in darts\|World Grand Prix\]\]
+\[\[Category:2025 in English sport\|World Grand Prix (darts)\]\]
+\[\[Category:October 2025 sports events in the United Kingdom\|World Grand Prix\]\]

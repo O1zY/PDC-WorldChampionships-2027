@@ -1,0 +1,578 @@
+{{Infobox individual darts tournament
+\|tournament\_name = 2023 BoyleSports World Grand Prix
+\|image =
+\|dates = 2–8 October 2023
+\|venue = \[\[Leicester Arena\]\]
+\|location = \[\[Leicester\]\], England
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Set (darts)\|Sets\]\]
+
+"Double in, Double out"
+\|prize\_fund = \[\[Pound sterling\|£\]\]600,000
+\|winners\_share = £120,000
+\|nine\_dart =
+\|high\_checkout = {{nowrap\|1='''170''' \[\[Luke Humphries\]\]}}
+
+''(final)''
+\|winner = '''{{flagathlete\|\[\[Luke Humphries\]\]\|ENG}}'''
+\|prev=\[\[2022 World Grand Prix (darts)\|2022\]\]
+\|next=\[\[2024 World Grand Prix (darts)\|2024\]\]
+}}
+The '''2023 BoyleSports World Grand Prix''' was a darts tournament and the 26th staging of the \[\[World Grand Prix (darts)\|World Grand Prix\]\]. It was held from 2 to 8 October 2023 at the \[\[Leicester Arena\]\] in \[\[Leicester\]\], England.
+
+\[\[Michael van Gerwen\]\] was the defending champion after defeating \[\[Nathan Aspinall\]\] 5–3 in the \[\[2022 World Grand Prix (darts)\|2022 final\]\],{{cite web\|last=Allen\|first=Dave\|url=https://www.pdc.tv/news/2022/10/09/brilliant-van-gerwen-scoops-sixth-boylesports-world-grand-prix-title \|archive-url=https://web.archive.org/web/20221010075843/https://www.pdc.tv/news/2022/10/09/brilliant-van-gerwen-scoops-sixth-boylesports-world-grand-prix-title \|url-status=dead \|archive-date=October 10, 2022 \|title=Brilliant Van Gerwen scoops sixth BoyleSports World Grand Prix title\|date=9 October 2022\|work=\[\[Professional Darts Corporation\]\]\|accessdate=9 October 2022}} but he lost 3–2 in the second round to \[\[Chris Dobey\]\].{{cite web\|last=Gorton\|first=Josh\|url=https://www.pdc.tv/news/2023/10/05/inspired-dobey-dumps-out-reigning-champion-van-gerwen-day-four \|archive-url=https://web.archive.org/web/20231006220823/https://www.pdc.tv/news/2023/10/05/inspired-dobey-dumps-out-reigning-champion-van-gerwen-day-four \|url-status=dead \|archive-date=October 6, 2023 \|title=Inspired Dobey dumps out reigning champion Van Gerwen on Day Four\|date=5 October 2023\|work=\[\[Professional Darts Corporation\]\]\|accessdate=6 October 2023}}
+
+\[\[Luke Humphries\]\] won his first major TV title, defeating \[\[Gerwyn Price\]\] 5–2 in the final.{{cite web\|url=https://www.skysports.com/darts/news/12288/12980281/world-grand-prix-luke-humphries-wins-biggest-title-of-his-career-by-stunning-gerwyn-price\|title=World Grand Prix: Luke Humphries wins biggest title of his career by stunning Gerwyn Price\|publisher=Sky Sports\|date=8 October 2023\|accessdate=19 November 2023}}{{cite web\|last=Allen\|first=Dave\|url=https://www.pdc.tv/news/2023/10/08/brilliant-humphries-claims-boylesports-world-grand-prix-glory \|archive-url=https://web.archive.org/web/20231009111022/https://www.pdc.tv/news/2023/10/08/brilliant-humphries-claims-boylesports-world-grand-prix-glory \|url-status=dead \|archive-date=October 9, 2023 \|title=Brilliant Humphries claims BoyleSports World Grand Prix glory\|date=9 October 2023\|work=\[\[Professional Darts Corporation\]\]\|accessdate=9 October 2023}}
+
+==Format==
+All matches were played as double in, double out; requiring the players to score 501 points to win a \[\[Leg (darts)\|leg\]\], beginning with as well as finishing on either a double or the \[\[bullseye (target)\|bullseye\]\]. Matches were played to \[\[Set (darts)\|set\]\] format, with each set being the best of five legs (first to three).
+
+This is the only "double in" tournament on the PDC circuit, and along with the \[\[PDC World Darts Championship\|World Championship\]\] the only tournament which uses the set format.
+
+The matches got longer as the tournament progressed:
+{\|class="wikitable" style="text-align:center"
+!Round
+!Best of (sets)
+!First to (sets)
+\|-
+\|First\|\| 3 \|\| 2
+\|-
+\|Second \|\| 5 \|\| 3
+\|-
+\|Quarter-finals \|\| 5 \|\| 3
+\|-
+\|Semi-finals \|\| 7 \|\| 4
+\|-
+\|Final \|\| 9 \|\| 5
+\|}
+
+==Prize money==
+The following is the breakdown of the fund:{{Cite web \|title=PDC Order of Merit Rules: Prize Fund Breakdowns \|url=https://www.pdc.tv/pdc-order-merit-rules \|access-date=3 July 2022 \|website=PDC \|language=en}}
+
+{\| class="wikitable"
+! colspan=2 \| Position (no. of players)
+! Prize money
+
+(Total: £600,000)
+\|-
+\|'''Winner'''
+\| align=center \| (1)
+\| align=center \| £120,000
+\|-
+\|'''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £60,000
+\|-
+\|'''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £40,000
+\|-
+\|'''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £25,000
+\|-
+\|'''Second round losers'''
+\| align=center \| (8)
+\| align=center \| £15,000
+\|-
+\|'''First round losers'''
+\| align=center \| (16)
+\| align=center \| £7,500
+\|-
+\|}
+
+==Qualification==
+The field of 32 players consisted of the top 16 on the \[\[PDC Order of Merit\]\] and the top 16 non-qualified players from the \[\[2023 PDC Pro Tour\|ProTour Order of Merit\]\] as of 25 September 2023. The top eight players on the Order of Merit were seeded for the tournament.
+
+The following players qualified for the tournament:
+{{col-begin}}
+{{col-2}}
+===PDC Order of Merit===
+\# {{PDCFlag\|Michael Smith}} ''(semi-finals)''
+\# {{PDCFlag\|Michael van Gerwen}} ''(second round)''
+\# {{PDCFlag\|Peter Wright}} ''(quarter-finals)''
+\# {{PDCFlag\|Gerwyn Price}} ''(runner-up)''
+\# {{PDCFlag\|Nathan Aspinall}} ''(first round)''
+\# {{PDCFlag\|Luke Humphries\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Jonny Clayton}} ''(first round)''
+\# {{PDCFlag\|Rob Cross}} ''(first round) ''
+\# {{PDCFlag\|Danny Noppert}} ''(first round) ''
+\# {{PDCFlag\|Dirk van Duijvenbode}} ''(first round)''
+\# {{PDCFlag\|Joe Cullen}} ''(semi-finals)''
+\# {{PDCFlag\|Dave Chisnall}} ''(first round)''
+\# {{PDCFlag\|Damon Heta}} ''(first round)''
+\# {{PDCFlag\|Dimitri Van den Bergh}} ''(first round)''
+\# {{PDCFlag\|Ryan Searle}} ''(second round)''
+\# {{PDCFlag\|James Wade}} ''(first round)''
+{{col-2}}
+
+===PDC ProTour qualifiers===
+\# {{PDCFlag\|Josh Rock}} ''(first round)''
+\# {{PDCFlag\|Krzysztof Ratajski}} ''(second round)''
+\# {{PDCFlag\|Martin Schindler}} ''(quarter-finals)''
+\# {{PDCFlag\|Stephen Bunting}} ''(second round)''
+\# {{PDCFlag\|Ross Smith}} ''(second round)''
+\# {{PDCFlag\|Andrew Gilding}} ''(quarter-finals)''
+\# {{PDCFlag\|Jose de Sousa}} ''(first round)''
+\# {{PDCFlag\|Gary Anderson}} ''(second round)''
+\# {{PDCFlag\|Mike De Decker}} ''(first round)''
+\# {{PDCFlag\|Daryl Gurney}} ''(first round)''
+\# {{PDCFlag\|Gabriel Clemens}} ''(first round)''
+\# {{PDCFlag\|Brendan Dolan}} ''(second round)''
+\# {{PDCFlag\|Raymond van Barneveld}} ''(first round)''
+\# {{PDCFlag\|Chris Dobey}} ''(quarter-finals)''
+\# {{PDCFlag\|Callan Rydz}} ''(first round)''
+\# {{PDCFlag\|Luke Woodhouse}} ''(second round)''
+{{col end}}
+
+==Schedule==
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Monday, 2 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+\|\- style=text-align:center;
+\| 01 \|\| rowspan=8\|1 \|\| {{PDCFlag\|Dirk van Duijvenbode\|avg=84.93}} \|\| {{dart score\|1\|2}} \|\| {{PDCFlag\|Brendan Dolan\|avg=84.60\|b=1}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|0\|3}}
+\|\- style=text-align:center;
+\| 02 \|\| {{PDCFlag\|Jose de Sousa\|avg=95.17}} \|\| {{dart score\|1\|2}} \|\| {{PDCFlag\|Gary Anderson\|avg=95.41\|b=1}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|2\|3}}
+\|\- style=text-align:center;
+\| 03 \|\| {{PDCFlag\|Krzysztof Ratajski\|avg=80.78\|b=1}} \|\| {{dart score\|2\|1}} \|\| {{PDCFlag\|James Wade\|avg=83.70}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|2}}
+\|\- style=text-align:center;
+\| 04 \|\| {{PDCFlag\|Martin Schindler\|avg=83.22\|b=1}} \|\| {{dart score\|2\|1}} \|\| {{PDCFlag\|Raymond van Barneveld\|avg=76.69}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|1}}
+\|\- style=text-align:center;
+\| 05 \|\| {{PDCFlag\|Nathan Aspinall\|avg=81.01}} \|\| {{dart score\|1\|2}} \|\| {{PDCFlag\|Stephen Bunting\|avg=84.35\|b=1}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|2\|3}}
+\|\- style=text-align:center;
+\| 06 \|\| {{PDCFlag\|Gerwyn Price\|avg=88.23\|b=1}} \|\| {{dart score\|2\|0}} \|\| {{PDCFlag\|Danny Noppert\|avg=89.21}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|0}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 07 \|\| {{PDCFlag\|Michael Smith\|avg=96.14\|b=1}} \|\| {{dart score\|2\|0}} \|\| {{PDCFlag\|Callan Rydz\|avg=82.74}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|1}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 08 \|\| {{PDCFlag\|Rob Cross\|avg=74.25}} \|\| {{dart score\|1\|2}} \|\| {{PDCFlag\|Andrew Gilding\|avg=74.93\|b=1}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|2\|3}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Tuesday, 3 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+\|\- style=text-align:center;
+\| 09 \|\| rowspan=8\|1 \|\| {{PDCFlag\|Joe Cullen\|avg=92.07\|b=1}} \|\| {{dart score\|2\|0}} \|\| {{PDCFlag\|Mike De Decker\|avg=80.81}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|1}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 10 \|\| {{PDCFlag\|Dave Chisnall\|avg=94.62}} \|\| {{dart score\|0\|2}} \|\| {{PDCFlag\|Luke Woodhouse\|avg=95.96\|b=1}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|2\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 11 \|\| {{PDCFlag\|Damon Heta\|avg=86.46}} \|\| {{dart score\|1\|2}} \|\| {{PDCFlag\|Ryan Searle\|avg=86.94\|b=1}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|2\|3}}
+\|\- style=text-align:center;
+\| 12 \|\| {{PDCFlag\|Dimitri Van den Bergh\|avg=84.78}} \|\| {{dart score\|0\|2}} \|\| {{PDCFlag\|Chris Dobey\|avg=91.13\|b=1}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|2\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 13 \|\| {{PDCFlag\|Peter Wright\|avg=89.49\|b=1}} \|\| {{dart score\|2\|0}} \|\| {{PDCFlag\|Gabriel Clemens\|avg=84.47}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|1}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 14 \|\| {{PDCFlag\|Michael van Gerwen\|avg=95.74\|b=1}} \|\| {{dart score\|2\|0}} \|\| {{PDCFlag\|Josh Rock\|avg=73.44}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|0}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 15 \|\| {{PDCFlag\|Jonny Clayton\|avg=81.85}} \|\| {{dart score\|0\|2}} \|\| {{PDCFlag\|Ross Smith\|avg=87.68\|b=1}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|2\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 16 \|\| {{PDCFlag\|Luke Humphries\|avg=86.64\|b=1}} \|\| {{dart score\|2\|0}} \|\| {{PDCFlag\|Daryl Gurney\|avg=85.22}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|2}} \|\| {{n/a}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Wednesday, 4 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;
+\| 17 \|\| rowspan=4\|2 \|\| {{PDCFlag\|Andrew Gilding\|avg=80.20\|b=1}} \|\| {{dart score\|3\|2}} \|\| {{PDCFlag\|Gary Anderson\|avg=83.09}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|1}}
+\|\- style=text-align:center;
+\| 18 \|\| {{PDCFlag\|Stephen Bunting\|avg=91.64}} \|\| {{dart score\|2\|3}} \|\| {{PDCFlag\|Martin Schindler\|avg=87.06\|b=1}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|1\|3}}
+\|\- style=text-align:center;
+\| 19 \|\| {{PDCFlag\|Gerwyn Price\|avg=85.13\|b=1}} \|\| {{dart score\|3\|0}} \|\| {{PDCFlag\|Krzysztof Ratajski\|avg=80.78}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|2}} \|\| {{n/a}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 20 \|\| {{PDCFlag\|Michael Smith\|avg=90.57\|b=1}} \|\| {{dart score\|3\|0}} \|\| {{PDCFlag\|Brendan Dolan\|avg=76.83}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|0}} \|\| {{n/a}} \|\| {{n/a}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Thursday, 5 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;
+\| 21 \|\| rowspan=4\|2 \|\| {{PDCFlag\|Luke Humphries\|avg=84.85\|b=1}} \|\| {{dart score\|3\|0}} \|\| {{PDCFlag\|Luke Woodhouse\|avg=82.84}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|2}} \|\| {{n/a}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 22 \|\| {{PDCFlag\|Peter Wright\|avg=87.30\|b=1}} \|\| {{dart score\|3\|1}} \|\| {{PDCFlag\|Ryan Searle\|avg=87.13}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|0}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 23 \|\| {{PDCFlag\|Michael van Gerwen\|avg=87.02}} \|\| {{dart score\|2\|3}} \|\| {{PDCFlag\|Chris Dobey\|avg=91.87\|b=1}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|0\|3}}
+\|\- style=text-align:center;
+\| 24 \|\| {{PDCFlag\|Ross Smith\|avg=88.21}} \|\| {{dart score\|1\|3}} \|\| {{PDCFlag\|Joe Cullen\|avg=94.64\|b=1}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|2\|3}} \|\| {{n/a}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Friday, 6 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+\|\- style=text-align:center;
+\| 25 \|\| rowspan=4\|QF \|\| {{PDCFlag\|Gerwyn Price\|avg=90.73\|b=1}} \|\| {{dart score\|3\|0}} \|\| {{PDCFlag\|Martin Schindler\|avg=79.77}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|1}} \|\| {{n/a}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 26 \|\| {{PDCFlag\|Michael Smith\|avg=87.69\|b=1}} \|\| {{dart score\|3\|0}} \|\| {{PDCFlag\|Andrew Gilding\|avg=83.98}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|3\|2}} \|\| {{n/a}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 27 \|\| {{PDCFlag\|Peter Wright\|avg=90.92}} \|\| {{dart score\|2\|3}} \|\| {{PDCFlag\|Luke Humphries\|avg=92.32\|b=1}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|2\|3}}
+\|\- style=text-align:center;
+\| 28 \|\| {{PDCFlag\|Chris Dobey\|avg=82.98}} \|\| {{dart score\|2\|3}} \|\| {{PDCFlag\|Joe Cullen\|avg=86.81\|b=1}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|3\|1}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|1\|3}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Saturday, 7 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+! width="3%" \| Set 6
+! width="3%" \| Set 7
+\|\- style=text-align:center;
+\| 29 \|\| rowspan=2\|SF \|\| {{PDCFlag\|Michael Smith\|avg=83.94}} \|\| {{dart score\|2\|4}} \|\| {{PDCFlag\|Gerwyn Price\|avg=85.08\|b=1}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|0\|3}} \|\| {{n/a}}
+\|\- style=text-align:center;
+\| 30 \|\| {{PDCFlag\|Joe Cullen\|avg=80.06}} \|\| {{dart score\|0\|4}} \|\| {{PDCFlag\|Luke Humphries\|avg=85.96\|b=1}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|2\|3}} \|\| {{n/a}} \|\| {{n/a}} \|\| {{n/a}}
+\|}{{hidden end}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Sunday, 8 October}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| Set 1
+! width="3%" \| Set 2
+! width="3%" \| Set 3
+! width="3%" \| Set 4
+! width="3%" \| Set 5
+! width="3%" \| Set 6
+! width="3%" \| Set 7
+! width="3%" \| Set 8
+! width="3%" \| Set 9
+\|\- style=text-align:center;
+\| 31 \|\| F \|\| {{PDCFlag\|Gerwyn Price\|avg=91.00}} \|\| {{dart score\|2\|5}} \|\| {{PDCFlag\|Luke Humphries\|avg=93.30\|b=1}} \|\| {{dart score\|3\|0}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|1\|3}} \|\| {{dart score\|0\|3}} \|\| {{dart score\|3\|2}} \|\| {{dart score\|2\|3}} \|\| {{dart score\|2\|3}} \|\| {{n/a}} \|\| {{n/a}}
+\|}{{hidden end}}
+
+==Final==
+{\| class="wikitable" style="font-size: 90%; margin: 1em auto 1em auto;"
+\|-
+\| colspan="3" align="center" bgcolor="#ffd700" \| Best of 9 sets
+
+ Referee: \[\[Huw Ware\]\]
+
+\[\[Leicester Arena\|Morningside Arena\]\], \[\[Leicester\]\], \[\[England\]\], 8 October 2023
+\|-
+\| width="230" align="right" \| {{PDCFlagR\|Gerwyn Price}} (4)
+\| width="100" align="center" \| 2–'''5'''
+\| width="230" \| '''{{PDCFlag\|Luke Humphries}}''' (6)
+\|-
+\| colspan="3" align="center" style="font-size: 100%" \| '''3'''–0, 1–'''3''', 1–'''3''', 0–'''3''', '''3'''–2, 2–'''3''', 2–'''3'''
+\|-
+\| align="right" \|91.00
+\| align="center" \| Average (3 darts)
+\| 93.30
+\|-
+\| align="right" \| 49
+\| align="center" \| 100+ scores
+\| 45
+\|-
+\| align="right" \| 13
+\| align="center" \| 140+ scores
+\| 17
+\|-
+\| align="right" \| 3
+\| align="center" \| 180 scores
+\| 8
+\|-
+\| align="right" \| 117
+\| align="center" \| Highest checkout
+\| 170
+\|-
+\| align="right" \| 1
+\| align="center" \| Checkouts 100+
+\| 3
+\|-
+\| align="right" \| 12/23 (52.2%)
+\| align="center" \| Checkout summary
+\| 17/42 (40.5%)
+\|-
+\| align="right" \| 29/58 (50%)
+\| align="center" \| Double in summary
+\| 29/57 (50.8%)
+\|}
+
+==Draw==
+The draw was made on 25 September.{{cite web\|last=Gorton \|first=Josh \|url=https://www.pdc.tv/news/2023/09/25/2023-boylesports-world-grand-prix-draw-van-gerwen-face-rock \|archive-url=https://web.archive.org/web/20230925231614/https://www.pdc.tv/news/2023/09/25/2023-boylesports-world-grand-prix-draw-van-gerwen-face-rock \|url-status=dead \|archive-date=September 25, 2023 \|title=2023 BoyleSports World Grand Prix draw\|date=25 September 2023\|work=\[\[Professional Darts Corporation\]\]\|accessdate=25 September 2023}}
+{{32TeamBracket
+\| RD1 = {{nowrap\|1='''First round'''
+
+ ''(best of 3 sets)''
+
+ 2–3 October}}
+\| RD2 = {{nowrap\|1='''Second round'''
+
+ ''(best of 5 sets)''
+
+ 4–5 October}}
+\| RD3 = {{nowrap\|1='''Quarter-finals'''
+
+ ''(best of 5 sets)''
+
+ 6 October}}
+\| RD4 = {{nowrap\|1='''Semi-finals'''
+
+ ''(best of 7 sets)''
+
+ 7 October}}
+\| RD5 = {{nowrap\|1='''Final'''
+
+ ''(best of 9 sets)''
+
+ 8 October}}
+\| score-width=20
+\| team-width=220
+\| boldwinner=high
+
+\| RD1-seed01 = 1
+\| RD1-team01 = {{PDCFlag\|Michael Smith\|avg=96.14}}
+\| RD1-score01= 2
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Callan Rydz\|avg=82.74}}
+\| RD1-score02= 0
+\| RD1-seed03 =
+\| RD1-team03 = {{PDCFlag\|Dirk van Duijvenbode\|avg=84.93}}
+\| RD1-score03= 1
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Brendan Dolan\|avg=84.60}}
+\| RD1-score04= 2
+\| RD1-seed05 = 8
+\| RD1-team05 = {{PDCFlag\|Rob Cross\|avg=74.25}}
+\| RD1-score05= 1
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Andrew Gilding\|avg=74.93}}
+\| RD1-score06= 2
+\| RD1-seed07 =
+\| RD1-team07 = {{PDCFlag\|Jose de Sousa\|avg=95.17}}
+\| RD1-score07= 1
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|Gary Anderson\|avg=95.41}}
+\| RD1-score08= 2
+\| RD1-seed09 = 4
+\| RD1-team09 = {{PDCFlag\|Gerwyn Price\|avg=88.23}}
+\| RD1-score09= 2
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Danny Noppert\|avg=89.21}}
+\| RD1-score10= 0
+\| RD1-seed11 =
+\| RD1-team11 = {{PDCFlag\|Krzysztof Ratajski\|avg=80.78}}
+\| RD1-score11= 2
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|James Wade\|avg=83.70}}
+\| RD1-score12= 1
+\| RD1-seed13 = 5
+\| RD1-team13 = {{PDCFlag\|Nathan Aspinall\|avg=81.01}}
+\| RD1-score13= 1
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Stephen Bunting\|avg=84.35}}
+\| RD1-score14= 2
+\| RD1-seed15 =
+\| RD1-team15 = {{PDCFlag\|Martin Schindler\|avg=83.22}}
+\| RD1-score15= 2
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Raymond van Barneveld\|avg=76.69}}
+\| RD1-score16= 1
+\| RD1-seed17 = 2
+\| RD1-team17 = {{PDCFlag\|Michael van Gerwen\|avg=95.74}}
+\| RD1-score17= 2
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Josh Rock\|avg=73.44}}
+\| RD1-score18= 0
+\| RD1-seed19 =
+\| RD1-team19 = {{PDCFlag\|Dimitri Van den Bergh\|avg=84.78}}
+\| RD1-score19= 0
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Chris Dobey\|avg=91.13}}
+\| RD1-score20= 2
+\| RD1-seed21 = 7
+\| RD1-team21 = {{PDCFlag\|Jonny Clayton\|avg=81.85}}
+\| RD1-score21= 0
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Ross Smith\|avg=87.68}}
+\| RD1-score22= 2
+\| RD1-seed23 =
+\| RD1-team23 = {{PDCFlag\|Joe Cullen\|avg=92.07}}
+\| RD1-score23= 2
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Mike De Decker\|avg=80.81}}
+\| RD1-score24= 0
+\| RD1-seed25 = 3
+\| RD1-team25 = {{PDCFlag\|Peter Wright\|avg=89.49}}
+\| RD1-score25= 2
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Gabriel Clemens\|avg=84.47}}
+\| RD1-score26= 0
+\| RD1-seed27 =
+\| RD1-team27 = {{PDCFlag\|Damon Heta\|avg=86.46}}
+\| RD1-score27= 1
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Ryan Searle\|avg=86.94}}
+\| RD1-score28= 2
+\| RD1-seed29 = 6
+\| RD1-team29 = {{PDCFlag\|Luke Humphries\|avg=86.64}}
+\| RD1-score29= 2
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Daryl Gurney\|avg=85.22}}
+\| RD1-score30= 0
+\| RD1-seed31 =
+\| RD1-team31 = {{PDCFlag\|Dave Chisnall\|avg=94.62}}
+\| RD1-score31= 0
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Luke Woodhouse\|avg=95.96}}
+\| RD1-score32= 2
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Michael Smith\|avg=90.57}}
+\| RD2-score01= 3
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Brendan Dolan\|avg=76.83}}
+\| RD2-score02= 0
+\| RD2-seed03 =
+\| RD2-team03 = {{PDCFlag\|Andrew Gilding\|avg=80.20}}
+\| RD2-score03= 3
+\| RD2-seed04 =
+\| RD2-team04 = {{PDCFlag\|Gary Anderson\|avg=83.09}}
+\| RD2-score04= 2
+\| RD2-seed05 = 4
+\| RD2-team05 = {{PDCFlag\|Gerwyn Price\|avg=85.13}}
+\| RD2-score05= 3
+\| RD2-seed06 =
+\| RD2-team06 = {{PDCFlag\|Krzysztof Ratajski\|avg=80.78}}
+\| RD2-score06= 0
+\| RD2-seed07 =
+\| RD2-team07 = {{PDCFlag\|Stephen Bunting\|avg=92.06}}
+\| RD2-score07= 2
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Martin Schindler\|avg=88.21}}
+\| RD2-score08= 3
+\| RD2-seed09 = 2
+\| RD2-team09 = {{PDCFlag\|Michael van Gerwen\|avg=87.02}}
+\| RD2-score09= 2
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Chris Dobey\|avg=91.87}}
+\| RD2-score10= 3
+\| RD2-seed11 =
+\| RD2-team11 = {{PDCFlag\|Ross Smith\|avg=88.21}}
+\| RD2-score11= 1
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|Joe Cullen\|avg=94.64}}
+\| RD2-score12= 3
+\| RD2-seed13 = 3
+\| RD2-team13 = {{PDCFlag\|Peter Wright\|avg=87.30}}
+\| RD2-score13= 3
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Ryan Searle\|avg=87.13}}
+\| RD2-score14= 1
+\| RD2-seed15 = 6
+\| RD2-team15 = {{PDCFlag\|Luke Humphries\|avg=84.85}}
+\| RD2-score15= 3
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Luke Woodhouse\|avg=82.84}}
+\| RD2-score16= 0
+
+\| RD3-seed01 = 1
+\| RD3-team01 = {{PDCFlag\|Michael Smith\|avg=87.69}}
+\| RD3-score01= 3
+\| RD3-seed02 =
+\| RD3-team02 = {{PDCFlag\|Andrew Gilding\|avg=83.98}}
+\| RD3-score02= 0
+\| RD3-seed03 = 4
+\| RD3-team03 = {{PDCFlag\|Gerwyn Price\|avg=90.73}}
+\| RD3-score03= 3
+\| RD3-seed04 =
+\| RD3-team04 = {{PDCFlag\|Martin Schindler\|avg=79.77}}
+\| RD3-score04= 0
+\| RD3-seed05 =
+\| RD3-team05 = {{PDCFlag\|Chris Dobey\|avg=82.98}}
+\| RD3-score05= 2
+\| RD3-seed06 =
+\| RD3-team06 = {{PDCFlag\|Joe Cullen\|avg=86.81}}
+\| RD3-score06= 3
+\| RD3-seed07 = 3
+\| RD3-team07 = {{PDCFlag\|Peter Wright\|avg=90.92}}
+\| RD3-score07= 2
+\| RD3-seed08 = 6
+\| RD3-team08 = {{PDCFlag\|Luke Humphries\|avg=92.32}}
+\| RD3-score08= 3
+
+\| RD4-seed01 = 1
+\| RD4-team01 = {{PDCFlag\|Michael Smith\|avg=83.94}}
+\| RD4-score01= 2
+\| RD4-seed02 = 4
+\| RD4-team02 = {{PDCFlag\|Gerwyn Price\|avg=85.08}}
+\| RD4-score02= 4
+\| RD4-seed03 =
+\| RD4-team03 = {{PDCFlag\|Joe Cullen\|avg=80.06}}
+\| RD4-score03= 0
+\| RD4-seed04 = 6
+\| RD4-team04 = {{PDCFlag\|Luke Humphries\|avg=85.96}}
+\| RD4-score04= 4
+
+\| RD5-seed01 = 4
+\| RD5-team01 = {{PDCFlag\|Gerwyn Price\|avg=91.00}}
+\| RD5-score01= 2
+\| RD5-seed02 = 6
+\| RD5-team02 = {{PDCFlag\|Luke Humphries\|avg=93.30}}
+\| RD5-score02= 5
+}}
+
+==References==
+{{Reflist}}
+
+==External links==
+\*\[https://www.pdc.tv/tournament/boylesports-world-grand-prix-2 Tournament website\]
+
+{{World Grand Prix Darts}}
+{{2023 in PDC darts}}
+
+\[\[Category:World Grand Prix (darts)\]\]
+\[\[Category:2020s in Leicester\]\]
+\[\[Category:Sport in Leicester\]\]
+\[\[Category:2023 in darts\|World Grand Prix\]\]
+\[\[Category:2023 in English sport\|World Grand Prix (darts)\]\]
+\[\[Category:October 2023 sports events in the United Kingdom\|World Grand Prix\]\]

@@ -1,0 +1,531 @@
+{{infobox individual darts tournament
+\|tournament\_name = 2024 NEO.bet Baltic Sea Darts Open
+\|image =
+\|dates = 10–12 May 2024
+\|venue = \[\[Wunderino Arena\]\]
+\|location = \[\[Kiel\]\], Germany
+\|country =
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = Legs
+\|prize\_fund = £175,000
+\|winners\_share = £30,000
+\|nine\_dart = \[\[Luke Humphries\]\]
+\|high\_checkout = {{ubl\|'''170'''\|\[\[Ryan Joyce\]\]\|\[\[Mike De Decker\]\]\|\[\[Madars Razma\]\]}}
+\|winner = {{PDCFlag\|Rob Cross\|b=1}}
+\|prev = \[\[2024 Austrian Darts Open\|Event 5\]\]
+\|next = \[\[2024 Dutch Darts Championship\|Event 7\]\]
+}}
+The '''2024 Baltic Sea Darts Open''' known as the '''2024 NEO.bet Baltic Sea Darts Open''' for sponshorship reasons, was the sixth of thirteen \[\[PDC European Tour\]\] events on the \[\[2024 PDC Pro Tour\]\]. The tournament took place at the \[\[Wunderino Arena\]\], \[\[Kiel\]\], \[\[Germany\]\] from 10 to 12 May 2024. It featured a field of 48 players and £175,000 in prize money, with £30,000 going to the winner.
+
+\[\[Dave Chisnall\]\] was the defending champion after defeating \[\[Luke Humphries\]\] 8–5 in \[\[2023 Baltic Sea Darts Open\|the 2023 final\]\].{{cite web \|url=https://www.pdc.tv/tournament/interwetten-baltic-sea-darts-open-et1 \|title=Interwetten Baltic Sea Darts Open (ET1) \|publisher=\[\[Professional Darts Corporation\|PDC\]\]}} Chisnall lost 6–5 to \[\[Madars Razma\]\] in the second round.
+
+\[\[Rob Cross (darts player)\|Rob Cross\]\] won his second European Tour title, beating \[\[Luke Humphries\]\] 8–6 in the final.{{cite web \|url=https://www.pdc.tv/news/2024/may/12/cross-denies-nine-dart-humphries-win-neobet-baltic-sea-darts-open \|title=Cross denies nine-dart Humphries to win NEO.bet Baltic Sea Darts Open \|publisher=\[\[Professional Darts Corporation\|PDC\]\]}}
+
+In the final, Humphries hit his second nine-darter on the European Tour. It came in the eighth leg.{{cite web \|url=https://www.pdc.tv/news/2024/may/12/cross-denies-nine-dart-humphries-win-neobet-baltic-sea-darts-open \|title=Cross denies nine-dart Humphries to win NEO.bet Baltic Sea Darts Open \|publisher=\[\[Professional Darts Corporation\|PDC\]\]}}
+
+==Prize money==
+The prize fund remained at £175,000, with £30,000 to the winner:{{cite web \|last=Phillips \|first=Josh \|date=15 February 2023 \|title=Cazoo UK Open & European Tour prize fund increases announced \|url=https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|archive-url=https://web.archive.org/web/20230215182906/https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|url-status=dead \|archive-date=February 15, 2023 \|website=PDC}}
+
+{\| class="wikitable"
+! colspan="2" \|Stage (num. of players)
+!Prize money
+\|-
+\|'''Winner'''
+\| align="center" \|(1)
+\| align="center" \|£30,000
+\|-
+\|'''Runner-up'''
+\| align="center" \|(1)
+\| align="center" \|£12,000
+\|-
+\|'''Semi-finalists'''
+\| align="center" \|(2)
+\| align="center" \|£8,500
+\|-
+\|'''Quarter-finalists'''
+\| align="center" \|(4)
+\| align="center" \|£6,000
+\|-
+\|'''Third round losers'''
+\| align="center" \|(8)
+\| align="center" \|£4,000
+\|-
+\|'''Second round losers'''
+\| align="center" \|(16)
+\| align="center" \|£2,500\*
+\|-
+\|'''First round losers'''
+\| align="center" \|(16)
+\| align="center" \|£1,250\*
+\|-
+! colspan="3" \|
+\|-
+\|'''Total'''
+\| colspan="2" align="center" \|£175,000
+\|}
+
+\\* Pre-qualified players from the Orders of Merit who lose in their first match of the event shall not be credited with prize money on any Order of Merit. A player who qualifies as a qualifier, but later becomes a seed due to the withdrawal of one or more other players shall be credited with their prize money on all Orders of Merit regardless of how far they progress in the event.{{cite web \|url=https://www.pdc.tv/pdc-order-merit-rules \|title=PDC Order of Merit Rules \| PDC }}{{cite web \|last=Allen \|first=Dave \|date=22 February 2024 \|title=European Tour Prize Money Rule Statement \|url=https://www.pdc.tv/news/2024/02/22/european-tour-prize-money-rule-statement \|website=PDC}}{{dead link\|date=February 2026\|bot=medic}}{{cbignore\|bot=medic}}
+
+==Qualification and format==
+A massive overhaul in the qualification for the 2024 European Tour events was announced on 7 January.{{Cite web \|last=Allen \|first=Dave \|date=7 January 2024 \|title=New qualifying format for European Tour confirmed for 2024 \|url=https://www.pdc.tv/news/2024/01/07/new-qualifying-format-european-tour-confirmed-2024 \|archive-url=https://web.archive.org/web/20240108200923/https://www.pdc.tv/news/2024/01/07/new-qualifying-format-european-tour-confirmed-2024 \|url-status=dead \|archive-date=January 8, 2024 \|publisher=\[\[Professional Darts Corporation\|PDC\]\]}}
+
+For the first time, both the \[\[PDC Order of Merit\]\] and the \[\[PDC Pro Tour Order of Merit\]\] rankings were used to determine 32 of the 48 entrants for the event.
+
+The top 16 on the PDC Order of Merit qualified, along with the highest 16 ranked players on the PDC ProTour Order of Merit (after the PDC Order of Merit players were removed). From those 32 players, the 16 highest ranked players on the PDC ProTour Order of Merit were seeded for the event.
+
+The seedings were confirmed on 4 April.{{Cite web \|last=Gorton \|first=Josh \|date=4 April 2024 \|title=ET5-6 Seeds & Tour Card Holder qualifier entries confirmed \|url=https://www.pdc.tv/news/2024/april/04/et5-6-seeds-tour-card-holder-qualifier-entries-confirmed \|publisher=\[\[Professional Darts Corporation\|PDC\]\]}}
+
+The remaining 16 places went to players from four qualifying events – 10 from the Tour Card Holder Qualifier (held on 10 April),{{cite web \|title=Razma, Edhouse & Nijman complete ET5-6 qualification double \|url=https://dartsworld.com/2024/04/trio-secure-double-euro-qualification/ \|website=Darts World \|access-date=12 January 2025}}{{cite web \|last=Gorton \|first=Josh \|date=10 April 2024 \|title=Razma, Edhouse & Nijman complete ET5-6 qualification double \|url=https://www.pdc.tv/news/2024/april/10/razma-edhouse-nijman-complete-et5-6-qualification-double \|website=Professional Darts Corporation \|access-date=12 January 2025}} four from the Host Nation Qualifier (held on 18 February), one from the Nordic & Baltic Associate Nation Qualifier (held on the 5 April) and one from the East European Associate Member Qualifier (held on the 6 April).
+
+\[\[Gerwyn Price\]\] and \[\[Gary Anderson (darts player)\|Gary Anderson\]\] withdrew and were replaced by \[\[Luke Woodhouse\]\] and \[\[Jermaine Wattimena\]\]. \[\[Krzysztof Ratajski\]\] and \[\[Joe Cullen (darts player)\|Joe Cullen\]\] moved up to become the 15th and 16th seeds respectively.{{cite web\|last=Gorton\|first=Josh\|date=9 May 2024\|title=2024 NEO.bet Baltic Sea Darts Open draw & schedule confirmed\|url=https://www.pdc.tv/news/2024/may/09/2024-neobet-baltic-sea-darts-open-draw-schedule-confirmed\|website=PDC\|access-date=9 May 2024}}
+
+The following players took part in the tournament:
+
+{{col-begin}}
+{{col-break}}
+:'''Seeded Players'''
+\# {{PDCFlag\|Dave Chisnall}} ''(second round)''
+\# {{PDCFlag\|Damon Heta}} ''(third round)''
+\# {{PDCFlag\|Luke Humphries}} ''(runner-up)''
+\# {{PDCFlag\|Rob Cross\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Jonny Clayton}} ''(second round)''
+\# {{PDCFlag\|Michael van Gerwen}} ''(quarter-finals)''
+\# {{PDCFlag\|Josh Rock}} ''(second round)''
+\# {{PDCFlag\|Dirk van Duijvenbode}} ''(second round)''
+\# {{PDCFlag\|Ryan Searle}} ''(quarter-finals)''
+\# {{PDCFlag\|Danny Noppert}} ''(semi-finals)''
+\# {{PDCFlag\|Peter Wright}} ''(second round)''
+\# {{PDCFlag\|Ricardo Pietreczko}} ''(third round)''
+\# {{PDCFlag\|Stephen Bunting}} ''(third round)''
+\# {{PDCFlag\|Ross Smith}} ''(third round)''
+\# {{PDCFlag\|Krzysztof Ratajski}} ''(second round)''
+\# {{PDCFlag\|Joe Cullen}} ''(third round)''
+{{col-break}}
+:'''Order of Merit Qualifiers'''
+:\\* {{PDCFlag\|Nathan Aspinall}} ''(first round)''
+:\\* {{PDCFlag\|Dimitri Van den Bergh}} ''(first round)''
+:\\* {{PDCFlag\|Chris Dobey}} ''(first round)''
+:\\* {{PDCFlag\|Daryl Gurney}} ''(third round)''
+:\\* {{PDCFlag\|Andrew Gilding}} ''(third round)''
+:\\* {{PDCFlag\|Raymond van Barneveld}} ''(second round)''
+:\\* {{PDCFlag\|Gian van Veen}} ''(second round)''
+:\\* {{PDCFlag\|Martin Schindler}} ''(first round)''
+:\\* {{PDCFlag\|Ryan Joyce}} ''(first round)''
+:\\* {{PDCFlag\|Jose de Sousa}} ''(first round)''
+:\\* {{PDCFlag\|James Wade}} ''(second round)''
+:\\* {{PDCFlag\|Brendan Dolan}} ''(first round)''
+:\\* {{PDCFlag\|Luke Littler}} ''(first round)''
+:\\* {{PDCFlag\|Gabriel Clemens}} ''(first round)''
+{{col-break}}
+:'''Tour Card Qualifier'''
+:\\* {{PDCFlag\|Matthew Dennant}} ''(first round)''
+:\\* {{PDCFlag\|Mike de Decker}} ''(quarter-finals)''
+:\\* {{PDCFlag\|Madars Razma}} ''(semi-finals)''
+:\\* {{PDCFlag\|Wessel Nijman}} ''(second round)''
+:\\* {{PDCFlag\|Ritchie Edhouse}} ''(quarter-finals)''
+:\\* {{PDCFlag\|Maik Kuivenhoven}} ''(second round)''
+:\\* {{PDCFlag\|Niels Zonneveld}} ''(first round)''
+:\\* {{PDCFlag\|Thibault Tricole}} ''(first round)''
+:\\* {{PDCFlag\|Andy Baetens}} ''(second round)''
+:\\* {{PDCFlag\|Haupai Puha}} ''(first round)''
+
+:'''Host Nation Qualifier'''
+:\\* {{PDCFlag\|Moritz Hilger}} ''(second round)''
+:\\* {{PDCFlag\|Franz Roetzsch}} ''(third round)''
+:\\* {{PDCFlag\|Kevin Troppmann}} ''(first round)''
+:\\* {{PDCFlag\|Christopher Toonders}} ''(first round)''
+
+:'''Nordic & Baltic Qualifier'''
+:\\* {{PDCFlag\|Daniel Larsson}} ''(first round)''
+
+:'''East European Qualifier'''
+:\\* {{PDCFlag\|Sebastian Bialecki}} ''(second round)''
+
+:'''Reserve List'''
+:\\* {{PDCFlag\|Luke Woodhouse}} ''(second round)''
+:\\* {{PDCFlag\|Jermaine Wattimena}} ''(second round)''
+{{col-end}}
+
+==Draw==
+{{48TeamBracket
+\| RD1-shift = -1
+\| RD1='''First round'''
+
+''(best of 11 legs)''
+
+10 May{{cite web \|date=10 May 2024 \|title=Luke Littler dumped out of Baltic Sea Open in shock defeat to Wessel Nijman \|url=https://www.skysports.com/darts/news/12040/13132903/luke-littler-dumped-out-of-baltic-sea-open-in-shock-defeat-to-wessel-nijman \|website=\[\[Sky Sports\]\] \|access-date=8 February 2025}}
+\| RD2='''Second round'''
+
+''(best of 11 legs)''
+
+11 May
+\| RD3='''Third round'''
+
+''(best of 11 legs)''
+
+12 May
+\| RD4='''Quarter-finals'''
+
+''(best of 11 legs)''
+
+12 May
+\| RD5='''Semi-finals'''
+
+''(best of 13 legs)''
+
+12 May
+\| RD6='''Final'''
+
+''(best of 15 legs)''
+
+12 May
+\| team-width=220
+\| boldwinner=high
+
+\| RD1-seed01 =
+\| RD1-team01 = {{PDCFlag\|Madars Razma\|avg=86.49}}
+\| RD1-score01= 6
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Chris Dobey\|avg=91.04}}
+\| RD1-score02= 5
+
+\| RD1-seed03 =
+\| RD1-team03 = {{PDCFlag\|James Wade\|avg=99.92}}
+\| RD1-score03= 6
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Niels Zonneveld\|avg=93.54}}
+\| RD1-score04= 2
+
+\| RD1-seed05 =
+\| RD1-team05 = {{PDCFlag\|Daryl Gurney\|avg=88.30}}
+\| RD1-score05= 6
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Dimitri Van den Bergh\|avg=87.77}}
+\| RD1-score06= 3
+
+\| RD1-seed07 =
+\| RD1-team07 = {{PDCFlag\|Brendan Dolan\|avg=86.41}}
+\| RD1-score07= 1
+\| RD1-seed08 = Alt
+\| RD1-team08 = {{PDCFlag\|Jermaine Wattimena\|avg=101.06}}
+\| RD1-score08= 6
+
+\| RD1-seed09 =
+\| RD1-team09 = {{PDCFlag\|Maik Kuivenhoven\|avg=92.02\|b=1}}
+\| RD1-score09= 6
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Christopher Toonders\|avg=82.75}}
+\| RD1-score10= 0
+
+\| RD1-seed11 =
+\| RD1-team11 = {{PDCFlag\|Andy Baetens\|avg=95.33}}
+\| RD1-score11= 6
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|Gabriel Clemens\|avg=94.06}}
+\| RD1-score12= 5
+
+\| RD1-seed13 =
+\| RD1-team13 = {{PDCFlag\|Ritchie Edhouse\|avg=106.46}}
+\| RD1-score13= 6
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Nathan Aspinall\|avg=99.31}}
+\| RD1-score14= 2
+
+\| RD1-seed15 =
+\| RD1-team15 = {{PDCFlag\|Moritz Hilger\|avg=79.51\|b=1}}
+\| RD1-score15= 6
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Matthew Dennant\|avg=79.46}}
+\| RD1-score16= 2
+
+\| RD1-seed17 =
+\| RD1-team17 = {{PDCFlag\|Kevin Troppmann\|avg=94.99}}
+\| RD1-score17= 4
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Gian van Veen\|avg=95.10\|b=1}}
+\| RD1-score18= 6
+
+\| RD1-seed19 =
+\| RD1-team19 = {{PDCFlag\|Martin Schindler\|avg=95.09}}
+\| RD1-score19= 3
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Mike De Decker\|avg=96.44}}
+\| RD1-score20= 6
+
+\| RD1-seed21 =
+\| RD1-team21 = {{PDCFlag\|Haupai Puha\|avg=82.04}}
+\| RD1-score21= 4
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Franz Roetzsch\|avg=85.93\|b=1}}
+\| RD1-score22= 6
+
+\| RD1-seed23 =
+\| RD1-team23 = {{PDCFlag\|Raymond van Barneveld\|avg=99.33\|b=1}}
+\| RD1-score23= 6
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Daniel Larsson\|avg=95.18}}
+\| RD1-score24= 1
+
+\| RD1-seed25 =
+\| RD1-team25 = {{PDCFlag\|Sebastian Bialecki\|avg=88.06\|b=1}}
+\| RD1-score25= 6
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Jose de Sousa\|avg=84.92}}
+\| RD1-score26= 5
+
+\| RD1-seed27 = Alt
+\| RD1-team27 = {{PDCFlag\|Luke Woodhouse\|avg=97.16\|b=1}}
+\| RD1-score27= 6
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Ryan Joyce\|avg=96.66}}
+\| RD1-score28= 5
+
+\| RD1-seed29 =
+\| RD1-team29 = {{PDCFlag\|Luke Littler\|avg=83.98}}
+\| RD1-score29= 3
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Wessel Nijman\|avg=92.44}}
+\| RD1-score30= 6
+
+\| RD1-seed31 =
+\| RD1-team31 = {{PDCFlag\|Thibault Tricole\|avg=82.92}}
+\| RD1-score31= 1
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Andrew Gilding\|avg=84.24\|b=1}}
+\| RD1-score32= 6
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Dave Chisnall\|avg=97.50}}
+\| RD2-score01= 5
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Madars Razma\|avg=96.61}}
+\| RD2-score02= 6
+
+\| RD2-seed03 = 16
+\| RD2-team03 = {{PDCFlag\|Joe Cullen\|avg=96.83\|b=1}}
+\| RD2-score03= 6
+\| RD2-seed04 =
+\| RD2-team04 = {{PDCFlag\|James Wade\|avg=91.93}}
+\| RD2-score04= 3
+
+\| RD2-seed05 = 8
+\| RD2-team05 = {{PDCFlag\|Dirk van Duijvenbode\|avg=92.98}}
+\| RD2-score05= 3
+\| RD2-seed06 =
+\| RD2-team06 = {{PDCFlag\|Daryl Gurney\|avg=91.42\|b=1}}
+\| RD2-score06= 6
+
+\| RD2-seed07 = 9
+\| RD2-team07 = {{PDCFlag\|Ryan Searle\|avg=96.92}}
+\| RD2-score07= 6
+\| RD2-seed08 = Alt
+\| RD2-team08 = {{PDCFlag\|Jermaine Wattimena\|avg=99.19}}
+\| RD2-score08= 5
+
+\| RD2-seed09 = 4
+\| RD2-team09 = {{PDCFlag\|Rob Cross\|avg=102.59\|b=1}}
+\| RD2-score09= 6
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Maik Kuivenhoven\|avg=94.45}}
+\| RD2-score10= 2
+
+\| RD2-seed11 = 13
+\| RD2-team11 = {{PDCFlag\|Stephen Bunting\|avg=94.49}}
+\| RD2-score11= 6
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|Andy Baetens\|avg=93.69}}
+\| RD2-score12= 3
+
+\| RD2-seed13 = 5
+\| RD2-team13 = {{PDCFlag\|Jonny Clayton\|avg=96.36}}
+\| RD2-score13= 5
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Ritchie Edhouse\|avg=93.13}}
+\| RD2-score14= 6
+
+\| RD2-seed15 = 12
+\| RD2-team15 = {{PDCFlag\|Ricardo Pietreczko\|avg=89.29}}
+\| RD2-score15= 6
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Moritz Hilger\|avg=76.55}}
+\| RD2-score16= 0
+
+\| RD2-seed17 = 2
+\| RD2-team17 = {{PDCFlag\|Damon Heta\|avg=104.54\|b=1}}
+\| RD2-score17= 6
+\| RD2-seed18 =
+\| RD2-team18 = {{PDCFlag\|Gian van Veen\|avg=100.01}}
+\| RD2-score18= 4
+
+\| RD2-seed19 = 15
+\| RD2-team19 = {{PDCFlag\|Krzysztof Ratajski\|avg=92.30}}
+\| RD2-score19= 5
+\| RD2-seed20 =
+\| RD2-team20 = {{PDCFlag\|Mike De Decker\|avg=93.32}}
+\| RD2-score20= 6
+
+\| RD2-seed21 = 7
+\| RD2-team21 = {{PDCFlag\|Josh Rock\|avg=91.84}}
+\| RD2-score21= 3
+\| RD2-seed22 =
+\| RD2-team22 = {{PDCFlag\|Franz Roetzsch\|avg=91.36\|b=1}}
+\| RD2-score22= 6
+
+\| RD2-seed23 = 10
+\| RD2-team23 = {{PDCFlag\|Danny Noppert\|avg=100.34}}
+\| RD2-score23= 6
+\| RD2-seed24 =
+\| RD2-team24 = {{PDCFlag\|Raymond van Barneveld\|avg=100.05}}
+\| RD2-score24= 5
+
+\| RD2-seed25 = 3
+\| RD2-team25 = {{PDCFlag\|Luke Humphries\|avg=103.65}}
+\| RD2-score25= 6
+\| RD2-seed26 =
+\| RD2-team26 = {{PDCFlag\|Sebastian Bialecki\|avg=89.11}}
+\| RD2-score26= 1
+
+\| RD2-seed27 = 14
+\| RD2-team27 = {{PDCFlag\|Ross Smith\|avg=99.60}}
+\| RD2-score27= 6
+\| RD2-seed28 = Alt
+\| RD2-team28 = {{PDCFlag\|Luke Woodhouse\|avg=97.62}}
+\| RD2-score28= 4
+
+\| RD2-seed29 = 6
+\| RD2-team29 = {{PDCFlag\|Michael van Gerwen\|avg=107.78}}
+\| RD2-score29= 6
+\| RD2-seed30 =
+\| RD2-team30 = {{PDCFlag\|Wessel Nijman\|avg=92.83}}
+\| RD2-score30= 2
+
+\| RD2-seed31 = 11
+\| RD2-team31 = {{PDCFlag\|Peter Wright\|avg=85.50}}
+\| RD2-score31= 2
+\| RD2-seed32 =
+\| RD2-team32 = {{PDCFlag\|Andrew Gilding\|avg=94.37}}
+\| RD2-score32= 6
+
+\| RD3-seed01 =
+\| RD3-team01 = {{PDCFlag\|Madars Razma\|avg=93.32\|surname=1}}
+\| RD3-score01= 6
+\| RD3-seed02 = 16
+\| RD3-team02 = {{PDCFlag\|Joe Cullen\|avg=88.57\|surname=1}}
+\| RD3-score02= 5
+
+\| RD3-seed03 =
+\| RD3-team03 = {{PDCFlag\|Daryl Gurney\|avg=94.10\|surname=1}}
+\| RD3-score03= 5
+\| RD3-seed04 = 9
+\| RD3-team04 = {{PDCFlag\|Ryan Searle\|avg=96.88\|surname=1}}
+\| RD3-score04= 6
+
+\| RD3-seed05 = 4
+\| RD3-team05 = {{PDCFlag\|Rob Cross\|avg=103.21\|surname=1}}
+\| RD3-score05= 6
+\| RD3-seed06 = 13
+\| RD3-team06 = {{PDCFlag\|Stephen Bunting\|avg=100.91\|surname=1}}
+\| RD3-score06= 5
+
+\| RD3-seed07 =
+\| RD3-team07 = {{PDCFlag\|Ritchie Edhouse\|avg=94.92\|surname=1}}
+\| RD3-score07= 6
+\| RD3-seed08 = 12
+\| RD3-team08 = {{PDCFlag\|Ricardo Pietreczko\|avg=99.26\|surname=1}}
+\| RD3-score08= 3
+
+\| RD3-seed09 = 2
+\| RD3-team09 = {{PDCFlag\|Damon Heta\|avg=88.37\|surname=1}}
+\| RD3-score09= 2
+\| RD3-seed10 =
+\| RD3-team10 = {{PDCFlag\|Mike De Decker\|avg=97.70\|surname=1}}
+\| RD3-score10= 6
+
+\| RD3-seed11 =
+\| RD3-team11 = {{PDCFlag\|Franz Roetzsch\|avg=89.38\|surname=1}}
+\| RD3-score11= 2
+\| RD3-seed12 = 10
+\| RD3-team12 = {{PDCFlag\|Danny Noppert\|avg=96.64\|surname=1}}
+\| RD3-score12= 6
+
+\| RD3-seed13 = 3
+\| RD3-team13 = {{PDCFlag\|Luke Humphries\|avg=99.83\|surname=1}}
+\| RD3-score13= 6
+\| RD3-seed14 = 14
+\| RD3-team14 = {{PDCFlag\|Ross Smith\|avg=99.13\|surname=R.Smith}}
+\| RD3-score14= 4
+
+\| RD3-seed15 = 6
+\| RD3-team15 = {{PDCFlag\|Michael van Gerwen\|avg=89.45\|surname=van Gerwen\|b=1}}
+\| RD3-score15= 6
+\| RD3-seed16 =
+\| RD3-team16 = {{PDCFlag\|Andrew Gilding\|avg=93.27\|surname=1}}
+\| RD3-score16= 5
+
+\| RD4-seed01 =
+\| RD4-team01 = {{PDCFlag\|Madars Razma\|avg=95.30\|surname=1}}
+\| RD4-score01= 6
+\| RD4-seed02 = 9
+\| RD4-team02 = {{PDCFlag\|Ryan Searle\|avg=88.86\|surname=1}}
+\| RD4-score02= 3
+
+\| RD4-seed03 = 4
+\| RD4-team03 = {{PDCFlag\|Rob Cross\|avg=97.61\|surname=1}}
+\| RD4-score03= 6
+\| RD4-seed04 =
+\| RD4-team04 = {{PDCFlag\|Ritchie Edhouse\|avg=90.98\|surname=1}}
+\| RD4-score04= 5
+
+\| RD4-seed05 =
+\| RD4-team05 = {{PDCFlag\|Mike De Decker\|avg=91.38\|surname=1}}
+\| RD4-score05= 4
+\| RD4-seed06 = 10
+\| RD4-team06 = {{PDCFlag\|Danny Noppert\|avg=96.75\|surname=1}}
+\| RD4-score06= 6
+
+\| RD4-seed07 = 3
+\| RD4-team07 = {{PDCFlag\|Luke Humphries\|avg=101.34\|surname=1}}
+\| RD4-score07= 6
+\| RD4-seed08 = 6
+\| RD4-team08 = {{PDCFlag\|Michael van Gerwen\|avg=92.30\|surname=van Gerwen}}
+\| RD4-score08= 3
+
+\| RD5-seed01 =
+\| RD5-team01 = {{PDCFlag\|Madars Razma\|avg=92.45\|surname=1}}
+\| RD5-score01= 4
+\| RD5-seed02 = 4
+\| RD5-team02 = {{PDCFlag\|Rob Cross\|avg=99.00\|surname=1}}
+\| RD5-score02= 7
+
+\| RD5-seed03 = 10
+\| RD5-team03 = {{PDCFlag\|Danny Noppert\|avg=89.51\|surname=1}}
+\| RD5-score03= 4
+\| RD5-seed04 = 3
+\| RD5-team04 = {{PDCFlag\|Luke Humphries\|avg=92.93\|surname=1}}
+\| RD5-score04= 7
+
+\| RD6-seed01 = 4
+\| RD6-team01 = {{PDCFlag\|Rob Cross\|avg=105.56\|surname=1}}
+\| RD6-score01= 8
+\| RD6-seed02 = 3
+\| RD6-team02 = {{PDCFlag\|Luke Humphries\|avg=104.38\|surname=1}}
+\| RD6-score02= 6
+}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{2024 in PDC darts}}
+
+{{DEFAULTSORT:Baltic Sea Darts Open}}
+\[\[Category:2024 PDC Pro Tour\]\]
+\[\[Category:2024 PDC European Tour\]\]
+\[\[Category:International sports competitions hosted by Germany\]\]
+\[\[Category:May 2024 sports events in Germany\]\]
+\[\[Category:21st century in Schleswig-Holstein\]\]
+\[\[Category:Sports competitions in Schleswig-Holstein\]\]
+\[\[Category:Sport in Kiel\]\]
+\[\[Category:Darts in Germany\]\]

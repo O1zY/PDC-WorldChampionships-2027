@@ -1,0 +1,529 @@
+{{Short description\|2023 edition of Baltic Sea Darts Open}}
+{{Infobox individual darts tournament
+\|tournament\_name = 2023 Interwetten Baltic Sea Darts Open
+\|image = Logo\_for\_the\_Baltic\_Sea\_Darts\_Open\_2023.png
+\|dates = 24–26 February 2023
+\|venue = \[\[Wunderino Arena\]\]
+\|location = \[\[Kiel\]\], Germany
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+\|prize\_fund = £175,000
+\|winners\_share = £30,000
+\|nine\_dart =
+\|high\_checkout = '''170''' \[\[Keegan Brown\]\]
+\|winner = '''{{flagathlete\|\[\[Dave Chisnall\]\]\|ENG}}'''
+\|prev =
+\|next = \[\[2023 European Darts Open\|Event 2\]\]
+}}
+The '''2023 \[\[Interwetten\]\] Baltic Sea Darts Open''' was the first of thirteen \[\[PDC European Tour\]\] events on the \[\[2023 PDC Pro Tour\]\]. The tournament took place at the \[\[Wunderino Arena\]\], \[\[Kiel\]\], Germany from 24 to 26 February 2023. It featured a field of 48 players and £175,000 in prize money, with £30,000 going to the winner.{{cite web \|title=2023 European Tour campaign to begin this weekend \|url=https://www.pdc.tv/news/2023/02/22/2023-european-tour-campaign-begin-weekend \|archive-url=https://web.archive.org/web/20230222183615/https://www.pdc.tv/news/2023/02/22/2023-european-tour-campaign-begin-weekend \|url-status=dead \|archive-date=February 22, 2023 \|website=PDC}}{{cite web \|title=FIELD CONFIRMED FOR 2023 BALTIC SEA DARTS OPEN AS EUROPEAN TOUR RETURNS WITH HUMPHRIES AND VAN GERWEN TOP SEEDS \|url=https://dartsnews.com/pdc/field-confirmed-for-2023-baltic-sea-darts-open-as-european-tour-returns-with-humphries-and-van-gerwen-top-seeds \|website=DartsNews}}{{cite web \|title=Baltic Sea Darts Open 2023 \|url=https://www.live-darts.com/pdc-darts-news/european-tour/baltic-sea-darts-open-2023-schedule/ \|website=Live Darts}}{{cite web \|title=Baltic Sea Darts Open \|url=https://mastercaller.com/tournaments/baltic-sea-darts-open/2023 \|website=Mastercaller}}
+
+\[\[Dave Chisnall\]\] won his fourth European Tour title by defeating \[\[Luke Humphries\]\] 8–5 in the final.{{Cite news \|date=26 February 2023 \|title=Chisnall claims Interwetten Baltic Sea Darts Open title \|url=https://www.pdc.tv/news/2023/02/26/chisnall-claims-interwetten-baltic-sea-darts-open-title \|archive-url=https://web.archive.org/web/20230226221626/https://www.pdc.tv/news/2023/02/26/chisnall-claims-interwetten-baltic-sea-darts-open-title \|url-status=dead \|archive-date=February 26, 2023 \|publisher=\[\[Professional Darts Corporation\|PDC\]\] }}{{cite news \|url=https://www.skysports.com/darts/news/12288/12821128/dave-chisnall-wins-fourth-european-tour-title-with-victory-over-luke-humphries \|title=Dave Chisnall wins fourth European Tour title with victory over Luke Humphries \|website=Sky Sports\|date=26 February 2023}}{{cite news \|url=https://www.sthelensstar.co.uk/sport/23349339.st-helens-dave-chisnall-wins-baltic-sea-darts-open-kiel/ \|title=St Helens' Dave Chisnall wins Baltic Sea Darts Open in Kiel \|newspaper=St Helens Star \|date=27 February 2023 }}
+
+The event also saw 239 scores of 180 hit during the tournament, beating the previous European Tour record of 231.{{cite news \|author=Niklas Schomburg \|url=https://www.kn-online.de/sport/regional/baltic-sea-darts-open-spieler-und-veranstalter-schwaermen-von-kiel-QF2PNOTXI5G2REZA7F6DRMNYLI.html \|title=Baltic Sea Darts Open: Spieler und Veranstalter schwärmen von Kiel \|website=Kieler Nachrichten \|date=27 February 2023 \|language=de \|quote=von Freitag bis Sonntag warf die Weltelite insgesamt 239 Mal die 180, das Maximum. }}{{Cite tweet \|user=OfficialPDC \|author=PDC Darts\|number=1630212858540687360 \|title=180 RECORD SMASHED! \|date=27 February 2023}}
+
+==Prize money==
+The prize money was increased for the first time in 4 years for all European Tours:{{cite web \|last=Phillips \|first=Josh \|date=15 February 2023 \|title=Cazoo UK Open & European Tour prize fund increases announced \|url=https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|archive-url=https://web.archive.org/web/20230215182906/https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|url-status=dead \|archive-date=February 15, 2023 \|website=PDC}}
+
+{\| class="wikitable"
+! colspan=2 \| Stage (num. of players)
+!Prize money
+\|-
+\|'''Winner'''
+\| align=center \| (1)
+\| align=center \| £30,000
+\|-
+\|'''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £12,000
+\|-
+\|'''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £8,500
+\|-
+\|'''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £6,000
+\|-
+\|'''Third round losers'''
+\| align=center \| (8)
+\| align=center \| £4,000
+\|-
+\|'''Second round losers'''
+\| align=center \| (16)
+\| align=center \| £2,500\*
+\|-
+\|'''First round losers'''
+\| align=center \| (16)
+\| align=center \| £1,250
+\|-
+! colspan=3 \|
+\|-
+\|'''Total'''
+\| align=center colspan=2 \| £175,000
+\|}
+
+\\* Seeded players who lost in the second round of the event were not credited with prize money on any Order of Merit.{{cite web \| url=https://www.pdc.tv/pdc-order-merit-rules \| title=PDC Order of Merit Rules \| PDC }}
+
+==Qualification and format==
+The top 16 entrants from the \[\[PDC Pro Tour Order of Merit\]\] on 31 January 2023 automatically qualified for the event and were seeded in the second round.{{cite web \|last=Gorton \|first=Josh \|date=7 February 2023 \|title=2023 Players Championships 1-2 entries & ET1-2 seeds confirmed \|url=https://www.pdc.tv/news/2023/02/07/2023-players-championships-1-2-entries-et1-2-seeds-confirmed \|archive-url=https://web.archive.org/web/20230207120718/https://www.pdc.tv/news/2023/02/07/2023-players-championships-1-2-entries-et1-2-seeds-confirmed \|url-status=dead \|archive-date=February 7, 2023 \|website=Professional Darts Corporation}}
+
+The remaining 32 places went to players from six qualifying events – 24 from the Tour Card Holder Qualifier (held on 13 February),{{cite web \|last=Gorton \|first=Josh \|date=13 February 2023 \|title=ET1-2 Tour Card Holder Qualifiers confirmed \|url=https://www.pdc.tv/news/2023/02/13/et1-2-tour-card-holder-qualifiers-confirmed \|archive-url=https://web.archive.org/web/20230214153112/https://www.pdc.tv/news/2023/02/13/et1-2-tour-card-holder-qualifiers-confirmed \|url-status=dead \|archive-date=February 14, 2023 \|website=Professional Darts Corporation}} two from the Associate Member Qualifier (held on 10 February),{{cite web \|last=Gorton \|first=Josh \|date=13 February 2023 \|title=Henderson, Klaasen & Kurz confirm European Tour returns \|url=https://www.pdc.tv/news/2023/02/13/henderson-klaasen-kurz-confirm-european-tour-returns \|archive-url=https://web.archive.org/web/20230214153112/https://www.pdc.tv/news/2023/02/13/henderson-klaasen-kurz-confirm-european-tour-returns \|url-status=dead \|archive-date=February 14, 2023 \|website=Professional Darts Corporation}} the two highest ranked Germans automatically qualified, alongside two from the Host Nation Qualifier (held on 10 February), one from the Nordic & Baltic Associate Member Qualifier (held on 17 February),{{cite web \|date=17 February 2023 \|title=PDCNB 2023 Tour - Denmark - Weekend 1 • ET01 Qualifier \|url=https://recap.dartconnect.com/matches/63efd03f5afdff946e99f50b \|website=Dart Connect}} and one from the East European Associate Member Qualifier (held on 11 February).
+
+The following players took part in the tournament:
+
+{{col-begin}}
+{{col-break}}
+:'''Top 16'''
+\# {{flagathlete\|\[\[Luke Humphries\]\]\|ENG}} ''(runner-up)''
+\# {{flagathlete\|\[\[Michael van Gerwen\]\]\|NED}} ''(second round)''
+\# {{flagathlete\|\[\[Damon Heta\]\]\|AUS}} ''(third round)''
+\# {{flagathlete\|\[\[Rob Cross\]\]\|ENG}} ''(second round)''
+\# {{flagathlete\|\[\[Peter Wright (darts player)\|Peter Wright\]\]\|SCO}} ''(third round)''
+\# '''{{flagathlete\|\[\[Dave Chisnall\]\]\|ENG}}''' '''(champion)'''
+\# {{flagathlete\|\[\[Nathan Aspinall\]\]\|ENG}} ''(second round)''
+\# {{flagathlete\|\[\[Michael Smith (darts player)\|Michael Smith\]\]\|ENG}} ''(third round)''
+\# {{flagathlete\|\[\[Dirk van Duijvenbode\]\]\|NED}} ''(quarter-finals)''
+\# {{flagathlete\|\[\[Joe Cullen (darts player)\|Joe Cullen\]\]\|ENG}} ''(third round)''
+\# {{flagathlete\|\[\[Gerwyn Price\]\]\|WAL}} ''(third round)''
+\# {{flagathlete\|\[\[Danny Noppert\]\]\|NED}} ''(second round)''
+\# {{flagathlete\|\[\[Ryan Searle (darts player)\|Ryan Searle\]\]\|ENG}} ''(semi-finals)''
+\# {{flagathlete\|\[\[Martin Schindler\]\]\|GER}} ''(quarter-finals)''
+\# {{flagathlete\|\[\[Jonny Clayton\]\]\|WAL}} ''(semi-finals)''
+\# {{flagathlete\|\[\[Dimitri Van den Bergh\]\]\|BEL}} ''(third round)''
+{{col-break}}
+:'''Tour Card Qualifier'''
+:\\* {{flagathlete\|\[\[Ricky Evans (darts player)\|Ricky Evans\]\]\|ENG}} ''(first round)''
+:\\* {{flagathlete\|\[\[Graham Usher (darts player)\|Graham Usher\]\]\|ENG}} ''(second round)''
+:\\* {{flagathlete\|\[\[Arron Monk\]\]\|ENG}} ''(second round)''
+:\\* {{flagathlete\|\[\[Ryan Joyce\]\]\|ENG}} ''(first round)''
+:\\* {{flagathlete\|\[\[Mario Vandenbogaerde\]\]\|BEL}} ''(second round)''
+:\\* {{flagathlete\|\[\[Raymond van Barneveld\]\]\|NED}} ''(first round)''
+:\\* {{flagathlete\|\[\[Stephen Bunting\]\]\|ENG}} ''(third round)''
+:\\* {{flagathlete\|\[\[Keegan Brown\]\]\|ENG}} ''(quarter-finals)''
+:\\* {{flagathlete\|\[\[James Wade\]\]\|ENG}} ''(second round)''
+:\\* {{flagathlete\|\[\[Ritchie Edhouse\]\]\|ENG}} ''(second round)''
+:\\* {{flagathlete\|\[\[Richard Veenstra\]\]\|NED}} ''(second round)''
+:\\* {{flagathlete\|Shaun Wilkinson\|ENG}} ''(first round)''
+:\\* {{flagathlete\|\[\[Niels Zonneveld\]\]\|NED}} ''(first round)''
+:\\* {{flagathlete\|\[\[Steve Beaton\]\]\|ENG}} ''(quarter-finals)''
+:\\* {{flagathlete\|\[\[Lewy Williams\]\]\|WAL}} ''(second round)''
+:\\* {{flagathlete\|\[\[Bradley Brooks\]\]\|ENG}} ''(second round)''
+:\\* {{flagathlete\|\[\[Adrian Lewis\]\]\|ENG}} ''(first round)''
+:\\* {{flagathlete\|\[\[Ryan Meikle\]\]\|ENG}} ''(first round)''
+:\\* {{flagathlete\|\[\[Josh Payne (darts player)\|Josh Payne\]\]\|ENG}} ''(first round)''
+:\\* {{flagathlete\|\[\[Jermaine Wattimena\]\]\|NED}} ''(first round)''
+:\\* {{flagathlete\|\[\[Brendan Dolan\]\]\|NIR}} ''(first round)''
+:\\* {{flagathlete\|\[\[William O'Connor (darts player)\|William O'Connor\]\]\|IRL}} ''(first round)''
+:\\* {{flagathlete\|\[\[Daryl Gurney\]\]\|NIR}} ''(second round)''
+:\\* {{flagathlete\|\[\[Ted Evetts\]\]\|ENG}} ''(second round)''
+
+{{col-break}}
+:'''Associate Member Qualifier'''
+:\\* {{flagathlete\|Martijn Dragt\|NED}} ''(third round)''
+:\\* {{flagathlete\|Jeroen Mioch\|NED}} ''(first round)''
+
+:'''Highest Ranking Germans'''
+:\\* {{flagathlete\|\[\[Gabriel Clemens\]\]\|GER}} ''(first round)''
+:\\* {{flagathlete\|\[\[Florian Hempel\]\]\|GER}} ''(first round)''
+
+:'''Host Nation Qualifier'''
+:\\* {{flagathlete\|\[\[Niko Springer\]\]\|GER}} ''(second round)''
+:\\* {{flagathlete\|\[\[Lukas Wenig\]\]\|GER}} ''(second round)''
+
+:'''Nordic & Baltic Qualifier'''
+:\\* {{flagathlete\|\[\[Dennis Nilsson\]\]\|SWE}} ''(first round)''
+
+:'''East European Qualifier'''
+:\\* {{flagathlete\|Filip Šebesta\|CZE}} ''(first round)''
+{{col-end}}
+
+==Draw==
+The draw was confirmed on 23 February.{{cite web \|title=2023 Interwetten Baltic Sea Darts Open draw & schedule \|url=https://www.pdc.tv/news/2023/02/23/2023-interwetten-baltic-sea-darts-open-draw-schedule \|archive-url=https://web.archive.org/web/20230223123812/https://www.pdc.tv/news/2023/02/23/2023-interwetten-baltic-sea-darts-open-draw-schedule \|url-status=dead \|archive-date=February 23, 2023 \|website=PDC}}{{cite web \|title=Baltic Sea Darts Open \|url=https://www.dazn.com/en-GB/news/darts/baltic-sea-darts-open-date-start-time-tv-channel-and-live-stream/oulohoqjd4dv1ap0nnjxgf2o3 \|website=DAZN}}
+
+{{48TeamBracket
+\| RD1-shift = -1
+\| RD1='''First round'''
+
+''(best of 11 legs)''
+
+24 February
+\| RD2='''Second round'''
+
+''(best of 11 legs)''
+
+25 February
+\| RD3='''Third round'''
+
+''(best of 11 legs)''
+
+26 February
+\| RD4='''Quarter-finals'''
+
+''(best of 11 legs)''
+
+26 February
+\| RD5='''Semi-finals'''
+
+''(best of 13 legs)''
+
+26 February
+\| RD6='''Final'''
+
+''(best of 15 legs)''
+
+26 February
+
+\| group1=
+\| group2=
+\| group3=
+\| group4=
+
+\| seed-width=
+\| team-width=220
+\| score-width=20
+\| boldwinner=high
+
+\| RD1-seed01 =
+\| RD1-team01 = {{PDCFlag\|Gabriel Clemens\|avg=98.55}}
+\| RD1-score01= 5
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Daryl Gurney\|avg=97.27}}
+\| RD1-score02= 6
+
+\| RD1-seed03 =
+\| RD1-team03 = {{PDCFlag\|Shaun Wilkinson\|avg=85.23}}
+\| RD1-score03= 2
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Ritchie Edhouse\|avg=92.80}}
+\| RD1-score04= 6
+
+\| RD1-seed05 =
+\| RD1-team05 = {{PDCFlag\|Jermaine Wattimena\|avg=91.56}}
+\| RD1-score05= 4
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Niko Springer\|avg=97.59}}
+\| RD1-score06= 6
+
+\| RD1-seed07 =
+\| RD1-team07 = {{PDCFlag\|Florian Hempel\|avg=82.99}}
+\| RD1-score07= 2
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|Richard Veenstra\|avg=90.35}}
+\| RD1-score08= 6
+
+\| RD1-seed09 =
+\| RD1-team09 = {{PDCFlag\|Ricky Evans\|avg=90.17}}
+\| RD1-score09= 2
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Martijn Dragt\|avg=90.35}}
+\| RD1-score10= 6
+
+\| RD1-seed11 =
+\| RD1-team11 = {{PDCFlag\|Niels Zonneveld\|avg=90.61}}
+\| RD1-score11= 5
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|Mario Vandenbogaerde\|avg=86.72}}
+\| RD1-score12= 6
+
+\| RD1-seed13 =
+\| RD1-team13 = {{PDCFlag\|James Wade\|avg=92.17}}
+\| RD1-score13= 6
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Raymond van Barneveld\|avg=89.53}}
+\| RD1-score14= 3
+
+\| RD1-seed15 =
+\| RD1-team15 = {{PDCFlag\|Filip Sebesta\|avg=82.99}}
+\| RD1-score15= 3
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Keegan Brown\|avg=89.08}}
+\| RD1-score16= 6
+
+\| RD1-seed17 =
+\| RD1-team17 = {{PDCFlag\|William O'Connor\|avg=95.09}}
+\| RD1-score17= 4
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Stephen Bunting\|avg=97.29}}
+\| RD1-score18= 6
+
+\| RD1-seed19 =
+\| RD1-team19 = {{PDCFlag\|Jeroen Mioch\|avg=91.12}}
+\| RD1-score19= 3
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Ted Evetts\|avg=89.59}}
+\| RD1-score20= 6
+
+\| RD1-seed21 =
+\| RD1-team21 = {{PDCFlag\|Steve Beaton\|avg=106.10}}
+\| RD1-score21= 6
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Adrian Lewis\|avg=99.68}}
+\| RD1-score22= 2
+
+\| RD1-seed23 =
+\| RD1-team23 = {{PDCFlag\|Arron Monk\|avg=91.92}}
+\| RD1-score23= 6
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Brendan Dolan\|avg=93.97}}
+\| RD1-score24= 5
+
+\| RD1-seed25 =
+\| RD1-team25 = {{PDCFlag\|Bradley Brooks\|avg=83.35}}
+\| RD1-score25= 6
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Josh Payne\|avg=83.02}}
+\| RD1-score26= 2
+
+\| RD1-seed27 =
+\| RD1-team27 = {{PDCFlag\|Ryan Meikle\|avg=80.69}}
+\| RD1-score27= 1
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Lukas Wenig\|avg=90.84}}
+\| RD1-score28= 6
+
+\| RD1-seed29 =
+\| RD1-team29 = {{PDCFlag\|Lewy Williams\|avg=98.48}}
+\| RD1-score29= 6
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Dennis Nilsson\|avg=85.89}}
+\| RD1-score30= 3
+
+\| RD1-seed31 =
+\| RD1-team31 = {{PDCFlag\|Ryan Joyce\|avg=81.47}}
+\| RD1-score31= 3
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Graham Usher\|avg=84.04}}
+\| RD1-score32= 6
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Luke Humphries\|avg=98.80}}
+\| RD2-score01= 6
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Daryl Gurney\|avg=92.82}}
+\| RD2-score02= 1
+
+\| RD2-seed03 = 16
+\| RD2-team03 = {{PDCFlag\|Dimitri Van den Bergh\|avg=97.77}}
+\| RD2-score03= 6
+\| RD2-seed04 =
+\| RD2-team04 = {{PDCFlag\|Ritchie Edhouse\|avg=96.96}}
+\| RD2-score04= 3
+
+\| RD2-seed05 = 8
+\| RD2-team05 = {{PDCFlag\|Michael Smith\|avg=93.62}}
+\| RD2-score05= 6
+\| RD2-seed06 =
+\| RD2-team06 = {{PDCFlag\|Niko Springer\|avg=88.12}}
+\| RD2-score06= 4
+
+\| RD2-seed07 = 9
+\| RD2-team07 = {{PDCFlag\|Dirk van Duijvenbode\|avg=88.36}}
+\| RD2-score07= 6
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Richard Veenstra\|avg=87.55}}
+\| RD2-score08= 3
+
+\| RD2-seed09 = 4
+\| RD2-team09 = {{PDCFlag\|Rob Cross\|avg=93.82}}
+\| RD2-score09= 5
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Martijn Dragt\|avg=88.29}}
+\| RD2-score10= 6
+
+\| RD2-seed11 = 13
+\| RD2-team11 = {{PDCFlag\|Ryan Searle\|avg=95.48}}
+\| RD2-score11= 6
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|Mario Vandenbogaerde\|avg=90.19}}
+\| RD2-score12= 1
+
+\| RD2-seed13 = 5
+\| RD2-team13 = {{PDCFlag\|Peter Wright\|avg=96.60}}
+\| RD2-score13= 6
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|James Wade\|avg=94.59}}
+\| RD2-score14= 3
+
+\| RD2-seed15 = 12
+\| RD2-team15 = {{PDCFlag\|Danny Noppert\|avg=89.78}}
+\| RD2-score15= 3
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Keegan Brown\|avg=90.38}}
+\| RD2-score16= 6
+
+\| RD2-seed17 = 2
+\| RD2-team17 = {{PDCFlag\|Michael van Gerwen\|avg=98.31}}
+\| RD2-score17= 4
+\| RD2-seed18 =
+\| RD2-team18 = {{PDCFlag\|Stephen Bunting\|avg=96.92}}
+\| RD2-score18= 6
+
+\| RD2-seed19 = 15
+\| RD2-team19 = {{PDCFlag\|Jonny Clayton\|avg=97.10}}
+\| RD2-score19= 6
+\| RD2-seed20 =
+\| RD2-team20 = {{PDCFlag\|Ted Evetts\|avg=88.31}}
+\| RD2-score20= 1
+
+\| RD2-seed21 = 7
+\| RD2-team21 = {{PDCFlag\|Nathan Aspinall\|avg=92.30}}
+\| RD2-score21= 5
+\| RD2-seed22 =
+\| RD2-team22 = {{PDCFlag\|Steve Beaton\|avg=92.53}}
+\| RD2-score22= 6
+
+\| RD2-seed23 = 10
+\| RD2-team23 = {{PDCFlag\|Joe Cullen\|avg=95.94}}
+\| RD2-score23= 6
+\| RD2-seed24 =
+\| RD2-team24 = {{PDCFlag\|Arron Monk\|avg=98.43}}
+\| RD2-score24= 4
+
+\| RD2-seed25 = 3
+\| RD2-team25 = {{PDCFlag\|Damon Heta\|avg=101.53}}
+\| RD2-score25= 6
+\| RD2-seed26 =
+\| RD2-team26 = {{PDCFlag\|Bradley Brooks\|avg=91.76}}
+\| RD2-score26= 2
+
+\| RD2-seed27 = 14
+\| RD2-team27 = {{PDCFlag\|Martin Schindler\|avg=98.14}}
+\| RD2-score27= 6
+\| RD2-seed28 =
+\| RD2-team28 = {{PDCFlag\|Lukas Wenig\|avg=94.00}}
+\| RD2-score28= 4
+
+\| RD2-seed29 = 6
+\| RD2-team29 = {{PDCFlag\|Dave Chisnall\|avg=100.75}}
+\| RD2-score29= 6
+\| RD2-seed30 =
+\| RD2-team30 = {{PDCFlag\|Lewy Williams\|avg=94.93}}
+\| RD2-score30= 2
+
+\| RD2-seed31 = 11
+\| RD2-team31 = {{PDCFlag\|Gerwyn Price\|avg=109.07}}
+\| RD2-score31= 6
+\| RD2-seed32 =
+\| RD2-team32 = {{PDCFlag\|Graham Usher\|avg=88.98}}
+\| RD2-score32= 2
+
+\| RD3-seed01 = 1
+\| RD3-team01 = {{PDCFlag\|Luke Humphries\|avg=94.23\|surname=1}}
+\| RD3-score01= 6
+\| RD3-seed02 = 16
+\| RD3-team02 = {{PDCFlag\|Dimitri Van den Bergh\|surname=1\|avg=90.51}}
+\| RD3-score02= 3
+
+\| RD3-seed03 = 8
+\| RD3-team03 = {{PDCFlag\|Michael Smith\|avg=99.27\|surname=1}}
+\| RD3-score03= 3
+\| RD3-seed04 = 9
+\| RD3-team04 = {{PDCFlag\|Dirk van Duijvenbode\|surname=van Duijvenbode\|avg=100.27}}
+\| RD3-score04= 6
+
+\| RD3-seed05 =
+\| RD3-team05 = {{PDCFlag\|Martijn Dragt\|surname=1\|avg=97.21}}
+\| RD3-score05= 2
+\| RD3-seed06 =13
+\| RD3-team06 = {{PDCFlag\|Ryan Searle\|surname=1\|avg=100.12}}
+\| RD3-score06= 6
+
+\| RD3-seed07 = 5
+\| RD3-team07 = {{PDCFlag\|Peter Wright\|avg=88.74\|surname=1}}
+\| RD3-score07= 4
+\| RD3-seed08 =
+\| RD3-team08 = {{PDCFlag\|Keegan Brown\|surname=1\|avg=94.47}}
+\| RD3-score08= 6
+
+\| RD3-seed09 =
+\| RD3-team09 = {{PDCFlag\|Stephen Bunting\|avg=94.17\|surname=1}}
+\| RD3-score09= 2
+\| RD3-seed10 = 15
+\| RD3-team10 = {{PDCFlag\|Jonny Clayton\|surname=1\|avg=95.85}}
+\| RD3-score10= 6
+
+\| RD3-seed11 =
+\| RD3-team11 = {{PDCFlag\|Steve Beaton\|surname=1\|avg=86.23}}
+\| RD3-score11= 6
+\| RD3-seed12 = 10
+\| RD3-team12 = {{PDCFlag\|Joe Cullen\|surname=1\|avg=88.06}}
+\| RD3-score12= 4
+
+\| RD3-seed13 = 3
+\| RD3-team13 = {{PDCFlag\|Damon Heta\|surname=1\|avg=91.00}}
+\| RD3-score13= 2
+\| RD3-seed14 = 14
+\| RD3-team14 = {{PDCFlag\|Martin Schindler\|avg=96.55\|surname=1}}
+\| RD3-score14= 6
+
+\| RD3-seed15 = 6
+\| RD3-team15 = {{PDCFlag\|Dave Chisnall\|surname=1\|avg=107.04}}
+\| RD3-score15= 6
+\| RD3-seed16 = 11
+\| RD3-team16 = {{PDCFlag\|Gerwyn Price\|avg=108.29\|surname=1}}
+\| RD3-score16= 4
+
+\| RD4-seed01 = 1
+\| RD4-team01 = {{PDCFlag\|Luke Humphries\|avg=100.50\|surname=1}}
+\| RD4-score01= 6
+\| RD4-seed02 = 9
+\| RD4-team02 = {{PDCFlag\|Dirk van Duijvenbode\|avg=100.91\|surname=van Duijvenbode}}
+\| RD4-score02= 4
+
+\| RD4-seed03 = 13
+\| RD4-team03 = {{PDCFlag\|Ryan Searle\|avg=99.14\|surname=1}}
+\| RD4-score03= 6
+\| RD4-seed04 =
+\| RD4-team04 = {{PDCFlag\|Keegan Brown\|avg=81.95\|surname=1}}
+\| RD4-score04= 1
+
+\| RD4-seed05 = 15
+\| RD4-team05 = {{PDCFlag\|Jonny Clayton\|avg=102.84\|surname=1}}
+\| RD4-score05= 6
+\| RD4-seed06 =
+\| RD4-team06 = {{PDCFlag\|Steve Beaton\|avg=85.61\|surname=1}}
+\| RD4-score06= 2
+
+\| RD4-seed07 = 14
+\| RD4-team07 = {{PDCFlag\|Martin Schindler\|avg=89.48\|surname=1}}
+\| RD4-score07= 4
+\| RD4-seed08 = 6
+\| RD4-team08 = {{PDCFlag\|Dave Chisnall\|avg=88.14\|surname=1}}
+\| RD4-score08= 6
+
+\| RD5-seed01 = 1
+\| RD5-team01 = {{PDCFlag\|Luke Humphries\|avg=97.04\|surname=1}}
+\| RD5-score01= 7
+\| RD5-seed02 = 13
+\| RD5-team02 = {{PDCFlag\|Ryan Searle\|avg=101.02\|surname=1}}
+\| RD5-score02= 6
+
+\| RD5-seed03 = 15
+\| RD5-team03 = {{PDCFlag\|Jonny Clayton\|avg=97.38\|surname=1}}
+\| RD5-score03= 5
+\| RD5-seed04 = 6
+\| RD5-team04 = {{PDCFlag\|Dave Chisnall\|avg=94.16\|surname=1}}
+\| RD5-score04= 7
+
+\| RD6-seed01 = 1
+\| RD6-team01 = {{PDCFlag\|Luke Humphries\|avg=96.27\|surname=1}}
+\| RD6-score01= 5
+\| RD6-seed02 = 6
+\| RD6-team02 = {{PDCFlag\|Dave Chisnall\|avg=101.31\|surname=1}}
+\| RD6-score02= 8
+}}
+
+==References==
+{{reflist}}
+
+{{2023 in PDC darts}}
+
+{{DEFAULTSORT:Baltic Sea Darts Open}}
+\[\[Category:2023 PDC Pro Tour\]\]
+\[\[Category:2023 PDC European Tour\]\]
+\[\[Category:Darts in Germany\]\]
+\[\[Category:February 2023 sports events in Germany\|Baltic Sea Darts Open\]\]
+\[\[Category:Sport in Kiel\]\]
+\[\[Category:Sports competitions in Schleswig-Holstein\]\]
+\[\[Category:21st century in Schleswig-Holstein\]\]
+\[\[Category:International sports competitions hosted by Germany\]\]

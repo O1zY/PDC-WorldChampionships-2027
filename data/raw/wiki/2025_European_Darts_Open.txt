@@ -1,0 +1,524 @@
+{{infobox individual darts tournament
+\|tournament\_name = 2025 Elten Safety Shoes European Darts Open
+\|image =
+\|dates = 30 May–1 June 2025
+\|venue = Ostermann-Arena
+\|location = \[\[Leverkusen\]\], Germany
+\|country =
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+\|prize\_fund = £175,000
+\|winners\_share = £30,000
+\|nine\_dart =
+\|high\_checkout = {{ubl\|'''170''' \|\[\[Andreas Harrysson\]\]\|\[\[Chris Dobey\]\]}}
+\|winner = '''{{flagathlete\|\[\[Nathan Aspinall\]\]\|ENG}}'''
+\|prev = \[\[2025 Dutch Darts Championship\|Event 7\]\]
+\|next = \[\[2025 Baltic Sea Darts Open\|Event 9\]\]
+}}
+The '''2025 European Darts Open''' (known for sponsorship reasons as the '''2025 Elten Safety Shoes European Darts Open''') was a professional darts tournament that took place at the \[\[Ostermann-Arena\]\], \[\[Leverkusen\]\], Germany, from 30 May to 1 June 2025. It was the eight of fourteen \[\[PDC European Tour\]\] events on the \[\[2025 PDC Pro Tour\]\]. It featured a field of 48 players and £175,000 in prize money, with £30,000 going to the winner.
+
+\[\[Dave Chisnall\]\] was the defending champion after defeating \[\[Ross Smith (darts player)\|Ross Smith\]\] 8–6 in \[\[2024 European Darts Open\|the 2024 final\]\].{{cite web \|last=Gorton \|first=Josh \|date=23 June 2024 \|title=Seventh heaven for Chisnall with European Darts Open success in Leverkusen \|url=https://www.pdc.tv/news/2024/june/23/seventh-heaven-chisnall-european-darts-open-success-leverkusen \|access-date=26 May 2025 \|website=PDC}} However, he lost 6–5 to \[\[Cameron Menzies\]\] in the second round.
+
+\[\[Nathan Aspinall\]\] won his second European Tour title, also his second of 2025, by beating \[\[Damon Heta\]\] 8–6 in the final.{{cite web \|last=Allen \|first=Dave \|date=1 June 2025 \|title=Awesome Aspinall doubles European Tour title tally in Leverkusen thriller \|url=https://www.pdc.tv/news/2025/june/01/awesome-aspinall-doubles-european-tour-title-tally-leverkusen-thriller \|access-date=2 June 2025 \|website=PDC}}
+
+==Prize money==
+The prize fund remained at £175,000, with £30,000 to the winner:{{cite web \|last=Phillips \|first=Josh \|date=15 February 2023 \|title=Cazoo UK Open & European Tour prize fund increases announced \|url=https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|archive-url=https://web.archive.org/web/20230215182906/https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|url-status=dead \|archive-date=February 15, 2023 \|access-date=26 May 2025 \|website=PDC}}
+
+{\| class="wikitable"
+! colspan="2" \|Stage (num. of players)
+!Prize money
+\|-
+\|'''Winner'''
+\| align="center" \|(1)
+\| align="center" \|£30,000
+\|-
+\|'''Runner-up'''
+\| align="center" \|(1)
+\| align="center" \|£12,000
+\|-
+\|'''Semi-finalists'''
+\| align="center" \|(2)
+\| align="center" \|£8,500
+\|-
+\|'''Quarter-finalists'''
+\| align="center" \|(4)
+\| align="center" \|£6,000
+\|-
+\|'''Third round losers'''
+\| align="center" \|(8)
+\| align="center" \|£4,000
+\|-
+\|'''Second round losers'''
+\| align="center" \|(16)
+\| align="center" \|£2,500\*
+\|-
+\|'''First round losers'''
+\| align="center" \|(16)
+\| align="center" \|£1,250\*
+\|-
+! colspan="3" \|
+\|-
+\|'''Total'''
+\| colspan="2" align="center" \|£175,000
+\|}
+
+\\* Pre-qualified players from the Orders of Merit who lose in their first match of the event shall not be credited with prize money on any Order of Merit. A player who qualifies as a qualifier, but later becomes a seed due to the withdrawal of one or more other players shall be credited with their prize money on all Orders of Merit regardless of how far they progress in the event.{{cite web \|title=PDC Order of Merit Rules {{!}} 2025 PDC Order of Merit Rules, as at January 13 2025. \|url=https://www.pdc.tv/pdc-order-merit-rules-1 \|publisher=PDC}}
+
+==Qualification and format==
+In a change from the previous year, the top 16 on the two-year main \[\[PDC Order of Merit\]\] ranking were now \[\[seeding (sports)\|seeded\]\] and entered the tournament in the second round, while the 16 qualifiers from the one-year \[\[PDC Pro Tour\]\] Order of Merit ranking entered in the first round.{{cite web \|last=Shaw \|first=Jamie \|date=13 January 2025 \|title=PDC confirm further controversial changes to European Tour criteria in 2025 \|url=https://www.live-darts.com/pdc-darts-news/european-tour/pdc-confirm-further-changes-to-euro-tour-criteria/ \|website=Live Darts \|access-date=5 February 2025}}{{cite web \|last=Gill \|first=Samuel \|date=13 January 2025 \|title=PDC European Tour rules change again in controversial move seeming to protect big names \|url=https://dartsnews.com/pdc/pdc-european-tour-rules-change-again-in-controversial-move-seeming-to-protect-big-names \|website=Darts News \|access-date=5 February 2025 \|archive-url=https://web.archive.org/web/20250115135120/https://dartsnews.com/pdc/pdc-european-tour-rules-change-again-in-controversial-move-seeming-to-protect-big-names \|archive-date=15 January 2025 \|url-status=dead}}{{Cite web \|date=13 January 2025 \|title=2025 PDC Order of Merit Rules confirmed \|url=https://www.pdc.tv/news/2025/january/13/2025-pdc-order-merit-rules-confirmed \|publisher=\[\[Professional Darts Corporation\]\]}}
+
+In another change, the 16 Pro Tour Order of Merit qualifiers will be drawn against one of the 16 other qualifiers in the first round.
+
+The seedings were confirmed on 9 May.{{cite web \|last=Gorton \|first=Josh \|date=9 May 2025 \|title=2025 ET7-8 Seeds & Tour Card Holder qualifier entries confirmed \|url=https://www.pdc.tv/news/2025/may/09/2025-et7-8-seeds-tour-card-holder-qualifier-entries-confirmed \|access-date=26 May 2025 \|website=PDC}}
+
+The remaining 16 places went to players from four qualifying events – 10 from the Tour Card Holder Qualifier (held on 14 May),{{cite web \|title=PDC ET08 Tour Card Holder Qualifier \|url=https://tv.dartconnect.com/event/pdceutcq25et08/matches \|website=DartConnect \|access-date=30 May 2025 \|date=14 May 2025}} four from the Host Nation Qualifier (held on 17 May),{{cite web \|title=PDC ET08 Host Nation Qualifier \|url=https://tv.dartconnect.com/event/pdc25et08hnq/matches \|website=DartConnect \|access-date=30 May 2025 \|date=17 May 2025}} one from the Nordic & Baltic Associate Member Qualifier (held on 9 May),{{cite web \|title=PDCNB 2025 Tour - Finland - Weekend 04 • ET8 Qualifier Final \|url=https://recap.dartconnect.com/matches/681e51c033a6250e08cbd15f \|website=DartConnect \|access-date=30 May 2025 \|date=9 May 2025}} and one from the East European Associate Member Qualifier (held on 16 February).{{cite web \|title=PDC ET08 E. Europe Qualifier \|url=https://tv.dartconnect.com/event/pdceeu25et08q/matches \|website=DartConnect \|date=16 February 2025}}
+
+\[\[Rob Cross\]\], \[\[Luke Humphries\]\] and \[\[Michael van Gerwen\]\] withdrew and were replaced by \[\[Madars Razma\]\], {{PDCLink\|William O'Connor}} and {{PDCLink\|Matt Campbell}}. {{PDCLink\|Michael Smith}}, \[\[Mike De Decker\]\] and \[\[Gian van Veen\]\] moved up to become the 14th, 15th and 16th seeds respectively.{{cite web \|date=29 May 2025 \|title=2025 Elten Safety Shoes European Darts Open draw & schedule \|url=https://www.pdc.tv/news/2025/may/29/2025-elten-safety-shoes-european-darts-open-draw-schedule \|website=\[\[Professional Darts Corporation\]\]}}
+
+The following players took part in the tournament:
+
+{{col-begin}}
+{{col-break}}
+:'''Seeded Players'''
+\# {{PDCFlag\|Stephen Bunting}} ''(quarter-finals)''
+\# {{PDCFlag\|Jonny Clayton}} ''(semi-finals)''
+\# {{PDCFlag\|Damon Heta\|}} ''(runner-up)''
+\# {{PDCFlag\|Chris Dobey}} ''(quarter-finals)''
+\# {{PDCFlag\|Nathan Aspinall\|b=1}} '''(champion)'''
+\# {{PDCFlag\|James Wade}} ''(third round)''
+\# {{PDCFlag\|Dave Chisnall\|}} ''(second round)''
+\# {{PDCFlag\|Peter Wright}} ''(third round)''
+\# {{PDCFlag\|Gary Anderson}} ''(second round)''
+\# {{PDCFlag\|Danny Noppert}} ''(second round)''
+\# {{PDCFlag\|Ross Smith}} ''(second round)''
+\# {{nowrap\|{{PDCFlag\|Martin Schindler}} ''(second round)''}}
+\# {{PDCFlag\|Ryan Searle}} ''(second round)''
+\# {{PDCFlag\|Michael Smith}} ''(second round)''
+\# {{PDCFlag\|Mike De Decker}} ''(third round)''
+\# {{PDCFlag\|Gian van Veen}} ''(second round)''
+{{col-break}}
+:'''Pro Tour Order of Merit Qualifiers'''
+:\\* {{PDCFlag\|Cameron Menzies}} ''(quarter-finals)''
+:\\* {{PDCFlag\|Wessel Nijman}} ''(semi-finals)''
+:\\* {{PDCFlag\|Dirk van Duijvenbode}} ''(first round)''
+:\\* {{PDCFlag\|Andrew Gilding\|}} ''(third round)''
+:\\* {{PDCFlag\|Daryl Gurney}} ''(third round)''
+:\\* {{PDCFlag\|Luke Woodhouse}} ''(second round)''
+:\\* {{nowrap\|{{PDCFlag\|Raymond van Barneveld}} ''(first round)''}}
+:\\* {{PDCFlag\|Jermaine Wattimena}} ''(second round)''
+:\\* {{PDCFlag\|Joe Cullen}} ''(first round)''
+:\\* {{PDCFlag\|Ritchie Edhouse}} ''(third round)''
+:\\* {{PDCFlag\|Ryan Joyce}} ''(second round)''
+:\\* {{PDCFlag\|Niels Zonneveld}} ''(first round)''
+:\\* {{PDCFlag\|Ricardo Pietreczko}} ''(third round)''
+:\\* {{PDCFlag\|Madars Razma}} ''(first round)''
+{{col-break}}
+:'''Tour Card Qualifier'''
+:\\* {{PDCFlag\|Lukas Wenig}} ''(second round)''
+:\\* {{PDCFlag\|Brendan Dolan}} ''(first round)''
+:\\* {{PDCFlag\|Richard Veenstra}} ''(first round)''
+:\\* {{PDCFlag\|Bradley Brooks}} ''(second round)''
+:\\* {{PDCFlag\|Niko Springer}} ''(second round)''
+:\\* {{PDCFlag\|Darryl Pilgrim}} ''(second round)''
+:\\* {{PDCFlag\|Mickey Mansell}} ''(second round)''
+:\\* {{PDCFlag\|Ricky Evans}} ''(first round)''
+:\\* {{PDCFlag\|Alan Soutar}} ''(first round)''
+:\\* {{PDCFlag\|Kim Huybrechts}} ''(first round)''
+
+:'''Host Nation Qualifier'''
+:\\* {{PDCFlag\|Kevin Knopf}} ''(first round)''
+:\\* {{PDCFlag\|Dragutin Horvat}} ''(first round)''
+:\\* {{PDCFlag\|Moritz Bohrmann}} ''(first round)''
+:\\* {{PDCFlag\|Joshua Hermann}} ''(first round)''
+
+:'''Nordic & Baltic Qualifier'''
+:\\* {{nowrap\|{{PDCFlag\|Andreas Harrysson}} ''(third round)''}}
+
+:'''East European Qualifier'''
+:\\* {{PDCFlag\|Petr Krivka}} ''(first round)''
+
+:'''Reserve List'''
+:\\* {{PDCFlag\|William O'Connor}} ''(first round)''
+:\\* {{PDCFlag\|Matt Campbell}} ''(quarter-finals)''
+{{col-end}}
+
+==Draw==
+{{48TeamBracket
+\| RD1-shift = -1
+\| RD1='''First round'''
+
+''(best of 11 legs)''
+
+30 May
+\| RD2='''Second round'''
+
+''(best of 11 legs)''
+
+31 May
+\| RD3='''Third round'''
+
+''(best of 11 legs)''
+
+1 June
+\| RD4='''Quarter-finals'''
+
+''(best of 11 legs)''
+
+1 June
+\| RD5='''Semi-finals'''
+
+''(best of 13 legs)''
+
+1 June
+\| RD6='''Final'''
+
+''(best of 15 legs)''
+
+1 June
+\| team-width=220
+\| boldwinner=high
+
+\| RD1-seed01 =
+\| RD1-team01 = {{PDCFlag\|Luke Woodhouse\|avg=94.49}}
+\| RD1-score01= 6
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Dragutin Horvat\|avg=91.44}}
+\| RD1-score02= 2
+
+\| RD1-seed03 =
+\| RD1-team03 = {{PDCFlag\|Daryl Gurney\|avg=97.06}}
+\| RD1-score03= 6
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Richard Veenstra\|avg=91.55}}
+\| RD1-score04= 2
+
+\| RD1-seed05 =
+\| RD1-team05 = {{PDCFlag\|Madars Razma\|avg=83.81}}
+\| RD1-score05= 3
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Darryl Pilgrim\|avg=90.68}}
+\| RD1-score06= 6
+
+\| RD1-seed07 =
+\| RD1-team07 = {{PDCFlag\|Wessel Nijman\|avg=94.37}}
+\| RD1-score07= 6
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|Brendan Dolan\|avg=89.84}}
+\| RD1-score08= 3
+
+\| RD1-seed09 =
+\| RD1-team09 = {{PDCFlag\|Dirk van Duijvenbode\|avg=80.58}}
+\| RD1-score09= 1
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Niko Springer\|avg=88.49}}
+\| RD1-score10= 6
+
+\| RD1-seed11 =
+\| RD1-team11 = {{PDCFlag\|Andrew Gilding\|avg=97.28}}
+\| RD1-score11= 6
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|Kevin Knopf\|avg=77.49}}
+\| RD1-score12= 1
+
+\| RD1-seed13 =
+\| RD1-team13 = {{PDCFlag\|Joe Cullen\|avg=91.85}}
+\| RD1-score13= 5
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Bradley Brooks\|avg=93.13}}
+\| RD1-score14= 6
+
+\| RD1-seed15 =
+\| RD1-team15 = {{PDCFlag\|Ricardo Pietreczko\|avg=89.88}}
+\| RD1-score15= 6
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Moritz Bohrmann\|avg=80.65}}
+\| RD1-score16= 2
+
+\| RD1-seed17 =
+\| RD1-team17 = {{PDCFlag\|Jermaine Wattimena\|avg=96.97}}
+\| RD1-score17= 6
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Joshua Hermann\|avg=77.55}}
+\| RD1-score18= 0
+
+\| RD1-seed19 =
+\| RD1-team19 = {{PDCFlag\|Ryan Joyce\|avg=95.04}}
+\| RD1-score19= 6
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Ricky Evans\|avg=85.26}}
+\| RD1-score20= 3
+
+\| RD1-seed21 =
+\| RD1-team21 = {{PDCFlag\|Cameron Menzies\|avg=93.80}}
+\| RD1-score21= 6
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Kim Huybrechts\|avg=94.90}}
+\| RD1-score22= 4
+
+\| RD1-seed23 =
+\| RD1-team23 = {{PDCFlag\|Ritchie Edhouse\|avg=90.99}}
+\| RD1-score23= 6
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Petr Krivka\|avg=81.17}}
+\| RD1-score24= 2
+
+\| RD1-seed25 =
+\| RD1-team25 = {{PDCFlag\|William O'Connor\|avg=88.12}}
+\| RD1-score25= 5
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Mickey Mansell\|avg=89.33}}
+\| RD1-score26= 6
+
+\| RD1-seed27 =
+\| RD1-team27 = {{PDCFlag\|Raymond van Barneveld\|avg=92.84}}
+\| RD1-score27= 3
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Andreas Harrysson\|avg=94.44}}
+\| RD1-score28= 6
+
+\| RD1-seed29 =
+\| RD1-team29 = {{PDCFlag\|Niels Zonneveld\|avg=89.17}}
+\| RD1-score29= 5
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Lukas Wenig\|avg=89.15}}
+\| RD1-score30= 6
+
+\| RD1-seed31 =
+\| RD1-team31 = {{PDCFlag\|Matt Campbell\|avg=82.93}}
+\| RD1-score31=6
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Alan Soutar\|avg=88.85}}
+\| RD1-score32=4
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Stephen Bunting\|avg=100.88}}
+\| RD2-score01= 6
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Luke Woodhouse\|avg=94.31}}
+\| RD2-score02= 3
+
+\| RD2-seed03 = 16
+\| RD2-team03 = {{PDCFlag\|Gian van Veen\|avg=102.93}}
+\| RD2-score03= 2
+\| RD2-seed04 =
+\| RD2-team04 = {{PDCFlag\|Daryl Gurney\|avg=107.20}}
+\| RD2-score04= 6
+
+\| RD2-seed05 = 8
+\| RD2-team05 = {{PDCFlag\|Peter Wright\|avg=91.56}}
+\| RD2-score05= 6
+\| RD2-seed06 =
+\| RD2-team06 = {{PDCFlag\|Darryl Pilgrim\|avg=92.75}}
+\| RD2-score06= 5
+
+\| RD2-seed07 = 9
+\| RD2-team07 = {{PDCFlag\|Gary Anderson\|avg=95.05}}
+\| RD2-score07= 4
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Wessel Nijman\|avg=89.07}}
+\| RD2-score08= 6
+
+\| RD2-seed09 = 4
+\| RD2-team09 = {{PDCFlag\|Chris Dobey\|avg=91.27}}
+\| RD2-score09= 6
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Niko Springer\|avg=91.61}}
+\| RD2-score10= 5
+
+\| RD2-seed11 = 13
+\| RD2-team11 = {{PDCFlag\|Ryan Searle\|avg=89.74}}
+\| RD2-score11= 5
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|Andrew Gilding\|avg=88.88}}
+\| RD2-score12= 6
+
+\| RD2-seed13 = 5
+\| RD2-team13 = {{PDCFlag\|Nathan Aspinall\|avg=89.59}}
+\| RD2-score13= 6
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Bradley Brooks\|avg=85.82}}
+\| RD2-score14= 4
+
+\| RD2-seed15 = 12
+\| RD2-team15 = {{PDCFlag\|Martin Schindler\|avg=92.58}}
+\| RD2-score15= 4
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Ricardo Pietreczko\|avg=95.45}}
+\| RD2-score16= 6
+
+\| RD2-seed17 = 2
+\| RD2-team17 = {{PDCFlag\|Jonny Clayton\|avg=98.45}}
+\| RD2-score17= 6
+\| RD2-seed18 =
+\| RD2-team18 = {{PDCFlag\|Jermaine Wattimena\|avg=99.02}}
+\| RD2-score18= 4
+
+\| RD2-seed19 = 15
+\| RD2-team19 = {{PDCFlag\|Mike De Decker\|avg=101.39}}
+\| RD2-score19= 6
+\| RD2-seed20 =
+\| RD2-team20 = {{PDCFlag\|Ryan Joyce\|avg=88.79}}
+\| RD2-score20= 3
+
+\| RD2-seed21 = 7
+\| RD2-team21 = {{PDCFlag\|Dave Chisnall\|avg=95.05}}
+\| RD2-score21= 5
+\| RD2-seed22 =
+\| RD2-team22 = {{PDCFlag\|Cameron Menzies\|avg=96.15}}
+\| RD2-score22= 6
+
+\| RD2-seed23 = 10
+\| RD2-team23 = {{PDCFlag\|Danny Noppert\|avg=89.92}}
+\| RD2-score23= 2
+\| RD2-seed24 =
+\| RD2-team24 = {{PDCFlag\|Ritchie Edhouse\|avg=102.82}}
+\| RD2-score24= 6
+
+\| RD2-seed25 = 3
+\| RD2-team25 = {{PDCFlag\|Damon Heta\|avg=92.98}}
+\| RD2-score25= 6
+\| RD2-seed26 =
+\| RD2-team26 = {{PDCFlag\|Mickey Mansell\|avg=85.39}}
+\| RD2-score26= 2
+
+\| RD2-seed27 = 14
+\| RD2-team27 = {{PDCFlag\|Michael Smith\|avg=91.90}}
+\| RD2-score27= 1
+\| RD2-seed28 =
+\| RD2-team28 = {{PDCFlag\|Andreas Harrysson\|avg=106.00}}
+\| RD2-score28= 6
+
+\| RD2-seed29 = 6
+\| RD2-team29 = {{PDCFlag\|James Wade\|avg=95.94}}
+\| RD2-score29= 6
+\| RD2-seed30 =
+\| RD2-team30 = {{PDCFlag\|Lukas Wenig\|avg=89.31}}
+\| RD2-score30= 0
+
+\| RD2-seed31 = 11
+\| RD2-team31 = {{PDCFlag\|Ross Smith\|avg=92.20}}
+\| RD2-score31= 2
+\| RD2-seed32 =
+\| RD2-team32 = {{PDCFlag\|Matt Campbell\|avg=94.28}}
+\| RD2-score32= 6
+
+\| RD3-seed01 = 1
+\| RD3-team01 = {{PDCFlag\|Stephen Bunting\|avg=99.49\|surname=1}}
+\| RD3-score01= 6
+\| RD3-seed02 =
+\| RD3-team02 = {{PDCFlag\|Daryl Gurney\|avg=91.69\|surname=1}}
+\| RD3-score02= 5
+
+\| RD3-seed03 = 8
+\| RD3-team03 = {{PDCFlag\|Peter Wright\|avg=92.00\|surname=1}}
+\| RD3-score03= 4
+\| RD3-seed04 =
+\| RD3-team04 = {{PDCFlag\|Wessel Nijman\|avg=96.28\|surname=1}}
+\| RD3-score04= 6
+
+\| RD3-seed05 = 4
+\| RD3-team05 = {{PDCFlag\|Chris Dobey\|avg=110.84\|surname=1}}
+\| RD3-score05= 6
+\| RD3-seed06 =
+\| RD3-team06 = {{PDCFlag\|Andrew Gilding\|avg=100.27\|surname=1}}
+\| RD3-score06= 3
+
+\| RD3-seed07 = 5
+\| RD3-team07 = {{PDCFlag\|Nathan Aspinall\|avg=92.42\|surname=1}}
+\| RD3-score07= 6
+\| RD3-seed08 =
+\| RD3-team08 = {{PDCFlag\|Ricardo Pietreczko\|avg=91.78\|surname=1}}
+\| RD3-score08= 3
+
+\| RD3-seed09 = 2
+\| RD3-team09 = {{PDCFlag\|Jonny Clayton\|avg=98.02\|surname=1}}
+\| RD3-score09= 6
+\| RD3-seed10 = 15
+\| RD3-team10 = {{PDCFlag\|Mike De Decker\|avg=86.00\|surname=1}}
+\| RD3-score10= 0
+
+\| RD3-seed11 =
+\| RD3-team11 = {{PDCFlag\|Cameron Menzies\|avg=93.86\|surname=1}}
+\| RD3-score11= 6
+\| RD3-seed12 =
+\| RD3-team12 = {{PDCFlag\|Ritchie Edhouse\|avg=97.18\|surname=1}}
+\| RD3-score12= 3
+
+\| RD3-seed13 = 3
+\| RD3-team13 = {{PDCFlag\|Damon Heta\|avg=97.64\|surname=1}}
+\| RD3-score13= 6
+\| RD3-seed14 =
+\| RD3-team14 = {{PDCFlag\|Andreas Harrysson\|avg=91.85\|surname=1}}
+\| RD3-score14= 4
+
+\| RD3-seed15 = 6
+\| RD3-team15 = {{PDCFlag\|James Wade\|avg=96.48\|surname=1}}
+\| RD3-score15= 3
+\| RD3-seed16 =
+\| RD3-team16 = {{PDCFlag\|Matt Campbell\|avg=95.25\|surname=1}}
+\| RD3-score16= 6
+
+\| RD4-seed01 = 1
+\| RD4-team01 = {{PDCFlag\|Stephen Bunting\|avg=92.86\|surname=1}}
+\| RD4-score01= 5
+\| RD4-seed02 =
+\| RD4-team02 = {{PDCFlag\|Wessel Nijman\|avg=89.88\|surname=1}}
+\| RD4-score02= 6
+
+\| RD4-seed03 = 4
+\| RD4-team03 = {{PDCFlag\|Chris Dobey\|avg=94.55\|surname=1}}
+\| RD4-score03= 5
+\| RD4-seed04 = 5
+\| RD4-team04 = {{PDCFlag\|Nathan Aspinall\|avg=94.36\|surname=1}}
+\| RD4-score04= 6
+
+\| RD4-seed05 = 2
+\| RD4-team05 = {{PDCFlag\|Jonny Clayton\|avg=88.41\|surname=1}}
+\| RD4-score05= 6
+\| RD4-seed06 =
+\| RD4-team06 = {{PDCFlag\|Cameron Menzies\|avg=84.89\|surname=1}}
+\| RD4-score06= 3
+
+\| RD4-seed07 = 3
+\| RD4-team07 = {{PDCFlag\|Damon Heta\|avg=96.22\|surname=1}}
+\| RD4-score07= 6
+\| RD4-seed08 =
+\| RD4-team08 = {{PDCFlag\|Matt Campbell\|avg=95.19\|surname=1}}
+\| RD4-score08= 5
+
+\| RD5-seed01 =
+\| RD5-team01 = {{PDCFlag\|Wessel Nijman\|avg=99.36\|surname=1}}
+\| RD5-score01= 6
+\| RD5-seed02 = 5
+\| RD5-team02 = {{PDCFlag\|Nathan Aspinall\|avg=103.10\|surname=1}}
+\| RD5-score02= 7
+
+\| RD5-seed03 = 2
+\| RD5-team03 = {{PDCFlag\|Jonny Clayton\|avg=102.09\|surname=1}}
+\| RD5-score03= 3
+\| RD5-seed04 = 3
+\| RD5-team04 = {{PDCFlag\|Damon Heta\|avg=102.51\|surname=1}}
+\| RD5-score04= 7
+
+\| RD6-seed01 = 5
+\| RD6-team01 = {{PDCFlag\|Nathan Aspinall\|avg=100.43\|surname=1}}
+\| RD6-score01= 8
+\| RD6-seed02 = 3
+\| RD6-team02 = {{PDCFlag\|Damon Heta\|avg=97.17\|surname=1}}
+\| RD6-score02= 6
+}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{2025 in PDC darts}}
+
+\[\[Category:2025 PDC European Tour\]\]
+\[\[Category:European Darts Open\|European Darts Open\]\]
+\[\[Category:2025 PDC Pro Tour\]\]
+\[\[Category:May 2025 sports events in Germany\]\]
+\[\[Category:Sport in Leverkusen\]\]
+\[\[Category:June 2025 sports events in Germany\]\]

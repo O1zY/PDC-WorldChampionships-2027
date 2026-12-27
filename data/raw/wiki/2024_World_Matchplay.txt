@@ -1,0 +1,558 @@
+{{Infobox individual darts tournament
+\|tournament\_name = 2024 Betfred World Matchplay
+\|image =
+\|dates = 13–21 July 2024
+\|venue = \[\[Winter Gardens, Blackpool\|Winter Gardens\]\]
+\|location = \[\[Blackpool\]\], England
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+\|prize\_fund = £800,000
+\|winners\_share = £200,000
+\|nine\_dart = \[\[Dimitri Van den Bergh\]\]
+\|high\_checkout = {{ubl\|'''170'''\|\[\[Gian van Veen\]\]\|\[\[Chris Dobey\]\]}}
+\|winner = '''{{flagathlete\|\[\[Luke Humphries\]\]\|ENG}}'''
+\|prev = \[\[2023 World Matchplay\|2023\]\]
+\|next = \[\[2025 World Matchplay\|2025\]\]
+}}
+
+The '''2024 World Matchplay''' (known for sponsorship reasons as the '''2024 Betfred World Matchplay''') was a professional \[\[darts\]\] tournament that was held at the \[\[Winter Gardens, Blackpool\|Winter Gardens\]\] in \[\[Blackpool\]\], England, from 13 to 21 July 2024. It was the 31st staging of the \[\[World Matchplay (darts)\|World Matchplay\]\] by the \[\[Professional Darts Corporation\]\] (PDC). The total prize fund was £800,000, with the winner receiving £200,000. The \[\[2024 Women's World Matchplay\|third edition\]\] of the \[\[Women's World Matchplay\]\] also took place on 21 July and was won by \[\[Beau Greaves\]\].
+
+The tournament, sponsored by \[\[Betfred\]\], featured 32 players: the top 16 players on the two-year \[\[PDC Order of Merit\]\] and the top 16 players from the one-year \[\[PDC Pro Tour\]\] Order of Merit who had not yet qualified.
+
+\[\[Nathan Aspinall\]\] was the defending champion, having defeated \[\[Jonny Clayton\]\] 18–6 in \[\[2023 World Matchplay\|the 2023 final\]\],{{cite web \|date=24 July 2023 \|title=Darts results: Nathan Aspinall crowned World Matchplay champion after thrashing Jonny Clayton in the Blackpool final \|url=https://www.sportinglife.com/darts/news/darts-results-nathan-aspinall-crowned-world-matchplay-champion-after-thrashing-jonny-clayton-in-the-blackpool-final/210974 \|work=Sporting Life \|access-date=4 January 2025}}{{cite web \|date=23 July 2023 \|title=Awesome Aspinall storms to Betfred World Matchplay title \|url=https://www.pdc.tv/news/2023/07/23/awesome-aspinall-storms-betfred-world-matchplay-title\|archive-url=https://web.archive.org/web/20230724175758/https://www.pdc.tv/news/2023/07/23/awesome-aspinall-storms-betfred-world-matchplay-title\|url-status=dead\|archive-date=July 24, 2023\|work=PDC \|access-date=24 July 2023}} but he was eliminated in the second round, losing 11–8 to \[\[James Wade\]\].
+
+\[\[Luke Humphries\]\] won his first World Matchplay title, beating \[\[Michael van Gerwen\]\] 18–15 in the final.{{cite news \|date=21 July 2024 \|title=Humphries beats Van Gerwen in World Matchplay final to seal darts double \|url=https://www.theguardian.com/sport/article/2024/jul/21/luke-humphries-michael-van-gerwen-world-matchplay-final-darts \|work=PA Sport \|publisher=The Guardian}} He became the fourth player to win the \[\[PDC World Darts Championship\|World Championship\]\] and the \[\[World Matchplay (darts)\|World Matchplay\]\] in the same year after \[\[Phil Taylor (darts player)\|Phil Taylor\]\], \[\[Michael van Gerwen\]\] and \[\[Peter Wright (darts player)\|Peter Wright\]\] and only the second player after Phil Taylor to average more than 100 in all five matches on the way to the title.{{cite web \|url=https://www.bbc.co.uk/sport/darts/articles/cxr2x131rn5o \|title=Humphries beats Van Gerwen to win Matchplay title \|date=21 July 2024 \|work=BBC Sport \|access-date=22 July 2024}}
+
+\[\[Dimitri Van den Bergh\]\] hit a \[\[Nine-dart finish\|nine-darter\]\] during his first round win against \[\[Martin Schindler\]\].{{cite web \|date=14 July 2024 \|url=https://www.skysports.com/darts/news/12288/13177847/world-matchplay-darts-dimitri-van-den-bergh-hits-nine-darter-as-rob-cross-survives-scare-and-peter-wright-goes-out \|title=World Matchplay Darts: Dimitri Van den Bergh hits nine-darter as Rob Cross survives scare and Peter Wright goes out\|work=Sky Sports\|access-date=14 July 2024}}
+
+==Prize money==
+The prize fund remained at £800,000, with £200,000 going to the winner.{{Cite web \|date=1 July 2022 \|title=Increased prize funds confirmed for PDC televised events \|url=https://www.pdc.tv/news/2022/07/01/increased-prize-funds-confirmed-pdc-televised-events \|archive-url=https://web.archive.org/web/20220701164507/https://www.pdc.tv/news/2022/07/01/increased-prize-funds-confirmed-pdc-televised-events \|url-status=dead \|archive-date=July 1, 2022 \|access-date=3 July 2022 \|publisher=PDC}}
+
+{\| class="wikitable"
+\|-
+! colspan=2 \| Position (no. of players)
+! Prize money
+
+(Total: £800,000)
+\|-
+\|'''Winner'''
+\| align=center \| (1)
+\| align=center \| £200,000
+\|-
+\|'''Runner-up'''
+\| align=center \| (1)
+\| align=center \| £100,000
+\|-
+\|'''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £50,000
+\|-
+\|'''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £30,000
+\|-
+\|'''Last 16 (second round) losers'''
+\| align=center \| (8)
+\| align=center \| £15,000
+\|-
+\|'''Last 32 (first round) losers'''
+\| align=center \| (16)
+\| align=center \| £10,000
+\|}
+
+==Format==
+All games had to be won by two clear legs, with a game being extended if necessary for a maximum of six extra legs before a tie-break leg is required. For example, in a first to 10 legs first round match, if the score reaches 12–12 then the 25th leg is the decider.
+
+The first round was played first to 10 legs, second round first to 11 legs, quarter-finals first to 16 legs, semi-finals first to 17 legs and final first to 18 legs.{{cite web \|date=16 July 2024 \|title=World Matchplay: Fixtures and results with Michael van Gerwen, Luke Humphries and Michael Smith among favourites \|url=https://www.skysports.com/darts/news/12288/13173600/world-matchplay-fixtures-results-format-with-michael-van-gerwen-luke-humphries-and-michael-smith-among-favourites \|work=\[\[Sky Sports\]\] \|access-date=14 July 2024}}
+
+==Qualification==
+The top 16 players on the \[\[PDC Order of Merit\]\] at the cut-off point on 7 July were seeded for the tournament. The top 16 players on the \[\[2024 PDC Pro Tour\|ProTour Order of Merit\]\], not to have already qualified on the cut-off date were unseeded.
+
+\[\[Gian van Veen\]\], \[\[Luke Littler\]\], \[\[Ricardo Pietreczko\]\], \[\[Ritchie Edhouse\]\] and \[\[Luke Woodhouse\]\] made their World Matchplay debuts.{{cite web\|url=https://www.pdc.tv/news/2024/july/03/littler-earns-betfred-world-matchplay-debut-wade-seals-blackpool-return\|title=Littler earns Betfred World Matchplay debut as Wade seals Blackpool return\|date=3 July 2024\|work=PDC.tv\|access-date=4 July 2024}}
+
+The following players qualified for the tournament:
+{{col-begin}}
+{{col-2}}
+
+===PDC Order of Merit===
+\# {{PDCFlag\|Luke Humphries\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Michael van Gerwen}} ''(runner-up)''
+\# {{PDCFlag\|Michael Smith}} ''(semi-finals)''
+\# {{PDCFlag\|Gerwyn Price}} ''(second round)''
+\# {{PDCFlag\|Nathan Aspinall}} ''(second round)''
+\# {{PDCFlag\|Rob Cross}} ''(quarter-finals)''
+\# {{PDCFlag\|Dave Chisnall}} ''(first round)''
+\# {{PDCFlag\|Jonny Clayton}} ''(second round)''
+\# {{PDCFlag\|Dimitri Van den Bergh}} ''(quarter-finals)''
+\# {{PDCFlag\|Peter Wright}} ''(first round)''
+\# {{PDCFlag\|Damon Heta}} ''(first round)''
+\# {{PDCFlag\|Danny Noppert}} ''(first round)''
+\# {{PDCFlag\|Ross Smith}} ''(quarter-finals)''
+\# {{PDCFlag\|Chris Dobey}} ''(second round)''
+\# {{PDCFlag\|Joe Cullen}} ''(second round)''
+\# {{PDCFlag\|Stephen Bunting}} ''(second round)''
+{{col-2}}
+
+===PDC Pro Tour Qualifiers===
+\# {{PDCFlag\|Gary Anderson}} ''(first round)''
+\# {{PDCFlag\|Josh Rock}} ''(first round)''
+\# {{PDCFlag\|Ryan Searle}} ''(second round)''
+\# {{PDCFlag\|Martin Schindler}} ''(first round)''
+\# {{PDCFlag\|Gian van Veen}} ''(first round)''
+\# {{PDCFlag\|Luke Littler}} ''(first round)''
+\# {{PDCFlag\|Ricardo Pietreczko}} ''(first round)''
+\# {{PDCFlag\|Daryl Gurney}} ''(first round)''
+\# {{PDCFlag\|Ryan Joyce}} ''(first round)''
+\# {{PDCFlag\|Raymond van Barneveld}} ''(first round)''
+\# {{PDCFlag\|Brendan Dolan}} ''(first round)''
+\# {{PDCFlag\|Ritchie Edhouse}} ''(first round)''
+\# {{PDCFlag\|Krzysztof Ratajski}} ''(second round)''
+\# {{PDCFlag\|Luke Woodhouse}} ''(first round)''
+\# {{PDCFlag\|Andrew Gilding}} ''(quarter-finals)''
+\# {{PDCFlag\|James Wade}} ''(semi-finals)''
+{{col-end}}
+
+==Schedule==
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Saturday, 13 July{{Cite web \|title=Results of World Matchplay 2024 - Mastercaller \|url=https://mastercaller.com/tournaments/world-matchplay/2024/results \|access-date=12 July 2024 \|website=mastercaller.com}}{{cite web \|last=Chiu \|first=Nigel \|date=14 July 2024 \|title=World Matchplay Darts: Nathan Aspinall survives scare as Luke Humphries, Gerwyn Price and Jonny Clayton win\|url=https://www.skysports.com/darts/news/12288/13177539/world-matchplay-darts-nathan-aspinall-survives-scare-as-luke-humphries-gerwyn-price-and-jonny-clayton-win \|access-date=14 July 2024 \|work=\[\[Sky Sports\]\]}}}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score before the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score before the second break}}
+\|\- style=text-align:center;
+\| 01 \|\|rowspan=4\|1 \|\| {{PDCFlag\|Gerwyn Price\|b=1\|avg=99.43}} \|\| '''10''' – 4 \|\| {{PDCFlag\|Daryl Gurney\|avg=94.88}} \|\| 4 – 1 \|\| 6 – 4
+\|\- style=text-align:center;
+\| 02 \|\| {{PDCFlag\|Jonny Clayton\|b=1\|avg=100.77}} \|\| '''10''' – 7 \|\| {{PDCFlag\|Raymond van Barneveld\|avg=96.17}} \|\| 3 – 2 \|\| 7 – 3
+\|\- style=text-align:center;
+\| 03 \|\| {{PDCFlag\|Luke Humphries\|b=1\|avg=108.76}} \|\| '''10''' – 4 \|\| {{PDCFlag\|Ricardo Pietreczko\|avg=100.74}} \|\| 4 – 1 \|\| 7 – 3
+\|\- style=text-align:center;
+\| 04 \|\| {{PDCFlag\|Nathan Aspinall\|b=1\|avg=92.24}} \|\| '''10''' – 8 \|\| {{PDCFlag\|Luke Woodhouse\|avg=92.28}} \|\| 2 – 3 \|\| 6 – 4
+\|} {{hiddenend}}
+{{hidden begin\|expanded=no\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Sunday, 14 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+\|\- style=text-align:center;
+\| 05 \|\|rowspan=8\|1 \|\| {{PDCFlag\|Ross Smith\|b=1\|avg=99.15}} \|\| '''10''' – 4 \|\| {{PDCFlag\|Josh Rock\|avg=98.91}} \|\| 3 – 2 \|\| 7 – 3
+\|\- style=text-align:center;
+\| 06 \|\| {{PDCFlag\|Danny Noppert\|avg=91.96}} \|\| 5 – '''10''' \|\| {{PDCFlag\|James Wade\|b=1\|avg=95.91}} \|\| 1 – 4 \|\| 3 – 7
+\|\- style=text-align:center;
+\| 07 \|\| {{PDCFlag\|Dimitri Van den Bergh\|b=1\|avg=98.91}} \|\| '''10''' – 6 \|\| {{PDCFlag\|Martin Schindler\|avg=94.81}} \|\| 3 – 2 \|\| 6 – 4
+\|\- style=text-align:center;
+\| 08 \|\| {{PDCFlag\|Stephen Bunting\|b=1\|avg=97.42}} \|\| '''12''' – 10 \|\| {{PDCFlag\|Ryan Joyce\|avg=95.57}} \|\| 3 – 2 \|\| 6 – 4
+\|\- style=text-align:center;
+\| 09 \|\| {{PDCFlag\|Rob Cross\|b=1\|avg=100.42}} \|\| '''13''' – 12 \|\| {{PDCFlag\|Gian van Veen\|avg=100.81}} \|\| 2 – 3 \|\| 6 – 4
+\|\- style=text-align:center;
+\| 10 \|\| {{PDCFlag\|Joe Cullen\|b=1\|avg=100.19}} \|\| '''10''' – 4 \|\| {{PDCFlag\|Brendan Dolan\|avg=89.99}} \|\| 3 – 2 \|\| 6 – 4
+\|\- style=text-align:center;
+\| 11 \|\| {{PDCFlag\|Peter Wright\|avg=95.26}} \|\| 5 – '''10''' \|\| {{PDCFlag\|Andrew Gilding\|b=1\|avg=94.35}} \|\| 1 – 4 \|\| 4 – 6
+\|\- style=text-align:center;
+\| 12 \|\| {{PDCFlag\|Dave Chisnall\|avg=85.76}} \|\| 2 – '''10''' \|\| {{PDCFlag\|Krzysztof Ratajski\|b=1\|avg=95.11}} \|\| 0 – 5 \|\| 2 – 8
+\|} {{hiddenend}}
+{{hidden begin\|expanded=no\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Monday, 15 July{{cite web \|last=Chiu \|first=Nigel \|date=16 July 2024 \|title=World Matchplay Darts: Michael van Gerwen knocks Luke Littler out as Michael Smith beats Gary Anderson win \|url=https://www.skysports.com/darts/news/12288/13178270/world-matchplay-darts-michael-van-gerwen-knocks-luke-littler-out-as-michael-smith-beats-gary-anderson \|access-date=16 July 2024 \|work=\[\[Sky Sports\]\]}}}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+\|\- style=text-align:center;
+\| 13 \|\|rowspan=4\| 1 \|\| {{PDCFlag\|Damon Heta\|avg=100.93}} \|\| 4 – '''10''' \|\| {{PDCFlag\|Ryan Searle\|b=1\|avg=101.01}} \|\| 2 – 3 \|\| 3 – 7
+\|\- style=text-align:center;
+\| 14 \|\| {{PDCFlag\|Michael Smith\|b=1\|avg=102.08}} \|\| '''10''' – 5 \|\| {{PDCFlag\|Gary Anderson\|avg=98.97}} \|\| 2 – 3 \|\| 7 – 3
+\|\- style=text-align:center;
+\| 15 \|\| {{PDCFlag\|Michael van Gerwen\|b=1\|avg=101.93}} \|\| '''10''' – 6 \|\| {{PDCFlag\|Luke Littler\|avg=100.83}} \|\| 3 – 2 \|\| 6 – 4
+\|\- style=text-align:center;
+\| 16 \|\| {{PDCFlag\|Chris Dobey\|b=1\|avg=93.94}} \|\| '''10''' – 7 \|\| {{PDCFlag\|Ritchie Edhouse\|avg=87.63}} \|\| 3 – 2 \|\| 5 – 5
+\|} {{hiddenend}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Tuesday, 16 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+\|\- style=text-align:center;
+\| 17 \|\|rowspan=4\|2 \|\| {{PDCFlag\|Gerwyn Price\|avg=93.57}} \|\| 9 – '''11''' \|\| {{PDCFlag\|Ross Smith\|b=1\|avg=98.70}} \|\| 2 – 3 \|\| 5 – 5
+\|\- style=text-align:center;
+\| 18 \|\| {{PDCFlag\|Nathan Aspinall\|avg=87.14}} \|\| 8 – '''11''' \|\| {{PDCFlag\|James Wade\|b=1\|avg=93.41}} \|\| 1 – 4 \|\| 5 – 5
+\|\- style=text-align:center;
+\| 19 \|\| {{PDCFlag\|Luke Humphries\|b=1\|avg=102.34}} \|\| '''11''' – 7 \|\| {{PDCFlag\|Stephen Bunting\|avg=94.51}} \|\| 3 – 2 \|\| 5 – 5
+\|\- style=text-align:center;
+\| 20 \|\| {{PDCFlag\|Jonny Clayton\|avg=96.72}} \|\| 5 – '''11''' \|\| {{PDCFlag\|Dimitri Van den Bergh\|b=1\|avg=96.85}} \|\| 2 – 3 \|\| 4 – 6
+\|\- style=text-align:center;
+\|} {{hiddenend}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Wednesday, 17 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+\|\- style=text-align:center;
+\| 21 \|\|rowspan=4\|2 \|\| {{PDCFlag\|Krzysztof Ratajski\|avg=95.19}} \|\| 5 – '''11''' \|\| {{PDCFlag\|Andrew Gilding\|b=1\|avg=98.30}} \|\| 2 – 3 \|\| 3 – 7
+\|\- style=text-align:center;
+\| 22 \|\| {{PDCFlag\|Rob Cross\|b=1\|avg=106.99}} \|\| '''11''' – 6 \|\| {{PDCFlag\|Ryan Searle\|avg=96.72}} \|\| 2 – 3 \|\| 6 – 4
+\|\- style=text-align:center;
+\| 23 \|\| {{PDCFlag\|Michael van Gerwen\|b=1\|avg=95.49}} \|\| '''11''' – 8 \|\| {{PDCFlag\|Joe Cullen\|avg=91.88}} \|\| 4 – 1 \|\| 6 – 4
+\|\- style=text-align:center;
+\| 24 \|\| {{PDCFlag\|Michael Smith\|b=1\|avg=93.91}} \|\| '''11''' – 9 \|\| {{PDCFlag\|Chris Dobey\|avg=94.80}} \|\| 4 – 1 \|\| 6 – 4
+\|} {{hiddenend}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Thursday, 18 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+! width="3%" \| {{tooltip\|Break 3\|Score after the third break}}
+! width="3%" \| {{tooltip\|Break 4\|Score after the fourth break}}
+\|\- style=text-align:center;
+\| 25 \|\|rowspan=2\|QF \|\| {{PDCFlag\|Ross Smith\|avg=99.87}} \|\| 10 – '''16''' \|\| {{PDCFlag\|James Wade\|b=1\|avg=100.30}} \|\| 3 – 2 \|\| 4 – 6 \|\| 6 – 9 \|\| 8 – 12
+\|\- style=text-align:center;
+\| 26 \|\| {{PDCFlag\|Luke Humphries\|b=1\|avg=101.21}} \|\| '''16''' – 10 \|\| {{PDCFlag\|Dimitri Van den Bergh\|avg=95.64}} \|\| 3 – 2 \|\| 5 – 5 \|\| 8 – 7 \|\| 11 – 9
+\|} {{hiddenend}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Friday, 19 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+! width="3%" \| {{tooltip\|Break 3\|Score after the third break}}
+! width="3%" \| {{tooltip\|Break 4\|Score after the fourth break}}
+\|\- style=text-align:center;
+\| 27 \|\|rowspan=2\|QF \|\| {{PDCFlag\|Michael van Gerwen\|b=1\|avg=96.99}} \|\| '''16''' – 10 \|\| {{PDCFlag\|Andrew Gilding\|avg=89.98}} \|\| 3 – 2 \|\| 4 – 6 \|\| 7 – 8 \|\| 12 – 8
+\|\- style=text-align:center;
+\| 28 \|\| {{PDCFlag\|Michael Smith\|b=1\|avg=96.35}} \|\| '''16''' – 7 \|\| {{PDCFlag\|Rob Cross\|avg=94.19}} \|\| 4 – 1 \|\| 8 – 2 \|\| 11 – 4 \|\| 14 – 6
+\|} {{hiddenend}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Saturday, 20 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+! width="3%" \| {{tooltip\|Break 3\|Score after the third break}}
+! width="3%" \| {{tooltip\|Break 4\|Score after the fourth break}}
+\|\- style=text-align:center;
+\| 29 \|\|rowspan=2\|SF \|\| {{PDCFlag\|Luke Humphries\|b=1\|avg=100.64}} \|\| '''17''' – 10 \|\| {{PDCFlag\|James Wade\|avg=102.38}} \|\| 3 – 2 \|\| 5 – 5 \|\| 8 – 7 \|\| 12 – 8
+\|\- style=text-align:center;
+\| 30 \|\| {{PDCFlag\|Michael van Gerwen\|b=1\|avg=98.43}} \|\| '''17''' – 13 \|\| {{PDCFlag\|Michael Smith\|avg=96.93}} \|\| 4 – 1 \|\| 5 – 5 \|\| 9 – 6 \|\| 11 – 9
+\|}{{hidden end}}
+{{hidden begin\|expanded=yes\|titlestyle=text-align:center;background:#FFFFFF; border-top:#CE1126 2px solid; border-bottom:#CE1126 2px solid;\|title=Sunday, 21 July}}
+{\| class="wikitable"
+\|-
+! width="2%" \| Match #
+! width="2%" \| Round
+! width="15%" \| Player 1
+! width="5%" \| Score
+! width="15%" \| Player 2
+! width="3%" \| {{tooltip\|Break 1\|Score after the first break}}
+! width="3%" \| {{tooltip\|Break 2\|Score after the second break}}
+! width="3%" \| {{tooltip\|Break 3\|Score after the third break}}
+! width="3%" \| {{tooltip\|Break 4\|Score after the fourth break}}
+! width="3%" \| {{tooltip\|Break 5\|Score after the fifth break}}
+\|\- style=text-align:center;
+\| 31 \|\| F \|\| {{PDCFlag\|Luke Humphries\|b=1\|avg=100.94}} \|\| {{nowrap\|'''18''' – 15}} \|\| {{PDCFlag\|Michael van Gerwen\|avg=98.74}}\|\| 2 – 3 \|\| 6 – 4 \|\| 9 – 6 \|\| 11 – 9 \|\| 13 – 12
+\|}{{hidden end}}
+
+==Draw==
+{{32TeamBracket
+\| RD1='''First round''' ''(best of 19 legs)''
+
+13–15 July
+\| RD2='''Second round''' ''(best of 21 legs)''
+
+16–17 July
+\| RD3='''Quarter-finals''' ''(best of 31 legs)''
+
+18–19 July
+\| RD4='''Semi-finals''' ''(best of 33 legs)''
+
+20 July
+\| RD5='''Final''' ''(best of 35 legs)''
+
+21 July
+\| team-width = 250
+\| boldwinner = high
+
+\| RD1-seed01 = 1
+\| RD1-team01 = {{PDCFlag\|Luke Humphries\|avg=108.76}}
+\| RD1-score01= 10
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Ricardo Pietreczko\|avg=100.74}}
+\| RD1-score02= 4
+\| RD1-seed03 = 16
+\| RD1-team03 = {{PDCFlag\|Stephen Bunting\|avg=97.42}}
+\| RD1-score03= 12
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Ryan Joyce\|avg=95.57}}
+\| RD1-score04= 10
+\| RD1-seed05 = 8
+\| RD1-team05 = {{PDCFlag\|Jonny Clayton\|avg=100.77}}
+\| RD1-score05= 10
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Raymond van Barneveld\|avg=96.17}}
+\| RD1-score06= 7
+\| RD1-seed07 = 9
+\| RD1-team07 = {{PDCFlag\|Dimitri Van den Bergh\|avg=98.91}}
+\| RD1-score07= 10
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|Martin Schindler\|avg=94.81}}
+\| RD1-score08= 6
+\| RD1-seed09 = 4
+\| RD1-team09 = {{PDCFlag\|Gerwyn Price\|avg=99.43}}
+\| RD1-score09= 10
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Daryl Gurney\|avg=94.88}}
+\| RD1-score10= 4
+\| RD1-seed11 = 13
+\| RD1-team11 = {{PDCFlag\|Ross Smith\|avg=99.15}}
+\| RD1-score11= 10
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|Josh Rock\|avg=98.91}}
+\| RD1-score12= 4
+\| RD1-seed13 = 5
+\| RD1-team13 = {{PDCFlag\|Nathan Aspinall\|avg=92.24}}
+\| RD1-score13= 10
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Luke Woodhouse\|avg=92.28}}
+\| RD1-score14= 8
+\| RD1-seed15 = 12
+\| RD1-team15 = {{PDCFlag\|Danny Noppert\|avg=91.96}}
+\| RD1-score15= 5
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|James Wade\|avg=95.91}}
+\| RD1-score16= 10
+\| RD1-seed17 = 2
+\| RD1-team17 = {{PDCFlag\|Michael van Gerwen\|avg=101.93}}
+\| RD1-score17= 10
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Luke Littler\|avg=100.83}}
+\| RD1-score18= 6
+\| RD1-seed19 = 15
+\| RD1-team19 = {{PDCFlag\|Joe Cullen\|avg=100.14}}
+\| RD1-score19= 10
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Brendan Dolan\|avg=89.99}}
+\| RD1-score20= 4
+\| RD1-seed21 = 7
+\| RD1-team21 = {{PDCFlag\|Dave Chisnall\|avg=85.76}}
+\| RD1-score21= 2
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Krzysztof Ratajski\|avg=95.11}}
+\| RD1-score22= 10
+\| RD1-seed23 = 10
+\| RD1-team23 = {{PDCFlag\|Peter Wright\|avg=95.26}}
+\| RD1-score23= 5
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Andrew Gilding\|avg=94.35}}
+\| RD1-score24= 10
+\| RD1-seed25 = 3
+\| RD1-team25 = {{PDCFlag\|Michael Smith\|avg=102.08}}
+\| RD1-score25= 10
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Gary Anderson\|avg=98.97}}
+\| RD1-score26= 5
+\| RD1-seed27 = 14
+\| RD1-team27 = {{PDCFlag\|Chris Dobey\|avg=93.94}}
+\| RD1-score27= 10
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Ritchie Edhouse\|avg=87.63}}
+\| RD1-score28= 7
+\| RD1-seed29 = 6
+\| RD1-team29 = {{PDCFlag\|Rob Cross\|avg=100.42}}
+\| RD1-score29= 13
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Gian van Veen\|avg=100.81}}
+\| RD1-score30= 12
+\| RD1-seed31 = 11
+\| RD1-team31 = {{PDCFlag\|Damon Heta\|avg=100.93}}
+\| RD1-score31= 4
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Ryan Searle\|avg=101.01}}
+\| RD1-score32= 10
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Luke Humphries\|avg=102.34}}
+\| RD2-score01= 11
+\| RD2-seed02 = 16
+\| RD2-team02 = {{PDCFlag\|Stephen Bunting\|avg=94.51}}
+\| RD2-score02= 7
+\| RD2-seed03 = 8
+\| RD2-team03 = {{PDCFlag\|Jonny Clayton\|avg=96.72}}
+\| RD2-score03= 5
+\| RD2-seed04 = 9
+\| RD2-team04 = {{PDCFlag\|Dimitri Van den Bergh\|avg=96.85}}
+\| RD2-score04= 11
+\| RD2-seed05 = 4
+\| RD2-team05 = {{PDCFlag\|Gerwyn Price\|avg=93.57}}
+\| RD2-score05= 9
+\| RD2-seed06 = 13
+\| RD2-team06 = {{PDCFlag\|Ross Smith\|avg=98.70}}
+\| RD2-score06= 11
+\| RD2-seed07 = 5
+\| RD2-team07 = {{PDCFlag\|Nathan Aspinall\|avg=87.14}}
+\| RD2-score07= 8
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|James Wade\|avg=93.41}}
+\| RD2-score08= 11
+\| RD2-seed09 = 2
+\| RD2-team09 = {{PDCFlag\|Michael van Gerwen\|avg=95.49}}
+\| RD2-score09= 11
+\| RD2-seed10 = 15
+\| RD2-team10 = {{PDCFlag\|Joe Cullen\|avg=91.88}}
+\| RD2-score10= 8
+\| RD2-seed11 =
+\| RD2-team11 = {{PDCFlag\|Krzysztof Ratajski\|avg=95.19}}
+\| RD2-score11= 5
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|Andrew Gilding\|avg=98.30}}
+\| RD2-score12= 11
+\| RD2-seed13 = 3
+\| RD2-team13 = {{PDCFlag\|Michael Smith\|avg=93.91}}
+\| RD2-score13= 11
+\| RD2-seed14 = 14
+\| RD2-team14 = {{PDCFlag\|Chris Dobey\|avg=94.80}}
+\| RD2-score14= 9
+\| RD2-seed15 = 6
+\| RD2-team15 = {{PDCFlag\|Rob Cross\|avg=106.99}}
+\| RD2-score15= 11
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Ryan Searle\|avg=96.72}}
+\| RD2-score16= 6
+
+\| RD3-seed01 = 1
+\| RD3-team01 = {{PDCFlag\|Luke Humphries\|avg=101.21}}
+\| RD3-score01= 16
+\| RD3-seed02 = 9
+\| RD3-team02 = {{PDCFlag\|Dimitri Van den Bergh\|avg=95.64}}
+\| RD3-score02= 10
+\| RD3-seed03 = 13
+\| RD3-team03 = {{PDCFlag\|Ross Smith\|avg=99.87}}
+\| RD3-score03= 10
+\| RD3-seed04 =
+\| RD3-team04 = {{PDCFlag\|James Wade\|avg=100.30}}
+\| RD3-score04= 16
+\| RD3-seed05 = 2
+\| RD3-team05 = {{PDCFlag\|Michael van Gerwen\|avg=96.99}}
+\| RD3-score05= 16
+\| RD3-seed06 =
+\| RD3-team06 = {{PDCFlag\|Andrew Gilding\|avg=89.98}}
+\| RD3-score06= 10
+\| RD3-seed07 = 3
+\| RD3-team07 = {{PDCFlag\|Michael Smith\|avg=96.35}}
+\| RD3-score07= 16
+\| RD3-seed08 = 6
+\| RD3-team08 = {{PDCFlag\|Rob Cross\|avg=94.19}}
+\| RD3-score08= 7
+
+\| RD4-seed01 = 1
+\| RD4-team01 = {{PDCFlag\|Luke Humphries\|avg=100.64}}
+\| RD4-score01= 17
+\| RD4-seed02 =
+\| RD4-team02 = {{PDCFlag\|James Wade\|avg=102.38}}
+\| RD4-score02= 10
+\| RD4-seed03 = 2
+\| RD4-team03 = {{PDCFlag\|Michael van Gerwen\|avg=98.43}}
+\| RD4-score03= 17
+\| RD4-seed04 = 3
+\| RD4-team04 = {{PDCFlag\|Michael Smith\|avg=96.93}}
+\| RD4-score04= 13
+
+\| RD5-seed01 = 1
+\| RD5-team01 = {{PDCFlag\|Luke Humphries\|avg=100.94}}
+\| RD5-score01= 18
+\| RD5-seed02 = 2
+\| RD5-team02 = {{PDCFlag\|Michael van Gerwen\|avg=98.74}}
+\| RD5-score02= 15
+}}
+
+==Top averages==
+The table lists all players who achieved an \[\[High dart average\|average\]\] of at least 100 in a match. In the case one player has multiple records, this is indicated by the number in brackets.
+{\| class ="wikitable sortable"
+\|-
+! #
+! Player
+! Round
+! Average
+! Result
+\|-
+\|1 \|\|{{PDCFlag\|Luke Humphries}}\|\|{{nowrap\|1= 1st Round}} \|\| 108.76 \|\| Won
+\|-
+\|2 \|\|{{PDCFlag\|Rob Cross}}\|\|{{nowrap\|1= 2nd Round}} \|\| 106.99 \|\| Won
+\|-
+\|3 \|\|{{PDCFlag\|James Wade}}\|\| Semi-final \|\| 102.38 \|\| Lost
+\|-
+\|4 \|\|{{PDCFlag\|Luke Humphries}} (2)\|\|{{nowrap\|1= 2nd Round}} \|\| 102.34 \|\| Won
+\|-
+\|5 \|\|{{PDCFlag\|Michael Smith}}\|\|{{nowrap\|1= 1st Round}} \|\| 102.08 \|\| Won
+\|-
+\|6 \|\|{{PDCFlag\|Michael van Gerwen}}\|\|{{nowrap\|1= 1st Round}} \|\| 101.93 \|\| Won
+\|-
+\|7 \|\|{{PDCFlag\|Luke Humphries}} (3)\|\| Quarter-final \|\| 101.21 \|\| Won
+\|-
+\|8 \|\|{{PDCFlag\|Ryan Searle}}\|\|{{nowrap\|1= 1st Round}} \|\| 101.01 \|\| Won
+\|-
+\|9 \|\|{{PDCFlag\|Luke Humphries}} (4)\|\| Final \|\| 100.94 \|\| Won
+\|-
+\|10 \|\|{{PDCFlag\|Damon Heta}}\|\|{{nowrap\|1= 1st Round}} \|\| 100.93 \|\| Lost
+\|-
+\|11 \|\|{{PDCFlag\|Luke Littler}}\|\|{{nowrap\|1= 1st Round}} \|\| 100.83 \|\| Lost
+\|-
+\|12 \|\|{{PDCFlag\|Gian van Veen}}\|\| 1st Round \|\| 100.81 \|\| Lost
+\|-
+\|13 \|\|{{PDCFlag\|Jonny Clayton}}\|\| {{nowrap\|1= 1st Round}} \|\| 100.77 \|\| Won
+\|-
+\|14 \|\|{{PDCFlag\|Ricardo Pietreczko}}\|\| 1st Round \|\| 100.74 \|\| Lost
+\|-
+\|15 \|\|{{PDCFlag\|Luke Humphries}} (5)\|\| Semi-final \|\| 100.64 \|\| Won
+\|-
+\|16 \|\|{{PDCFlag\|Rob Cross}} (2)\|\| 1st Round \|\| 100.42 \|\| Won
+\|-
+\|17 \|\|{{PDCFlag\|James Wade}} (2)\|\| Quarter-final \|\| 100.30 \|\| Won
+\|-
+\|18 \|\|{{PDCFlag\|Joe Cullen}}\|\| 1st Round \|\| 100.19 \|\| Won
+\|}
+
+==References==
+{{reflist\|2}}
+
+{{World Matchplay (darts)}}
+{{2024 in PDC darts}}
+
+{{DEFAULTSORT:World Matchplay}}
+\[\[Category:World Matchplay (darts)\|2024\]\]
+\[\[Category:2020s in Lancashire\|2024\]\]
+\[\[Category:2024 in English sport\]\]
+\[\[Category:2024 in darts\]\]
+\[\[Category:July 2024 sports events in the United Kingdom\]\]

@@ -1,0 +1,496 @@
+{{Primary sources\|date=August 2024}}
+{{infobox individual darts tournament
+\|tournament\_name = 2024 Hungarian Darts Trophy
+\|image =
+\|dates = 20–22 September 2024
+\|venue = \[\[MVM Dome\]\]
+\|location = \[\[Budapest\]\], Hungary
+\|country =
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+\|prize\_fund = £175,000
+\|winners\_share = £30,000
+\|nine\_dart = \[\[Cor Dekker\]\]
+
+\[\[Michael van Gerwen\]\]
+
+\[\[Martin Schindler\]\]
+\|high\_checkout = '''170''' \[\[Michael van Gerwen\]\]
+\|winner = {{PDCFlag\|Michael van Gerwen\|b=1}}
+\|prev = \[\[2024 Flanders Darts Trophy\|Event 10\]\]
+\|next = \[\[2024 Swiss Darts Trophy\|Event 12\]\]
+}}
+The '''2024 Hungarian Darts Trophy''' was the eleventh of thirteen \[\[PDC European Tour\]\] events on the \[\[2024 PDC Pro Tour\]\]. The tournament took place at the \[\[MVM Dome\]\], \[\[Budapest\]\], \[\[Hungary\]\] from 20 to 22 September 2024. It featured a field of 48 players and £175,000 in prize money, with £30,000 going to the winner.
+
+Two nine-darters were hit on the same day for the first time in European Tour history, by \[\[Cor Dekker\]\] and \[\[Michael van Gerwen\]\].{{cite web \| url=https://www.pdc.tv/news/2024/september/21/van-gerwen-dekker-produce-nine-dart-history-hungary \| title=Van Gerwen & Dekker produce nine-dart history in Hungary\| date=21 September 2024 \| publisher=\[\[Professional Darts Corporation\|PDC\]\] \| access-date=21 September 2024}}
+
+The event then became the first on the European Tour to feature three nine-darters, \[\[Martin Schindler\]\] hitting one in his third-round defeat.
+
+\[\[Dave Chisnall\]\] was the defending champion after defeating \[\[Luke Humphries\]\] 8–7 in \[\[2023 Hungarian Darts Trophy\|the 2023 final\]\].{{cite web \| url=https://www.pdc.tv/news/2023/09/24/inspired-chisnall-denies-nine-dart-humphries-triumph-budapest \| archive-url=https://web.archive.org/web/20230925194117/https://www.pdc.tv/news/2023/09/24/inspired-chisnall-denies-nine-dart-humphries-triumph-budapest \| url-status=dead \| archive-date=September 25, 2023 \| title=Inspired Chisnall denies nine-dart Humphries to triumph in Budapest\| date=6 August 2024\| publisher=\[\[Professional Darts Corporation\|PDC\]\] \| access-date=24 September 2023}} Chisnall lost to \[\[Daryl Gurney\]\] 6–5 in the third round.
+
+Van Gerwen won the title, defeating \[\[Gian van Veen\]\] 8–7 in the final. van Veen missed a match dart at the bullseye to win the title while leading 7–6.{{cite web \|date=22 September 2024 \|title=Michael Van Gerwen wins Hungarian Darts Trophy: 'My love for the game is still there' \|url=https://www.skysports.com/darts/news/12288/13220531/michael-van-gerwen-wins-hungarian-darts-trophy-my-love-for-the-game-is-still-there \|publisher=\[\[Sky Sports\]\] \|access-date=26 September 2024}}{{cite news \|last=Allen \|first=Dave \|title=Van Gerwen wins Hungarian Darts Trophy to end European Tour drought \|url=https://www.pdc.tv/news/2024/september/22/van-gerwen-wins-hungarian-darts-trophy-end-european-tour-drought \|access-date=12 November 2024 \|work=PDC \|date=22 September 2024}}
+
+==Prize money==
+The prize fund remained at £175,000, with £30,000 to the winner:{{cite web \|last=Phillips \|first=Josh \|date=15 February 2023 \|title=Cazoo UK Open & European Tour prize fund increases announced \|url=https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|archive-url=https://web.archive.org/web/20230215182906/https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|url-status=dead \|archive-date=February 15, 2023 \|website=PDC}}
+
+{\| class="wikitable"
+! colspan="2" \|Stage (num. of players)
+!Prize money
+\|-
+\|'''Winner'''
+\| align="center" \|(1)
+\| align="center" \|£30,000
+\|-
+\|'''Runner-up'''
+\| align="center" \|(1)
+\| align="center" \|£12,000
+\|-
+\|'''Semi-finalists'''
+\| align="center" \|(2)
+\| align="center" \|£8,500
+\|-
+\|'''Quarter-finalists'''
+\| align="center" \|(4)
+\| align="center" \|£6,000
+\|-
+\|'''Third round losers'''
+\| align="center" \|(8)
+\| align="center" \|£4,000
+\|-
+\|'''Second round losers'''
+\| align="center" \|(16)
+\| align="center" \|£2,500\*
+\|-
+\|'''First round losers'''
+\| align="center" \|(16)
+\| align="center" \|£1,250\*
+\|-
+! colspan="3" \|
+\|-
+\|'''Total'''
+\| colspan="2" align="center" \|£175,000
+\|}
+
+\\* Pre-qualified players from the Orders of Merit who lose in their first match of the event shall not be credited with prize money on any Order of Merit. A player who qualifies as a qualifier, but later becomes a seed due to the withdrawal of one or more other players shall be credited with their prize money on all Orders of Merit regardless of how far they progress in the event.{{cite web \|url=https://www.pdc.tv/pdc-order-merit-rules \|title=PDC Order of Merit Rules \| PDC }}{{cite web \|last=Allen \|first=Dave \|date=22 February 2024 \|title=European Tour Prize Money Rule Statement \|url=https://www.pdc.tv/news/2024/02/22/european-tour-prize-money-rule-statement \|archive-url=https://web.archive.org/web/20240226151509/https://www.pdc.tv/news/2024/02/22/european-tour-prize-money-rule-statement \|url-status=dead \|archive-date=February 26, 2024 \|website=PDC}}
+
+==Qualification and format==
+A massive overhaul in the qualification for the 2024 European Tour events was announced on 7 January.{{Cite web \|last=Allen \|first=Dave \|date=7 January 2024 \|title=New qualifying format for European Tour confirmed for 2024 \|url=https://www.pdc.tv/news/2024/01/07/new-qualifying-format-european-tour-confirmed-2024 \|archive-url=https://web.archive.org/web/20240108200923/https://www.pdc.tv/news/2024/01/07/new-qualifying-format-european-tour-confirmed-2024 \|url-status=dead \|archive-date=January 8, 2024 \|publisher=\[\[Professional Darts Corporation\|PDC\]\]}}{{cite web\|date=8 January 2024 \|last=Wood \|first=Kieran \|title=New qualifying criteria for the PDC European Tour announced \|url=https://dartsnews.com/pdc/new-qualifying-criteria-for-the-pdc-european-tour-announced \|website=Darts News}}
+
+For the first time, both the \[\[PDC Order of Merit\]\] and the \[\[PDC Pro Tour Order of Merit\]\] rankings were used to determine 32 of the 48 entrants for the event.
+
+The top 16 on the PDC Order of Merit qualified, along with the highest 16 ranked players on the PDC ProTour Order of Merit (after the PDC Order of Merit players were removed). From those 32 players, the 16 highest ranked players on the PDC ProTour Order of Merit were seeded for the event.
+
+The seedings were confirmed on 26 July.{{cite web \|date=26 July 2024 \|title=ET11-12 Seeds & Tour Card Holder qualifier entries confirmed \|url=https://www.pdc.tv/news/2024/july/26/et11-12-seeds-tour-card-holder-qualifier-entries-confirmed \|website=PDC}}
+
+The remaining 16 places went to players from four qualifying events – 10 from the Tour Card Holder Qualifier (held on 3 August), four from the Host Nation Qualifier (held on 1 June), one from the Nordic & Baltic Associate Member Qualifier (held on 26 July), and one from the East European Associate Member Qualifier (held on 1 June).
+
+\[\[Luke Littler\]\] and \[\[Ryan Joyce\]\] withdrew, while \[\[Leighton Bennett\]\] was ineligible due to a suspension. They were replaced by \[\[Alan Soutar\]\], \[\[Niels Zonneveld\]\] and \[\[Jim Williams (darts player)\|Jim Williams\]\]. \[\[Daryl Gurney\]\] moved up to become a seed.{{cite web \|last=Gorton \|first=Josh \|date=19 September 2024 \|title=2024 Hungarian Darts Trophy draw & schedule \|url=https://www.pdc.tv/news/2024/september/19/2024-hungarian-darts-trophy-draw-schedule \|website=PDC}}
+
+The following players are taking part in the tournament:
+
+{{col-begin}}
+{{col-break}}
+:'''Seeded Players'''
+\# {{PDCFlag\|Dave Chisnall}} ''(third round)''
+\# {{PDCFlag\|Ross Smith}} ''(semi-finals)''
+\# {{PDCFlag\|Luke Humphries}} ''(second round)''
+\# {{PDCFlag\|Gerwyn Price}} ''(second round)''
+\# {{PDCFlag\|Danny Noppert}} ''(third round)''
+\# {{PDCFlag\|Josh Rock}} ''(quarter-finals)''
+\# {{PDCFlag\|Stephen Bunting}} ''(quarter-finals)''
+\# {{PDCFlag\|Damon Heta}} ''(second round)''
+\# {{PDCFlag\|Ryan Searle}} ''(semi-finals)''
+\# {{PDCFlag\|Martin Schindler}} ''(third round)''
+\# {{PDCFlag\|Rob Cross}} ''(third round)''
+\# {{PDCFlag\|Gian van Veen}} ''(runner-up)''
+\# {{PDCFlag\|Chris Dobey}} ''(second round)''
+\# {{PDCFlag\|Michael van Gerwen\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Ricardo Pietreczko}} ''(third round)''
+\# {{PDCFlag\|Daryl Gurney}} ''(quarter-finals)''
+{{col-break}}
+:'''Order of Merit Qualifiers'''
+:\\* {{PDCFlag\|Jonny Clayton}} ''(second round)''
+:\\* {{PDCFlag\|Michael Smith}} ''(first round)''
+:\\* {{PDCFlag\|Raymond van Barneveld}} ''(second round)''
+:\\* {{PDCFlag\|Peter Wright}} ''(third round)''
+:\\* {{PDCFlag\|Krzysztof Ratajski}} ''(first round)''
+:\\* {{PDCFlag\|Ritchie Edhouse}} ''(first round)''
+:\\* {{PDCFlag\|Brendan Dolan}} ''(first round)''
+:\\* {{PDCFlag\|Luke Woodhouse}} ''(first round)''
+:\\* {{PDCFlag\|James Wade}} ''(second round)''
+:\\* {{PDCFlag\|Andrew Gilding}} ''(second round)''
+:\\* {{PDCFlag\|Joe Cullen}} ''(first round)''
+:\\* {{PDCFlag\|Callan Rydz}} ''(first round)''
+:\\* {{PDCFlag\|Dimitri Van den Bergh}} ''(first round)''
+:\\* {{PDCFlag\|Nathan Aspinall}} ''(second round)''
+{{col-break}}
+:'''Tour Card Qualifier'''
+:\\* {{PDCFlag\|Martin Lukeman}} ''(second round)''
+:\\* {{PDCFlag\|Darren Beveridge}} ''(first round)''
+:\\* {{PDCFlag\|Dirk van Duijvenbode}} ''(first round)''
+:\\* {{PDCFlag\|Gabriel Clemens}} ''(third round)''
+:\\* {{PDCFlag\|Wessel Nijman}} ''(quarter-finals)''
+:\\* {{PDCFlag\|Lukas Wenig}} ''(first round)''
+:\\* {{PDCFlag\|Scott Williams}} ''(third round)''
+:\\* {{PDCFlag\|Keane Barry}} ''(second round)''
+:\\* {{PDCFlag\|Florian Hempel}} ''(second round)''
+
+:'''Host Nation Qualifier'''
+:\\* {{PDCFlag\|András Csóka}} ''(first round)''
+:\\* {{PDCFlag\|Gyorgy Jehirszki}} ''(first round)''
+:\\* {{PDCFlag\|Alberto Mario Bezjian}} ''(second round)''
+:\\* {{PDCFlag\|János Végső}} ''(first round)''
+
+:'''Nordic and Baltic Qualifier'''
+:\\* {{PDCFlag\|Cor Dekker}} ''(second round)''
+
+:'''East European Qualifier'''
+:\\* {{PDCFlag\|Sebastian Białecki}} ''(first round)''
+
+:'''Reserve List'''
+:\\* {{PDCFlag\|Alan Soutar}} ''(first round)''
+:\\* {{PDCFlag\|Niels Zonneveld}} ''(second round)''
+:\\* {{PDCFlag\|Jim Williams}} ''(second round)''
+{{col-end}}
+
+==Draw==
+{{48TeamBracket
+\| RD1-shift = -1
+\| RD1='''First round'''
+
+''(best of 11 legs)''
+
+20 September
+\| RD2='''Second round'''
+
+''(best of 11 legs)''
+
+21 September
+\| RD3='''Third round'''
+
+''(best of 11 legs)''
+
+22 September
+\| RD4='''Quarter-finals'''
+
+''(best of 11 legs)''
+
+22 September
+\| RD5='''Semi-finals'''
+
+''(best of 13 legs)''
+
+22 September
+\| RD6='''Final'''
+
+''(best of 15 legs)''
+
+22 September
+\| team-width=220
+\| boldwinner=high
+
+\| RD1-seed01 =
+\| RD1-team01 = {{PDCFlag\|Michael Smith\|avg=92.17}}
+\| RD1-score01= 3
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Jonny Clayton\|avg=94.17}}
+\| RD1-score02= 6
+\| RD1-seed03 =
+\| RD1-team03 = {{PDCFlag\|Florian Hempel\|avg=91.72}}
+\| RD1-score03= 6
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Callan Rydz\|avg=88.60}}
+\| RD1-score04= 5
+\| RD1-seed05 =
+\| RD1-team05 = {{PDCFlag\|Peter Wright\|avg=96.24}}
+\| RD1-score05= 6
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Joe Cullen\|avg=85.27}}
+\| RD1-score06= 5
+\| RD1-seed07 =
+\| RD1-team07 = {{PDCFlag\|Alberto Mario Bezjian\|avg=67.66}}
+\| RD1-score07= 6
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|András Csóka\|avg=64.47}}
+\| RD1-score08= 4
+\| RD1-seed09 =
+\| RD1-team09 = {{PDCFlag\|Gyorgy Jehirszki\|avg=68.13}}
+\| RD1-score09= 0
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Wessel Nijman\|avg=91.09}}
+\| RD1-score10= 6
+\| RD1-seed11 =
+\| RD1-team11 = {{PDCFlag\|Luke Woodhouse\|avg=94.59}}
+\| RD1-score11= 5
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|Scott Williams\|avg=91.02}}
+\| RD1-score12= 6
+\| RD1-seed13 =
+\| RD1-team13 = {{PDCFlag\|Krzysztof Ratajski\|avg=92.24}}
+\| RD1-score13= 3
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Nathan Aspinall\|avg=93.72}}
+\| RD1-score14= 6
+\| RD1-seed15 =
+\| RD1-team15 = {{PDCFlag\|Darren Beveridge\|avg=89.51}}
+\| RD1-score15= 2
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Keane Barry\|avg=91.22}}
+\| RD1-score16= 6
+\| RD1-seed17 =
+\| RD1-team17 = {{PDCFlag\|Raymond van Barneveld\|avg=93.92}}
+\| RD1-score17= 6
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Ritchie Edhouse\|avg=87.61}}
+\| RD1-score18= 3
+\| RD1-seed19 =
+\| RD1-team19 = {{PDCFlag\|Sebastian Białecki\|avg=93.69}}
+\| RD1-score19= 5
+\| RD1-seed20 = Alt
+\| RD1-team20 = {{PDCFlag\|Niels Zonneveld\|avg=94.70}}
+\| RD1-score20= 6
+\| RD1-seed21 =
+\| RD1-team21 = {{PDCFlag\|János Végső\|avg=71.97}}
+\| RD1-score21= 4
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Cor Dekker\|avg=77.79}}
+\| RD1-score22= 6
+\| RD1-seed23 = Alt
+\| RD1-team23 = {{PDCFlag\|Jim Williams\|avg=97.88}}
+\| RD1-score23= 6
+\| RD1-seed24 = Alt
+\| RD1-team24 = {{PDCFlag\|Alan Soutar\|avg=91.59}}
+\| RD1-score24= 1
+\| RD1-seed25 =
+\| RD1-team25 = {{PDCFlag\|Dirk van Duijvenbode\|avg=89.65}}
+\| RD1-score25= 1
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Gabriel Clemens\|avg=96.00}}
+\| RD1-score26= 6
+\| RD1-seed27 =
+\| RD1-team27 = {{PDCFlag\|Brendan Dolan\|avg=88.44}}
+\| RD1-score27= 4
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Martin Lukeman\|avg=86.21}}
+\| RD1-score28= 6
+\| RD1-seed29 =
+\| RD1-team29 = {{PDCFlag\|James Wade\|avg=94.22}}
+\| RD1-score29= 6
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Lukas Wenig\|avg=83.15}}
+\| RD1-score30= 4
+\| RD1-seed31 =
+\| RD1-team31 = {{PDCFlag\|Dimitri Van den Bergh\|avg=84.74}}
+\| RD1-score31= 3
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Andrew Gilding\|avg=83.31}}
+\| RD1-score32= 6
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Dave Chisnall\|avg=100.94}}
+\| RD2-score01= 6
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Jonny Clayton\|avg=94.25}}
+\| RD2-score02= 1
+\| RD2-seed03 = 16
+\| RD2-team03 = {{PDCFlag\|Daryl Gurney\|avg=91.11}}
+\| RD2-score03= 6
+\| RD2-seed04 =
+\| RD2-team04 = {{PDCFlag\|Florian Hempel\|avg=81.81}}
+\| RD2-score04= 5
+\| RD2-seed05 = 8
+\| RD2-team05 = {{PDCFlag\|Damon Heta\|avg=88.58}}
+\| RD2-score05= 0
+\| RD2-seed06 =
+\| RD2-team06 = {{PDCFlag\|Peter Wright\|avg=92.97}}
+\| RD2-score06= 6
+\| RD2-seed07 = 9
+\| RD2-team07 = {{PDCFlag\|Ryan Searle\|avg=90.59}}
+\| RD2-score07= 6
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Alberto Mario Bezjian\|avg=72.51}}
+\| RD2-score08= 1
+\| RD2-seed09 = 4
+\| RD2-team09 = {{PDCFlag\|Gerwyn Price\|avg=97.62}}
+\| RD2-score09= 5
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Wessel Nijman\|avg=97.86}}
+\| RD2-score10= 6
+\| RD2-seed11 = 13
+\| RD2-team11 = {{PDCFlag\|Chris Dobey\|avg=90.95}}
+\| RD2-score11= 4
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|Scott Williams\|avg=94.21}}
+\| RD2-score12= 6
+\| RD2-seed13 = 5
+\| RD2-team13 = {{PDCFlag\|Danny Noppert\|avg=98.74}}
+\| RD2-score13= 6
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Nathan Aspinall\|avg=93.70}}
+\| RD2-score14= 4
+\| RD2-seed15 = 12
+\| RD2-team15 = {{PDCFlag\|Gian van Veen\|avg=100.29}}
+\| RD2-score15= 6
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Keane Barry\|avg=88.48}}
+\| RD2-score16= 4
+\| RD2-seed17 = 2
+\| RD2-team17 = {{PDCFlag\|Ross Smith\|avg=99.94}}
+\| RD2-score17= 6
+\| RD2-seed18 =
+\| RD2-team18 = {{PDCFlag\|Raymond van Barneveld\|avg=95.00}}
+\| RD2-score18= 2
+\| RD2-seed19 = 15
+\| RD2-team19 = {{PDCFlag\|Ricardo Pietreczko\|avg=95.74}}
+\| RD2-score19= 6
+\| RD2-seed20 = Alt
+\| RD2-team20 = {{PDCFlag\|Niels Zonneveld\|avg=97.57}}
+\| RD2-score20= 5
+\| RD2-seed21 = 7
+\| RD2-team21 = {{PDCFlag\|Stephen Bunting\|avg=95.87}}
+\| RD2-score21= 6
+\| RD2-seed22 =
+\| RD2-team22 = {{PDCFlag\|Cor Dekker\|avg=95.21}}
+\| RD2-score22= 2
+\| RD2-seed23 = 10
+\| RD2-team23 = {{PDCFlag\|Martin Schindler\|avg=96.37}}
+\| RD2-score23= 6
+\| RD2-seed24 = Alt
+\| RD2-team24 = {{PDCFlag\|Jim Williams\|avg=92.40}}
+\| RD2-score24= 5
+\| RD2-seed25 = 3
+\| RD2-team25 = {{PDCFlag\|Luke Humphries\|avg=101.86}}
+\| RD2-score25= 5
+\| RD2-seed26 =
+\| RD2-team26 = {{PDCFlag\|Gabriel Clemens\|avg=99.25}}
+\| RD2-score26= 6
+\| RD2-seed27 = 14
+\| RD2-team27 = {{PDCFlag\|Michael van Gerwen\|avg=104.52}}
+\| RD2-score27= 6
+\| RD2-seed28 =
+\| RD2-team28 = {{PDCFlag\|Martin Lukeman\|avg=83.37}}
+\| RD2-score28= 2
+\| RD2-seed29 = 6
+\| RD2-team29 = {{PDCFlag\|Josh Rock\|avg=93.64}}
+\| RD2-score29= 6
+\| RD2-seed30 =
+\| RD2-team30 = {{PDCFlag\|James Wade\|avg=92.98}}
+\| RD2-score30= 5
+\| RD2-seed31 = 11
+\| RD2-team31 = {{PDCFlag\|Rob Cross\|avg=94.77}}
+\| RD2-score31= 6
+\| RD2-seed32 =
+\| RD2-team32 = {{PDCFlag\|Andrew Gilding\|avg=82.50}}
+\| RD2-score32= 1
+
+\| RD3-seed01 = 1
+\| RD3-team01 = {{PDCFlag\|Dave Chisnall\|avg=101.84\|surname=1}}
+\| RD3-score01= 5
+\| RD3-seed02 = 16
+\| RD3-team02 = {{PDCFlag\|Daryl Gurney\|avg=98.21\|surname=1}}
+\| RD3-score02= 6
+\| RD3-seed03 =
+\| RD3-team03 = {{PDCFlag\|Peter Wright\|avg=95.43\|surname=1}}
+\| RD3-score03= 1
+\| RD3-seed04 = 9
+\| RD3-team04 = {{PDCFlag\|Ryan Searle\|avg=100.98\|surname=1}}
+\| RD3-score04= 6
+\| RD3-seed05 =
+\| RD3-team05 = {{PDCFlag\|Wessel Nijman\|avg=104.23\|surname=1}}
+\| RD3-score05= 6
+\| RD3-seed06 =
+\| RD3-team06 = {{PDCFlag\|Scott Williams\|avg=98.65\|surname=1}}
+\| RD3-score06= 1
+\| RD3-seed07 = 5
+\| RD3-team07 = {{PDCFlag\|Danny Noppert\|avg=102.68\|surname=1}}
+\| RD3-score07= 3
+\| RD3-seed08 = 12
+\| RD3-team08 = {{PDCFlag\|Gian van Veen\|avg=101.31\|surname=1}}
+\| RD3-score08= 6
+\| RD3-seed09 = 2
+\| RD3-team09 = {{PDCFlag\|Ross Smith\|avg=107.36\|b=1\|surname=R. Smith}}
+\| RD3-score09= '''1'''{{ref\|a}}
+\| RD3-seed10 = 15
+\| RD3-team10 = {{PDCFlag\|Ricardo Pietreczko\|avg=55.75\|surname=1}}
+\| RD3-score10= 0
+\| RD3-seed11 = 7
+\| RD3-team11 = {{PDCFlag\|Stephen Bunting\|avg=89.17\|surname=1}}
+\| RD3-score11= 6
+\| RD3-seed12 = 10
+\| RD3-team12 = {{PDCFlag\|Martin Schindler\|avg=93.81\|surname=1}}
+\| RD3-score12= 4
+\| RD3-seed13 =
+\| RD3-team13 = {{PDCFlag\|Gabriel Clemens\|avg=90.23\|surname=1}}
+\| RD3-score13= 2
+\| RD3-seed14 = 14
+\| RD3-team14 = {{PDCFlag\|Michael van Gerwen\|avg=100.46\|surname=van Gerwen}}
+\| RD3-score14= 6
+\| RD3-seed15 = 6
+\| RD3-team15 = {{PDCFlag\|Josh Rock\|avg=99.91\|surname=1}}
+\| RD3-score15= 6
+\| RD3-seed16 = 11
+\| RD3-team16 = {{PDCFlag\|Rob Cross\|avg=91.19\|surname=1}}
+\| RD3-score16= 4
+
+\| RD4-seed01 = 16
+\| RD4-team01 = {{PDCFlag\|Daryl Gurney\|avg=92.42\|surname=1}}
+\| RD4-score01= 3
+\| RD4-seed02 = 9
+\| RD4-team02 = {{PDCFlag\|Ryan Searle\|avg=97.86\|surname=1}}
+\| RD4-score02= 6
+\| RD4-seed03 =
+\| RD4-team03 = {{PDCFlag\|Wessel Nijman\|avg=97.17\|surname=1}}
+\| RD4-score03= 2
+\| RD4-seed04 = 12
+\| RD4-team04 = {{PDCFlag\|Gian van Veen\|avg=103.62\|surname=1}}
+\| RD4-score04= 6
+\| RD4-seed05 = 2
+\| RD4-team05 = {{PDCFlag\|Ross Smith\|avg=95.39\|surname=R. Smith}}
+\| RD4-score05= 6
+\| RD4-seed06 = 7
+\| RD4-team06 = {{PDCFlag\|Stephen Bunting\|avg=100.01\|surname=1}}
+\| RD4-score06= 5
+\| RD4-seed07 = 14
+\| RD4-team07 = {{PDCFlag\|Michael van Gerwen\|avg=95.38\|surname=van Gerwen}}
+\| RD4-score07= 6
+\| RD4-seed08 = 6
+\| RD4-team08 = {{PDCFlag\|Josh Rock\|avg=95.46\|surname=1}}
+\| RD4-score08= 4
+
+\| RD5-seed01 = 9
+\| RD5-team01 = {{PDCFlag\|Ryan Searle\|avg=93.39\|surname=1}}
+\| RD5-score01= 5
+\| RD5-seed02 = 12
+\| RD5-team02 = {{PDCFlag\|Gian van Veen\|avg=97.47\|surname=1}}
+\| RD5-score02= 7
+\| RD5-seed03 = 2
+\| RD5-team03 = {{PDCFlag\|Ross Smith\|avg=94.76\|surname=R. Smith}}
+\| RD5-score03= 3
+\| RD5-seed04 = 14
+\| RD5-team04 = {{PDCFlag\|Michael van Gerwen\|avg=107.87\|surname=van Gerwen}}
+\| RD5-score04= 7
+
+\| RD6-seed01 = 12
+\| RD6-team01 = {{PDCFlag\|Gian van Veen\|avg=94.81\|surname=van Veen}}
+\| RD6-score01= 7
+\| RD6-seed02 = 14
+\| RD6-team02 = {{PDCFlag\|Michael van Gerwen\|avg=97.90\|surname=van Gerwen}}
+\| RD6-score02= 8
+}}
+
+==Notes==
+:1.{{note\|a}}Pietreczko withdrew at the end of the first leg because of a wrist injury.
+
+==References==
+{{reflist}}
+
+{{2024 in PDC darts}}
+
+{{DEFAULTSORT:Hungarian Darts Trophy}}
+\[\[Category:2024 PDC Pro Tour\]\]
+\[\[Category:2024 PDC European Tour\]\]
+\[\[Category:September 2024 sports events in Europe\|Hungarian Darts Trophy\]\]
+\[\[Category:Darts competitions in Hungary\]\]
+\[\[Category:2024 in Hungarian sport\]\]
+\[\[Category:International sports competitions in Budapest\]\]
+\[\[Category:2020s in Budapest\]\]

@@ -1,0 +1,529 @@
+{{Short description\|Darts tournament}}
+{{Infobox individual darts tournament
+\| tournament\_name = 2025 Lecot Belgian Darts Open
+\| image =
+\| dates = 7–9 March 2025
+\| venue = Oktoberhallen
+\| location = \[\[Wieze\]\], Belgium
+\| organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\| format = \[\[Leg (darts)\|Legs\]\]
+
+Final – first to 8 legs
+\| prize\_fund = £175,000
+\| winners\_share = £30,000
+\| nine\_dart =
+\| high\_checkout = {{ubl\|'''170'''\|\[\[Matt Campbell (darts player)\|Matt Campbell\]\]\|\[\[Martin Schindler\]\]\|\[\[Luke Woodhouse\]\]\|\[\[Mike De Decker\]\]\|\[\[Luke Littler\]\]}}
+\| winner = '''{{flagathlete\|\[\[Luke Littler\]\]\|ENG}}'''
+\| prev =
+\| next = \[\[2025 European Darts Trophy\|Event 2\]\]
+}}
+The '''2025 Belgian Darts Open''', known as the '''2025 Lecot Belgian Darts Open''' for sponsorship reasons,{{cite web \|title=Lecot Belgian Darts Open (ET1) \|url=https://www.pdc.tv/tournament/lecot-belgian-darts-open-et1 \|website=\[\[Professional Darts Corporation\]\] \|access-date=14 February 2025}} was a professional \[\[darts\]\] tournament that took place at the Oktoberhallen in \[\[Wieze\]\], Belgium from 7 to 9 March 2025. It was the first of fourteen \[\[PDC European Tour\]\] events on the \[\[2025 PDC Pro Tour\]\].{{cite web \|title=Darts 2025 schedule and dates: Premier League Darts, World Matchplay and more with Luke Littler among those in action \|url=https://www.skysports.com/darts/news/12288/13282459/darts-2025-schedule-and-dates-premier-league-darts-world-matchplay-and-more-with-luke-littler-among-those-in-action \|website=Sky Sports \|access-date=6 March 2025}}{{cite web \|last=Gorton \|first=Josh \|date=28 August 2024 \|title=PDC European Tour expanded to 14 events with 2025 dates confirmed \|url=https://www.pdc.tv/news/2024/august/28/pdc-european-tour-expanded-14-events-2025-dates-confirmed \|publisher=PDC \|access-date=5 February 2025}} It featured a field of 48 players and £175,000 in prize money, with £30,000 going to the winner.
+
+\[\[Luke Littler\]\] was the defending champion after defeating \[\[Rob Cross\]\] 8–7 in the \[\[2024 Belgian Darts Open\|2024 final\]\].{{cite web\|date=10 March 2024 \|title=Luke Littler hits nine darter as he wins Belgian Open \|url=https://www.bbc.co.uk/sport/darts/68530693 \|publisher=BBC Sport \|access-date=10 March 2024}}{{cite web \|date=11 March 2024 \|title=Luke Littler hits nine-darter as he wins Belgian Open \|url=https://news.sky.com/story/luke-littler-hits-nine-darter-as-he-wins-belgian-open-13092415 \|website=Sky News \|access-date=9 February 2025}}
+
+Littler retained the title by defeating Belgium's \[\[Mike De Decker\]\] 8–5 in the final.
+
+==Prize money==
+The prize fund remained at £175,000, with £30,000 to the winner:{{cite web \|title=Belgian Darts Open 2025 \|url=https://mastercaller.com/tournaments/belgian-darts-open/2025 \|website=Mastercaller \|access-date=14 February 2025}}
+
+{\| class="wikitable"
+! colspan="2" \|Stage (num. of players)
+!Prize money
+\|-
+\|'''Winner'''
+\| align="center" \|(1)
+\| align="center" \|£30,000
+\|-
+\|'''Runner-up'''
+\| align="center" \|(1)
+\| align="center" \|£12,000
+\|-
+\|'''Semi-finalists'''
+\| align="center" \|(2)
+\| align="center" \|£8,500
+\|-
+\|'''Quarter-finalists'''
+\| align="center" \|(4)
+\| align="center" \|£6,000
+\|-
+\|'''Last 16 (third round) losers'''
+\| align="center" \|(8)
+\| align="center" \|£4,000
+\|-
+\|'''Last 32 (second round) losers'''
+\| align="center" \|(16)
+\| align="center" \|£2,500\*
+\|-
+\|'''Last 48 (first round) losers'''
+\| align="center" \|(16)
+\| align="center" \|£1,250\*
+\|-
+! colspan="3" \|
+\|-
+\|'''Total'''
+\| colspan="2" align="center" \|£175,000
+\|}
+
+\\* Pre-qualified players from the Orders of Merit who lose in their first match of the event shall not be credited with prize money on any Order of Merit. A player who qualifies as a qualifier, but later becomes a seed due to the withdrawal of one or more other players shall be credited with their prize money on all Orders of Merit regardless of how far they progress in the event.{{cite web \|title=PDC Order of Merit Rules {{!}} 2025 PDC Order of Merit Rules, as at January 13 2025. \|url=https://www.pdc.tv/pdc-order-merit-rules-1 \|publisher=PDC}}
+
+==Qualification and format==
+In a change from the previous year, the top 16 on the two-year main \[\[PDC Order of Merit\]\] ranking were now \[\[seeding (sports)\|seeded\]\] and entered the tournament in the second round, while the 16 qualifiers from the one-year \[\[PDC Pro Tour\]\] Order of Merit ranking entered in the first round.{{cite web \|last=Shaw \|first=Jamie \|date=13 January 2025 \|title=PDC confirm further controversial changes to European Tour criteria in 2025 \|url=https://www.live-darts.com/pdc-darts-news/european-tour/pdc-confirm-further-changes-to-euro-tour-criteria/ \|website=Live Darts \|access-date=5 February 2025}}{{cite web \|last=Gill \|first=Samuel \|date=13 January 2025 \|title=PDC European Tour rules change again in controversial move seeming to protect big names \|url=https://dartsnews.com/pdc/pdc-european-tour-rules-change-again-in-controversial-move-seeming-to-protect-big-names \|website=Darts News \|access-date=5 February 2025 \|archive-url=https://web.archive.org/web/20250115135120/https://dartsnews.com/pdc/pdc-european-tour-rules-change-again-in-controversial-move-seeming-to-protect-big-names \|archive-date=15 January 2025 \|url-status=dead}} The seedings were confirmed on 7 February.{{cite web \|last=Gorton \|first=Josh \|date=7 February 2025 \|title=2025 ET1-2 Seeds & Tour Card Holder qualifier entries confirmed \|url=https://www.pdc.tv/news/2025/february/07/2025-et1-2-seeds-tour-card-holder-qualifier-entries-confirmed \|publisher=\[\[Professional Darts Corporation\]\] \|access-date=7 February 2025}}
+
+The remaining 16 places went to players from four qualifying events – 10 from the Tour Card Holder Qualifier (held on 12 February),{{cite web \|date=12 February 2025 \|title=PDC ET01 Tour Card Holder Qualifier \|url=https://tv.dartconnect.com/event/pdceutcq25et01/matches \|website=DartConnect}} four from the Host Nation Qualifier (held on 6 March),{{cite web \|date=6 March 2025 \|title=PDC ET01 Host Nation Qualifier \|url=https://tv.dartconnect.com/event/pdc25et01hnq \|website=DartConnect}} one from the Nordic & Baltic Associate Member Qualifier (held on 14 February),{{cite web \|title=PDCNB 2025 Tour - Latvia - Weekend 01 • ET1 Qualifier Final \|url=https://recap.dartconnect.com/matches/67af5b3e682a60ddbd583794 \|website=DartConnect \|access-date=14 February 2025}} and one from the East European Associate Member Qualifier (held on 1 February).{{cite web \|date=1 February 2025 \|title=PDC ET01 E. Europe Qualifier \|url=https://tv.dartconnect.com/event/pdceeu25et01q/matches \|website=DartConnect}}
+
+The following players took part in the tournament:
+
+{{col-begin}}
+{{col-break}}
+:'''Seeded Players'''
+\# {{PDCFlag\|Luke Humphries}} ''(second round)''
+\# {{PDCFlag\|Luke Littler\|b=1}} '''(champion)'''
+\# {{nowrap\|{{PDCFlag\|Michael van Gerwen}}}} ''(second round)''
+\# {{PDCFlag\|Rob Cross}} ''(second round)''
+\# {{PDCFlag\|Stephen Bunting}} ''(quarter-finals)''
+\# {{PDCFlag\|Jonny Clayton}} ''(quarter-finals)''
+\# {{PDCFlag\|Dave Chisnall}} ''(quarter-finals)''
+\# {{PDCFlag\|Damon Heta}} ''(third round)''
+\# {{PDCFlag\|Gerwyn Price}} ''(quarter-finals)''
+\# {{PDCFlag\|Nathan Aspinall}} ''(second round)''
+\# {{PDCFlag\|Chris Dobey}} ''(second round)''
+\# {{PDCFlag\|Danny Noppert}} ''(second round)''
+\# {{PDCFlag\|Peter Wright}} ''(second round)''
+\# {{PDCFlag\|James Wade}} ''(semi-finals)''
+\# {{PDCFlag\|Gary Anderson}} ''(second round)''
+\# {{PDCFlag\|Dimitri Van den Bergh}} ''(second round)''
+{{col-break}}
+:'''Pro Tour Order of Merit Qualifiers'''
+:\\* {{PDCFlag\|Ryan Searle}} ''(second round)''
+:\\* {{PDCFlag\|Josh Rock}} ''(first round)''
+:\\* {{PDCFlag\|Martin Schindler}} ''(third round)''
+:\\* {{PDCFlag\|Ross Smith}} ''(semi-finals)''
+:\\* {{PDCFlag\|Daryl Gurney}} ''(third round)''
+:\\* {{PDCFlag\|Gian van Veen}} ''(second round)''
+:\\* {{PDCFlag\|Raymond van Barneveld}} ''(second round)''
+:\\* {{PDCFlag\|Cameron Menzies}} ''(first round)''
+:\\* {{PDCFlag\|Mike De Decker}} ''(runner-up)''
+:\\* {{PDCFlag\|Michael Smith}} ''(second round)''
+:\\* {{PDCFlag\|Wessel Nijman}} ''(second round)''
+:\\* {{PDCFlag\|Ritchie Edhouse}} ''(third round)''
+:\\* {{PDCFlag\|Jermaine Wattimena}} ''(second round)''
+:\\* {{PDCFlag\|Dirk van Duijvenbode}} ''(third round)''
+:\\* {{PDCFlag\|Ricardo Pietreczko}} ''(second round)''
+:\\* {{PDCFlag\|Luke Woodhouse}} ''(third round)''
+{{col-break}}
+:'''Tour Card Qualifier'''
+:\\* {{PDCFlag\|Cam Crabtree}} ''(first round)''
+:\\* {{PDCFlag\|Thomas Lovely}} ''(first round)''
+:\\* {{PDCFlag\|Ryan Joyce}} ''(first round)''
+:\\* {{PDCFlag\|Thibault Tricole}} ''(first round)''
+:\\* {{PDCFlag\|Matthew Dennant}} ''(first round)''
+:\\* {{PDCFlag\|Darryl Pilgrim}} ''(first round)''
+:\\* {{PDCFlag\|Jim Long}} ''(first round)''
+:\\* {{PDCFlag\|Matt Campbell}} ''(third round)''
+:\\* {{PDCFlag\|James Hurrell}} ''(first round)''
+:\\* {{PDCFlag\|Owen Bates}} ''(first round)''
+:'''Host Nation Qualifier'''
+:\\* {{PDCFlag\|Sybren Gijbels}} ''(first round)''
+:\\* {{PDCFlag\|Cedric Waegemans}} ''(first round)''
+:\\* {{PDCFlag\|Patrick De Backer}} ''(first round)''
+:\\* {{PDCFlag\|Francois Schweyen}} ''(first round)''
+:'''Nordic & Baltic Qualifier'''
+:\\* {{PDCFlag\|Darius Labanauskas}} ''(first round)''
+:'''East European Qualifier'''
+:\\* {{PDCFlag\|Boris Krcmar}} ''(third round)''
+{{col-end}}
+
+==Summary==
+===First round===
+In the first round, \[\[2024 World Grand Prix (darts)\|2024 World Grand Prix\]\] winner \[\[Mike De Decker\]\] avoided an early exit on home soil, surviving two \[\[Glossary of darts#Match dart\|match darts\]\] from Thomas Lovely to win 6–5. This victory set up a second-round tie against world number one \[\[Luke Humphries\]\] – a rematch of the World Grand Prix final; De Decker jokingly commented that he “might ask Luke if we can play \[\[Glossary of darts#Double in\|double-in\]\] double-out”, in reference to the \[\[World Grand Prix (darts)\|World Grand Prix\]\]’s format.{{cite web \|last=Gorton \|first=Josh \|date=7 March 2025 \|title=Delight for De Decker on Day One at Lecot Belgian Darts Open \|url=https://www.pdc.tv/news/2025/march/07/delight-de-decker-day-one-lecot-belgian-darts-open \|website=Professional Darts Corporation \|access-date=9 March 2025}} \[\[Michael Smith (darts player)\|Michael Smith\]\] also survived a match dart in his 6–5 victory over \[\[Ryan Joyce\]\]. Recent \[\[2025 UK Open\|UK Open\]\] semi-finalist \[\[Josh Rock\]\] was eliminated by \[\[Boris Krčmar\]\], who claimed five consecutive \[\[Leg (darts)\|legs\]\] to win the match 6–3.{{cite web \|date=7 March 2025 \|title=Micheal Smith edges through but Josh Rock stunned at Belgian Darts Open \|url=https://www.rte.ie/sport/darts/2025/0307/1500904-smith-edges-through-but-rock-stunned-in-wieze/ \|website=RTÉ \|access-date=9 March 2025 \|agency=Press Association}} \[\[Ryan Searle (darts player)\|Ryan Searle\]\] defeated Darryl Pilgrim 6–2 to set up a clash with defending Belgian Darts Open champion and reigning world champion \[\[Luke Littler\]\].{{cite web \|date=8 March 2025 \|title=Belgian Darts Open: Ryan Searle sets up Luke Littler showdown as Mike De Decker books meeting with Luke Humphries \|url=https://www.skysports.com/darts/news/12288/13323802/belgian-darts-open-ryan-searle-sets-up-luke-littler-showdown-as-mike-de-decker-books-meeting-with-luke-humphries \|website=Sky Sports \|access-date=9 March 2025}}
+
+===Second round===
+In the second round, the 16 seeded players entered the tournament. Luke Littler began his defence of his Belgian Darts Open title by defeating Ryan Searle 6–3, setting up a match in the third round against \[\[Luke Woodhouse\]\], who dispatched of \[\[Gary Anderson (darts player)\|Gary Anderson\]\] 6–2.{{cite web \|date=8 March 2025 \|title=Belgian Darts Open: Luke Littler beats Ryan Searle as Michael van Gerwen suffers shock defeat to Boris Krcmar \|url=https://www.skysports.com/darts/news/12288/13324347/belgian-darts-open-luke-littler-beats-ryan-searle-as-michael-van-gerwen-suffers-shock-defeat-to-boris-krcmar \|website=Sky Sports \|access-date=10 March 2025}} \[\[Gerwyn Price\]\] celebrated his 40th birthday with the Belgian crowd as he \[\[Three-dart average\|averaged\]\] 112.42 in a 6–2 victory over \[\[Gian van Veen\]\]. Price praised Van Veen post-match, saying he (Price) “needs to play those sort of averages to win”. \[\[Damon Heta\]\] \[\[Whitewash (sport)\|whitewashed\]\] Michael Smith 6–0 to set up a meeting with Price in the third round. \[\[Stephen Bunting\]\] returned to form after five consecutive defeats in the \[\[2025 Premier League Darts\|Premier League\]\] with a 6–3 win against \[\[Jermaine Wattimena\]\].{{cite web \|date=8 March 2025 \|title=Stephen Bunting dankt Disneyfiguur voor comeback in Wieze en geeft uitleg aan superlichte pijlen: “Anders valt m’n arm eraf” \|trans-title=Stephen Bunting thanks Disney character for comeback in Wieze and explains super light arrows: “Otherwise my arm will fall off” \|url=https://www.nieuwsblad.be/cnt/dmf20250308\_95930791 \|website=Het Nieuwsblad \|access-date=10 March 2025 \|language=nl}} Four of the top 10 seeds were eliminated in the second round.{{cite web \|last=Collins \|first=Ben \|date=8 March 2025 \|title=Littler through as four big names fall at Belgian Open \|url=https://www.bbc.co.uk/sport/darts/articles/cvgw400xeg4o \|website=BBC Sport \|access-date=10 March 2025}} World number three \[\[Michael van Gerwen\]\] suffered a surprise 6–4 loss to Boris Krčmar. World number one Luke Humphries was beaten by home favourite Mike De Decker 6–4, with De Decker becoming the only Belgian player to advance to the final day. He thanked his supporters in \[\[Wieze\]\]: “The fans are really supportive for all the Belgian players, so to reach the Sunday is an amazing feeling.”{{cite web \|last=Allen \|first=Dave \|date=8 March 2025 \|title=Home star De Decker stuns Humphries on Lecot Belgian Darts Open Day Two \|url=https://www.pdc.tv/news/2025/march/08/home-star-de-decker-stuns-humphries-lecot-belgian-darts-open-day-two \|website=Professional Darts Corporation \|access-date=10 March 2025}} Premier League players \[\[Rob Cross\]\] and \[\[Nathan Aspinall\]\] were eliminated by \[\[Ross Smith (darts player)\|Ross Smith\]\] and \[\[Ritchie Edhouse\]\] respectively.
+
+===Final day===
+{{multiple image
+ \| align = right
+ \| total\_width = 320
+ \| image1 = Luke Littler (3x4 cropped).png
+ \| alt1 = Luke Littler
+ \| image2 = Mike de Decker 2024.png
+ \| alt2 = Mike De Decker
+ \| footer = World champion \[\[Luke Littler\]\] and \[\[2024 World Grand Prix (darts)\|2024 World Grand Prix\]\] champion \[\[Mike De Decker\]\] contested the final.
+}}
+The final day of action saw Mike De Decker and Luke Littler reach the final. De Decker – who had previously never gone past the quarter-finals of a European Tour event{{cite web \|date=10 March 2025 \|title=Luke Littler continues winning streak with defence of Belgian Open title \|url=https://www.independent.co.uk/sport/luke-littler-premier-league-brighton-dave-chisnall-james-wade-b2711872.html \|website=The Independent \|access-date=9 March 2025 \|agency=PA Sport}} – defeated \[\[Martin Schindler\]\] 6–3 in his third-round match before a 6–4 win over Gerwyn Price in the quarter-finals, producing a \[\[Glossary of darts#Maximum check\|170 checkout\]\] in the latter. He then came back from 6–4 down to beat Ross Smith 7–6 and advance to the final, surviving a match dart from Smith in the process.{{cite web \|date=10 March 2025 \|title=Belgian Darts Open: Luke Littler beats Mike De Decker 8-5 to retain European Tour title \|url=https://www.skysports.com/darts/news/12288/13325213/belgian-darts-open-luke-littler-beats-mike-de-decker-8-5-to-retain-european-tour-title \|website=Sky Sports \|access-date=9 March 2025}} Littler reached the final by defeating Luke Woodhouse 6–4, \[\[Dave Chisnall\]\] 6–4 and \[\[James Wade\]\] 7–3.{{cite web \|last=Collins \|first=Ben \|date=9 March 2025 \|title=Littler beats De Decker to defend Belgian title \|url=https://www.bbc.co.uk/sport/darts/articles/c39v7rvxxnno \|website=BBC Sport \|access-date=10 March 2025}}
+
+In the final, Littler took a 3–1 lead by \[\[Glossary of darts#Break\|breaking\]\] De Decker's throw, but the Belgian reduced the gap to 3–2 by winning the next leg in 15 darts. Littler took a two-leg advantage again but De Decker then produced a 115 \[\[Glossary of darts#Checkout\|checkout\]\] to tighten the gap once more. Littler took control of the match and established a 7–3 lead. Despite De Decker staging a comeback by claiming the next two legs, Littler hit a single 10 instead of attempting a 170 checkout to leave double 20, which he hit to triumph 8–3 and retain his title. Littler averaged 102.87 in the final. He won his third European Tour title in what was his third tournament victory in eight days, after winning the \[\[2025 UK Open\]\] followed by a nightly Premier League win in \[\[Brighton\]\]. Littler stated that he was happy to come back to Wieze and win back-to-back Belgium Darts Open titles, while De Decker expressed his sadness in defeat but praised Littler's ability, saying: "He's special."
+
+==Draw==
+The draw was announced on 6 March.{{cite web \|last=Gorton \|first=Josh \|date=6 March 2025 \|title=2025 Lecot Belgian Darts Open draw & schedule confirmed \|url=https://www.pdc.tv/news/2025/march/06/2025-lecot-belgian-darts-open-draw-schedule-confirmed \|website=Professional Darts Corporation \|access-date=6 March 2025}}{{cite web \|date=6 March 2025 \|title=Luke Littler could face Ryan Searle at Belgian Darts Open as he bids for back-to-back titles \|url=https://www.skysports.com/darts/news/12288/13322832/luke-littler-could-face-ryan-searle-at-belgian-darts-open-as-he-bids-for-back-to-back-titles \|website=Sky Sports \|access-date=6 March 2025}} Numbers to the left of players' names show the seedings for the top 16 in the tournament. The figures to the right of a player's name state their \[\[three-dart average\]\] in a match. Players in bold denote match winners.{{cite web \|title=Results of Belgian Darts Open 2025 \|url=https://mastercaller.com/tournaments/belgian-darts-open/2025/results \|website=Mastercaller \|access-date=7 March 2025}}
+{{48TeamBracket
+\| RD1-shift = -1
+\| RD1='''First round'''
+
+''(best of 11 legs)''
+
+7 March
+\| RD2='''Second round'''
+
+''(best of 11 legs)''
+
+8 March
+\| RD3='''Third round'''
+
+''(best of 11 legs)''
+
+9 March
+\| RD4='''Quarter-finals'''
+
+''(best of 11 legs)''
+
+9 March
+\| RD5='''Semi-finals'''
+
+''(best of 13 legs)''
+
+9 March
+\| RD6='''Final'''
+
+''(best of 15 legs)''
+
+9 March
+\| team-width=220
+\| boldwinner=high
+
+\| RD1-seed01 =
+\| RD1-team01 = {{PDCFlag\|Mike De Decker\|avg=86.33}}
+\| RD1-score01 = 6
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Thomas Lovely\|avg=81.68}}
+\| RD1-score02 = 5
+\| RD1-seed03 =
+\| RD1-team03 = {{PDCFlag\|Martin Schindler\|avg=87.80}}
+\| RD1-score03 = 6
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Jim Long\|avg=86.09}}
+\| RD1-score04 = 3
+\| RD1-seed05 =
+\| RD1-team05 = {{PDCFlag\|Michael Smith\|avg=97.84}}
+\| RD1-score05 = 6
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Ryan Joyce\|avg=98.26}}
+\| RD1-score06 = 5
+\| RD1-seed07 =
+\| RD1-team07 = {{PDCFlag\|Gian van Veen\|avg=96.12}}
+\| RD1-score07 = 6
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|James Hurrell\|avg=91.60}}
+\| RD1-score08 = 4
+\| RD1-seed09 =
+\| RD1-team09 = {{PDCFlag\|Ross Smith\|avg=92.48}}
+\| RD1-score09 = 6
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Sybren Gijbels\|flag=BEL\|avg=86.87}}
+\| RD1-score10 = 5
+\| RD1-seed11 =
+\| RD1-team11 = {{PDCFlag\|Cameron Menzies\|avg=97.24}}
+\| RD1-score11 = 5
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|Matt Campbell\|avg=96.75}}
+\| RD1-score12 = 6
+\| RD1-seed13 =
+\| RD1-team13 = {{PDCFlag\|Jermaine Wattimena\|avg=91.91}}
+\| RD1-score13 = 6
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Patrick de Backer\|flag=BEL\|avg=82.90}}
+\| RD1-score14 = 2
+\| RD1-seed15 =
+\| RD1-team15 = {{PDCFlag\|Daryl Gurney\|avg=105.99}}
+\| RD1-score15 = 6
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Thibault Tricole\|avg=86.19}}
+\| RD1-score16 = 1
+\| RD1-seed17 =
+\| RD1-team17 = {{PDCFlag\|Ryan Searle\|avg=98.16}}
+\| RD1-score17= 6
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Darryl Pilgrim\|avg=85.25}}
+\| RD1-score18= 2
+\| RD1-seed19 =
+\| RD1-team19 = {{PDCFlag\|Luke Woodhouse\|avg=88.47}}
+\| RD1-score19= 6
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Cedric Waegemans\|flag=BEL\|avg=87.84}}
+\| RD1-score20= 4
+\| RD1-seed21 =
+\| RD1-team21 = {{PDCFlag\|Ricardo Pietreczko\|avg=88.26}}
+\| RD1-score21= 6
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Matthew Dennant\|avg=86.69}}
+\| RD1-score22= 5
+\| RD1-seed23 =
+\| RD1-team23 = {{PDCFlag\|Ritchie Edhouse\|avg=98.06}}
+\| RD1-score23= 6
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Owen Bates\|avg=97.01}}
+\| RD1-score24= 4
+\| RD1-seed25 =
+\| RD1-team25 = {{PDCFlag\|Josh Rock\|avg=99.69}}
+\| RD1-score25= 3
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Boris Krcmar\|avg=95.68}}
+\| RD1-score26= 6
+\| RD1-seed27 =
+\| RD1-team27 = {{PDCFlag\|Raymond van Barneveld\|avg=91.70}}
+\| RD1-score27= 6
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Cam Crabtree\|avg=88.86}}
+\| RD1-score28= 4
+\| RD1-seed29 =
+\| RD1-team29 = {{PDCFlag\|Wessel Nijman\|avg=86.64}}
+\| RD1-score29= 6
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Francois Schweyen\|flag=BEL\|avg=84.12}}
+\| RD1-score30= 5
+\| RD1-seed31 =
+\| RD1-team31 = {{PDCFlag\|Dirk van Duijvenbode\|avg=98.04}}
+\| RD1-score31= 6
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Darius Labanauskas\|avg=89.62}}
+\| RD1-score32= 4
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Luke Humphries\|avg=92.61}}
+\| RD2-score01 = 4
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Mike De Decker\|avg=100.45}}
+\| RD2-score02= 6
+\| RD2-seed03 = 16
+\| RD2-team03 = {{PDCFlag\|Dimitri Van den Bergh\|avg=88.69}}
+\| RD2-score03= 3
+\| RD2-seed04 =
+\| RD2-team04 = {{PDCFlag\|Martin Schindler\|avg=96.46}}
+\| RD2-score04= 6
+\| RD2-seed05 = 8
+\| RD2-team05 = {{PDCFlag\|Damon Heta\|avg=94.93}}
+\| RD2-score05= 6
+\| RD2-seed06 =
+\| RD2-team06 = {{PDCFlag\|Michael Smith\|avg=80.32}}
+\| RD2-score06= 0
+\| RD2-seed07 = 9
+\| RD2-team07 = {{PDCFlag\|Gerwyn Price\|avg=112.42}}
+\| RD2-score07= 6
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Gian van Veen\|avg=105.03}}
+\| RD2-score08= 2
+\| RD2-seed09 = 4
+\| RD2-team09 = {{PDCFlag\|Rob Cross\|avg=98.80}}
+\| RD2-score09= 2
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Ross Smith\|avg=112.60}}
+\| RD2-score10= 6
+\| RD2-seed11 = 13
+\| RD2-team11 = {{PDCFlag\|Peter Wright\|avg=95.77}}
+\| RD2-score11= 2
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|Matt Campbell\|avg=92.47}}
+\| RD2-score12= 6
+\| RD2-seed13 = 5
+\| RD2-team13 = {{PDCFlag\|Stephen Bunting\|avg=95.61}}
+\| RD2-score13= 6
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Jermaine Wattimena\|avg=93.78}}
+\| RD2-score14= 3
+\| RD2-seed15 = 12
+\| RD2-team15 = {{PDCFlag\|Danny Noppert\|avg=90.77}}
+\| RD2-score15= 2
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Daryl Gurney\|avg=92.21}}
+\| RD2-score16= 6
+\| RD2-seed17 = 2
+\| RD2-team17 = {{PDCFlag\|Luke Littler\|avg=94.36}}
+\| RD2-score17= 6
+\| RD2-seed18 =
+\| RD2-team18 = {{PDCFlag\|Ryan Searle\|avg=95.48}}
+\| RD2-score18= 3
+\| RD2-seed19 = 15
+\| RD2-team19 = {{PDCFlag\|Gary Anderson\|avg=95.61}}
+\| RD2-score19= 2
+\| RD2-seed20 =
+\| RD2-team20 = {{PDCFlag\|Luke Woodhouse\|avg=100.10}}
+\| RD2-score20= 6
+\| RD2-seed21 = 7
+\| RD2-team21 = {{PDCFlag\|Dave Chisnall\|avg=90.40}}
+\| RD2-score21= 6
+\| RD2-seed22 =
+\| RD2-team22 = {{PDCFlag\|Ricardo Pietreczko\|avg=83.79}}
+\| RD2-score22= 3
+\| RD2-seed23 = 10
+\| RD2-team23 = {{PDCFlag\|Nathan Aspinall\|avg=98.30}}
+\| RD2-score23= 5
+\| RD2-seed24 =
+\| RD2-team24 = {{PDCFlag\|Ritchie Edhouse\|avg=94.08}}
+\| RD2-score24= 6
+\| RD2-seed25 = 3
+\| RD2-team25 = {{PDCFlag\|Michael van Gerwen\|avg=93.86}}
+\| RD2-score25= 4
+\| RD2-seed26 =
+\| RD2-team26 = {{PDCFlag\|Boris Krcmar\|avg=94.29}}
+\| RD2-score26= 6
+\| RD2-seed27 = 14
+\| RD2-team27 = {{PDCFlag\|James Wade\|avg=88.91}}
+\| RD2-score27= 6
+\| RD2-seed28 =
+\| RD2-team28 = {{PDCFlag\|Raymond van Barneveld\|avg=90.28}}
+\| RD2-score28= 4
+\| RD2-seed29 = 6
+\| RD2-team29 = {{PDCFlag\|Jonny Clayton\|avg=92.83}}
+\| RD2-score29= 6
+\| RD2-seed30 =
+\| RD2-team30 = {{PDCFlag\|Wessel Nijman\|avg=99.24}}
+\| RD2-score30= 5
+\| RD2-seed31 = 11
+\| RD2-team31 = {{PDCFlag\|Chris Dobey\|avg=89.95}}
+\| RD2-score31= 5
+\| RD2-seed32 =
+\| RD2-team32 = {{PDCFlag\|Dirk van Duijvenbode\|avg=90.60}}
+\| RD2-score32= 6
+
+\| RD3-seed01 =
+\| RD3-team01 = {{PDCFlag\|Mike De Decker\|surname=De Decker\|avg=102.81}}
+\| RD3-score01= 6
+\| RD3-seed02 =
+\| RD3-team02 = {{PDCFlag\|Martin Schindler\|surname=1\|avg=98.40}}
+\| RD3-score02= 3
+\| RD3-seed03 = 8
+\| RD3-team03 = {{PDCFlag\|Damon Heta\|surname=1\|avg=90.67}}
+\| RD3-score03= 3
+\| RD3-seed04 = 9
+\| RD3-team04 = {{PDCFlag\|Gerwyn Price\|surname=1\|avg=101.30}}
+\| RD3-score04= 6
+\| RD3-seed05 =
+\| RD3-team05 = {{PDCFlag\|Ross Smith\|surname=R Smith\|avg=99.59}}
+\| RD3-score05= 6
+\| RD3-seed06 =
+\| RD3-team06 = {{PDCFlag\|Matt Campbell\|surname=1\|avg=100.88}}
+\| RD3-score06= 4
+\| RD3-seed07 = 5
+\| RD3-team07 = {{PDCFlag\|Stephen Bunting\|surname=1\|avg=100.34}}
+\| RD3-score07= 6
+\| RD3-seed08 =
+\| RD3-team08 = {{PDCFlag\|Daryl Gurney\|surname=1\|avg=98.39}}
+\| RD3-score08= 2
+\| RD3-seed09 = 2
+\| RD3-team09 = {{PDCFlag\|Luke Littler\|surname=1\|avg=101.81}}
+\| RD3-score09= 6
+\| RD3-seed10 =
+\| RD3-team10 = {{PDCFlag\|Luke Woodhouse\|surname=1\|avg=96.94}}
+\| RD3-score10= 4
+\| RD3-seed11 = 7
+\| RD3-team11 = {{PDCFlag\|Dave Chisnall\|surname=1\|avg=90.71}}
+\| RD3-score11= 6
+\| RD3-seed12 =
+\| RD3-team12 = {{PDCFlag\|Ritchie Edhouse\|surname=1\|avg=97.93}}
+\| RD3-score12= 5
+\| RD3-seed13 =
+\| RD3-team13 = {{PDCFlag\|Boris Krcmar\|surname=1\|avg=89.34}}
+\| RD3-score13= 4
+\| RD3-seed14 = 14
+\| RD3-team14 = {{PDCFlag\|James Wade\|surname=1\|avg=87.11}}
+\| RD3-score14= 6
+\| RD3-seed15 = 6
+\| RD3-team15 = {{PDCFlag\|Jonny Clayton\|surname=1\|avg=96.61}}
+\| RD3-score15= 6
+\| RD3-seed16 =
+\| RD3-team16 = {{PDCFlag\|Dirk van Duijvenbode\|surname=van Duijvenbode\|avg=95.52}}
+\| RD3-score16= 5
+
+\| RD4-seed01 =
+\| RD4-team01 = {{PDCFlag\|Mike De Decker\|surname=De Decker\|avg=97.66}}
+\| RD4-score01= 6
+\| RD4-seed02 = 9
+\| RD4-team02 = {{PDCFlag\|Gerwyn Price\|surname=1\|avg=97.98}}
+\| RD4-score02= 4
+\| RD4-seed03 =
+\| RD4-team03 = {{PDCFlag\|Ross Smith\|surname=R Smith\|avg=89.63}}
+\| RD4-score03= 6
+\| RD4-seed04 = 5
+\| RD4-team04 = {{PDCFlag\|Stephen Bunting\|surname=1\|avg=87.68}}
+\| RD4-score04= 5
+\| RD4-seed05 = 2
+\| RD4-team05 = {{PDCFlag\|Luke Littler\|surname=1\|avg=103.91}}
+\| RD4-score05= 6
+\| RD4-seed06 = 7
+\| RD4-team06 = {{PDCFlag\|Dave Chisnall\|surname=1\|avg=91.27}}
+\| RD4-score06= 4
+\| RD4-seed07 = 14
+\| RD4-team07 = {{PDCFlag\|James Wade\|surname=1\|avg=90.62}}
+\| RD4-score07= 6
+\| RD4-seed08 = 6
+\| RD4-team08 = {{PDCFlag\|Jonny Clayton\|surname=1\|avg=92.30}}
+\| RD4-score08= 4
+
+\| RD5-seed01 =
+\| RD5-team01 = {{PDCFlag\|Mike De Decker\|surname=De Decker\|avg=96.95}}
+\| RD5-score01= 7
+\| RD5-seed02 =
+\| RD5-team02 = {{PDCFlag\|Ross Smith\|surname=R Smith\|avg=95.50}}
+\| RD5-score02= 6
+\| RD5-seed03 = 2
+\| RD5-team03 = {{PDCFlag\|Luke Littler\|surname=1\|avg=103.50}}
+\| RD5-score03= 7
+\| RD5-seed04 = 14
+\| RD5-team04 = {{PDCFlag\|James Wade\|surname=1\|avg=92.64}}
+\| RD5-score04= 3
+
+\| RD6-seed01 =
+\| RD6-team01 = {{PDCFlag\|Mike De Decker\|surname=De Decker\|avg=92.25}}
+\| RD6-score01= 5
+\| RD6-seed02 = 2
+\| RD6-team02 = {{PDCFlag\|Luke Littler\|surname=Littler\|avg=102.87}}
+\| RD6-score02= 8
+}}
+
+==Top averages==
+The table lists all players who achieved an \[\[High dart average\|average\]\] of at least 100 in a match. In the case one player has multiple records, this is indicated by the number in brackets.
+{\| class ="wikitable sortable"
+\|-
+! #
+! Player
+! Round
+! Average
+! Result
+\|-
+\|1 \|\|{{PDCFlag\|Ross Smith}} \|\| 2 \|\| 112.60 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|2 \|\|{{PDCFlag\|Gerwyn Price}} \|\| 2 \|\| 112.42 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|3 \|\|{{PDCFlag\|Daryl Gurney}} \|\| 1 \|\| 105.99 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|4 \|\|{{PDCFlag\|Gian Van Veen}} \|\| 2 \|\| 105.03 \|\| style="background:#FFccCC;\|''Lost''
+\|-
+\|5 \|\|{{PDCFlag\|Luke Littler}} \|\| {{nowrap\|Quarter-Final}} \|\| 103.91 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|6 \|\|{{PDCFlag\|Luke Littler}} (2) \|\| {{nowrap\|Semi-Final}} \|\| 103.50 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|7 \|\|{{PDCFlag\|Luke Littler}} (3) \|\| Final \|\| 102.87 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|8 \|\|{{PDCFlag\|Mike De Decker}} \|\| 3 \|\| 102.81 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|9 \|\|{{PDCFlag\|Luke Littler}} (4) \|\| 3 \|\| 101.81 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|10 \|\|{{PDCFlag\|Gerwyn Price}} (2) \|\| 3 \|\| 101.30 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|11 \|\|{{PDCFlag\|Matt Campbell}} \|\| 3 \|\| 100.88 \|\| style="background:#FFccCC;\|''Lost''
+\|-
+\|12 \|\|{{PDCFlag\|Mike De Decker}} (2) \|\| 2 \|\| 100.45 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|13 \|\|{{PDCFlag\|Stephen Bunting}} \|\| 3 \|\| 100.34 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|14 \|\|{{PDCFlag\|Luke Woodhouse}} \|\| 2 \|\| 100.10 \|\| style="background:#CCFFCC;\|'''Won'''
+\|}
+
+==References==
+{{reflist}}
+{{2025 in PDC darts}}
+
+{{DEFAULTSORT:Belgian Darts Open 2025}}
+\[\[Category:2025 PDC European Tour\]\]
+\[\[Category:March 2025 sports events in Belgium\]\]
+\[\[Category:Belgian Darts Open\]\]

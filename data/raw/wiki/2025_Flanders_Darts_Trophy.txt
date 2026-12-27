@@ -1,0 +1,537 @@
+{{infobox individual darts tournament
+\|tournament\_name = 2025 Blåkläder Flanders Darts Trophy
+\|image =
+\|dates = 29–31 August 2025
+\|venue = Antwerp Expo
+\|location = \[\[Antwerp\]\], Belgium
+\|country =
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+\|prize\_fund = £175,000
+\|winners\_share = £30,000
+\|nine\_dart =
+\|high\_checkout = '''170'''
+
+\[\[Ricardo Pietreczko\]\]
+
+\[\[Mike De Decker\]\]
+\|winner = '''{{flagathlete\|\[\[Luke Littler\]\]\|ENG}}'''
+\|prev = \[\[2025 Baltic Sea Darts Open\|Event 9\]\]
+\|next = \[\[2025 Czech Darts Open\|Event 11\]\]
+}}
+The '''2025 Flanders Darts Trophy''' (known for sponsorship reasons as the '''2025 Blåkläder Flanders Darts Trophy''') was a professional \[\[darts\]\] tournament that took place at the Antwerp Expo in \[\[Antwerp\]\], Belgium, from 29 to 31 August 2025. It was the tenth of fourteen \[\[PDC European Tour\]\] events on the \[\[2025 PDC Pro Tour\]\]. It featured a field of 48 players and £175,000 in prize money, with £30,000 going to the winner.
+
+\[\[Dave Chisnall\]\] was the defending champion after defeating \[\[Ricardo Pietreczko\]\] 8–6 in \[\[2024 Flanders Darts Trophy\|the 2024 final\]\].{{cite web \|date=8 September 2024 \|title=Chisnall wins eighth European Tour title in Belgium \|url=https://www.bbc.com/sport/darts/articles/c5ydeyj2e49o \|website=BBC Sport \|access-date=28 August 2025}}{{cite web \|last=Hodge \|first=Stuart \|date=9 September 2024 \|title=Flanders Darts Trophy: Dave Chisnall wins second European title of season in Antwerp to join exclusive list \|url=https://www.skysports.com/darts/news/12288/13211794/flanders-darts-trophy-dave-chisnall-wins-second-european-title-of-season-in-antwerp-to-join-exclusive-list \|website=Sky Sports \|access-date=28 August 2025}} However, he lost to Leon Weber 6–4 in the second round.
+
+\[\[Luke Littler\]\] won the tournament, his fourth European Tour title, by defeating \[\[Josh Rock\]\] 8–7 in the final.
+
+==Prize money==
+The prize fund remained at £175,000, with £30,000 to the winner:{{cite web \|title=Flanders Darts Trophy 2025 \|url=https://mastercaller.com/tournaments/flanders-darts-trophy/2025 \|website=Mastercaller \|access-date=28 August 2025}}
+
+{\| class="wikitable"
+! colspan="2" \|Stage (num. of players)
+!Prize money
+\|-
+\|'''Winner'''
+\| align="center" \|(1)
+\| align="center" \|£30,000
+\|-
+\|'''Runner-up'''
+\| align="center" \|(1)
+\| align="center" \|£12,000
+\|-
+\|'''Semi-finalists'''
+\| align="center" \|(2)
+\| align="center" \|£8,500
+\|-
+\|'''Quarter-finalists'''
+\| align="center" \|(4)
+\| align="center" \|£6,000
+\|-
+\|'''Third round losers'''
+\| align="center" \|(8)
+\| align="center" \|£4,000
+\|-
+\|'''Second round losers'''
+\| align="center" \|(16)
+\| align="center" \|£2,500\*
+\|-
+\|'''First round losers'''
+\| align="center" \|(16)
+\| align="center" \|£1,250\*
+\|-
+! colspan="3" \|
+\|-
+\|'''Total'''
+\| colspan="2" align="center" \|£175,000
+\|}
+
+\\* Pre-qualified players from the Orders of Merit who lose in their first match of the event shall not be credited with prize money on any Order of Merit. A player who qualifies as a qualifier, but later becomes a seed due to the withdrawal of one or more other players shall be credited with their prize money on all Orders of Merit regardless of how far they progress in the event.{{cite web \|title=PDC Order of Merit Rules {{!}} 2025 PDC Order of Merit Rules, as at January 13 2025. \|url=https://www.pdc.tv/pdc-order-merit-rules-1 \|publisher=PDC}}
+
+==Qualification and format==
+In a change from the previous year, the top 16 on the two-year main \[\[PDC Order of Merit\]\] ranking were \[\[seeding (sports)\|seeded\]\] and entered the tournament in the second round, while the 16 qualifiers from the one-year \[\[PDC Pro Tour Order of Merit\]\] ranking entered in the first round.{{cite web \|last=Shaw \|first=Jamie \|date=13 January 2025 \|title=PDC confirm further controversial changes to European Tour criteria in 2025 \|url=https://www.live-darts.com/pdc-darts-news/european-tour/pdc-confirm-further-changes-to-euro-tour-criteria/ \|website=Live Darts \|access-date=5 February 2025}}{{cite web \|last=Gill \|first=Samuel \|date=13 January 2025 \|title=PDC European Tour rules change again in controversial move seeming to protect big names \|url=https://dartsnews.com/pdc/pdc-european-tour-rules-change-again-in-controversial-move-seeming-to-protect-big-names \|website=Darts News \|access-date=5 February 2025 \|archive-url=https://web.archive.org/web/20250115135120/https://dartsnews.com/pdc/pdc-european-tour-rules-change-again-in-controversial-move-seeming-to-protect-big-names \|archive-date=15 January 2025 \|url-status=dead}}{{Cite web \|date=13 January 2025 \|title=2025 PDC Order of Merit Rules confirmed \|url=https://www.pdc.tv/news/2025/january/13/2025-pdc-order-merit-rules-confirmed \|publisher=\[\[Professional Darts Corporation\]\]}} In another change, the 16 Pro Tour Order of Merit qualifiers were drawn against one of the 16 other qualifiers in the first round.
+
+The seedings were confirmed on 14 June.{{cite web \|last=Gorton \|first=Josh \|date=14 June 2025 \|title=2025 ET9-10 Seeds & Tour Card Holder qualifier entries confirmed \|url=https://www.pdc.tv/news/2025/june/14/2025-et9-10-seeds-tour-card-holder-qualifier-entries-confirmed \|website=PDC}} The remaining 16 places went to players from four qualifying events – 10 from the Tour Card Holder Qualifier (held on 20 June),{{cite web \|date=20 June 2025 \|title=PDC ET10 Tour Card Holder Qualifier \|url=https://tv.dartconnect.com/event/pdceutcq25et10/matches \|website=DartConnect}} four from the Host Nation Qualifier (held on 28 August),{{cite web \|date=28 August 2025 \|title=PDC ET10 Host Nation Qualifier \|url=https://tv.dartconnect.com/event/pdc25et10hnq/matches \|website=DartConnect}} one from the Nordic & Baltic Associate Member Qualifier (held on 4 July),{{cite web \|date=4 July 2025 \|title=PDCNB 2025 Tour ET10 Qualifier Final \|url=https://recap.dartconnect.com/matches/686821b0d91fabf9ceb3a281 \|website=Dart Connect}} and one from the East European Associate Member Qualifier (held on 9 August).{{cite web \|date=9 August 2025 \|title=PDC ET10 E. Europe Qualifier \|url= https://tv.dartconnect.com/event/pdceeu25et10q/matches \|website=DartConnect}}
+
+\[\[Luke Humphries\]\], \[\[Nathan Aspinall\]\] and \[\[Gary Anderson (darts player)\|Gary Anderson\]\] all withdrew from the event. They were replaced by three players from the reserve list, while \[\[Josh Rock\]\], \[\[Martin Schindler\]\] and \[\[Ryan Searle (darts player)\|Ryan Searle\]\] moved up to become the 14th, 15th and 16th seeds respectively.{{cite web \|last=Gorton \|first=Josh \|date=28 August 2025 \|title=2025 Blåkläder Flanders Darts Trophy draw & schedule confirmed \|url=https://www.pdc.tv/news/2025/august/28/2025-blaklader-flanders-darts-trophy-draw-schedule-confirmed \|website=Professional Darts Corporation \|access-date=28 August 2025}} \[\[Gerwyn Price\]\] then withdrew with a hand injury,{{cite web \|last=Williams \|first=Rhys \|date=28 August 2025 \|title=Price looking to overcome hand injury ahead of Flanders Darts Trophy \|url=https://caerphilly.observer/sport/1052755/price-looking-to-overcome-hand-injury-ahead-of-flanders-darts-trophy/ \|website= Caerphilly Observer \|access-date=28 August 2025}} and was not replaced in the draw.{{cite web \|date=29 August 2025 \|title=Gezzy Out Of Flanders: Littler Still In For Now \|url=https://dartsworld.com/2025/08/gezzy-out-of-flanders-littler-still-in-for-now/ \|website=Darts World \|access-date=29 August 2025}}
+
+The following players took part in the tournament:
+
+{{col-begin}}
+{{col-break}}
+:'''Seeded Players'''
+\# {{PDCFlag\|Luke Littler\|b=1}} '''(champion)'''
+\# {{nowrap\|{{PDCFlag\|Michael van Gerwen}} ''(second round)''}}
+\# {{PDCFlag\|Stephen Bunting}} ''(third round)''
+\# {{PDCFlag\|Jonny Clayton}} ''(second round)''
+\# {{PDCFlag\|Chris Dobey}} ''(second round)''
+\# {{PDCFlag\|Rob Cross}} ''(second round)''
+\# {{PDCFlag\|James Wade}} ''(semi-finals)''
+\# {{PDCFlag\|Damon Heta}} ''(quarter-finals)''
+\# {{strikethrough\|{{PDCFlag\|Gerwyn Price}}}} ''(withdrew)''
+\# {{PDCFlag\|Dave Chisnall}} ''(second round)''
+\# {{PDCFlag\|Peter Wright}} ''(second round)''
+\# {{PDCFlag\|Ross Smith}} ''(second round)''
+\# {{PDCFlag\|Danny Noppert}} ''(quarter-finals)''
+\# {{PDCFlag\|Josh Rock}} ''(runner-up)''
+\# {{PDCFlag\|Martin Schindler}} ''(third round)''
+\# {{PDCFlag\|Ryan Searle}} ''(third round)''
+{{col-break}}
+:'''Pro Tour Order of Merit Qualifiers'''
+:\\* {{PDCFlag\|Cameron Menzies}} ''(first round)''
+:\\* {{PDCFlag\|Gian van Veen}} ''(quarter-finals)''
+:\\* {{PDCFlag\|Wessel Nijman}} ''(first round)''
+:\\* {{PDCFlag\|Mike De Decker}} ''(second round)''
+:\\* {{PDCFlag\|Dirk van Duijvenbode}} ''(second round)''
+:\\* {{PDCFlag\|Andrew Gilding}} ''(first round)''
+:\\* {{PDCFlag\|Daryl Gurney}} ''(semi-finals)''
+:\\* {{PDCFlag\|Luke Woodhouse}} ''(quarter-finals)''
+:\\* {{PDCFlag\|Raymond van Barneveld}} ''(second round)''
+:\\* {{PDCFlag\|Ryan Joyce}} ''(third round)''
+:\\* {{PDCFlag\|Joe Cullen}} ''(second round)''
+:\\* {{PDCFlag\|Michael Smith}} ''(first round)''
+:\\* {{nowrap\|{{PDCFlag\|Jermaine Wattimena}} ''(first round)''}}
+{{col-break}}
+:'''Tour Card Qualifier'''
+:\\* {{PDCFlag\|Leon Weber}} ''(third round)''
+:\\* {{PDCFlag\|Ricardo Pietreczko}} ''(first round)''
+:\\* {{PDCFlag\|Steve Lennon}} ''(first round)''
+:\\* {{PDCFlag\|Mensur Suljovic}} ''(third round)''
+:\\* {{PDCFlag\|Martin Lukeman}} ''(first round)''
+:\\* {{PDCFlag\|Jeffrey de Graaf}} ''(first round)''
+:\\* {{PDCFlag\|Callan Rydz}} ''(first round)''
+:\\* {{PDCFlag\|Karel Sedlacek}} ''(second round)''
+:\\* {{PDCFlag\|Ian White}} ''(first round)''
+:\\* {{PDCFlag\|Christian Kist}} ''(second round)''
+
+:'''Host Nation Qualifier'''
+:\\* {{PDCFlag\|Mario Vandenbogaerde}} ''(third round)''
+:\\* {{PDCFlag\|Kim Huybrechts}} ''(second round)''
+:\\* {{PDCFlag\|Xanti Van den Bergh}} ''(first round)''
+:\\* {{nowrap\|{{PDCFlag\|Francois Schweyen}} ''(first round)''}}
+
+:'''Nordic & Baltic Qualifier'''
+:\\* {{PDCFlag\|Johan Engstrom}} ''(first round)''
+
+:'''East European Qualifier'''
+:\\* {{PDCFlag\|Adam Gawlas}} ''(first round)''
+
+:'''Reserve List'''
+:\\* {{PDCFlag\|Krzysztof Ratajski}} ''(third round)''
+:\\* {{PDCFlag\|Dylan Slevin}} ''(second round)''
+:\\* {{PDCFlag\|Lukas Wenig}} ''(first round)''
+{{col-end}}
+
+==Summary==
+===First round===
+\[\[File:Mario Vandenbogaerde.png\|thumb\|220px\|\[\[Mario Vandenbogaerde\]\] ''(pictured in 2022)'' was the only Belgian player to reach the third round.\]\]
+The first round was played on Friday 29 August.{{cite web \|last=Simpson \|first=Will \|date=29 August 2025 \|title=De Decker, Vandenbogaerde and Huybrechts win on home soil in Antwerp \|url=https://www.pdc.tv/news/2025/august/29/de-decker-vandenbogaerde-and-huybrechts-win-home-soil-antwerp \|website=Professional Darts Corporation \|access-date=30 August 2025}} \[\[Kim Huybrechts\]\] and \[\[Mario Vandenbogaerde\]\], who qualified for the event through the Host Nation Qualifier, advanced to the second round after \[\[Glossary of darts#Decider\|deciding leg\]\] victories over \[\[Lukas Wenig\]\] and former world champion \[\[Michael Smith (darts player)\|Michael Smith\]\] respectively.{{cite web \|date=29 August 2025 \|title=Flanders Darts Trophy: Raymond van Barneveld through as Michael Smith knocked out in Belgium \|url=https://www.skysports.com/darts/news/12288/13420742/flanders-darts-trophy-raymond-van-barneveld-through-as-michael-smith-knocked-out-in-belgium \|website=Sky Sports \|access-date=30 August 2025}} \[\[Antwerp\]\] native Huybrechts thanked his hometown crowd and proclaimed, "This is going to be in the top three of my best moments in life." Belgian number one \[\[Mike De Decker\]\] joined his compatriots in the next round by defeating \[\[Martin Lukeman\]\] 6–3. Belgian qualifier Xanti Van den Bergh, the younger brother of \[\[Dimitri Van den Bergh\]\], made his European Tour debut in a 6–3 loss to five-time world champion \[\[Raymond van Barneveld\]\].{{cite web \|date=29 August 2025 \|title=Raymond van Barneveld wint bijzonder affiche met jonger broertje (21) van topdarter \|trans-title=Raymond van Barneveld wins special poster with younger brother (21) of top darts player \|url=https://sportnieuws.nl/darts/nieuws/raymond-van-barneveld-wint-bijzonder-affiche-met-jonger-broertje-21-van-topdarter-2025082920424716393/ \|website=sportnieuws.nl \|access-date=30 August 2025 \|language=Dutch}} \[\[2024 Flanders Darts Trophy\|2024\]\] runner-up \[\[Ricardo Pietreczko\]\] converted a \[\[Glossary of darts#Maximum check\|170 checkout\]\] but missed three \[\[Glossary of darts#Match dart\|match darts\]\] to beat \[\[Ryan Joyce\]\], who won 6–5 and received a \[\[Bye (sports)\|bye\]\] to the third round following \[\[Gerwyn Price\]\]'s withdrawal due to a hand infection.{{cite web \|last1=Schamburg \|first1=Julius \|date=29 August 2025 \|title=Drama! „Pikachu“ vergibt Matchdarts \|url=https://www.sport1.de/news/darts-sport/2025/08/drama-pikachu-vergibt-matchdarts-price-sagt-ab \|trans-title=Drama! 'Pikachu' misses match darts \|website=Sport1 \|access-date=30 August 2025 \|language=German}} \[\[Daryl Gurney\]\] and \[\[Callan Rydz\]\] both achieved \[\[three-dart average\]\]s of over 100 in their contest, with Gurney prevailing 6–3. \[\[Wessel Nijman\]\] suffered only his second defeat in the first round of a European Tour event in 2025 as he lost 6–5 to \[\[Karel Sedláček\]\]. \[\[Dylan Slevin\]\] beat Belgium's François Schweyen 6–3 to set up a match against reigning world champion \[\[Luke Littler\]\], while Leon Weber overcame a ten-point difference in averages to defeat \[\[Jermaine Wattimena\]\] 6–5. \[\[Christian Kist\]\] claimed his first European Tour victory since 2017 with a 6–5 win over \[\[Cameron Menzies\]\].{{cite web \|last=Gill \|first=Samuel \|date=29 August 2025 \|title=Van Veen sets up Van Gerwen showdown at Flanders Darts Trophy; Huybrechts delights home crowd in Antwerp \|url=https://dartsnews.com/pdc/liveblog-flanders-darts-trophy-friday-michael-smith-joe-cullen-raymond-van-barneveld-to-star-in-evening-session \|website=dartsnews.com \|access-date=30 August 2025}} Reserve player \[\[Krzysztof Ratajski\]\] avenged his loss in qualifying to \[\[Steve Lennon\]\] by defeating the Irishman 6–3, while \[\[Luke Woodhouse\]\] averaged just under 103 in his 6–1 victory against \[\[Johan Engström\]\].
+
+===Second round===
+The second round was played on Saturday 30 August.{{cite web \|last=Simpson \|first=Will \|date=30 August 2025 \|title=Littler cruises through in Antwerp, as Vandebogaerde shines on home soil \|url=https://www.pdc.tv/news/2025/august/30/littler-cruises-through-antwerp-vandebogaerde-shines-home-soil \|website=Professional Darts Corporation \|access-date=31 August 2025}} Luke Littler, who went through dental treatment to get a tooth removed before the tournament, hit six out of six \[\[Glossary of darts#Double\|double\]\] attempts (100%) to \[\[Whitewash (sport)\|whitewash\]\] Dylan Slevin. "When I came up on stage, it just felt like home," said Littler following the victory. Despite taking a 3–1 lead, number two seed \[\[Michael van Gerwen\]\] was eliminated by \[\[Gian van Veen\]\] in a 6–3 loss.{{cite web \|date=30 August 2025 \|title=Luke Littler through in Flanders with no teething trouble \|url=https://www.independent.co.uk/sport/luke-littler-flanders-chris-dobey-manchester-james-wade-b2817157.html \|website=The Independent \|access-date=31 August 2025 \|agency=PA Sport}} Mario Vandenbogaerde was the only Belgian player to progress to the third round, defeating \[\[Jonny Clayton\]\] 6–3 to reach the final day of a European Tour event for the first time. Vandenbogaerde asked "Can you wake me up?" in response to the win before adding, "I'm 52, I go to the \[\[oche\]\] and I tell myself to enjoy it." Belgium's Mike De Decker and Kim Huybrechts were beaten by \[\[Martin Schindler\]\] and \[\[James Wade\]\] respectively, with De Decker hitting a 170 checkout in defeat.{{cite web \|date=30 August 2025 \|title=Flanders Darts Trophy: Luke Littler cruises through but Michael van Gerwen dumped out early in Belgium \|url=https://www.skysports.com/darts/news/12288/13421497/flanders-darts-trophy-luke-littler-cruises-through-but-michael-van-gerwen-dumped-out-early-in-belgium \|website=Sky Sports \|access-date=30 August 2025}} Defending champion \[\[Dave Chisnall\]\] was defeated by Leon Weber 6–4 in his opening match, joining the many seeds to fall in the second round along with \[\[Rob Cross\]\], \[\[Peter Wright (darts player)\|Peter Wright\]\], \[\[Chris Dobey\]\] and \[\[Ross Smith (darts player)\|Ross Smith\]\]. \[\[Ryan Searle (darts player)\|Ryan Searle\]\] overturned a 4–1 deficit to beat Raymond van Barneveld 6–5, while \[\[Josh Rock\]\] survived match darts against Karel Sedláček to win by the same scoreline. Much like Littler, \[\[Danny Noppert\]\] converted six out of six double attempts to defeat \[\[Dirk van Duijvenbode\]\] 6–4. \[\[Stephen Bunting\]\] averaged over 107 in a 6–1 victory over \[\[Joe Cullen (darts player)\|Joe Cullen\]\] and \[\[Damon Heta\]\] defeated Christian Kist 6–3 to set up a third-round match with Ryan Joyce.
+
+===Final day===
+\[\[File:2025-04-03 Premier League Darts Berlin 2025 by Sandro Halank–125.jpg\|thumb\|\[\[Luke Littler\]\] ''(pictured)'' won a European Tour title in Belgium for the third time.\]\]
+The third round, quarter-finals, semi-finals and final were played on Sunday 31 August.{{cite web \|last=Wagner \|first=Connor \|date=31 August 2025 \|title=Littler completes the Belgian double with win in Antwerp \|url=https://www.pdc.tv/news/2025/august/31/littler-completes-belgian-double-win-antwerp \|website=Professional Darts Corporation \|access-date=31 August 2025}} The final day saw Luke Littler and Josh Rock reach the final. Littler averaged 110 in his 6–3 win against Ryan Searle in the third round, survived a deciding leg against Damon Heta in the quarter-finals and defeated Daryl Gurney 7–1 to book his place in the final.{{cite web \|last=Parsons \|first=Mike \|date=31 August 2025 \|title=Luke Littler beats Josh Rock in Flanders Darts Trophy Final \|url=https://www.warringtonguardian.co.uk/sport/latest\_sport/25429999.luke-littler-beats-josh-rock-flanders-darts-trophy-final/ \|website=Warrington Guardian \|access-date=31 August 2025}} Rock joined him after beating Stephen Bunting 6–5, Luke Woodhouse 6–4 and James Wade 7–5. Littler was aiming to win his second European Tour title of the year after claiming the \[\[2025 Belgian Darts Open\|Belgian Darts Open\]\] trophy in March, while Rock was looking to add to his sole European Tour title at the \[\[2024 Dutch Darts Championship\]\].{{cite web \|date=31 August 2025 \|title=Littler wins Flanders Darts title after Rock thriller \|url=https://www.bbc.com/sport/darts/articles/crm4gdd13xdo \|website=BBC Sport \|access-date=31 August 2025}} It was a rematch of their \[\[2025 World Matchplay\]\] semi-final, their only previous meeting in the PDC, where Littler defeated Rock 17–14.
+
+Rock started strong by going 4–1 and 5–2 ahead in a race to 8 legs.{{cite web \|date=31 August 2025 \|title=Luke Littler beats Josh Rock to add Antwerp crown to title haul \|url=https://www.rte.ie/sport/darts/2025/0831/1531120-littler-beats-rock-to-add-antwerp-crown-to-title-haul/ \|website=RTÉ \|access-date=31 August 2025}} Reminiscent of their World Matchplay clash, Littler staged a comeback and took the lead for the first time in the 11th leg. Winning five of the next six legs from 5–2 down put Littler on the brink of victory at 7–6, but Rock completed a dramatic 161 \[\[Glossary of darts#Checkout\|checkout\]\] on the bullseye to take the match to a deciding leg.{{cite web \|date=31 August 2025 \|title=PDC European Tour: Luke Littler edges Josh Rock in final-leg thriller to snatch Flanders Darts Trophy title in Belgium \|url=https://www.skysports.com/darts/news/12288/13422727/pdc-european-tour-luke-littler-edges-josh-rock-in-final-leg-thriller-to-snatch-flanders-darts-trophy-title-in-belgium \|website=Sky Sports \|access-date=31 August 2025}} Littler would go on to win the last leg in 11 darts, pinning double 18 for a 96 checkout to triumph 8–7. Littler ended the match with a three-dart average of 107.40. Competing in only his third European Tour event in 2025, Littler won his second title in three attempts, with both successes coming in Belgium. It was his fourth European Tour title overall, having also won the \[\[2024 Belgian Darts Open\|Belgian Darts Open\]\] and \[\[2024 Austrian Darts Open\|Austrian Darts Open\]\] in 2024. In his post-match interview, Littler admitted that "it wasn't a good feeling" when Rock took out the 161 finish but backed himself to win the deciding leg, commenting, "It might sound crazy but I love a last-leg decider!" Despite the narrow defeat, Rock was highly complimentary towards Littler, saying, "He's not officially world number one yet but he will be soon and that's why he is the world champion".
+
+==Draw==
+The draw was announced on 28 August.{{cite web \|date=28 August 2025 \|title=Flanders Darts Trophy: Draw, schedule, results for European Tour event with Luke Littler, Michael van Gerwen, Stephen Bunting in action \|url=https://www.skysports.com/darts/news/12288/13419854/flanders-darts-trophy-draw-schedule-results-for-european-tour-event-with-luke-littler-michael-van-gerwen-stephen-bunting-in-action \|website=Sky Sports \|access-date=28 August 2025}} Numbers to the left of a player's name show the seedings for the top 16 in the tournament. The figures to the right of a player's name state their \[\[three-dart average\]\] in a match. Players in bold denote match winners.{{cite web \|title=Results of Flanders Darts Trophy 2025 \|url=https://mastercaller.com/tournaments/flanders-darts-trophy/2025/results \|website=Mastercaller \|access-date=28 August 2025}}
+
+{{48TeamBracket
+\| RD1-shift = -1
+\| RD1='''First round'''
+
+''(best of 11 legs)''
+
+29 August
+\| RD2='''Second round'''
+
+''(best of 11 legs)''
+
+30 August
+\| RD3='''Third round'''
+
+''(best of 11 legs)''
+
+31 August
+\| RD4='''Quarter-finals'''
+
+''(best of 11 legs)''
+
+31 August
+\| RD5='''Semi-finals'''
+
+''(best of 13 legs)''
+
+31 August
+\| RD6='''Final'''
+
+''(best of 15 legs)''
+
+31 August
+\| team-width=220
+\| boldwinner=high
+
+\| RD1-seed01 =
+\| RD1-team01 = {{PDCFlag\|Dylan Slevin\|avg=86.32}}
+\| RD1-score01= 6
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Francois Schweyen\|avg=82.96}}
+\| RD1-score02= 3
+
+\| RD1-seed03 =
+\| RD1-team03 = {{PDCFlag\|Raymond van Barneveld\|avg=90.45}}
+\| RD1-score03= 6
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Xanti Van den Bergh\|avg=86.33}}
+\| RD1-score04= 3
+
+\| RD1-seed05 =
+\| RD1-team05 = {{PDCFlag\|Cameron Menzies\|avg=95.55}}
+\| RD1-score05= 5
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Christian Kist\|avg=97.04}}
+\| RD1-score06= 6
+
+\| RD1-seed07 =
+\| RD1-team07 = {{PDCFlag\|Ryan Joyce\|avg=88.36}}
+\| RD1-score07= 6
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|Ricardo Pietreczko\|avg=92.18}}
+\| RD1-score08= 5
+
+\| RD1-seed09 =
+\| RD1-team09 = {{PDCFlag\|Michael Smith\|avg=87.62}}
+\| RD1-score09= 5
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Mario Vandenbogaerde\|avg=95.72}}
+\| RD1-score10= 6
+
+\| RD1-seed11 =
+\| RD1-team11 = {{PDCFlag\|Dirk van Duijvenbode\|avg=96.69}}
+\| RD1-score11= 6
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|Jeffrey De Graaf\|avg=96.72}}
+\| RD1-score12= 2
+
+\| RD1-seed13 =
+\| RD1-team13 = {{PDCFlag\|Krzysztof Ratajski\|avg=92.07}}
+\| RD1-score13= 6
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Steve Lennon\|avg=89.32}}
+\| RD1-score14= 3
+
+\| RD1-seed15 =
+\| RD1-team15 = {{PDCFlag\|Daryl Gurney\|avg=104.29}}
+\| RD1-score15= 6
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Callan Rydz\|avg=106.57}}
+\| RD1-score16= 3
+
+\| RD1-seed17 =
+\| RD1-team17 = {{PDCFlag\|Gian van Veen\|avg=90.70}}
+\| RD1-score17= 6
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Adam Gawlas\|avg=84.34}}
+\| RD1-score18= 2
+
+\| RD1-seed19 =
+\| RD1-team19 = {{PDCFlag\|Mike De Decker\|avg=82.25}}
+\| RD1-score19= 6
+\| RD1-seed20 =
+\| RD1-team20 = {{PDCFlag\|Martin Lukeman\|avg=84.81}}
+\| RD1-score20= 3
+
+\| RD1-seed21 =
+\| RD1-team21 = {{PDCFlag\|Lukas Wenig\|avg=90.83}}
+\| RD1-score21= 5
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Kim Huybrechts\|avg=91.99}}
+\| RD1-score22= 6
+
+\| RD1-seed23 =
+\| RD1-team23 = {{PDCFlag\|Jermaine Wattimena\|avg=95.69}}
+\| RD1-score23= 5
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Leon Weber\|avg=85.36}}
+\| RD1-score24= 6
+
+\| RD1-seed25 =
+\| RD1-team25 = {{PDCFlag\|Joe Cullen\|avg=87.77}}
+\| RD1-score25= 6
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Ian White\|avg=81.00}}
+\| RD1-score26= 1
+
+\| RD1-seed27 =
+\| RD1-team27 = {{PDCFlag\|Wessel Nijman\|avg=100.29}}
+\| RD1-score27= 5
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Karel Sedlacek\|avg=98.90}}
+\| RD1-score28= 6
+
+\| RD1-seed29 =
+\| RD1-team29 = {{PDCFlag\|Andrew Gilding\|avg=86.98}}
+\| RD1-score29= 4
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Mensur Suljovic\|avg=88.03}}
+\| RD1-score30= 6
+
+\| RD1-seed31 =
+\| RD1-team31 = {{PDCFlag\|Luke Woodhouse\|avg=102.98}}
+\| RD1-score31= 6
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Johan Engstrom\|avg=84.09}}
+\| RD1-score32= 1
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Luke Littler\|avg=101.33}}
+\| RD2-score01= 6
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Dylan Slevin\|avg=86.48}}
+\| RD2-score02= 0
+
+\| RD2-seed03 = 16
+\| RD2-team03 = {{PDCFlag\|Ryan Searle\|avg=100.43}}
+\| RD2-score03= 6
+\| RD2-seed04 =
+\| RD2-team04 = {{PDCFlag\|Raymond van Barneveld\|avg=95.28}}
+\| RD2-score04= 5
+
+\| RD2-seed05 = 8
+\| RD2-team05 = {{PDCFlag\|Damon Heta\|avg=93.60}}
+\| RD2-score05= 6
+\| RD2-seed06 =
+\| RD2-team06 = {{PDCFlag\|Christian Kist\|avg=83.26}}
+\| RD2-score06= 3
+
+\| RD2-seed07 = 9
+\| RD2-team07 = {{PDCFlag\|Gerwyn Price\|avg=}}
+\| RD2-score07= w/d
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Ryan Joyce\|avg=\|b=1}}
+\| RD2-score08= '''\[\[Walkover\|w/o\]\]'''
+
+\| RD2-seed09 = 4
+\| RD2-team09 = {{PDCFlag\|Jonny Clayton\|avg=94.73}}
+\| RD2-score09= 3
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Mario Vandenbogaerde\|avg=91.52}}
+\| RD2-score10= 6
+
+\| RD2-seed11 = 13
+\| RD2-team11 = {{PDCFlag\|Danny Noppert\|avg=92.48}}
+\| RD2-score11= 6
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|Dirk van Duijvenbode\|avg=91.14}}
+\| RD2-score12= 4
+
+\| RD2-seed13 = 5
+\| RD2-team13 = {{PDCFlag\|Chris Dobey\|avg=96.67}}
+\| RD2-score13= 3
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Krzysztof Ratajski\|avg=98.33}}
+\| RD2-score14= 6
+
+\| RD2-seed15 = 12
+\| RD2-team15 = {{PDCFlag\|Ross Smith\|avg=94.05}}
+\| RD2-score15= 5
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Daryl Gurney\|avg=92.26}}
+\| RD2-score16= 6
+
+\| RD2-seed17 = 2
+\| RD2-team17 = {{PDCFlag\|Michael van Gerwen\|avg=89.77}}
+\| RD2-score17= 3
+\| RD2-seed18 =
+\| RD2-team18 = {{PDCFlag\|Gian van Veen\|avg=95.59}}
+\| RD2-score18= 6
+
+\| RD2-seed19 = 15
+\| RD2-team19 = {{PDCFlag\|Martin Schindler\|avg=88.65}}
+\| RD2-score19= 6
+\| RD2-seed20 =
+\| RD2-team20 = {{PDCFlag\|Mike De Decker\|avg=90.44}}
+\| RD2-score20= 3
+
+\| RD2-seed21 = 7
+\| RD2-team21 = {{PDCFlag\|James Wade\|avg=84.08}}
+\| RD2-score21= 6
+\| RD2-seed22 =
+\| RD2-team22 = {{PDCFlag\|Kim Huybrechts\|avg=88.60}}
+\| RD2-score22= 3
+
+\| RD2-seed23 = 10
+\| RD2-team23 = {{PDCFlag\|Dave Chisnall\|avg=94.76}}
+\| RD2-score23= 4
+\| RD2-seed24 =
+\| RD2-team24 = {{PDCFlag\|Leon Weber\|avg=92.34}}
+\| RD2-score24= 6
+
+\| RD2-seed25 = 3
+\| RD2-team25 = {{PDCFlag\|Stephen Bunting\|avg=107.47}}
+\| RD2-score25= 6
+\| RD2-seed26 =
+\| RD2-team26 = {{PDCFlag\|Joe Cullen\|avg=94.97}}
+\| RD2-score26= 1
+
+\| RD2-seed27 = 14
+\| RD2-team27 = {{PDCFlag\|Josh Rock\|avg=96.09}}
+\| RD2-score27= 6
+\| RD2-seed28 =
+\| RD2-team28 = {{PDCFlag\|Karel Sedlacek\|avg=87.30}}
+\| RD2-score28= 5
+
+\| RD2-seed29 = 6
+\| RD2-team29 = {{PDCFlag\|Rob Cross\|avg=92.01}}
+\| RD2-score29= 5
+\| RD2-seed30 =
+\| RD2-team30 = {{PDCFlag\|Mensur Suljovic\|avg=96.12}}
+\| RD2-score30= 6
+
+\| RD2-seed31 = 11
+\| RD2-team31 = {{PDCFlag\|Peter Wright\|avg=74.62}}
+\| RD2-score31= 1
+\| RD2-seed32 =
+\| RD2-team32 = {{PDCFlag\|Luke Woodhouse\|avg=94.11}}
+\| RD2-score32= 6
+
+\| RD3-seed01 = 1
+\| RD3-team01 = {{PDCFlag\|Luke Littler\|avg=110.33\|surname=1}}
+\| RD3-score01= 6
+\| RD3-seed02 = 16
+\| RD3-team02 = {{PDCFlag\|Ryan Searle\|avg=104.22\|surname=1}}
+\| RD3-score02= 3
+
+\| RD3-seed03 = 8
+\| RD3-team03 = {{PDCFlag\|Damon Heta\|avg=91.18\|surname=1}}
+\| RD3-score03= 6
+\| RD3-seed04 =
+\| RD3-team04 = {{PDCFlag\|Ryan Joyce\|avg=89.28\|surname=1}}
+\| RD3-score04= 4
+
+\| RD3-seed05 =
+\| RD3-team05 = {{PDCFlag\|Mario Vandenbogaerde\|avg=91.72\|surname=1}}
+\| RD3-score05= 4
+\| RD3-seed06 = 13
+\| RD3-team06 = {{PDCFlag\|Danny Noppert\|avg=98.31\|surname=1}}
+\| RD3-score06= 6
+
+\| RD3-seed07 =
+\| RD3-team07 = {{PDCFlag\|Krzysztof Ratajski\|avg=92.84\|surname=1}}
+\| RD3-score07= 5
+\| RD3-seed08 =
+\| RD3-team08 = {{PDCFlag\|Daryl Gurney\|avg=95.20\|surname=1}}
+\| RD3-score08= 6
+
+\| RD3-seed09 =
+\| RD3-team09 = {{PDCFlag\|Gian van Veen\|avg=97.42\|surname=van Veen}}
+\| RD3-score09= 6
+\| RD3-seed10 = 15
+\| RD3-team10 = {{PDCFlag\|Martin Schindler\|avg=94.38\|surname=1}}
+\| RD3-score10= 3
+
+\| RD3-seed11 = 7
+\| RD3-team11 = {{PDCFlag\|James Wade\|avg=90.77\|surname=1}}
+\| RD3-score11= 6
+\| RD3-seed12 =
+\| RD3-team12 = {{PDCFlag\|Leon Weber\|avg=86.11\|surname=1}}
+\| RD3-score12= 2
+
+\| RD3-seed13 = 3
+\| RD3-team13 = {{PDCFlag\|Stephen Bunting\|avg=103.80\|surname=1}}
+\| RD3-score13= 5
+\| RD3-seed14 = 14
+\| RD3-team14 = {{PDCFlag\|Josh Rock\|avg=98.10\|surname=1}}
+\| RD3-score14= 6
+
+\| RD3-seed15 =
+\| RD3-team15 = {{PDCFlag\|Mensur Suljovic\|avg=100.57\|surname=1}}
+\| RD3-score15= 5
+\| RD3-seed16 =
+\| RD3-team16 = {{PDCFlag\|Luke Woodhouse\|avg=100.40\|surname=1}}
+\| RD3-score16= 6
+
+\| RD4-seed01 = 1
+\| RD4-team01 = {{PDCFlag\|Luke Littler\|avg=96.44\|surname=1}}
+\| RD4-score01= 6
+\| RD4-seed02 = 8
+\| RD4-team02 = {{PDCFlag\|Damon Heta\|avg=98.51\|surname=1}}
+\| RD4-score02= 5
+
+\| RD4-seed03 = 13
+\| RD4-team03 = {{PDCFlag\|Danny Noppert\|avg=82.97\|surname=1}}
+\| RD4-score03= 0
+\| RD4-seed04 =
+\| RD4-team04 = {{PDCFlag\|Daryl Gurney\|avg=99.10\|surname=1}}
+\| RD4-score04= 6
+
+\| RD4-seed05 =
+\| RD4-team05 = {{PDCFlag\|Gian van Veen\|avg=84.37\|surname=van Veen}}
+\| RD4-score05= 4
+\| RD4-seed06 = 7
+\| RD4-team06 = {{PDCFlag\|James Wade\|avg=88.00\|surname=1}}
+\| RD4-score06= 6
+
+\| RD4-seed07 = 14
+\| RD4-team07 = {{PDCFlag\|Josh Rock\|avg=101.03\|surname=1}}
+\| RD4-score07= 6
+\| RD4-seed08 =
+\| RD4-team08 = {{PDCFlag\|Luke Woodhouse\|avg=100.21\|surname=1}}
+\| RD4-score08= 4
+
+\| RD5-seed01 = 1
+\| RD5-team01 = {{PDCFlag\|Luke Littler\|avg=99.46\|surname=1}}
+\| RD5-score01= 7
+\| RD5-seed02 =
+\| RD5-team02 = {{PDCFlag\|Daryl Gurney\|avg=94.91\|surname=1}}
+\| RD5-score02= 1
+
+\| RD5-seed03 = 7
+\| RD5-team03 = {{PDCFlag\|James Wade\|avg=98.62\|surname=1}}
+\| RD5-score03= 5
+\| RD5-seed04 = 14
+\| RD5-team04 = {{PDCFlag\|Josh Rock\|avg=102.16\|surname=1}}
+\| RD5-score04= 7
+
+\| RD6-seed01 = 1
+\| RD6-team01 = {{PDCFlag\|Luke Littler\|avg=107.40\|surname=1}}
+\| RD6-score01= 8
+\| RD6-seed02 = 14
+\| RD6-team02 = {{PDCFlag\|Josh Rock\|avg=100.05\|surname=1}}
+\| RD6-score02= 7
+}}
+
+==References==
+{{reflist}}
+{{2025 in PDC darts}}
+
+\[\[Category:2025 PDC European Tour\]\]
+\[\[Category:Flanders Darts Trophy\]\]
+\[\[Category:Darts in Belgium\|Flanders Darts Trophy\]\]
+\[\[Category:August 2025 sports events in Belgium\|Flanders Darts Trophy\]\]
+\[\[Category:Sports competitions in Antwerp\]\]
+\[\[Category:21st century in Antwerp\]\]
+\[\[Category:International sports competitions hosted by Belgium\]\]

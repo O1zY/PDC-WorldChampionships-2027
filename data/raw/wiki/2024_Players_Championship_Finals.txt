@@ -1,0 +1,776 @@
+{{Infobox individual darts tournament
+\|tournament\_name = 2024 Ladbrokes Players Championship Finals
+\|image =
+\|dates = 22–24 November 2024
+\|venue = \[\[Butlin's Minehead\]\]
+\|location = \[\[Minehead\]\], England
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+\|prize\_fund = \[\[Pound sterling\|£\]\]600,000
+\|winners\_share = £120,000
+\|nine\_dart =
+\|high\_checkout = {{ubl\|'''170'''\|\[\[Ian White (darts player)\|Ian White\]\]\|\[\[Scott Williams (darts player)\|Scott Williams\]\]\|\[\[Luke Littler\]\]}}
+\|winner = '''{{flagathlete\|\[\[Luke Humphries\]\]\|ENG}}'''
+\|prev = \[\[2023 Players Championship Finals\|2023\]\]
+\|next = \[\[2025 Players Championship Finals\|2025\]\]
+}}
+
+The '''2024 Players Championship Finals''' (known for sponsorship reasons as the '''2024 \[\[Ladbrokes Coral\|Ladbrokes\]\] \[\[Players Championship Finals\]\]''') was the \[\[Players Championship Finals\|seventeenth staging\]\] of the \[\[Professional Darts Corporation\]\] (PDC) darts tournament, which saw the top 64 players from the \[\[2024 PDC Players Championship series\]\] taking part. The tournament took place from 22 to 24 November 2024 at the \[\[Butlin's Minehead\|Butlin's Resort\]\], \[\[Minehead\]\].
+
+\[\[Luke Humphries\]\] was the defending champion after defeating \[\[Michael van Gerwen\]\] 11–9 in the \[\[2023 Players Championship Finals\|2023 final\]\]{{Cite news \|date=26 November 2023\|title=Michael van Gerwen nine-darter not enough as Luke Humphries wins Players Championship Finals \|url=https://www.bbc.co.uk/sport/darts/67537979 \|access-date=25 July 2024 \|work=BBC Sport}} and successfully defended his title to win the tournament for a second time, with an 11–7 victory over \[\[Luke Littler\]\] in the final.{{cite web \|date=25 November 2024 \|title=Players Championship Finals: Luke Humphries beats Luke Littler in thrilling final to retain title \|url=https://www.skysports.com/darts/news/12288/13260297/players-championship-finals-luke-humphries-beats-luke-littler-in-thrilling-final-to-retain-title \|work=Sky Sports \|access-date=25 November 2024}}
+
+==Prize money==
+The 2024 Players Championship Finals had a prize fund of £600,000.
+
+The following was the breakdown of the fund:{{Cite web \|title=Players Championship Finals 2024 - Mastercaller \|url=https://mastercaller.com/tournaments/players-championship-finals/2024 \|access-date=25 July 2024 \|website=mastercaller.com}}{{cite web \|last=Gorton \|first=Josh \|date=21 November 2024 \|title=2024 Ladbrokes Players Championship Finals preview \|url= https://www.pdc.tv/news/2024/november/21/2024-ladbrokes-players-championship-finals-preview \|work=\[\[Professional Darts Corporation\]\] \|access-date=21 November 2024}}
+
+{\| class="wikitable"
+\|-
+! colspan=2 \| Position (no. of players)
+! Prize money
+
+(Total: £600,000)
+\|-
+\|'''Winner'''
+\| align=center \| (1)
+\| align=center \| £120,000
+\|-
+\|'''Runner-Up'''
+\| align=center \| (1)
+\| align=center \| £60,000
+\|-
+\|'''Semi-finalists'''
+\| align=center \| (2)
+\| align=center \| £30,000
+\|-
+\|'''Quarter-finalists'''
+\| align=center \| (4)
+\| align=center \| £20,000
+\|-
+\|'''Last 16 (third round)'''
+\| align=center \| (8)
+\| align=center \| £10,000
+\|-
+\|'''Last 32 (second round)'''
+\| align=center \| (16)
+\| align=center \| £6,500
+\|-
+\|'''Last 64 (first round)'''
+\| align=center \| (32)
+\| align=center \| £3,000
+\|}
+
+== Qualification ==
+The top 64 players from the Players Championships Order of Merit qualified, which was solely based on prize money won in the 30 \[\[2024 PDC Players Championship series\|Players Championship events\]\] during the season.
+
+On 22 November 2024, the opening day of the tournament, forty-seventh seed Dom Taylor received a ban from the Professional Darts Corporation following the failure of a drugs test. \[\[Nick Kenny (darts player)\|Nick Kenny\]\] came directly into the draw to replace him.{{cite web \|date=22 November 2024 \|url=https://www.pdc.tv/news/2024/november/22/statement-dom-taylor\|title=Statement: Dom Taylor \|website=PDC \|access-date=22 November 2024}}
+
+The following players qualified:{{Cite web \|title=Players Championship Order of Merit 2024 \|url=https://www.dartsrankings.com/pc2024 \|access-date=25 July 2024 \|website=Darts Rankings}}
+
+{{Seeds explanation}}
+
+===Top 64 in the Players Championship Order of Merit===
+{{columns-list\|colwidth=22em\|
+{{seeds\|1\|1}} {{PDCFlag\|Chris Dobey}} ''(first round)''
+{{seeds\|2\|3}} {{PDCFlag\|Stephen Bunting}} ''(first round)''
+{{seeds\|3\|4}} {{PDCFlag\|Damon Heta}} ''(third round)''
+{{seeds\|4\|2}} {{PDCFlag\|Ryan Searle}} ''(first round)''
+{{seeds\|5\|2}} {{PDCFlag\|Dave Chisnall}} ''(second round)''
+{{seeds\|6\|4}} {{PDCFlag\|Gary Anderson}} ''(first round)''
+{{seeds\|7\|3}} {{PDCFlag\|Josh Rock}} ''(second round)''
+{{seeds\|8\|1}} {{PDCFlag\|Luke Littler}} ''(runner-up)''
+{{seeds\|9\|1}} {{PDCFlag\|Danny Noppert}} ''(third round)''
+{{seeds\|10\|3}} {{PDCFlag\|Jonny Clayton}} ''(first round)''
+{{seeds\|11\|4}} {{PDCFlag\|Cameron Menzies}} ''(second round)''
+{{seeds\|12\|2}} {{PDCFlag\|Ross Smith}} ''(semi-finals)''
+{{seeds\|13\|2}} {{PDCFlag\|Wessel Nijman}} ''(first round)''
+{{seeds\|14\|4}} {{PDCFlag\|Raymond van Barneveld}} ''(second round)''
+{{seeds\|15\|3}} {{PDCFlag\|Daryl Gurney}} ''(third round)''
+{{seeds\|16\|1}} {{PDCFlag\|Mike De Decker}} ''(quarter-finals)''
+{{seeds\|17\|1}} {{PDCFlag\|Michael van Gerwen}} ''(first round)''
+{{seeds\|18\|3}} {{PDCFlag\|Michael Smith}} ''(second round)''
+{{seeds\|19\|4}} {{PDCFlag\|Luke Humphries\|b=1}} '''(champion)'''
+{{seeds\|20\|2}} {{PDCFlag\|Gian van Veen}} ''(first round)''
+{{seeds\|21\|2}} {{PDCFlag\|Wesley Plaisier}} ''(second round)''
+{{seeds\|22\|4}} {{PDCFlag\|Ryan Joyce}} ''(quarter-finals)''
+{{seeds\|23\|3}} {{PDCFlag\|Dirk van Duijvenbode}} ''(semi-finals)''
+{{seeds\|24\|1}} {{PDCFlag\|James Wade}} ''(first round)''
+{{seeds\|25\|1}} {{PDCFlag\|Ritchie Edhouse}} ''(second round)''
+{{seeds\|26\|3}} {{PDCFlag\|Alan Soutar}} ''(first round)''
+{{seeds\|27\|4}} {{PDCFlag\|Brendan Dolan}} ''(first round)''
+{{seeds\|28\|2}} {{PDCFlag\|Andrew Gilding}} ''(third round)''
+{{seeds\|29\|2}} {{PDCFlag\|Gerwyn Price}} ''(first round)''
+{{seeds\|30\|4}} {{PDCFlag\|Krzysztof Ratajski}} ''(second round)''
+{{seeds\|31\|3}} {{PDCFlag\|Martin Lukeman}} ''(first round)''
+{{seeds\|32\|1}} {{PDCFlag\|William O'Connor}} ''(first round)''
+{{seeds\|33\|1}} {{PDCFlag\|Niels Zonneveld}} ''(third round)''
+{{seeds\|34\|3}} {{PDCFlag\|Connor Scutt}} ''(quarter-finals)''
+{{seeds\|35\|4}} {{PDCFlag\|Madars Razma}} ''(first round)''
+{{seeds\|36\|2}} {{PDCFlag\|Thibault Tricole}} ''(second round)''
+{{seeds\|37\|2}} {{PDCFlag\|Kevin Doets}} ''(first round)''
+{{seeds\|38\|4}} {{PDCFlag\|Martin Schindler}} ''(third round)''
+{{seeds\|39\|3}} {{PDCFlag\|Jermaine Wattimena}} ''(third round)''
+{{seeds\|40\|1}} {{PDCFlag\|Luke Woodhouse}} ''(first round)''
+{{seeds\|41\|1}} {{PDCFlag\|Stephen Burton}} ''(second round)''
+{{seeds\|42\|3}} {{PDCFlag\|Callan Rydz}} ''(first round)''
+{{seeds\|43\|4}} {{PDCFlag\|Karel Sedlacek}} ''(first round)''
+{{seeds\|44\|2}} {{PDCFlag\|Mensur Suljovic}} ''(first round)''
+{{seeds\|45\|2}} {{PDCFlag\|Scott Williams}} ''(quarter-finals)''
+{{seeds\|46\|4}} {{PDCFlag\|Gabriel Clemens}} ''(first round)''
+{{seeds\|47\|3}} ~~{{PDCFlag\|Dom Taylor}}~~
+{{seeds\|48\|1}} {{PDCFlag\|Ian White}} ''(second round)''
+{{seeds\|49\|1}} {{PDCFlag\|Richard Veenstra}} ''(first round)''
+{{seeds\|50\|3}} {{PDCFlag\|Peter Wright}} ''(first round)''
+{{seeds\|51\|4}} {{PDCFlag\|Chris Landman}} ''(first round)''
+{{seeds\|52\|2}} {{PDCFlag\|Kim Huybrechts}} ''(second round)''
+{{seeds\|53\|2}} {{PDCFlag\|Dimitri Van den Bergh}} ''(first round)''
+{{seeds\|54\|4}} {{PDCFlag\|Jim Williams}} ''(first round)''
+{{seeds\|55\|3}} {{PDCFlag\|Florian Hempel}} ''(second round)''
+{{seeds\|56\|1}} {{PDCFlag\|James Hurrell}} ''(first round)''
+{{seeds\|57\|1}} {{PDCFlag\|Rob Cross}} ''(first round)''
+{{seeds\|58\|3}} {{PDCFlag\|Ricky Evans}} ''(first round)''
+{{seeds\|59\|4}} {{PDCFlag\|Ryan Meikle}} ''(second round)''
+{{seeds\|60\|2}} {{PDCFlag\|Joe Cullen}} ''(first round)''
+{{seeds\|61\|2}} {{PDCFlag\|Jeffrey de Graaf}} ''(third round)''
+{{seeds\|62\|4}} {{PDCFlag\|Mervyn King}} ''(first round)''
+{{seeds\|63\|3}} {{PDCFlag\|Mario Vandenbogaerde}} ''(second round)''
+{{seeds\|64\|1}} {{PDCFlag\|Nathan Aspinall}} ''(second round)''
+{{seeds\|65\|3}} {{PDCFlag\|Nick Kenny}} ''(first round)''
+}}
+
+==Results==
+There was no draw held, all players were put in a fixed bracket by their seeding positions.
+
+Numbers to the left of player names indicate the player’s ranking on the Players Championship Order of Merit.
+===Finals===
+{{8TeamBracket
+\| RD1 ={{nowrap\|'''Quarter-finals''' ''(best of 19 legs)''
+
+24 November}}
+\| RD2 ={{nowrap\|'''Semi-finals''' ''(best of 21 legs)''
+
+24 November}}
+\| RD3 ={{nowrap\|'''Final''' ''(best of 21 legs)''
+
+24 November}}
+\| team-width = 250
+\| boldwinner = high
+\| RD1-seed1 = 16
+\| RD1-team1 = {{PDCFlag\|Mike De Decker\|avg=97.40}}
+\| RD1-score1 = 3
+\| RD1-seed2 = 8
+\| RD1-team2 = {{PDCFlag\|Luke Littler\|avg=103.73}}
+\| RD1-score2 = 10
+\| RD1-seed3 = 45
+\| RD1-team3 = {{PDCFlag\|Scott Williams\|avg=96.99}}
+\| RD1-score3 = 3
+\| RD1-seed4 = 12
+\| RD1-team4 = {{PDCFlag\|Ross Smith\|avg=105.26}}
+\| RD1-score4 = 10
+\| RD1-seed5 = 34
+\| RD1-team5 = {{PDCFlag\|Connor Scutt\|avg=98.75}}
+\| RD1-score5 = 9
+\| RD1-seed6 = 23
+\| RD1-team6 = {{PDCFlag\|Dirk van Duijvenbode\|avg=96.69}}
+\| RD1-score6 = 10
+\| RD1-seed7 = 19
+\| RD1-team7 = {{PDCFlag\|Luke Humphries\|avg=95.50}}
+\| RD1-score7 = 10
+\| RD1-seed8 = 22
+\| RD1-team8 = {{PDCFlag\|Ryan Joyce\|avg=91.10}}
+\| RD1-score8 = 5
+\| RD2-seed1 = 8
+\| RD2-team1 = {{PDCFlag\|Luke Littler\|avg=104.38}}
+\| RD2-score1 = 11
+\| RD2-seed2 = 12
+\| RD2-team2 = {{PDCFlag\|Ross Smith\|avg=94.39}}
+\| RD2-score2 = 9
+\| RD2-seed3 = 23
+\| RD2-team3 = {{PDCFlag\|Dirk van Duijvenbode\|avg=92.76}}
+\| RD2-score3 = 8
+\| RD2-seed4 = 19
+\| RD2-team4 = {{PDCFlag\|Luke Humphries\|avg=92.92}}
+\| RD2-score4 = 11
+\| RD3-seed1 = 8
+\| RD3-team1 = {{PDCFlag\|Luke Littler\|avg=100.08}}
+\| RD3-score1 = 7
+\| RD3-seed2 = 19
+\| RD3-team2 = {{PDCFlag\|Luke Humphries\|avg=103.69}}
+\| RD3-score2 = 11
+}}
+
+===Top half===
+====Section 1====
+{{16TeamBracket
+\| RD1 ={{nowrap\|'''First round''' ''(best of 11 legs)''
+
+22 November{{Cite web \|title=Results of Players Championship Finals 2024 - Mastercaller \|url=https://mastercaller.com/tournaments/players-championship-finals/2024 \|date=24 November 2024 \|website=mastercaller.com}}{{cite web \|date=22 November 2024 \|title=Littler cruises into Players Championship second round \|url=https://www.bbc.com/sport/darts/articles/clyjeynnn5lo \|access-date=23 November 2024 \|website=\[\[BBC Sport\]\]}}{{cite web \|date=22 November 2024 \|title=Luke Littler knocks Rob Cross for six in a stunning Players Championship Finals debut \|url=https://www.skysports.com/darts/news/12288/13258704/players-championship-final-luke-littler-knocks-rob-cross-for-six-in-a-stunning-debut \|website=\[\[Sky Sports\]\] \|access-date=23 November 2024}}{{cite news \|date=22 November 2024 \|title=Luke Littler continues scintillating form by thrashing Rob Cross \|url=https://www.independent.co.uk/sport/luke-littler-rob-cross-grand-slam-of-darts-gary-anderson-luke-humphries-b2652254.html \|website=\[\[The Independent\]\] \|access-date=23 November 2024}}{{Cite web \|last=Gorton \|first=Josh \|date=22 November 2024 \|title=Players Championship Finals 2024: Littler whitewashes Cross as five world champions crash out\|url=https://www.pdc.tv/news/2024/november/22/sublime-littler-whitewashes-cross-five-world-champions-crash-out \|access-date=22 November 2024 \|publisher=\[\[Professional Darts Corporation\]\]}}}}
+\| RD2 ={{nowrap\|'''Second round''' ''(best of 11 legs)''
+
+23 November{{cite web \|date=23 November 2024 \|title=Littler and Humphries progress at Players Championship \|url=https://www.bbc.co.uk/sport/darts/articles/c93q493q5g9o \|access-date=23 November 2024 \|website=BBC Sport}}{{cite web \|last=Gorton \|first=Josh \|date=23 November 2024 \|title=Players Championship Finals 2024: Humphries and Littler remain on collision course in Minehead\|url=https://www.pdc.tv/news/2024/november/23/humphries-littler-remain-collision-course-minehead \|access-date=23 November 2024 \|publisher=\[\[Professional Darts Corporation\]\]}}}}
+\| RD3 ={{nowrap\|'''Third round''' ''(best of 19 legs)''
+
+23 November}}
+\| RD4 ={{nowrap\|'''Quarter-finals''' ''(best of 19 legs)''
+
+24 November}}
+\| team-width = 250
+\| boldwinner = high
+\| RD1-seed01 = 1
+\| RD1-team01 = {{PDCFlag\|Chris Dobey\|avg=86.08}}
+\| RD1-score01 = 1
+\| RD1-seed02 = 64
+\| RD1-team02 = {{PDCFlag\|Nathan Aspinall\|avg=91.63}}
+\| RD1-score02 = 6
+\| RD1-seed03 = 32
+\| RD1-team03 = {{PDCFlag\|William O'Connor\|avg=88.83}}
+\| RD1-score03 = 3
+\| RD1-seed04 = 33
+\| RD1-team04 = {{PDCFlag\|Niels Zonneveld\|avg=97.57}}
+\| RD1-score04 = 6
+\| RD1-seed05 = 16
+\| RD1-team05 = {{PDCFlag\|Mike De Decker\|avg=93.00}}
+\| RD1-score05 = 6
+\| RD1-seed06 = 49
+\| RD1-team06 = {{PDCFlag\|Richard Veenstra\|avg=90.42}}
+\| RD1-score06 = 1
+\| RD1-seed07 = 17
+\| RD1-team07 = {{PDCFlag\|Michael van Gerwen\|avg=91.41}}
+\| RD1-score07 = 1
+\| RD1-seed08 = 48
+\| RD1-team08 = {{PDCFlag\|Ian White\|avg=102.68}}
+\| RD1-score08 = 6
+\| RD1-seed09 = 8
+\| RD1-team09 = {{PDCFlag\|Luke Littler\|avg=112.73}}
+\| RD1-score09 = 6
+\| RD1-seed10 = 57
+\| RD1-team10 = {{PDCFlag\|Rob Cross\|avg=100.54}}
+\| RD1-score10 = 0
+\| RD1-seed11 = 25
+\| RD1-team11 = {{PDCFlag\|Ritchie Edhouse\|avg=95.79}}
+\| RD1-score11 = 6
+\| RD1-seed12 = 40
+\| RD1-team12 = {{PDCFlag\|Luke Woodhouse\|avg=94.89}}
+\| RD1-score12 = 5
+\| RD1-seed13 = 9
+\| RD1-team13 = {{PDCFlag\|Danny Noppert\|avg=95.90}}
+\| RD1-score13 = 6
+\| RD1-seed14 = 56
+\| RD1-team14 = {{PDCFlag\|James Hurrell\|avg=97.84}}
+\| RD1-score14 = 5
+\| RD1-seed15 = 24
+\| RD1-team15 = {{PDCFlag\|James Wade\|avg=87.68}}
+\| RD1-score15 = 4
+\| RD1-seed16 = 41
+\| RD1-team16 = {{PDCFlag\|Stephen Burton\|avg=87.52}}
+\| RD1-score16 = 6
+\| RD2-seed01 = 64
+\| RD2-team01 = {{PDCFlag\|Nathan Aspinall\|avg=95.79}}
+\| RD2-score01 = 3
+\| RD2-seed02 = 33
+\| RD2-team02 = {{PDCFlag\|Niels Zonneveld\|avg=97.27}}
+\| RD2-score02 = 6
+\| RD2-seed03 = 16
+\| RD2-team03 = {{PDCFlag\|Mike De Decker\|avg=101.33}}
+\| RD2-score03 = 6
+\| RD2-seed04 = 48
+\| RD2-team04 = {{PDCFlag\|Ian White\|avg=76.13}}
+\| RD2-score04 = 0
+\| RD2-seed05 = 8
+\| RD2-team05 = {{PDCFlag\|Luke Littler\|avg=105.33}}
+\| RD2-score05 = 6
+\| RD2-seed06 = 25
+\| RD2-team06 = {{PDCFlag\|Ritchie Edhouse\|avg=105.35}}
+\| RD2-score06 = 2
+\| RD2-seed07 = 9
+\| RD2-team07 = {{PDCFlag\|Danny Noppert\|avg=93.35}}
+\| RD2-score07 = 6
+\| RD2-seed08 = 41
+\| RD2-team08 = {{PDCFlag\|Stephen Burton\|avg=80.79}}
+\| RD2-score08 = 4
+\| RD3-seed01 = 33
+\| RD3-team01 = {{PDCFlag\|Niels Zonneveld\|avg=91.93}}
+\| RD3-score01 = 4
+\| RD3-seed02 = 16
+\| RD3-team02 = {{PDCFlag\|Mike De Decker\|avg=95.29}}
+\| RD3-score02 = 10
+\| RD3-seed03 = 8
+\| RD3-team03 = {{PDCFlag\|Luke Littler\|avg=104.70}}
+\| RD3-score03 = 10
+\| RD3-seed04 = 9
+\| RD3-team04 = {{PDCFlag\|Danny Noppert\|avg=88.92}}
+\| RD3-score04 = 3
+\| RD4-seed01 = 16
+\| RD4-team01 = {{PDCFlag\|Mike De Decker\|avg=97.40}}
+\| RD4-score01 = 3
+\| RD4-seed02 = 8
+\| RD4-team02 = {{PDCFlag\|Luke Littler\|avg=103.73}}
+\| RD4-score02 = 10
+}}
+
+====Section 2====
+{{16TeamBracket
+\| RD1 ={{nowrap\|'''First round''' ''(best of 11 legs)''
+
+22 November}}
+\| RD2 ={{nowrap\|'''Second round''' ''(best of 11 legs)''
+
+23 November}}
+\| RD3 ={{nowrap\|'''Third round''' ''(best of 19 legs)''
+
+23 November}}
+\| RD4 ={{nowrap\|'''Quarter-finals''' ''(best of 19 legs)''
+
+24 November}}
+\| team-width = 250
+\| boldwinner = high
+\| RD1-seed01 = 4
+\| RD1-team01 = {{PDCFlag\|Ryan Searle\|avg=93.52}}
+\| RD1-score01 = 5
+\| RD1-seed02 = 61
+\| RD1-team02 = {{PDCFlag\|Jeffrey De Graaf\|avg=95.07}}
+\| RD1-score02 = 6
+\| RD1-seed03 = 29
+\| RD1-team03 = {{PDCFlag\|Gerwyn Price\|avg=94.64}}
+\| RD1-score03 = 4
+\| RD1-seed04 = 36
+\| RD1-team04 = {{PDCFlag\|Thibault Tricole\|avg=95.20}}
+\| RD1-score04 = 6
+\| RD1-seed05 = 13
+\| RD1-team05 = {{PDCFlag\|Wessel Nijman\|avg=90.14}}
+\| RD1-score05 = 1
+\| RD1-seed06 = 52
+\| RD1-team06 = {{PDCFlag\|Kim Huybrechts\|avg=96.87}}
+\| RD1-score06 = 6
+\| RD1-seed07 = 20
+\| RD1-team07 = {{PDCFlag\|Gian van Veen\|avg=104.21}}
+\| RD1-score07 = 5
+\| RD1-seed08 = 45
+\| RD1-team08 = {{PDCFlag\|Scott Williams\|avg=97.64}}
+\| RD1-score08 = 6
+\| RD1-seed09 = 5
+\| RD1-team09 = {{PDCFlag\|Dave Chisnall\|avg=96.26}}
+\| RD1-score09 = 6
+\| RD1-seed10 = 60
+\| RD1-team10 = {{PDCFlag\|Joe Cullen\|avg=86.17}}
+\| RD1-score10 = 1
+\| RD1-seed11 = 28
+\| RD1-team11 = {{PDCFlag\|Andrew Gilding\|avg=97.14}}
+\| RD1-score11 = 6
+\| RD1-seed12 = 37
+\| RD1-team12 = {{PDCFlag\|Kevin Doets\|avg=94.16}}
+\| RD1-score12 = 3
+\| RD1-seed13 = 12
+\| RD1-team13 = {{PDCFlag\|Ross Smith\|avg=104.73}}
+\| RD1-score13 = 6
+\| RD1-seed14 = 53
+\| RD1-team14 = {{PDCFlag\|Dimitri Van den Bergh\|avg=87.10}}
+\| RD1-score14 = 1
+\| RD1-seed15 = 21
+\| RD1-team15 = {{PDCFlag\|Wesley Plaisier\|avg=95.00}}
+\| RD1-score15 = 6
+\| RD1-seed16 = 44
+\| RD1-team16 = {{PDCFlag\|Mensur Suljovic\|avg=93.89}}
+\| RD1-score16 = 4
+\| RD2-seed01 = 61
+\| RD2-team01 = {{PDCFlag\|Jeffrey De Graaf\|avg=87.92}}
+\| RD2-score01 = 6
+\| RD2-seed02 = 36
+\| RD2-team02 = {{PDCFlag\|Thibault Tricole\|avg=89.02}}
+\| RD2-score02 = 3
+\| RD2-seed03 = 52
+\| RD2-team03 = {{PDCFlag\|Kim Huybrechts\|avg=88.86}}
+\| RD2-score03 = 4
+\| RD2-seed04 = 45
+\| RD2-team04 = {{PDCFlag\|Scott Williams\|avg=87.11}}
+\| RD2-score04 = 6
+\| RD2-seed05 = 5
+\| RD2-team05 = {{PDCFlag\|Dave Chisnall\|avg=90.95}}
+\| RD2-score05 = 5
+\| RD2-seed06 = 28
+\| RD2-team06 = {{PDCFlag\|Andrew Gilding\|avg=100.07}}
+\| RD2-score06 = 6
+\| RD2-seed07 = 12
+\| RD2-team07 = {{PDCFlag\|Ross Smith\|avg=89.90}}
+\| RD2-score07 = 6
+\| RD2-seed08 = 21
+\| RD2-team08 = {{PDCFlag\|Wesley Plaisier\|avg=80.08}}
+\| RD2-score08 = 1
+\| RD3-seed01 = 61
+\| RD3-team01 = {{PDCFlag\|Jeffrey De Graaf\|avg=96.40}}
+\| RD3-score01 = 8
+\| RD3-seed02 = 45
+\| RD3-team02 = {{PDCFlag\|Scott Williams\|avg=101.08}}
+\| RD3-score02 = 10
+\| RD3-seed03 = 28
+\| RD3-team03 = {{PDCFlag\|Andrew Gilding\|avg=81.43}}
+\| RD3-score03 = 1
+\| RD3-seed04 = 12
+\| RD3-team04 = {{PDCFlag\|Ross Smith\|avg=92.42}}
+\| RD3-score04 = 10
+\| RD4-seed01 = 45
+\| RD4-team01 = {{PDCFlag\|Scott Williams\|avg=96.99}}
+\| RD4-score01 = 3
+\| RD4-seed02 = 12
+\| RD4-team02 = {{PDCFlag\|Ross Smith\|avg=105.26}}
+\| RD4-score02 = 10
+}}
+
+===Bottom half===
+====Section 3====
+{{16TeamBracket
+\| RD1 ={{nowrap\|'''First round''' ''(best of 11 legs)''
+
+22 November}}
+\| RD2 ={{nowrap\|'''Second round''' ''(best of 11 legs)''
+
+23 November}}
+\| RD3 ={{nowrap\|'''Third round''' ''(best of 19 legs)''
+
+23 November}}
+\| RD4 ={{nowrap\|'''Quarter-finals''' ''(best of 19 legs)''
+
+24 November}}
+\| team-width = 250
+\| boldwinner = high
+\| RD1-seed01 = 2
+\| RD1-team01 = {{PDCFlag\|Stephen Bunting\|avg=94.72}}
+\| RD1-score01 = 2
+\| RD1-seed02 = 63
+\| RD1-team02 = {{PDCFlag\|Mario Vandenbogaerde\|avg=95.62}}
+\| RD1-score02 = 6
+\| RD1-seed03 = 31
+\| RD1-team03 = {{PDCFlag\|Martin Lukeman\|avg=92.51}}
+\| RD1-score03 = 4
+\| RD1-seed04 = 34
+\| RD1-team04 = {{PDCFlag\|Connor Scutt\|avg=98.98}}
+\| RD1-score04 = 6
+\| RD1-seed05 = 15
+\| RD1-team05 = {{PDCFlag\|Daryl Gurney\|avg=108.81}}
+\| RD1-score05 = 6
+\| RD1-seed06 = 50
+\| RD1-team06 = {{PDCFlag\|Peter Wright\|avg=88.66}}
+\| RD1-score06 = 1
+\| RD1-seed07 = 18
+\| RD1-team07 = {{PDCFlag\|Michael Smith\|avg=94.26}}
+\| RD1-score07 = 6
+\| RD1-seed08 = Alt/65
+\| RD1-team08 = {{PDCFlag\|Nick Kenny\|avg=96.06}}
+\| RD1-score08 = 5
+\| RD1-seed09 = 7
+\| RD1-team09 = {{PDCFlag\|Josh Rock\|avg=96.31}}
+\| RD1-score09 = 6
+\| RD1-seed10 = 58
+\| RD1-team10 = {{PDCFlag\|Ricky Evans\|avg=88.88}}
+\| RD1-score10 = 1
+\| RD1-seed11 = 26
+\| RD1-team11 = {{PDCFlag\|Alan Soutar\|avg=89.33}}
+\| RD1-score11 = 4
+\| RD1-seed12 = 39
+\| RD1-team12 = {{PDCFlag\|Jermaine Wattimena\|avg=91.29}}
+\| RD1-score12 = 6
+\| RD1-seed13 = 10
+\| RD1-team13 = {{PDCFlag\|Jonny Clayton\|avg=89.96}}
+\| RD1-score13 = 3
+\| RD1-seed14 = 55
+\| RD1-team14 = {{PDCFlag\|Florian Hempel\|avg=92.91}}
+\| RD1-score14 = 6
+\| RD1-seed15 = 23
+\| RD1-team15 = {{PDCFlag\|Dirk van Duijvenbode\|avg=99.40}}
+\| RD1-score15 = 6
+\| RD1-seed16 = 42
+\| RD1-team16 = {{PDCFlag\|Callan Rydz\|avg=93.33}}
+\| RD1-score16 = 1
+\| RD2-seed01 = 63
+\| RD2-team01 = {{PDCFlag\|Mario Vandenbogaerde\|avg=88.76}}
+\| RD2-score01 = 3
+\| RD2-seed02 = 34
+\| RD2-team02 = {{PDCFlag\|Connor Scutt\|avg=91.60}}
+\| RD2-score02 = 6
+\| RD2-seed03 = 15
+\| RD2-team03 = {{PDCFlag\|Daryl Gurney\|avg=86.10}}
+\| RD2-score03 = 6
+\| RD2-seed04 = 18
+\| RD2-team04 = {{PDCFlag\|Michael Smith\|avg=92.76}}
+\| RD2-score04 = 4
+\| RD2-seed05 = 7
+\| RD2-team05 = {{PDCFlag\|Josh Rock\|avg=97.15}}
+\| RD2-score05 = 0
+\| RD2-seed06 = 39
+\| RD2-team06 = {{PDCFlag\|Jermaine Wattimena\|avg=102.48}}
+\| RD2-score06 = 6
+\| RD2-seed07 = 55
+\| RD2-team07 = {{PDCFlag\|Florian Hempel\|avg=87.74}}
+\| RD2-score07 = 3
+\| RD2-seed08 = 23
+\| RD2-team08 = {{PDCFlag\|Dirk van Duijvenbode\|avg=89.64}}
+\| RD2-score08 = 6
+\| RD3-seed01 = 34
+\| RD3-team01 = {{PDCFlag\|Connor Scutt\|avg=95.19}}
+\| RD3-score01 = 10
+\| RD3-seed02 = 15
+\| RD3-team02 = {{PDCFlag\|Daryl Gurney\|avg=86.16}}
+\| RD3-score02 = 3
+\| RD3-seed03 = 39
+\| RD3-team03 = {{PDCFlag\|Jermaine Wattimena\|avg=90.85}}
+\| RD3-score03 = 5
+\| RD3-seed04 = 23
+\| RD3-team04 = {{PDCFlag\|Dirk van Duijvenbode\|avg=99.51}}
+\| RD3-score04 = 10
+\| RD4-seed01 = 34
+\| RD4-team01 = {{PDCFlag\|Connor Scutt\|avg=98.75}}
+\| RD4-score01 = 9
+\| RD4-seed02 = 23
+\| RD4-team02 = {{PDCFlag\|Dirk van Duijvenbode\|avg=96.69}}
+\| RD4-score02 = 10
+}}
+
+====Section 4====
+{{16TeamBracket
+\| RD1 ={{nowrap\|'''First round''' ''(best of 11 legs)''
+
+22 November}}
+\| RD2 ={{nowrap\|'''Second round''' ''(best of 11 legs)''
+
+23 November}}
+\| RD3 ={{nowrap\|'''Third round''' ''(best of 19 legs)''
+
+23 November}}
+\| RD4 ={{nowrap\|'''Quarter-finals''' ''(best of 19 legs)''
+
+24 November}}
+\| team-width = 250
+\| boldwinner = high
+\| RD1-seed01 = 3
+\| RD1-team01 = {{PDCFlag\|Damon Heta\|avg=92.87}}
+\| RD1-score01 = 6
+\| RD1-seed02 = 62
+\| RD1-team02 = {{PDCFlag\|Mervyn King\|avg=80.56}}
+\| RD1-score02 = 1
+\| RD1-seed03 = 30
+\| RD1-team03 = {{PDCFlag\|Krzysztof Ratajski\|avg=96.16}}
+\| RD1-score03 = 6
+\| RD1-seed04 = 35
+\| RD1-team04 = {{PDCFlag\|Madars Razma\|avg=93.77}}
+\| RD1-score04 = 4
+\| RD1-seed05 = 14
+\| RD1-team05 = {{PDCFlag\|Raymond van Barneveld\|avg=98.06}}
+\| RD1-score05 = 6
+\| RD1-seed06 = 51
+\| RD1-team06 = {{PDCFlag\|Chris Landman\|avg=91.20}}
+\| RD1-score06 = 2
+\| RD1-seed07 = 19
+\| RD1-team07 = {{PDCFlag\|Luke Humphries\|avg=95.34}}
+\| RD1-score07 = 6
+\| RD1-seed08 = 46
+\| RD1-team08 = {{PDCFlag\|Gabriel Clemens\|avg=93.77}}
+\| RD1-score08 = 2
+\| RD1-seed09 = 6
+\| RD1-team09 = {{PDCFlag\|Gary Anderson\|avg=103.88}}
+\| RD1-score09 = 5
+\| RD1-seed10 = 59
+\| RD1-team10 = {{PDCFlag\|Ryan Meikle\|avg=94.43}}
+\| RD1-score10 = 6
+\| RD1-seed11 = 27
+\| RD1-team11 = {{PDCFlag\|Brendan Dolan\|avg=78.46}}
+\| RD1-score11 = 2
+\| RD1-seed12 = 38
+\| RD1-team12 = {{PDCFlag\|Martin Schindler\|avg=83.91}}
+\| RD1-score12 = 6
+\| RD1-seed13 = 11
+\| RD1-team13 = {{PDCFlag\|Cameron Menzies\|avg=94.77}}
+\| RD1-score13 = 6
+\| RD1-seed14 = 54
+\| RD1-team14 = {{PDCFlag\|Jim Williams\|avg=83.03}}
+\| RD1-score14 = 2
+\| RD1-seed15 = 22
+\| RD1-team15 = {{PDCFlag\|Ryan Joyce\|avg=91.39}}
+\| RD1-score15 = 6
+\| RD1-seed16 = 43
+\| RD1-team16 = {{PDCFlag\|Karel Sedlacek\|avg=87.06}}
+\| RD1-score16 = 4
+\| RD2-seed01 = 3
+\| RD2-team01 = {{PDCFlag\|Damon Heta\|avg=97.36}}
+\| RD2-score01 = 6
+\| RD2-seed02 = 30
+\| RD2-team02 = {{PDCFlag\|Krzysztof Ratajski\|avg=97.86}}
+\| RD2-score02 = 5
+\| RD2-seed03 = 14
+\| RD2-team03 = {{PDCFlag\|Raymond van Barneveld\|avg=89.69}}
+\| RD2-score03 = 3
+\| RD2-seed04 = 19
+\| RD2-team04 = {{PDCFlag\|Luke Humphries\|avg=102.35}}
+\| RD2-score04 = 6
+\| RD2-seed05 = 59
+\| RD2-team05 = {{PDCFlag\|Ryan Meikle\|avg=95.67}}
+\| RD2-score05 = 4
+\| RD2-seed06 = 38
+\| RD2-team06 = {{PDCFlag\|Martin Schindler\|avg=98.96}}
+\| RD2-score06 = 6
+\| RD2-seed07 = 11
+\| RD2-team07 = {{PDCFlag\|Cameron Menzies\|avg=87.98}}
+\| RD2-score07 = 5
+\| RD2-seed08 = 22
+\| RD2-team08 = {{PDCFlag\|Ryan Joyce\|avg=91.92}}
+\| RD2-score08 = 6
+\| RD3-seed01 = 3
+\| RD3-team01 = {{PDCFlag\|Damon Heta\|avg=92.38}}
+\| RD3-score01 = 6
+\| RD3-seed02 = 19
+\| RD3-team02 = {{PDCFlag\|Luke Humphries\|avg=96.98}}
+\| RD3-score02 = 10
+\| RD3-seed03 = 38
+\| RD3-team03 = {{PDCFlag\|Martin Schindler\|avg=87.59}}
+\| RD3-score03 = 6
+\| RD3-seed04 = 22
+\| RD3-team04 = {{PDCFlag\|Ryan Joyce\|avg=97.12}}
+\| RD3-score04 = 10
+\| RD4-seed01 = 19
+\| RD4-team01 = {{PDCFlag\|Luke Humphries\|avg=95.50}}
+\| RD4-score01 = 10
+\| RD4-seed02 = 22
+\| RD4-team02 = {{PDCFlag\|Ryan Joyce\|avg=91.10}}
+\| RD4-score02 = 5
+}}
+
+==Top averages==
+The table lists all players who achieved an \[\[High dart average\|average\]\] of at least 100 in a match. If one player has multiple records, this is indicated by the number in brackets.
+
+{\| class ="wikitable sortable"
+\|-
+! #
+! Player
+! Round
+! Average
+! Result
+\|-
+\|1
+\|{{PDCFlag\|Luke Littler}}
+\|Rowspan=2\|First Round
+\|112.73
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|2
+\|{{PDCFlag\|Daryl Gurney}}
+\|108.81
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|3
+\|{{PDCFlag\|Ritchie Edhouse}}
+\|Rowspan=2\|Second Round
+\|105.35
+\|style="background:#FFccCC;\|'''Lost'''
+\|-
+\|4
+\|{{PDCFlag\|Luke Littler}} (2)
+\|105.33
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|5
+\|{{PDCFlag\|Ross Smith}}
+\|Quarter Finals
+\|105.26
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|6
+\|{{PDCFlag\|Ross Smith}} (2)
+\|First Round
+\|104.73
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|7
+\|{{PDCFlag\|Luke Littler}} (3)
+\|Third Round
+\|104.70
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|-
+\|8
+\|{{PDCFlag\|Luke Littler}} (4)
+\|Semi Finals
+\|104.38
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|9
+\|{{PDCFlag\|Gian van Veen}}
+\|Rowspan=2\|First Round
+\|104.21
+\|style="background:#FFccCC;\|'''Lost'''
+\|-
+\|10
+\|{{PDCFlag\|Gary Anderson}}
+\|103.88
+\|style="background:#FFCccC;\|'''Lost'''
+\|-
+\|11
+\|{{PDCFlag\|Luke Littler}} (5)
+\|Quarter Finals
+\|103.73
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|12
+\|{{PDCFlag\|Luke Humphries}}
+\|Final
+\|103.69
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|13
+\|{{PDCFlag\|Ian White}}
+\|First Round
+\|102.69
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|14
+\|{{PDCFlag\|Jermaine Wattimena}}
+\|Rowspan=3\|Second Round
+\|102.48
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|15
+\|{{PDCFlag\|Luke Humphries}} (2)
+\|102.35
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|16
+\|{{PDCFlag\|Mike De Decker}}
+\|101.33
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|17
+\|{{PDCFlag\|Scott Williams}}
+\|Third Round
+\|101.08
+\|style="background:#CCFFCC;\|'''Won'''
+\|-
+\|18
+\|{{PDCFlag\|Rob Cross}}
+\|First Round
+\|100.54
+\|style="background:#FFccCC;\|'''Lost'''
+\|-
+\|19
+\|{{PDCFlag\|Luke Littler}} (6)
+\|Final
+\|100.08
+\|style="background:#FFccCC;\|'''Lost'''
+\|-
+\|20
+\|{{PDCFlag\|Andrew Gilding}}
+\|{{Nowrap\|Second Round}}
+\|100.07
+\|style="background:#CCFFCC;\|'''Won'''
+\|}
+
+== References ==
+{{Reflist}}
+
+{{Players Championship Finals}}
+{{2024 in PDC darts}}
+
+\[\[Category:Players Championship Finals\]\]
+\[\[Category:2024 in darts\|Players\]\]
+\[\[Category:2024 in English sport\|Players\]\]
+\[\[Category:November 2024 sports events in the United Kingdom\|Players\]\]
+\[\[Category:Sports competitions in Somerset\]\]
+\[\[Category:2020s in Somerset\]\]
+\[\[Category:Minehead\]\]

@@ -1,0 +1,543 @@
+{{infobox individual darts tournament
+\|tournament\_name = 2024 Gambrinus Czech Darts Open
+\|image =
+\|dates = 18–20 October 2024
+\|venue = PVA EXPO
+\|location = \[\[Prague\]\], Czech Republic
+\|country =
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = \[\[Leg (darts)\|Legs\]\]
+\|prize\_fund = £175,000
+\|winners\_share = £30,000
+\|nine\_dart =
+\|high\_checkout = {{ubl\|'''170'''\|\[\[Patrik Kovács (darts player)\|Patrik Kovács\]\]\|\[\[Luke Humphries\]\]}}
+\|winner = {{PDCFlag\|Luke Humphries\|b=1}}
+\|prev = \[\[2024 Swiss Darts Trophy\|Event 12\]\]
+}}
+
+The '''2024 Czech Darts Open''' (known for sponsorship reasons as the '''2024 Gambrinus Czech Darts Open''') was the final event of the \[\[PDC European Tour\]\] on the \[\[2024 PDC Pro Tour\]\]. The tournament took place at the PVA EXPO Praha, in \[\[Prague\]\], Czech Republic, from 18 to 20 October 2024. It featured a field of 48 players and £175,000 in prize money, with £30,000 going to the winner.
+
+\[\[Peter Wright (darts player)\|Peter Wright\]\] was the defending champion after defeating \[\[Dave Chisnall\]\] 8–6 in the 2023 final.{{cite web \|last=Allen \|first=Dave \|url=https://www.pdc.tv/news/2023/05/14/wright-ends-title-drought-gambrinus-czech-darts-open-win \|archive-url=https://web.archive.org/web/20230514212913/https://www.pdc.tv/news/2023/05/14/wright-ends-title-drought-gambrinus-czech-darts-open-win \|url-status=dead \|archive-date=May 14, 2023 \|title=Wright ends title drought with Gambrinus Czech Darts Open win \|date=14 May 2023 \|publisher=\[\[Professional Darts Corporation\|PDC\]\] \|access-date=14 May 2023}}
+He was eliminated in the second round, losing 6–1 to \[\[Martin Schindler\]\].
+
+\[\[Luke Humphries\]\] won his second European Tour title of the year with an 8–1 win over \[\[Kim Huybrechts\]\] in the final.{{cite web \|date=20 October 2024 \|title=Luke Humphries ends Luke Littler's record-breaking run before winning Czech Darts Open title \|url=https://www.skysports.com/darts/news/12040/13237913/luke-humphries-ends-luke-littlers-record-breaking-run-before-winning-czech-darts-open-title \|website=\[\[Sky Sports\]\] \|access-date=21 October 2024}}
+
+==Prize money==
+The prize fund remained at £175,000, with £30,000 to the winner:{{cite web \|last=Phillips \|first=Josh \|date=15 February 2023 \|title=Cazoo UK Open & European Tour prize fund increases announced \|url=https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|archive-url=https://web.archive.org/web/20230215182906/https://www.pdc.tv/news/2023/02/15/cazoo-uk-open-european-tour-prize-fund-increases-announced \|url-status=dead \|archive-date=February 15, 2023 \|website=PDC}}
+
+{\| class="wikitable"
+! colspan="2" \|Stage (num. of players)
+!Prize money
+\|-
+\|'''Winner'''
+\| align="center" \|(1)
+\| align="center" \|£30,000
+\|-
+\|'''Runner-up'''
+\| align="center" \|(1)
+\| align="center" \|£12,000
+\|-
+\|'''Semi-finalists'''
+\| align="center" \|(2)
+\| align="center" \|£8,500
+\|-
+\|'''Quarter-finalists'''
+\| align="center" \|(4)
+\| align="center" \|£6,000
+\|-
+\|'''Third round losers'''
+\| align="center" \|(8)
+\| align="center" \|£4,000
+\|-
+\|'''Second round losers'''
+\| align="center" \|(16)
+\| align="center" \|£2,500\*
+\|-
+\|'''First round losers'''
+\| align="center" \|(16)
+\| align="center" \|£1,250\*
+\|-
+! colspan="3" \|
+\|-
+\|'''Total'''
+\| colspan="2" align="center" \|£175,000
+\|}
+
+\\* Pre-qualified players from the Orders of Merit who lose in their first match of the event shall not be credited with prize money on any Order of Merit. A player who qualifies as a qualifier, but later becomes a seed due to the withdrawal of one or more other players shall be credited with their prize money on all Orders of Merit regardless of how far they progress in the event.{{cite web \|url=https://www.pdc.tv/pdc-order-merit-rules \|title=PDC Order of Merit Rules \| PDC }}{{cite web \|last=Allen \|first=Dave \|date=22 February 2024 \|title=European Tour Prize Money Rule Statement \|url=https://www.pdc.tv/news/2024/02/22/european-tour-prize-money-rule-statement \|archive-url=https://web.archive.org/web/20240226151509/https://www.pdc.tv/news/2024/02/22/european-tour-prize-money-rule-statement \|url-status=dead \|archive-date=February 26, 2024 \|website=PDC}}
+
+==Qualification and format==
+A massive overhaul in the qualification for the 2024 European Tour events was announced on 7 January.{{Cite web \|date=7 January 2024 \|title=New qualifying format for European Tour confirmed for 2024 \|url=https://www.pdc.tv/news/2024/01/07/new-qualifying-format-european-tour-confirmed-2024 \|archive-url=https://web.archive.org/web/20240108200923/https://www.pdc.tv/news/2024/01/07/new-qualifying-format-european-tour-confirmed-2024 \|url-status=dead \|archive-date=January 8, 2024 \|publisher=\[\[Professional Darts Corporation\|PDC\]\]}}
+
+For the first time, both the \[\[PDC Order of Merit\]\] and the \[\[PDC Pro Tour Order of Merit\]\] rankings were used to determine 32 of the 48 entrants for the event.
+
+The top 16 on the PDC Order of Merit qualified, along with the highest 16 ranked players on the PDC ProTour Order of Merit (after the PDC Order of Merit players were removed). From those 32 players, the 16 highest ranked players on the PDC ProTour Order of Merit were seeded for the event.
+
+The seedings were confirmed on 17 August.{{cite web \|date=17 August 2024 \|title=ET13 Seeds & Tour Card Holder qualifier entries confirmed \|url=https://www.pdc.tv/news/2024/august/17/et13-seeds-tour-card-holder-qualifier-entries-confirmed \|website=PDC}}
+
+The remaining 16 places went to players from four qualifying events – 10 from the Tour Card Holder Qualifier (held on 23 August), four from the Host Nation Qualifier (held on 17 October), one from the Nordic & Baltic Associate Member Qualifier (held on 27 July), and one from the East European Associate Member Qualifier (held on 2 June).
+
+\[\[Gary Anderson (darts player)\|Gary Anderson\]\] and \[\[Ryan Joyce\]\] withdrew prior to the tournament start and were replaced by \[\[Madars Razma\]\] and \[\[Florian Hempel\]\]. \[\[Ricardo Pietreczko\]\] moved up to become a seed.
+\[\[Rob Cross (darts player)\|Rob Cross\]\] withdrew due to illness after the draw was made, with \[\[Kim Huybrechts\]\] being a direct replacement in the draw.{{cite web \|date=18 October 2024 \|title=2024 Gambrinus Czech Darts Open draw & schedule confirmed \|url=https://www.pdc.tv/news/2024/october/17/2024-gambrinus-czech-darts-open-draw-schedule-confirmed \|website=PDC}} \[\[Gerwyn Price\]\] withdrew due to a trapped nerve in his neck after the draw was made, with \[\[Maik Kuivenhoven\]\] being a direct replacement in the draw.
+
+The following players are taking part in the tournament:
+
+{{col-begin}}
+{{col-break}}
+:'''Seeded Players'''
+\# {{PDCFlag\|Dave Chisnall}} ''(second round)''
+\# {{PDCFlag\|Ross Smith}} ''(second round)''
+\# {{PDCFlag\|Luke Humphries\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Josh Rock}} ''(second round)''
+\# {{strikethrough\|{{PDCFlag\|Gerwyn Price}}}} ''(withdrew)''
+\# {{PDCFlag\|Danny Noppert}} ''(second round)''
+\# {{PDCFlag\|Damon Heta}} ''(third round)''
+\# {{PDCFlag\|Stephen Bunting}} ''(second round)''
+\# {{PDCFlag\|Ryan Searle}} ''(second round)''
+\# {{PDCFlag\|Luke Littler}} ''(semi-finals)''
+\# {{PDCFlag\|Martin Schindler}} ''(third round)''
+\# {{PDCFlag\|Chris Dobey}} ''(second round)''
+\# {{strikethrough\|{{PDCFlag\|Rob Cross}}}} ''(withdrew)''
+\# {{PDCFlag\|Gian van Veen}} ''(third round)''
+\# {{PDCFlag\|Michael van Gerwen}} ''(quarter-finals)''
+\# {{PDCFlag\|Ricardo Pietreczko}} ''(third round)''
+{{col-break}}
+:'''Order of Merit Qualifiers'''
+:\\* {{PDCFlag\|Daryl Gurney}} ''(first round)''
+:\\* {{PDCFlag\|Jonny Clayton}} ''(quarter-finals)''
+:\\* {{PDCFlag\|Michael Smith}} ''(third round)''
+:\\* {{PDCFlag\|Raymond van Barneveld}} ''(third round)''
+:\\* {{PDCFlag\|Peter Wright}} ''(second round)''
+:\\* {{PDCFlag\|Krzysztof Ratajski}} ''(second round)''
+:\\* {{PDCFlag\|Mike De Decker}} ''(quarter-finals)''
+:\\* {{PDCFlag\|Ritchie Edhouse}} ''(second round)''
+:\\* {{PDCFlag\|Brendan Dolan}} ''(first round)''
+:\\* {{PDCFlag\|Joe Cullen}} ''(first round)''
+:\\* {{PDCFlag\|Luke Woodhouse}} ''(second round)''
+:\\* {{PDCFlag\|Cameron Menzies}} ''(first round)''
+:\\* {{PDCFlag\|Dimitri Van den Bergh}} ''(first round)''
+:\\* {{PDCFlag\|Nathan Aspinall}} ''(second round)''
+{{col-break}}
+:'''Tour Card Qualifier'''
+:\\* {{PDCFlag\|James Wade}} ''(second round)''
+:\\* {{PDCFlag\|Martin Lukeman}} ''(second round)''
+:\\* {{PDCFlag\|Callan Rydz}} ''(first round)''
+:\\* {{PDCFlag\|Kevin Doets}} ''(first round)''
+:\\* {{PDCFlag\|Gabriel Clemens}} ''(second round)''
+:\\* {{PDCFlag\|Robert Owen}} ''(first round)''
+:\\* {{PDCFlag\|Jermaine Wattimena}} ''(quarter-finals)''
+:\\* {{PDCFlag\|Alan Soutar}} ''(third round)''
+:\\* {{PDCFlag\|Brett Claydon}} ''(first round)''
+:\\* {{PDCFlag\|Niels Zonneveld}} ''(semi-finals)''
+
+:'''Host Nation Qualifier'''
+:\\* {{PDCFlag\|flag=CZE\|Daniel Markovsky}} ''(first round)''
+:\\* {{PDCFlag\|flag=CZE\|Jiri Brejcha}} ''(first round)''
+:\\* {{PDCFlag\|Pavel Drtíl}} ''(third round)''
+:\\* {{PDCFlag\|flag=CZE\|Michal Smejda}} ''(first round)''
+
+:'''Nordic & Baltic Qualifier'''
+:\\* {{PDCFlag\|Marko Kantele}} ''(first round)''
+
+:'''East European Qualifier'''
+:\\* {{PDCFlag\|Patrik Kovacs}} ''(first round)''
+
+:'''Reserve List'''
+:\\* {{PDCFlag\|Madars Razma}} ''(first round)''
+:\\* {{PDCFlag\|Florian Hempel}} ''(first round)''
+:\\* {{PDCFlag\|Kim Huybrechts}} ''(runner-up)''
+:\\* {{PDCFlag\|Maik Kuivenhoven}} ''(second round)''
+{{col-end}}
+
+==Draw==
+{{48TeamBracket
+\| RD1-shift = -1
+\| RD1={{nowrap\|1='''First round'''
+
+''(best of 11 legs)''
+
+18 October{{cite web \|date=20 October 2024 \|title=Results of Czech Darts Open 2024 \|url=https://mastercaller.com/tournaments/czech-darts-open/2024/results \|website=MasterCaller}}}}
+\| RD2={{nowrap\|1='''Second round'''
+
+''(best of 11 legs)''
+
+19 October{{cite web \|date=20 October 2024 \|title=Luke Littler fires tournament-record average at Czech Darts Open after switching darts to thrash Nathan Aspinall \|url=https://www.skysports.com/darts/news/12288/13236609/luke-littler-fires-tournament-record-average-at-czech-darts-open-after-switching-darts-to-thrash-nathan-aspinall \|website=\[\[Sky Sports\]\] \|access-date=20 October 2024}}{{cite web \|last=Allen \|first=Dave \|date=19 October 2024 \|url=https://www.pdc.tv/news/2024/october/19/littler-breaks-average-record-gambrinus-czech-darts-open-stars-shine \|title=Littler breaks average record as gambrinus Czech darts open stars shine \|access-date=20 October 2024\|work=\[\[Professional Darts Corporation\|PDC\]\]}}}}
+\| RD3={{nowrap\|1='''Third round'''
+
+''(best of 11 legs)''
+
+20 October}}
+\| RD4={{nowrap\|1='''Quarter-finals'''
+
+''(best of 11 legs)''
+
+20 October}}
+\|RD5={{nowrap\|1='''Semi-finals'''
+
+''(best of 13 legs)''
+
+20 October}}
+\|RD6={{nowrap\|1='''Final'''
+
+''(best of 15 legs)''
+
+20 October}}
+\| team-width = 250
+\| boldwinner = high
+
+\| RD1-seed01 =
+\| RD1-team01 = {{PDCFlag\|Robert Owen\|avg=88.62}}
+\| RD1-score01= 2
+\| RD1-seed02 =
+\| RD1-team02 = {{PDCFlag\|Niels Zonneveld\|avg=92.60}}
+\| RD1-score02= 6
+\| RD1-seed03 =
+\| RD1-team03 = {{PDCFlag\|Martin Lukeman\|avg=86.21}}
+\| RD1-score03= 6
+\| RD1-seed04 =
+\| RD1-team04 = {{PDCFlag\|Callan Rydz\|avg=87.18}}
+\| RD1-score04= 4
+\| RD1-seed05 =
+\| RD1-team05 = {{PDCFlag\|Dimitri Van den Bergh\|avg=84.21}}
+\| RD1-score05= 2
+\| RD1-seed06 =
+\| RD1-team06 = {{PDCFlag\|Jonny Clayton\|avg=96.59}}
+\| RD1-score06= 6
+\| RD1-seed07 =
+\| RD1-team07 = {{PDCFlag\|Kevin Doets\|avg=81.68}}
+\| RD1-score07= 3
+\| RD1-seed08 =
+\| RD1-team08 = {{PDCFlag\|Michael Smith\|avg=86.79}}
+\| RD1-score08= 6
+\| RD1-seed09 =
+\| RD1-team09 = {{PDCFlag\|Joe Cullen\|avg=82.49}}
+\| RD1-score09= 4
+\| RD1-seed10 =
+\| RD1-team10 = {{PDCFlag\|Pavel Drtil\|avg=84.27}}
+\| RD1-score10= 6
+\| RD1-seed11 =
+\| RD1-team11 = {{PDCFlag\|Luke Woodhouse\|avg=92.02}}
+\| RD1-score11= 6
+\| RD1-seed12 =
+\| RD1-team12 = {{PDCFlag\|Marko Kantele\|avg=80.74}}
+\| RD1-score12= 0
+\| RD1-seed13 =
+\| RD1-team13 = {{PDCFlag\|Daryl Gurney\|avg=84.63}}
+\| RD1-score13= 0
+\| RD1-seed14 =
+\| RD1-team14 = {{PDCFlag\|Raymond van Barneveld\|avg=98.02}}
+\| RD1-score14= 6
+\| RD1-seed15 =
+\| RD1-team15 = {{PDCFlag\|Jermaine Wattimena\|avg=91.14}}
+\| RD1-score15= 6
+\| RD1-seed16 =
+\| RD1-team16 = {{PDCFlag\|Patrik Kovacs\|avg=81.90}}
+\| RD1-score16= 5
+\| RD1-seed17 = Alt
+\| RD1-team17 = {{PDCFlag\|Florian Hempel\|avg= 81.02 }}
+\| RD1-score17= 2
+\| RD1-seed18 =
+\| RD1-team18 = {{PDCFlag\|Alan Soutar\|avg= 88.07 }}
+\| RD1-score18= 6
+\| RD1-seed19 =
+\| RD1-team19 = {{PDCFlag\|Krzysztof Ratajski\|avg=91.73}}
+\| RD1-score19= 6
+\| RD1-seed20 = Alt
+\| RD1-team20 = {{PDCFlag\|Madars Razma\|avg=80.08}}
+\| RD1-score20= 3
+\| RD1-seed21 =
+\| RD1-team21 = {{PDCFlag\|Brendan Dolan\|avg=81.30}}
+\| RD1-score21= 1
+\| RD1-seed22 =
+\| RD1-team22 = {{PDCFlag\|Gabriel Clemens\|avg=87.23}}
+\| RD1-score22= 6
+\| RD1-seed23 =
+\| RD1-team23 = {{PDCFlag\|Michal Smejda\|avg=73.02}}
+\| RD1-score23= 1
+\| RD1-seed24 =
+\| RD1-team24 = {{PDCFlag\|Nathan Aspinall\|avg=88.65}}
+\| RD1-score24= 6
+\| RD1-seed25 =
+\| RD1-team25 = {{PDCFlag\|Ritchie Edhouse\|avg=97.21}}
+\| RD1-score25= 6
+\| RD1-seed26 =
+\| RD1-team26 = {{PDCFlag\|Jiri Brejcha\|avg=89.87}}
+\| RD1-score26= 2
+\| RD1-seed27 =
+\| RD1-team27 = {{PDCFlag\|James Wade\|avg=105.67}}
+\| RD1-score27= 6
+\| RD1-seed28 =
+\| RD1-team28 = {{PDCFlag\|Daniel Markovsky\|avg=80.20}}
+\| RD1-score28= 1
+\| RD1-seed29 =
+\| RD1-team29 = {{PDCFlag\|Mike De Decker\|avg=104.01}}
+\| RD1-score29= 6
+\| RD1-seed30 =
+\| RD1-team30 = {{PDCFlag\|Brett Claydon\|avg=81.47}}
+\| RD1-score30= 1
+\| RD1-seed31 =
+\| RD1-team31 = {{PDCFlag\|Cameron Menzies\|avg=97.19}}
+\| RD1-score31= 5
+\| RD1-seed32 =
+\| RD1-team32 = {{PDCFlag\|Peter Wright\|avg=97.32}}
+\| RD1-score32= 6
+
+\| RD2-seed01 = 1
+\| RD2-team01 = {{PDCFlag\|Dave Chisnall\|avg=85.73}}
+\| RD2-score01= 2
+\| RD2-seed02 =
+\| RD2-team02 = {{PDCFlag\|Niels Zonneveld\|avg=93.48}}
+\| RD2-score02= 6
+\| RD2-seed03 = 16
+\| RD2-team03 = {{PDCFlag\|Ricardo Pietreczko\|avg=94.60}}
+\| RD2-score03= 6
+\| RD2-seed04 =
+\| RD2-team04 = {{PDCFlag\|Martin Lukeman\|avg=90.47}}
+\| RD2-score04= 5
+\| RD2-seed05 = 8
+\| RD2-team05 = {{PDCFlag\|Stephen Bunting\|avg=85.90}}
+\| RD2-score05= 3
+\| RD2-seed06 =
+\| RD2-team06 = {{PDCFlag\|Jonny Clayton\|avg=100.19}}
+\| RD2-score06= 6
+\| RD2-seed07 = 9
+\| RD2-team07 = {{PDCFlag\|Ryan Searle\|avg=91.82}}
+\| RD2-score07= 3
+\| RD2-seed08 =
+\| RD2-team08 = {{PDCFlag\|Michael Smith\|avg=107.90}}
+\| RD2-score08= 6
+\| RD2-seed09 = 4
+\| RD2-team09 = {{PDCFlag\|Josh Rock\|avg=91.72}}
+\| RD2-score09= 5
+\| RD2-seed10 =
+\| RD2-team10 = {{PDCFlag\|Pavel Drtil\|avg=83.35}}
+\| RD2-score10= 6
+\| RD2-seed11 = Alt
+\| RD2-team11 = {{PDCFlag\|Kim Huybrechts\|avg=93.69}}
+\| RD2-score11= 6
+\| RD2-seed12 =
+\| RD2-team12 = {{PDCFlag\|Luke Woodhouse\|avg=92.59}}
+\| RD2-score12= 5
+\| RD2-seed13 = Alt
+\| RD2-team13 = {{PDCFlag\|Maik Kuivenhoven\|avg=90.70}}
+\| RD2-score13= 4
+\| RD2-seed14 =
+\| RD2-team14 = {{PDCFlag\|Raymond van Barneveld\|avg=94.37}}
+\| RD2-score14= 6
+\| RD2-seed15 = 12
+\| RD2-team15 = {{PDCFlag\|Chris Dobey\|avg=100.15}}
+\| RD2-score15= 0
+\| RD2-seed16 =
+\| RD2-team16 = {{PDCFlag\|Jermaine Wattimena\|avg=107.36}}
+\| RD2-score16= 6
+\| RD2-seed17 = 2
+\| RD2-team17 = {{PDCFlag\|Ross Smith\|avg=93.57}}
+\| RD2-score17= 5
+\| RD2-seed18 =
+\| RD2-team18 = {{PDCFlag\|Alan Soutar\|avg=92.36}}
+\| RD2-score18= 6
+\| RD2-seed19 = 15
+\| RD2-team19 = {{PDCFlag\|Michael van Gerwen\|avg=104.56}}
+\| RD2-score19= 6
+\| RD2-seed20 =
+\| RD2-team20 = {{PDCFlag\|Krzysztof Ratajski\|avg=98.36}}
+\| RD2-score20= 4
+\| RD2-seed21 = 7
+\| RD2-team21 = {{PDCFlag\|Damon Heta\|avg=102.35}}
+\| RD2-score21= 6
+\| RD2-seed22 =
+\| RD2-team22 = {{PDCFlag\|Gabriel Clemens\|avg=93.02}}
+\| RD2-score22= 3
+\| RD2-seed23 = 10
+\| RD2-team23 = {{PDCFlag\|Luke Littler\|avg=110.43}}
+\| RD2-score23= 6
+\| RD2-seed24 =
+\| RD2-team24 = {{PDCFlag\|Nathan Aspinall\|avg=96.45}}
+\| RD2-score24= 1
+\| RD2-seed25 = 3
+\| RD2-team25 = {{PDCFlag\|Luke Humphries\|avg=100.68}}
+\| RD2-score25= 6
+\| RD2-seed26 =
+\| RD2-team26 = {{PDCFlag\|Ritchie Edhouse\|avg=89.74}}
+\| RD2-score26= 2
+\| RD2-seed27 = 14
+\| RD2-team27 = {{PDCFlag\|Gian van Veen\|avg=97.40}}
+\| RD2-score27= 6
+\| RD2-seed28 =
+\| RD2-team28 = {{PDCFlag\|James Wade\|avg=93.18}}
+\| RD2-score28= 2
+\| RD2-seed29 = 6
+\| RD2-team29 = {{PDCFlag\|Danny Noppert\|avg=91.59}}
+\| RD2-score29= 0
+\| RD2-seed30 =
+\| RD2-team30 = {{PDCFlag\|Mike De Decker\|avg=102.48}}
+\| RD2-score30= 6
+\| RD2-seed31 = 11
+\| RD2-team31 = {{PDCFlag\|Martin Schindler\|avg=102.94}}
+\| RD2-score31= 6
+\| RD2-seed32 =
+\| RD2-team32 = {{PDCFlag\|Peter Wright\|avg=94.45}}
+\| RD2-score32= 1
+
+\| RD3-seed01 =
+\| RD3-team01 = {{PDCFlag\|Niels Zonneveld\|surname=1\|avg=91.35}}
+\| RD3-score01= 6
+\| RD3-seed02 = 16
+\| RD3-team02 = {{PDCFlag\|Ricardo Pietreczko\|surname=1\|avg=95.58}}
+\| RD3-score02= 5
+\| RD3-seed03 =
+\| RD3-team03 = {{PDCFlag\|Jonny Clayton\|surname=1\|avg=100.37}}
+\| RD3-score03= 6
+\| RD3-seed04 =
+\| RD3-team04 = {{PDCFlag\|Michael Smith\|surname=1\|avg=96.18}}
+\| RD3-score04= 2
+\| RD3-seed05 =
+\| RD3-team05 = {{PDCFlag\|Pavel Drtil\|surname=1\|avg=90.29}}
+\| RD3-score05= 4
+\| RD3-seed06 = Alt
+\| RD3-team06 = {{PDCFlag\|Kim Huybrechts\|surname=1\|avg=93.48}}
+\| RD3-score06= 6
+\| RD3-seed07 =
+\| RD3-team07 = {{PDCFlag\|Raymond van Barneveld\|surname=van Barneveld\|avg=89.57}}
+\| RD3-score07= 4
+\| RD3-seed08 =
+\| RD3-team08 = {{PDCFlag\|Jermaine Wattimena\|surname=1\|avg=86.56}}
+\| RD3-score08= 6
+\| RD3-seed09 =
+\| RD3-team09 = {{PDCFlag\|Alan Soutar\|surname=1\|avg=90.43}}
+\| RD3-score09= 2
+\| RD3-seed10 = 15
+\| RD3-team10 = {{PDCFlag\|Michael van Gerwen\|surname=van Gerwen\|avg=95.76}}
+\| RD3-score10= 6
+\| RD3-seed11 = 7
+\| RD3-team11 = {{PDCFlag\|Damon Heta\|surname=1\|avg=105.59}}
+\| RD3-score11= 3
+\| RD3-seed12 = 10
+\| RD3-team12 = {{PDCFlag\|Luke Littler\|surname=1\|avg=116.51}}
+\| RD3-score12= 6
+\| RD3-seed13 = 3
+\| RD3-team13 = {{PDCFlag\|Luke Humphries\|surname=1\|avg=106.81}}
+\| RD3-score13= 6
+\| RD3-seed14 = 14
+\| RD3-team14 = {{PDCFlag\|Gian van Veen\|surname=van Veen\|avg=99.03}}
+\| RD3-score14= 2
+\| RD3-seed15 =
+\| RD3-team15 = {{PDCFlag\|Mike De Decker\|surname=De Decker\|avg=104.60}}
+\| RD3-score15= 6
+\| RD3-seed16 = 11
+\| RD3-team16 = {{PDCFlag\|Martin Schindler\|surname=1\|avg=99.86}}
+\| RD3-score16= 2
+
+\| RD4-seed01 =
+\| RD4-team01 = {{PDCFlag\|Niels Zonneveld\|surname=1\|avg=85.32}}
+\| RD4-score01= 6
+\| RD4-seed02 =
+\| RD4-team02 = {{PDCFlag\|Jonny Clayton\|surname=1\|avg=84.73}}
+\| RD4-score02= 4
+\| RD4-seed03 = Alt
+\| RD4-team03 = {{PDCFlag\|Kim Huybrechts\|surname=1\|avg=92.42}}
+\| RD4-score03= 6
+\| RD4-seed04 =
+\| RD4-team04 = {{PDCFlag\|Jermaine Wattimena\|surname=1\|avg=87.58}}
+\| RD4-score04= 4
+\| RD4-seed05 = 15
+\| RD4-team05 = {{PDCFlag\|Michael van Gerwen\|surname=van Gerwen\|avg=112.19}}
+\| RD4-score05= 1
+\| RD4-seed06 = 10
+\| RD4-team06 = {{PDCFlag\|Luke Littler\|surname=1\|avg=110.57}}
+\| RD4-score06= 6
+\| RD4-seed07 = 3
+\| RD4-team07 = {{PDCFlag\|Luke Humphries\|surname=1\|avg=103.16}}
+\| RD4-score07= 6
+\| RD4-seed08 =
+\| RD4-team08 = {{PDCFlag\|Mike De Decker\|surname=De Decker\|avg=91.14}}
+\| RD4-score08= 2
+
+\| RD5-seed01 =
+\| RD5-team01 = {{PDCFlag\|Niels Zonneveld\|surname=1\|avg=93.96}}
+\| RD5-score01= 6
+\| RD5-seed02 = Alt
+\| RD5-team02 = {{PDCFlag\|Kim Huybrechts\|surname=1\|avg=88.14}}
+\| RD5-score02= 7
+\| RD5-seed03 = 10
+\| RD5-team03 = {{PDCFlag\|Luke Littler\|surname=1\|avg=106.73}}
+\| RD5-score03= 4
+\| RD5-seed04 = 3
+\| RD5-team04 = {{PDCFlag\|Luke Humphries\|surname=1\|avg=108.56}}
+\| RD5-score04= 7
+
+\| RD6-seed01 = Alt
+\| RD6-team01 = {{PDCFlag\|Kim Huybrechts\|surname=1\|avg=86.14}}
+\| RD6-score01= 1
+\| RD6-seed02 = 3
+\| RD6-team02 = {{PDCFlag\|Luke Humphries\|surname=1\|avg=105.57}}
+\| RD6-score02= 8
+}}
+
+==Top averages==
+The table lists all players who achieved an \[\[High dart average\|average\]\] of at least 100 in a match. In the case one player has multiple records, this is indicated by the number in brackets.
+{\| class ="wikitable sortable"
+\|-
+! #
+! Player
+! Round
+! Average
+! Result
+\|-
+\|1 \|\|{{PDCFlag\|Luke Littler}} \|\| 3 \|\| 116.51 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|2 \|\|{{PDCFlag\|Michael Van Gerwen}} \|\| {{nowrap\|Quarter Final}} \|\| 112.19 \|\| style="background:#FFccCC;\|''Lost''
+\|-
+\|3 \|\|{{PDCFlag\|Luke Littler}} (2) \|\| {{nowrap\|Quarter Final}} \|\| 110.57 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|4 \|\|{{PDCFlag\|Luke Littler}} (3) \|\| 2 \|\| 110.43 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|5 \|\|{{PDCFlag\|Luke Humphries}} \|\| {{nowrap\|Semi Final}} \|\| 108.56 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|6 \|\|{{PDCFlag\|Michael Smith}} \|\| 2 \|\| 107.90 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|7 \|\|{{PDCFlag\|Jermaine Wattimena}} \|\| 2 \|\| 107.36 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|8 \|\|{{PDCFlag\|Luke Humphries}} (2) \|\| 3 \|\| 106.81 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|9 \|\|{{PDCFlag\|Luke Littler}} (4) \|\| Semi Final \|\| 106.73 \|\| style="background:#FFccCC;\|''Lost''
+\|-
+\|10 \|\|{{PDCFlag\|James Wade}} \|\| 1 \|\| 105.67 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|11 \|\|{{PDCFlag\|Damon Heta}} \|\| 3 \|\| 105.59 \|\| style="background:#FFccCC;\|''Lost''
+\|-
+\|12 \|\|{{PDCFlag\|Luke Humphries}} (3) \|\| Final \|\| 105.57 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|13 \|\|{{PDCFlag\|Mike De Decker}} \|\| 3 \|\| 104.60 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|14 \|\|{{PDCFlag\|Michael Van Gerwen}} (2) \|\| 2 \|\| 104.56 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|15 \|\|{{PDCFlag\|Luke Humphries}} (4) \|\| Quarter Final \|\| 103.16 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|16 \|\|{{PDCFlag\|Martin Schindler}} \|\| 2 \|\| 102.94 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|17 \|\|{{PDCFlag\|Mike De Decker}} (2) \|\| 2 \|\| 102.48 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|18 \|\|{{PDCFlag\|Damon Heta}} (2) \|\| 2 \|\| 102.35 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|19 \|\|{{PDCFlag\|Luke Humphries}} (5) \|\| 2 \|\| 100.68 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|20 \|\|{{PDCFlag\|Jonny Clayton}} \|\| 3 \|\| 100.37 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|21 \|\|{{PDCFlag\|Jonny Clayton}} (2) \|\| 2 \|\| 100.19 \|\| style="background:#CCFFCC;\|'''Won'''
+\|-
+\|22 \|\|{{PDCFlag\|Chris Dobey}} \|\| 2 \|\| 100.15 \|\| style="background:#FFccCC;\|''Lost''
+\|}
+
+==References==
+{{reflist}}
+
+{{2024 in PDC darts}}
+
+{{DEFAULTSORT:Czech Darts Open}}
+\[\[Category:2024 PDC Pro Tour\]\]
+\[\[Category:2024 PDC European Tour\]\]
+\[\[Category:Darts in the Czech Republic\]\]
+\[\[Category:October 2024 sports events in the Czech Republic\]\]
+\[\[Category:International sports competitions hosted by the Czech Republic\]\]
+\[\[Category:2020s in Prague\]\]
+\[\[Category:Sports competitions in Prague\]\]

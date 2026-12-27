@@ -1,0 +1,335 @@
+{{Infobox individual darts tournament
+\|tournament\_name = 2023 Machineseeker European Championship
+\|image =
+\|dates = 26–29 October 2023
+\|venue = \[\[Westfalenhallen\]\]
+\|location = \[\[Dortmund\]\], Germany
+\|organisation = \[\[Professional Darts Corporation\]\] (PDC)
+\|format = Legs
+\|prize\_fund = £600,000
+\|winners\_share = £120,000
+\|nine\_dart =
+\|high\_checkout = '''170''' \[\[Chris Dobey\]\]
+
+ ''(second round)''
+\|winner = {{PDCFlag\|Peter Wright\|b=1}}
+\|prev=\[\[2022 European Championship (darts)\|2022\]\]
+\|next=\[\[2024 European Championship (darts)\|2024\]\]
+}}
+The '''2023 Machineseeker European Championship''' was the sixteenth edition of the \[\[Professional Darts Corporation\]\]'s \[\[European Championship (darts)\|European Championship\]\] tournament, which sees the top players from the \[\[2023 PDC Pro Tour#PDC European Tour\|thirteen European tour events\]\] compete against each other. The tournament took place from 26 to 29 October 2023 at the \[\[Westfalenhallen\]\] in \[\[Dortmund\]\], \[\[Germany\]\].{{cite web\|title=Machineseeker European Championship\|url=https://www.pdc.tv/tournament/machineseeker-european-championship\|publisher=\[\[Professional Darts Corporation\|PDC\]\].tv \|access-date=15 October 2023}}
+
+\[\[Ross Smith (darts player)\|Ross Smith\]\] was the defending champion, having beaten \[\[Michael Smith (darts player)\|Michael Smith\]\] in \[\[2022 European Championship (darts)\|the 2022 final\]\].{{cite web\|last=Phillips\|first=Josh\|title=Ross Smith sensationally wins first TV title at Cazoo European Championship \|url=https://www.pdc.tv/news/2022/10/30/ross-smith-sensationally-wins-first-tv-title-cazoo-european-championship\|archive-url=https://web.archive.org/web/20221030222936/https://www.pdc.tv/news/2022/10/30/ross-smith-sensationally-wins-first-tv-title-cazoo-european-championship\|url-status=dead\|archive-date=October 30, 2022\|publisher=\[\[Professional Darts Corporation\|PDC\]\].tv \|access-date=15 October 2023}} He became the fifth consecutive defending champion to lose in the first round after a 6–3 defeat to \[\[Ricardo Pietreczko\]\].{{cite web\|date=27 October 2023 \|title=PDC European Championship Darts: Michael van Gerwen survives scare as Ricardo Pietreczko strikes again\|url=https://www.skysports.com/darts/news/12288/12994496/pdc-european-championship-darts-michael-van-gerwen-survives-scare-as-ricardo-pietreczko-strikes-again\|publisher=\[\[Sky Sports\]\]\|access-date=1 January 2025}}
+
+\[\[Peter Wright (darts player)\|Peter Wright\]\] won the tournament for the second time after beating \[\[James Wade\]\] 11–6 in the final.{{cite web\|date=29 October 2023 \|title=European Championship: Peter Wright beats James Wade to win second European title in Dortmund \|url=https://www.bbc.com/sport/darts/67258821\|publisher=\[\[BBC Sport\]\] \|access-date=30 October 2023}}{{cite web \|date=29 October 2023 \|title=European Championship: Peter Wright secures title with victory over James Wade in Dortmund \|url=https://www.skysports.com/darts/news/12288/12996188/european-championship-peter-wright-secures-title-with-victory-over-james-wade-in-dortmund \|publisher=\[\[Sky Sports\]\] \|access-date=30 October 2023}}{{cite web \|last=Gorton \|first=Josh \|date=29 October 2023 \|title=Wonderful Wright seals second European Championship crown \|url=https://www.pdc.tv/news/2023/10/29/wonderful-wright-seals-second-european-championship-crown\|archive-url=https://web.archive.org/web/20231030083147/https://www.pdc.tv/news/2023/10/29/wonderful-wright-seals-second-european-championship-crown\|url-status=dead\|archive-date=October 30, 2023\|publisher=\[\[Professional Darts Corporation\|PDC\]\].tv}}
+
+==Prize money==
+The 2023 European Championship had a total prize fund of £600,000, up from £500,000 in 2022.{{cite web \|last=Gorton \|first=Josh \|date=1 July 2022 \|title=Increased prize funds confirmed for PDC televised events \|url=https://www.pdc.tv/news/2022/07/01/increased-prize-funds-confirmed-pdc-televised-events\|archive-url=https://web.archive.org/web/20220701164507/https://www.pdc.tv/news/2022/07/01/increased-prize-funds-confirmed-pdc-televised-events\|url-status=dead\|archive-date=July 1, 2022\|publisher=\[\[Professional Darts Corporation\|PDC\]\].tv \|access-date=1 January 2025}}{{cite web \|title=European Championship 2023 \|url=https://mastercaller.com/tournaments/european-championship/2023\|website=Mastercaller \|access-date=1 January 2025}}
+
+The following is the breakdown of the fund:
+
+{\| class="wikitable"
+! colspan=2 \| Position (no. of players)
+! Prize money
+
+(Total: £600,000)
+\|-
+\|Winner
+\| align=center \| (1)
+\| align=center \| £120,000
+\|-
+\|Runner-Up
+\| align=center \| (1)
+\| align=center \| £60,000
+\|-
+\|Semi-finalists
+\| align=center \| (2)
+\| align=center \| £40,000
+\|-
+\|Quarter-finalists
+\| align=center \| (4)
+\| align=center \| £25,000
+\|-
+\|Last 16  (second round)
+\| align=center \| (8)
+\| align=center \| £15,000
+\|-
+\|Last 32  (first round)
+\| align=center \| (16)
+\| align=center \| £7,500
+\|}
+
+==Qualification==
+The 2023 tournament continued the established qualification system whereby the top 32 players from the European Tour Order of Merit qualified for the tournament. The Order of Merit is solely based on prize money won in the \[\[2023 PDC Pro Tour#European Tour\|thirteen European tour events\]\] during the season.{{cite web \|last=Phillips \|first=Josh \|date=15 October 2023 \|title=2023 Machineseeker European Championship field and draw confirmed \|url=https://www.pdc.tv/news/2023/10/15/2023-machineseeker-european-championship-field-and-draw-confirmed\|archive-url=https://web.archive.org/web/20231016125844/https://www.pdc.tv/news/2023/10/15/2023-machineseeker-european-championship-field-and-draw-confirmed\|url-status=dead\|archive-date=October 16, 2023\|publisher=\[\[Professional Darts Corporation\|PDC\]\].tv}}
+
+As with the previous editions, players were drawn in a fixed bracket by their seeded order with the top qualifier playing the 32nd, the second playing the 31st and so on.
+
+The following players qualified for the tournament:
+{{columns-list\|colwidth=30em\|
+\# {{PDCFlag\|Dave Chisnall}} (first round)
+\# {{PDCFlag\|Luke Humphries}} (quarter-finals)
+\# {{PDCFlag\|Michael van Gerwen}} (quarter-finals)
+\# {{PDCFlag\|Gerwyn Price}} (quarter-finals)
+\# {{PDCFlag\|Rob Cross}} (second round)
+\# {{PDCFlag\|Damon Heta}} (first round)
+\# {{PDCFlag\|Dirk van Duijvenbode}} (first round)
+\# {{PDCFlag\|Michael Smith}} (second round)
+\# {{PDCFlag\|Peter Wright\|b=1}} '''(champion)'''
+\# {{PDCFlag\|Jonny Clayton}} (first round)
+\# {{PDCFlag\|Josh Rock}} (first round)
+\# {{PDCFlag\|Danny Noppert}} (semi-finals)
+\# {{PDCFlag\|Nathan Aspinall}} (second round)
+\# {{PDCFlag\|Ricardo Pietreczko}} (second round)
+\# {{PDCFlag\|Krzysztof Ratajski}} (second round)
+\# {{PDCFlag\|Martin Schindler}} (first round)
+\# {{PDCFlag\|Stephen Bunting}} (second round)
+\# {{PDCFlag\|Joe Cullen}} (first round)
+\# {{PDCFlag\|Ross Smith}} (first round)
+\# {{PDCFlag\|Ryan Searle}} (first round)
+\# {{PDCFlag\|Andrew Gilding}} (first round)
+\# {{PDCFlag\|Daryl Gurney}} (second round)
+\# {{PDCFlag\|Jose de Sousa}} (second round)
+\# {{PDCFlag\|Gabriel Clemens}} (first round)
+\# {{PDCFlag\|Raymond van Barneveld}} (first round)
+\# {{PDCFlag\|James Wade}} (runner-up)
+\# {{PDCFlag\|Gian van Veen}} (semi-finals)
+\# {{PDCFlag\|Dimitri Van den Bergh}} (first round)
+\# {{PDCFlag\|Keane Barry}} (first round)
+\# {{PDCFlag\|Madars Razma}} (first round)
+\# {{PDCFlag\|Brendan Dolan}} (first round)
+\# {{PDCFlag\|Chris Dobey}} (quarter-finals)
+}}
+
+==Draw==
+{{32TeamBracket
+\| RD1 ={{nowrap\|'''First round'''}}
+
+{{small\|''(best of 11 legs)''}}
+
+26–27 October
+\| RD2 ={{nowrap\|'''Second round'''}}
+
+{{small\|''(best of 19 legs)''}}
+
+28 October
+\| RD3 ={{nowrap\|'''Quarter-finals'''}}
+
+{{small\| ''(best of 19 legs)''}}
+
+29 October
+\| RD4 ={{nowrap\|'''Semi-finals'''}}
+
+{{small\| ''(best of 21 legs)''}}
+
+29 October
+\| RD5 ={{nowrap\|'''Final'''}}
+
+{{small\| ''(best of 21 legs)''}}
+
+29 October
+\| score-width=20
+\| team-width=220
+\| boldwinner=high
+
+\| RD1-seed01 = 1
+\| RD1-team01 = {{PDCFlag\|Dave Chisnall\|avg=94.91}}
+\| RD1-score01= 2
+\| RD1-seed02 = 32
+\| RD1-team02 = {{PDCFlag\|Chris Dobey\|avg=95.27}}
+\| RD1-score02= 6
+\| RD1-seed03 = 16
+\| RD1-team03 = {{PDCFlag\|Martin Schindler\|avg=95.87}}
+\| RD1-score03= 1
+\| RD1-seed04 = 17
+\| RD1-team04 = {{PDCFlag\|Stephen Bunting\|avg=101.42}}
+\| RD1-score04= 6
+\| RD1-seed05 = 8
+\| RD1-team05 = {{PDCFlag\|Michael Smith\|avg=98.80}}
+\| RD1-score05= 6
+\| RD1-seed06 = 25
+\| RD1-team06 = {{PDCFlag\|Raymond van Barneveld\|avg=90.17}}
+\| RD1-score06= 1
+\| RD1-seed07 = 9
+\| RD1-team07 = {{PDCFlag\|Peter Wright\|avg=94.83}}
+\| RD1-score07= 6
+\| RD1-seed08 = 24
+\| RD1-team08 = {{PDCFlag\|Gabriel Clemens\|avg=97.94}}
+\| RD1-score08= 5
+\| RD1-seed09 = 4
+\| RD1-team09 = {{PDCFlag\|Gerwyn Price\|avg=91.66}}
+\| RD1-score09= 6
+\| RD1-seed10 = 29
+\| RD1-team10 = {{PDCFlag\|Keane Barry\|avg=84.13}}
+\| RD1-score10= 1
+\| RD1-seed11 = 13
+\| RD1-team11 = {{PDCFlag\|Nathan Aspinall\|avg=98.47}}
+\| RD1-score11= 6
+\| RD1-seed12 = 20
+\| RD1-team12 = {{PDCFlag\|Ryan Searle\|avg=95.80}}
+\| RD1-score12= 3
+\| RD1-seed13 = 5
+\| RD1-team13 = {{PDCFlag\|Rob Cross\|avg=99.87}}
+\| RD1-score13= 6
+\| RD1-seed14 = 28
+\| RD1-team14 = {{PDCFlag\|Dimitri Van den Bergh\|avg=92.47}}
+\| RD1-score14= 2
+\| RD1-seed15 = 12
+\| RD1-team15 = {{PDCFlag\|Danny Noppert\|avg=106.09}}
+\| RD1-score15= 6
+\| RD1-seed16 = 21
+\| RD1-team16 = {{PDCFlag\|Andrew Gilding\|avg=89.31}}
+\| RD1-score16= 0
+\| RD1-seed17 = 2
+\| RD1-team17 = {{PDCFlag\|Luke Humphries\|avg=97.10}}
+\| RD1-score17= 6
+\| RD1-seed18 = 31
+\| RD1-team18 = {{PDCFlag\|Brendan Dolan\|avg=90.91}}
+\| RD1-score18= 1
+\| RD1-seed19 = 15
+\| RD1-team19 = {{PDCFlag\|Krzysztof Ratajski\|avg=94.21}}
+\| RD1-score19= 6
+\| RD1-seed20 = 18
+\| RD1-team20 = {{PDCFlag\|Joe Cullen\|avg=98.81}}
+\| RD1-score20= 3
+\| RD1-seed21 = 7
+\| RD1-team21 = {{PDCFlag\|Dirk van Duijvenbode\|avg=75.71}}
+\| RD1-score21= 3
+\| RD1-seed22 = 26
+\| RD1-team22 = {{PDCFlag\|James Wade\|avg=80.06}}
+\| RD1-score22= 6
+\| RD1-seed23 = 10
+\| RD1-team23 = {{PDCFlag\|Jonny Clayton\|avg=91.00}}
+\| RD1-score23= 4
+\| RD1-seed24 = 23
+\| RD1-team24 = {{PDCFlag\|Jose de Sousa\|avg=89.22}}
+\| RD1-score24= 6
+\| RD1-seed25 = 3
+\| RD1-team25 = {{PDCFlag\|Michael van Gerwen\|avg=97.86}}
+\| RD1-score25= 6
+\| RD1-seed26 = 30
+\| RD1-team26 = {{PDCFlag\|Madars Razma\|avg=104.92}}
+\| RD1-score26= 5
+\| RD1-seed27 = 14
+\| RD1-team27 = {{PDCFlag\|Ricardo Pietreczko\|avg=104.28}}
+\| RD1-score27= 6
+\| RD1-seed28 = 19
+\| RD1-team28 = {{PDCFlag\|Ross Smith\|avg=98.59}}
+\| RD1-score28= 3
+\| RD1-seed29 = 6
+\| RD1-team29 = {{PDCFlag\|Damon Heta\|avg=98.47}}
+\| RD1-score29= 1
+\| RD1-seed30 = 27
+\| RD1-team30 = {{PDCFlag\|Gian van Veen\|avg=107.34}}
+\| RD1-score30= 6
+\| RD1-seed31 = 11
+\| RD1-team31 = {{PDCFlag\|Josh Rock\|avg=100.15}}
+\| RD1-score31= 2
+\| RD1-seed32 = 22
+\| RD1-team32 = {{PDCFlag\|Daryl Gurney\|avg=98.62}}
+\| RD1-score32= 6
+\| RD2-seed01 = 32
+\| RD2-team01 = {{PDCFlag\|Chris Dobey\|avg=97.64}}
+\| RD2-score01= 10
+\| RD2-seed02 = 17
+\| RD2-team02 = {{PDCFlag\|Stephen Bunting\|avg=96.05}}
+\| RD2-score02= 8
+\| RD2-seed03 = 8
+\| RD2-team03 = {{PDCFlag\|Michael Smith\|avg=92.32}}
+\| RD2-score03= 4
+\| RD2-seed04 = 9
+\| RD2-team04 = {{PDCFlag\|Peter Wright\|avg=96.47}}
+\| RD2-score04= 10
+\| RD2-seed05 = 4
+\| RD2-team05 = {{PDCFlag\|Gerwyn Price\|avg=102.27}}
+\| RD2-score05= 10
+\| RD2-seed06 = 13
+\| RD2-team06 = {{PDCFlag\|Nathan Aspinall\|avg=93.89}}
+\| RD2-score06= 5
+\| RD2-seed07 = 5
+\| RD2-team07 = {{PDCFlag\|Rob Cross\|avg=92.86}}
+\| RD2-score07= 7
+\| RD2-seed08 = 12
+\| RD2-team08 = {{PDCFlag\|Danny Noppert\|avg=93.54}}
+\| RD2-score08= 10
+\| RD2-seed09 = 2
+\| RD2-team09 = {{PDCFlag\|Luke Humphries\|avg=96.96}}
+\| RD2-score09= 10
+\| RD2-seed10 = 15
+\| RD2-team10 = {{PDCFlag\|Krzysztof Ratajski\|avg=94.83}}
+\| RD2-score10= 5
+\| RD2-seed11 = 26
+\| RD2-team11 ={{PDCFlag\|James Wade\|avg=95.53}}
+\| RD2-score11= 10
+\| RD2-seed12 = 23
+\| RD2-team12 ={{PDCFlag\|Jose De Sousa\|avg=82.58}}
+\| RD2-score12= 1
+\| RD2-seed13 = 3
+\| RD2-team13 = {{PDCFlag\|Michael van Gerwen\|avg=104.12}}
+\| RD2-score13= 10
+\| RD2-seed14 = 14
+\| RD2-team14 = {{PDCFlag\|Ricardo Pietreczko\|avg=95.19}}
+\| RD2-score14= 7
+\| RD2-seed15 = 27
+\| RD2-team15 = {{PDCFlag\|Gian van Veen\|avg=93.61}}
+\| RD2-score15= 10
+\| RD2-seed16 = 22
+\| RD2-team16 = {{PDCFlag\|Daryl Gurney\|avg=88.41}}
+\| RD2-score16= 6
+\| RD3-seed01 = 32
+\| RD3-team01 = {{PDCFlag\|Chris Dobey\|avg=99.17}}
+\| RD3-score01= 8
+\| RD3-seed02 = 9
+\| RD3-team02 = {{PDCFlag\|Peter Wright\|avg=99.61}}
+\| RD3-score02= 10
+\| RD3-seed03 = 4
+\| RD3-team03 = {{PDCFlag\|Gerwyn Price\|avg=96.92}}
+\| RD3-score03= 8
+\| RD3-seed04 = 12
+\| RD3-team04 = {{PDCFlag\|Danny Noppert\|avg=101.03}}
+\| RD3-score04= 10
+\| RD3-seed05 = 2
+\| RD3-team05 = {{PDCFlag\|Luke Humphries\|avg=95.06}}
+\| RD3-score05= 6
+\| RD3-seed06 = 26
+\| RD3-team06 = {{PDCFlag\|James Wade\|avg=98.41}}
+\| RD3-score06= 10
+\| RD3-seed07 = 3
+\| RD3-team07 = {{PDCFlag\|Michael van Gerwen\|avg=93.75}}
+\| RD3-score07= 6
+\| RD3-seed08 = 27
+\| RD3-team08 = {{PDCFlag\|Gian van Veen\|avg=93.67}}
+\| RD3-score08= 10
+\| RD4-seed01 = 9
+\| RD4-team01 = {{PDCFlag\|Peter Wright\|avg=100.42}}
+\| RD4-score01= 11
+\| RD4-seed02 = 12
+\| RD4-team02 = {{PDCFlag\|Danny Noppert\|avg=97.01}}
+\| RD4-score02= 8
+\| RD4-seed03 = 26
+\| RD4-team03 = {{PDCFlag\|James Wade\|avg=93.63}}
+\| RD4-score03= 11
+\| RD4-seed04 = 27
+\| RD4-team04 = {{PDCFlag\|Gian van Veen\|avg=89.69}}
+\| RD4-score04= 9
+\| RD5-seed01 = 9
+\| RD5-team01 = {{PDCFlag\|Peter Wright\|avg=97.39}}
+\| RD5-score01= 11
+\| RD5-seed02 = 26
+\| RD5-team02 = {{PDCFlag\|James Wade\|avg=92.09}}
+\| RD5-score02= 6
+}}
+
+==References==
+{{reflist}}
+
+{{European Championship Darts}}
+{{2023 in PDC darts}}
+{{European championships in 2023}}
+
+{{DEFAULTSORT:European Championship (darts)}}
+\[\[Category:European Championship (darts)\|2023\]\]
+\[\[Category:2023 in darts\]\]
+\[\[Category:2020s in North Rhine-Westphalia\]\]
+\[\[Category:October 2023 sports events in Germany\]\]
+\[\[Category:21st century in Dortmund\]\]
+\[\[Category:Sports competitions in Dortmund\]\]
+\[\[Category:International sports competitions hosted by Germany\]\]
