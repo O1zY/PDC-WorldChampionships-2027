@@ -1,6 +1,11 @@
 """Merge frozen forecasts, live results and photo credits into docs/data.json for the page."""
 import json, sys
 from forecast import *
+out_rounds = lambda fr: {r: fr[r]["matches"] for r in fr}
+def when(m):
+    import datetime as dt
+    if "when" not in m: return ""
+    t = dt.datetime.strptime(m["when"], "%Y-%m-%dT%H:%MZ"); return f"{t:%a} {t.day} {t:%b}, {'after ' if m.get('after') else ''}{t:%H:%M}"
 def main():
     d = round_numbers(load()); fr = {int(p.stem[5:]): json.loads(p.read_text()) for p in sorted((ROOT / "data/forecasts").glob("round*.json"))}
     meta = json.loads((ROOT / "data/photos/players.json").read_text()) if (ROOT / "data/photos/players.json").exists() else {}
@@ -28,8 +33,20 @@ def main():
         v["results"] = [dict(rd=int(x.rd_no), opp=x.p2 if x.n1 == k else x.p1, f=int(x.s1 if x.n1 == k else x.s2), a=int(x.s2 if x.n1 == k else x.s1), avg=float(x.a1 if x.n1 == k else x.a2)) for x in t.itertuples()]
         v["out"] = any(r["f"] < r["a"] for r in v["results"])
     for v in players.values(): v.pop("reach", None)  # the page shows only the round being forecast; projections stay in data/forecasts
+    # start times (GMT): first match 15 minutes into the session, then every 90 minutes up to the last 16; longer matches after that only have an order
+    from update import sessions, RAW
+    import datetime as dt
+    dates = {}
+    for r, L in sessions(RAW.read_text()).items():
+        dates[r] = [min(s for s, _ in L).date().isoformat(), max(s for s, _ in L).date().isoformat()]; seen = {}
+        for s, n in L:
+            i = seen[s] = seen.get(s, -1) + 1
+            for m in out_rounds(fr).get(r, []):
+                if len(n) == 2 and set(n) == {norm(m["p1"]), norm(m["p2"])}:
+                    m["when"] = (s + dt.timedelta(minutes=15 + (90 * i if r <= 4 else 0))).strftime("%Y-%m-%dT%H:%MZ")
+                    if i and r > 4: m["after"] = True
     T = pd.read_csv(ROOT / "data/processed/weights.csv") if (ROOT / "data/processed/weights.csv").exists() else pd.DataFrame()
-    out = dict(current=cur, made=max(m.get("made", fr[cur]["made"]) for m in fr[cur]["matches"]), rounds={r: fr[r]["matches"] for r in fr}, players=players, record=rec, trained=fr[cur]["n_matches"], weights=T.to_dict("records"),
+    out = dict(dates=dates, current=cur, made=max(m.get("made", fr[cur]["made"]) for m in fr[cur]["matches"]), rounds={r: fr[r]["matches"] for r in fr}, players=players, record=rec, trained=fr[cur]["n_matches"], weights=T.to_dict("records"),
                credits=[dict(n=n, by=v["by"], lic=v["lic"], file=v["src"]) for n, v in meta.items()])
     (ROOT / "docs/data.json").write_text(json.dumps(out, ensure_ascii=False, indent=0)); readme(out); print("page data: round", cur, rec)
 
@@ -41,11 +58,11 @@ def readme(out):
     if live: row.append(f"| **All forecasts called before play** | **{sum(r['right'] for r in live)} of {sum(r['n'] for r in live)}** | |")
     score = "| Round | Right | Type |\n|---|---|---|\n" + "\n".join(row); picks = ""
     for r in sorted((r for r in out["rounds"] if r > 3), reverse=True):
-        picks += f"### {N[r]}\n\n| Pick | Chance | Opponent | Result |\n|---|---|---|---|\n"
+        picks += f"### {N[r]}\n\n| When (GMT) | Pick | Chance | Opponent | Result |\n|---|---|---|---|---|\n"
         for m in out["rounds"][r]:
             a = m["prob1"] >= .5; w, l, q = (m["p1"], m["p2"], m["prob1"]) if a else (m["p2"], m["p1"], 1 - m["prob1"]); k = m.get("result")
             res = "" if not k else f"{'Right' if (k[0] > k[1]) == a else 'Wrong'}, {k[0] if a else k[1]}-{k[1] if a else k[0]}"
-            picks += f"| {w} | {q:.0%} | {l} | {res}{' (called late, not counted)' if m.get('late') else ''} |\n"
+            picks += f"| {when(m)} | {w} | {q:.0%} | {l} | {res}{' (called late, not counted)' if m.get('late') else ''} |\n"
         picks += "\n"
     for key, new in (("score", score), ("picks", picks.strip())):
         a, b = f"<!-- {key} -->", f"<!-- /{key} -->"; i, j = t.index(a) + len(a), t.index(b); t = t[:i] + "\n" + new + "\n" + t[j:]

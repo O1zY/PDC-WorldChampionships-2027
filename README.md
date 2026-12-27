@@ -12,24 +12,24 @@ From the last 32 onwards, the model gives every match a winner and a chance **be
 
 Locked on 27 December 2026 at 11:09 GMT, before the first match at 12:45. The frozen file is `data/forecasts/round3.json`.
 
-| Pick | Chance | Opponent | Bookmaker chance for the pick |
-|---|---|---|---|
-| Luke Littler | 95% | Scott Williams | 90% |
-| Luke Humphries | 91% | Ritchie Edhouse | 90% |
-| Michael van Gerwen | 85% | Ryan Joyce | 77% |
-| Kevin Doets | 83% | Cor Dekker | 86% |
-| Stephen Bunting | 83% | Raymond van Barneveld | 79% |
-| Gian van Veen | 79% | Daryl Gurney | 83% |
-| Rob Cross | 78% | Callan Rydz | 69% |
-| Jermaine Wattimena | 71% | Adam Gawlas | 71% |
-| Ross Smith | 71% | Niels Zonneveld | 66% |
-| Gary Anderson | 66% | Justin Hood | 67% |
-| Niko Springer | 65% | Alan Soutar | 55% |
-| Man Lok Leung | 64% | Cam Crabtree | 45% |
-| Max Hopp | 58% | Dave Chisnall | 53% |
-| Martin Schindler | 52% | Krzysztof Ratajski | 58% |
-| Andrew Gilding | 52% | Archie Self | 40% |
-| Beau Greaves | 52% | Jack Drayton | 67% |
+| When (GMT) | Pick | Chance | Opponent | Bookmaker chance for the pick |
+|---|---|---|---|---|
+| Sun 27 Dec, 22:15 | Luke Littler | 95% | Scott Williams | 90% |
+| Mon 28 Dec, 20:45 | Luke Humphries | 91% | Ritchie Edhouse | 90% |
+| Tue 29 Dec, 19:15 | Michael van Gerwen | 85% | Ryan Joyce | 77% |
+| Sun 27 Dec, 14:15 | Kevin Doets | 83% | Cor Dekker | 86% |
+| Tue 29 Dec, 15:45 | Stephen Bunting | 83% | Raymond van Barneveld | 79% |
+| Mon 28 Dec, 22:15 | Gian van Veen | 79% | Daryl Gurney | 83% |
+| Sun 27 Dec, 15:45 | Rob Cross | 78% | Callan Rydz | 69% |
+| Sun 27 Dec, 12:45 | Jermaine Wattimena | 71% | Adam Gawlas | 71% |
+| Mon 28 Dec, 19:15 | Ross Smith | 71% | Niels Zonneveld | 66% |
+| Mon 28 Dec, 15:45 | Gary Anderson | 66% | Justin Hood | 67% |
+| Mon 28 Dec, 12:45 | Niko Springer | 65% | Alan Soutar | 55% |
+| Tue 29 Dec, 12:45 | Man Lok Leung | 64% | Cam Crabtree | 45% |
+| Tue 29 Dec, 14:15 | Max Hopp | 58% | Dave Chisnall | 53% |
+| Sun 27 Dec, 19:15 | Martin Schindler | 52% | Krzysztof Ratajski | 58% |
+| Mon 28 Dec, 14:15 | Andrew Gilding | 52% | Archie Self | 40% |
+| Sun 27 Dec, 20:45 | Beau Greaves | 52% | Jack Drayton | 67% |
 
 The model and the bookmakers pick different winners in two matches: Gilding v Self and Leung v Crabtree.
 
