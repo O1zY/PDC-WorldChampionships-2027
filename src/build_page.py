@@ -15,13 +15,13 @@ def main():
             for m in fr[r]["matches"]:
                 k = res.get((norm(m["p1"]), norm(m["p2"])))
                 if k: m["result"] = [int(k[0]), int(k[1])]; m["avgs"] = [float(k[2]), float(k[3])]
-            done = [m for m in fr[r]["matches"] if "result" in m]
+            done = [m for m in fr[r]["matches"] if "result" in m and not m.get("late")]  # only forecasts locked before play count
             if done: rec.append(dict(rd=r, live=True, n=len(done), right=sum((m["prob1"] > .5) == (m["result"][0] > m["result"][1]) for m in done)))
         else:
             g = x[x.rd == r]
             if len(g): rec.append(dict(rd=r, live=False, n=len(g), right=int(((g.p > .5) == (g.s1 > g.s2)).sum())))
     cur = max(fr); P = fr[cur]["players"]; first = fr[min(fr)]["players"]
-    players = {n: {**v, "seed": first[n]["seed"], "nat": nat[n], "photo": meta.get(n, {}).get("file")} for n, v in {**first, **P}.items()}
+    players = {n: {**v, "seed": first[n]["seed"], "nat": nat[n], "photo": meta.get(n, {}).get("file")} for n, v in {**first, **{n: v for r in sorted(fr) for n, v in fr[r]["players"].items()}}.items()}
     wd = d[(d.event == EV) & d.played]
     for n, v in players.items():  # live results, so a player knocked out since the last forecast shows as out
         k = norm(n); t = wd[(wd.n1 == k) | (wd.n2 == k)].sort_values("rd_no")
@@ -29,7 +29,25 @@ def main():
         v["out"] = any(r["f"] < r["a"] for r in v["results"])
     for v in players.values(): v.pop("reach", None)  # the page shows only the round being forecast; projections stay in data/forecasts
     T = pd.read_csv(ROOT / "data/processed/weights.csv") if (ROOT / "data/processed/weights.csv").exists() else pd.DataFrame()
-    out = dict(current=cur, made=fr[cur]["made"], rounds={r: fr[r]["matches"] for r in fr}, players=players, record=rec, trained=fr[cur]["n_matches"], weights=T.to_dict("records"),
+    out = dict(current=cur, made=max(m.get("made", fr[cur]["made"]) for m in fr[cur]["matches"]), rounds={r: fr[r]["matches"] for r in fr}, players=players, record=rec, trained=fr[cur]["n_matches"], weights=T.to_dict("records"),
                credits=[dict(n=n, by=v["by"], lic=v["lic"], file=v["src"]) for n, v in meta.items()])
-    (ROOT / "docs/data.json").write_text(json.dumps(out, ensure_ascii=False, indent=0)); print("page data: round", cur, rec)
+    (ROOT / "docs/data.json").write_text(json.dumps(out, ensure_ascii=False, indent=0)); readme(out); print("page data: round", cur, rec)
+
+def readme(out):
+    """Keeps the scorecard and the latest picks in README.md in step with the page."""
+    N = {1: "Round 1", 2: "Round 2", 3: "Last 32", 4: "Last 16", 5: "Quarter-finals", 6: "Semi-finals", 7: "Final"}; f = ROOT / "README.md"; t = f.read_text()
+    row = [f"| {N[r['rd']]} | {r['right']} of {r['n']} | {'Called before play' if r['live'] else 'Worked out afterwards, using only pre-match data'} |" for r in out["record"]]
+    live = [r for r in out["record"] if r["live"]]
+    if live: row.append(f"| **All forecasts called before play** | **{sum(r['right'] for r in live)} of {sum(r['n'] for r in live)}** | |")
+    score = "| Round | Right | Type |\n|---|---|---|\n" + "\n".join(row); picks = ""
+    for r in sorted((r for r in out["rounds"] if r > 3), reverse=True):
+        picks += f"### {N[r]}\n\n| Pick | Chance | Opponent | Result |\n|---|---|---|---|\n"
+        for m in out["rounds"][r]:
+            a = m["prob1"] >= .5; w, l, q = (m["p1"], m["p2"], m["prob1"]) if a else (m["p2"], m["p1"], 1 - m["prob1"]); k = m.get("result")
+            res = "" if not k else f"{'Right' if (k[0] > k[1]) == a else 'Wrong'}, {k[0] if a else k[1]}-{k[1] if a else k[0]}"
+            picks += f"| {w} | {q:.0%} | {l} | {res}{' (called late, not counted)' if m.get('late') else ''} |\n"
+        picks += "\n"
+    for key, new in (("score", score), ("picks", picks.strip())):
+        a, b = f"<!-- {key} -->", f"<!-- /{key} -->"; i, j = t.index(a) + len(a), t.index(b); t = t[:i] + "\n" + new + "\n" + t[j:]
+    f.write_text(t)
 if __name__ == "__main__": main()

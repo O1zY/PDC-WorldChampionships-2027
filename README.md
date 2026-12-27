@@ -35,11 +35,16 @@ The model and the bookmakers pick different winners in two matches: Gilding v Se
 
 ## Scorecard
 
+<!-- score -->
 | Round | Right | Type |
 |---|---|---|
 | Round 1 | 48 of 64 | Worked out afterwards, using only pre-match data |
 | Round 2 | 20 of 32 | Worked out afterwards, using only pre-match data |
-| Last 32 | to be played | Forecast locked before play |
+<!-- /score -->
+
+<!-- picks -->
+
+<!-- /picks -->
 
 ## How it works
 
@@ -67,6 +72,17 @@ The model's edge over seeding is in knowing how sure to be, not in picking more 
 |---|---|---|---|---|---|
 | 0.208 | 0.196 | 0.193 | **0.192** | 0.194 | 0.201 |
 
+**Would a random forest or gradient boosting do better?** I tested both against this model on the same matches (`src/challengers.py`). They were given more to work with: winning-margin ratings, seeding, amount of evidence and match format. The versions below were also trained on every event since 2022, about 5,600 matches.
+
+| Last 32 onwards, 152 matches | Winners called | Brier | Log loss |
+|---|---|---|---|
+| **This model (ridge + logistic regression)** | 108 | **0.192** | **0.561** |
+| Best random forest | 109 | 0.200 | 0.586 |
+| Best gradient boosting | 109 | 0.196 | 0.577 |
+| Half this model, half best gradient boosting | 110 | 0.192 | 0.564 |
+
+They call one or two more winners, which is well within luck, but give less accurate chances. Trained only on past World Championships (502 matches), they did clearly worse. So the simpler model stays.
+
 **What didn't help:** adding seeding and winning margins once scoring was known, and letting the model rewrite its own confidence after a round of upsets.
 
 ## Limits
@@ -83,7 +99,8 @@ The model's edge over seeding is in knowing how sure to be, not in picking more 
 | `src/parse_wiki.py` | Raw Wikipedia pages to one row per match |
 | `src/model.py` | Ratings, set model, match chances |
 | `src/forecast.py` | Forecasts a round and freezes it; refuses to overwrite |
-| `src/backtest.py`, `src/evaluate.py`, `src/learning.py`, `src/weight_test.py` | The tests above |
+| `src/update.py` | Everything needed between rounds, in one command |
+| `src/backtest.py`, `src/evaluate.py`, `src/learning.py`, `src/weight_test.py`, `src/challengers.py` | The tests above |
 | `src/build_page.py`, `src/share.js` | Page data and the share image |
 | `data/processed/matches.csv` | About 6,000 parsed matches with averages |
 | `data/forecasts/` | Frozen forecasts, one per round |
@@ -92,11 +109,12 @@ The model's edge over seeding is in knowing how sure to be, not in picking more 
 
 ```bash
 pip install -r requirements.txt
-# save the latest wikitext of the 2027 championship page into data/raw/wiki/, then:
-python src/parse_wiki.py
-python src/forecast.py 4 --freeze   # 3 = last 32, 4 = last 16, 5 = quarters, 6 = semis, 7 = final
-python src/build_page.py
+python src/update.py
 ```
+
+That fetches the championship page from Wikipedia, reads new results, locks a forecast for every match whose players are known, and rebuilds the page and the scorecard above. It never changes a locked forecast. A match that has already started when it is first forecast is marked late and left out of the score.
+
+Each round waits for the one before to finish, with one exception: the last 16 starts on the same evening the last 32 ends, so its known matches are locked just before that session.
 
 ## Sources
 
