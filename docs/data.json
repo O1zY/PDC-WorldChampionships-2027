@@ -35,6 +35,14 @@
 0
 ],
 "market1": 0.8955,
+"result": [
+4,
+2
+],
+"avgs": [
+102.13,
+99.2
+],
 "when": "2026-12-27T22:15Z"
 },
 {
@@ -47,6 +55,14 @@
 4
 ],
 "market1": 0.1358,
+"result": [
+4,
+1
+],
+"avgs": [
+97.34,
+96.56
+],
 "when": "2026-12-27T14:15Z"
 },
 {
@@ -59,6 +75,14 @@
 2
 ],
 "market1": 0.6725,
+"result": [
+4,
+2
+],
+"avgs": [
+98.97,
+95.86
+],
 "when": "2026-12-27T20:45Z"
 },
 {
@@ -71,6 +95,14 @@
 4
 ],
 "market1": 0.3125,
+"result": [
+0,
+4
+],
+"avgs": [
+100.98,
+102.18
+],
 "when": "2026-12-27T15:45Z"
 },
 {
@@ -95,6 +127,14 @@
 4
 ],
 "market1": 0.2909,
+"result": [
+2,
+4
+],
+"avgs": [
+88.79,
+93.58
+],
 "when": "2026-12-27T12:45Z"
 },
 {
@@ -119,6 +159,14 @@
 2
 ],
 "market1": 0.5821,
+"result": [
+4,
+2
+],
+"avgs": [
+98.98,
+101.96
+],
 "when": "2026-12-27T19:15Z"
 },
 {
@@ -240,6 +288,13 @@
 "f": 3,
 "a": 0,
 "avg": 96.09
+},
+{
+"rd": 3,
+"opp": "Scott Williams",
+"f": 4,
+"a": 2,
+"avg": 102.13
 }
 ],
 "nat": "England",
@@ -266,11 +321,18 @@
 "f": 3,
 "a": 0,
 "avg": 93.85
+},
+{
+"rd": 3,
+"opp": "Luke Littler",
+"f": 2,
+"a": 4,
+"avg": 99.2
 }
 ],
 "nat": "England",
 "photo": "photos/scott-williams.jpg",
-"out": false
+"out": true
 },
 "Cor Dekker": {
 "seed": null,
@@ -292,6 +354,13 @@
 "f": 3,
 "a": 1,
 "avg": 88.08
+},
+{
+"rd": 3,
+"opp": "Kevin Doets",
+"f": 4,
+"a": 1,
+"avg": 97.34
 }
 ],
 "nat": "Norway",
@@ -318,11 +387,18 @@
 "f": 3,
 "a": 1,
 "avg": 100.3
+},
+{
+"rd": 3,
+"opp": "Cor Dekker",
+"f": 1,
+"a": 4,
+"avg": 96.56
 }
 ],
 "nat": "Netherlands",
 "photo": "photos/kevin-doets.jpg",
-"out": false
+"out": true
 },
 "Beau Greaves": {
 "seed": null,
@@ -344,6 +420,13 @@
 "f": 3,
 "a": 2,
 "avg": 97.88
+},
+{
+"rd": 3,
+"opp": "Jack Drayton",
+"f": 4,
+"a": 2,
+"avg": 98.97
 }
 ],
 "nat": "England",
@@ -370,11 +453,18 @@
 "f": 3,
 "a": 2,
 "avg": 99.12
+},
+{
+"rd": 3,
+"opp": "Beau Greaves",
+"f": 2,
+"a": 4,
+"avg": 95.86
 }
 ],
 "nat": "England",
 "photo": null,
-"out": false
+"out": true
 },
 "Callan Rydz": {
 "seed": null,
@@ -396,11 +486,18 @@
 "f": 3,
 "a": 1,
 "avg": 90.96
+},
+{
+"rd": 3,
+"opp": "Rob Cross",
+"f": 0,
+"a": 4,
+"avg": 100.98
 }
 ],
 "nat": "England",
 "photo": "photos/callan-rydz.jpg",
-"out": false
+"out": true
 },
 "Rob Cross": {
 "seed": 24,
@@ -422,6 +519,13 @@
 "f": 3,
 "a": 0,
 "avg": 98.36
+},
+{
+"rd": 3,
+"opp": "Callan Rydz",
+"f": 4,
+"a": 0,
+"avg": 102.18
 }
 ],
 "nat": "England",
@@ -500,11 +604,18 @@
 "f": 3,
 "a": 1,
 "avg": 94.95
+},
+{
+"rd": 3,
+"opp": "Jermaine Wattimena",
+"f": 2,
+"a": 4,
+"avg": 88.79
 }
 ],
 "nat": "Czech Republic",
 "photo": "photos/adam-gawlas.jpg",
-"out": false
+"out": true
 },
 "Jermaine Wattimena": {
 "seed": 20,
@@ -526,6 +637,13 @@
 "f": 3,
 "a": 0,
 "avg": 89.56
+},
+{
+"rd": 3,
+"opp": "Adam Gawlas",
+"f": 4,
+"a": 2,
+"avg": 93.58
 }
 ],
 "nat": "Netherlands",
@@ -604,6 +722,13 @@
 "f": 3,
 "a": 0,
 "avg": 94.88
+},
+{
+"rd": 3,
+"opp": "Krzysztof Ratajski",
+"f": 4,
+"a": 2,
+"avg": 98.98
 }
 ],
 "nat": "Germany",
@@ -630,11 +755,18 @@
 "f": 3,
 "a": 1,
 "avg": 93.76
+},
+{
+"rd": 3,
+"opp": "Martin Schindler",
+"f": 2,
+"a": 4,
+"avg": 101.96
 }
 ],
 "nat": "Poland",
 "photo": "photos/krzysztof-ratajski.jpg",
-"out": false
+"out": true
 },
 "Gian van Veen": {
 "seed": 2,
@@ -1065,6 +1197,12 @@
 "live": false,
 "n": 32,
 "right": 20
+},
+{
+"rd": 3,
+"live": true,
+"n": 6,
+"right": 5
 }
 ],
 "trained": 5105,

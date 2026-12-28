@@ -40,6 +40,8 @@ The model and the bookmakers pick different winners in two matches: Gilding v Se
 |---|---|---|
 | Round 1 | 48 of 64 | Worked out afterwards, using only pre-match data |
 | Round 2 | 20 of 32 | Worked out afterwards, using only pre-match data |
+| Last 32 | 5 of 6 | Called before play |
+| **All forecasts called before play** | **5 of 6** | |
 <!-- /score -->
 
 <!-- picks -->
