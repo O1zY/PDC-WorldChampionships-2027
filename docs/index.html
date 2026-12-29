@@ -28,7 +28,7 @@ p{margin:.6em 0 0;max-width:66ch}
 .flag{width:21px;height:14px;border-radius:1.5px;flex:none;box-shadow:0 0 0 .5px rgba(0,0,0,.35)}
 .key{font-size:14px;opacity:.88;margin-top:10px}
 .scroll{overflow-x:auto;margin-top:20px;padding:3px 3px 10px;margin-left:-3px;margin-right:-3px;scroll-snap-type:x proximity}
-.tree{display:grid;grid-template-columns:minmax(262px,1.35fr) repeat(4,minmax(182px,1fr));gap:0 28px}
+.tree{display:grid;grid-template-columns:minmax(262px,1.3fr) minmax(262px,1.3fr) repeat(3,minmax(182px,1fr));gap:0 28px}
 .col{display:grid;grid-template-rows:auto 1fr;scroll-snap-align:start}
 .col>h3{padding-bottom:10px;position:relative}.col>h3 small{display:block;font:500 13px Barlow,sans-serif;color:var(--mut)}
 .slots{display:grid;grid-auto-rows:1fr}
@@ -43,6 +43,7 @@ p{margin:.6em 0 0;max-width:66ch}
 .r img,.r .ini{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:#e9d9b0;color:#17150f;font-size:15px}
 .r b{display:block;font:700 18px/1.1 "Barlow Condensed",sans-serif}.r .sub{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut);line-height:1.2;margin-top:2px}
 .r .num{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}
+.ods{display:grid;grid-auto-flow:column;grid-auto-columns:52px;text-align:right;align-items:baseline}.ods.res{grid-auto-columns:18px 42px 48px}.ods.res .num~.num{font-size:17px;font-weight:600}.r .sub{white-space:nowrap}.ods .bk{color:var(--mut)}.hd{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;color:var(--mut)}.hd .when{padding:0}.hd .ods{font-weight:600}
 .r.lose{color:var(--mut)}.r.lose .num{font-weight:600}.r.gone b{text-decoration:line-through}
 .split{height:7px;border-radius:2px;display:flex;gap:2px;margin:3px 0}.split i{border-radius:2px;background:var(--line)}.split i.f{background:var(--red)}.cell:nth-child(even) .split i.f{background:var(--green)}
 .note{font-size:13px;color:var(--mut);margin-top:5px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
@@ -54,7 +55,7 @@ p{margin:.6em 0 0;max-width:66ch}
 ul{padding-left:1.1em;margin:.7em 0 0;max-width:70ch}li{margin:.3em 0}
 details{margin-top:16px;font-size:14px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
 @media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .pic{order:-1}.hero .pic{max-width:640px;margin:0 auto;width:100%}.cols{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){#board .nm{display:none}.hero .pic{margin:0 -4px;width:calc(100% + 8px)}.tree{grid-template-columns:270px repeat(4,204px);gap:0 28px}}
+@media(max-width:560px){#board .nm{display:none}.hero .pic{margin:0 -4px;width:calc(100% + 8px)}.tree{grid-template-columns:270px 270px repeat(3,204px);gap:0 28px}}
 </style></head><body>
 <header class="band hero"><div class="in">
  <div><h1 id="title">World Darts Championship: the last 32, forecast</h1>
@@ -67,16 +68,17 @@ details{margin-top:16px;font-size:14px}summary{cursor:pointer;min-height:44px;di
 <section class="band"><div class="in"><h2>The tree</h2><p id="treep"></p><div class="scroll" tabindex="0" role="region" aria-label="Tournament tree, scrolls sideways"><div class="tree" id="tree"></div></div></div></section>
 <section class="band alt"><div class="in"><h2>How far to trust it</h2><div class="cols">
  <div><h3>This tournament</h3><div id="rec"></div></div>
- <div><h3>Past World Championships</h3><div class="big">108<small> of 152</small></div><p>Matches called correctly from the last 32 onwards, 2022 to 2026, using only what was known before each round. When it said 80 to 90%, the favourite won 81% of the time. Backing the higher seed does nearly as well at picking winners (69%). The model's edge is knowing how sure to be.</p></div>
+ <div><h3>Past World Championships</h3><div class="big">108<small> of 152</small></div><p>Matches called correctly from the last 32 onwards, 2022 to 2026, using only what was known before each round. When it said 80 to 90%, the favourite won about 80% of the time. Backing the higher seed does nearly as well at picking winners (69%). The model's edge is knowing how sure to be.</p></div>
  <div><h3>How much this fortnight counts</h3><p>I tested giving matches at the current championship extra weight. Four times a normal match predicted best.</p><div class="w" id="w"></div></div>
 </div></div></section>
 <section class="band"><div class="in"><h2>How it works</h2>
 <ul><li><b>Scoring rating.</b> Every player is rated on three-dart average across <span id="trained"></span> matches since late 2022, adjusted for the event and weighted towards recent form.</li>
-<li><b>Chance of a set.</b> The gap between two ratings gives the chance of winning a set, learned from 502 matches at past World Championships. That is then played out over the format: first to 4 sets in the last 32 and last 16, up to first to 7 in the final.</li>
+<li><b>Finishing rating.</b> Added from the last 16. Every player is also rated on checkout percentage, from about 4,900 matches. The model learned its own weight for it, and that came out small: on 502 past matches it called 347 winners with finishing and 346 without. Averages already fall with every missed double.</li>
+<li><b>Chance of a set.</b> The gap between two players gives the chance of winning a set, learned from 502 matches at past World Championships. That is then played out over the format: first to 4 sets in the last 32 and last 16, up to first to 7 in the final.</li>
 <li><b>Learning between rounds.</b> After each round, every new average goes into the ratings at four times normal weight, and the model is re-run. I also tested letting it rewrite its own confidence after a round of upsets. That made it worse, so it only shifts slowly.</li>
 <li><b>Left out because they didn't help.</b> Seeding and winning margins added nothing once scoring was known.</li>
-<li><b>What it can't see.</b> These chances use three-dart averages, not finishing. I tested adding checkout percentage on 502 past matches and it didn't make the picks better, so it runs as a second set on GitHub. Some players have very few recorded matches (Jack Drayton and Archie Self came into the last 32 with two each, both from this tournament), so their numbers lean on those.</li></ul>
-<details><summary>Data and photo credits</summary><p>Match scores and averages from Wikipedia (CC BY-SA 4.0). Bookmaker chances are Paddy Power prices taken before the round, with the margin removed; they are shown for comparison and never used by the model. Analysis by Ollie Hanks.</p><p id="cred"></p></details></div></section>
+<li><b>What it can't see.</b> Injuries, nerves and the crowd. Some players have very few recorded matches (Jack Drayton and Archie Self came into the last 32 with two each, both from this tournament), so their numbers lean on those.</li></ul>
+<details><summary>Data and photo credits</summary><p>Match scores and averages from Wikipedia (CC BY-SA 4.0). Checkout percentages from Darts Orakel. Bookmaker chances are prices taken before each match with the margin removed: Paddy Power for the last 32, best UK prices listed by live-darts.com for the last 16; they are shown for comparison and never used by the model. Analysis by Ollie Hanks.</p><p id="cred"></p></details></div></section>
 </main>
 <script>
 {
@@ -114,15 +116,16 @@ fetch('data.json').then(r=>r.json()).then(D=>{
  $('board').innerHTML=`<defs>${defs}</defs>${g}`;
  // tree
  const row=(n,num,sub,cls='',nm=n)=>`<button type="button" class="r ${cls}" data-n="${esc(n)}">${face(n)}<span><b>${esc(nm)}</b><span class="sub">${flag(P[n].nat)}${sub}</span></span><span class="num">${num}</span></button>`;
+ const od=(m,s,p,b)=>m.market1==null?(s??pc(p)):`<span class="ods${s!=null?' res':''}">${s!=null?`<span class="num">${s}</span>`:''}<span class="num">${pc(p)}</span><span class="num bk">${pc(b)}</span></span>`;
  const seedt=n=>P[n].seed?`Seed ${P[n].seed}`:'Unseeded';
  const setsWon=n=>{let t=0;P[n].results.forEach(x=>t+=x.f);return t};
  $('tree').innerHTML=[3,4,5,6,7].map(r=>{const n=2**(7-r);let h='';for(let i=0;i<n;i++){const m=(D.rounds[r]||[]).find(m=>m.ix===i);
    if(m){const p=m.prob1,R=m.result,w=R?R[0]>R[1]:null,ok=R&&(p>.5)===w;
-    h+=`<div class="cell"><div class="m">${m.when?`<div class="when">${when(m)}</div>`:''}${row(m.p1,R?R[0]:pc(p),seedt(m.p1),R?(w?'':'lose gone'):p<.5?'lose':'')}<div class="split" aria-hidden="true"><i class="${p>=.5?'f':''}" style="width:${p*100}%"></i><i class="${p<.5?'f':''}" style="width:${100-p*100}%"></i></div>${row(m.p2,R?R[1]:pc(1-p),seedt(m.p2),R?(w?'lose gone':''):p>.5?'lose':'')}<div class="note"><span>${R?`Model said ${esc(sur(p>.5?m.p1:m.p2))} ${pc(Math.max(p,1-p))}: ${m.late?'late, not counted':ok?'right':'wrong'}`:`Likeliest: ${esc(sur(p>=.5?m.p1:m.p2))} ${Math.max(...m.score)}-${Math.min(...m.score)}`}</span>${m.market1!=null?`<span>${(m.market1>.5)===(p>.5)?`Bookies ${pc(p>=.5?m.market1:1-m.market1)}`:`Bookies disagree: ${esc(sur(m.market1>.5?m.p1:m.p2))} ${pc(Math.max(m.market1,1-m.market1))}`}</span>`:''}</div></div></div>`}
+    h+=`<div class="cell"><div class="m"><div class="hd"><span class="when">${when(m)}</span>${m.market1!=null?`<span class="ods${R?' res':''}">${R?'<span></span>':''}<span>Model</span><span>Bookies</span></span>`:''}</div>${row(m.p1,od(m,R&&R[0],p,m.market1),seedt(m.p1),R?(w?'':'lose gone'):p<.5?'lose':'')}<div class="split" aria-hidden="true"><i class="${p>=.5?'f':''}" style="width:${p*100}%"></i><i class="${p<.5?'f':''}" style="width:${100-p*100}%"></i></div>${row(m.p2,od(m,R&&R[1],1-p,1-m.market1),seedt(m.p2),R?(w?'lose gone':''):p>.5?'lose':'')}<div class="note"><span>${R?`Model ${m.late?'late, not counted':ok?'right':'wrong'}`:`Likeliest: ${esc(sur(p>=.5?m.p1:m.p2))} ${Math.max(...m.score)}-${Math.min(...m.score)}`}</span>${m.market1!=null?`<span>${(m.market1>.5)===(p>.5)?`Prices ${m.prices.join(', ')}`:`Bookies favour ${esc(sur(m.market1>.5?m.p1:m.p2))}`}</span>`:''}</div></div></div>`}
    else{h+=`<div class="cell"><div class="m ghost">${[0,1].map(k=>seat(r,2*i+k)).map(n=>n?row(n,'','Through','',sur(n)):`<div class="r tbd"><span class="ini"></span><span class="sub">To be decided</span><span></span></div>`).join('')}</div></div>`}}
   return`<div class="col"><h3>${RN[r]}<small>First to ${SETS[r]} sets${D.dates?.[r]?`<br>${days(D.dates[r])}`:''}</small></h3><div class="slots">${h}</div></div>`}).join('');
  // player panel
- const show=n=>{sel=n;const p=P[n],m=Object.values(D.rounds).flat().filter(m=>m.p1===n||m.p2===n).pop(),q=m&&(m.p1===n?m.prob1:1-m.prob1),o=m&&(m.p1===n?m.p2:m.p1);$('who').innerHTML=`<header>${face(n)}<div><h3 style="font-size:28px">${esc(n)}</h3><small>${flag(p.nat)} ${esc(p.nat)}, ${seedt(n).toLowerCase()}</small></div></header>${p.out?'<p>Out of the tournament.</p>':m&&!m.result?`<p style="font-size:14px">Chance of winning this match${m.when?` (${when(m)})`:''}</p><div class="bars">${[[n,q],[o,1-q]].map(([x,v])=>`<div><span>${esc(sur(x))}</span><i style="width:${Math.max(v*100,.5)}%"></i><span>${pc(v)}</span></div>`).join('')}</div>`:D.rounds[7]?.includes(m)?'<p>World champion.</p>':`<p>Through to the ${RN[+Object.keys(D.rounds).find(r=>D.rounds[r].includes(m))+1].toLowerCase()}.</p>`}<div class="form">${setsWon(n)} sets won so far. ${p.results.map(x=>`${x.f>x.a?'Beat':'Lost to'} ${esc(x.opp)} ${x.f}-${x.a}, averaging ${x.avg.toFixed(2)}`).join('. ')}.${p.n<=5?` Only ${p.n} matches on record, so treat this one with care.`:''}</div>`;
+ const show=n=>{sel=n;const p=P[n],m=Object.values(D.rounds).flat().filter(m=>m.p1===n||m.p2===n).pop(),q=m&&(m.p1===n?m.prob1:1-m.prob1),o=m&&(m.p1===n?m.p2:m.p1);$('who').innerHTML=`<header>${face(n)}<div><h3 style="font-size:28px">${esc(n)}</h3><small>${flag(p.nat)} ${esc(p.nat)}, ${seedt(n).toLowerCase()}</small></div></header>${p.out?'<p>Out of the tournament.</p>':m&&!m.result?`<p style="font-size:14px">Chance of winning this match${m.when?` (${when(m)})`:''}</p><div class="bars">${[[n,q],[o,1-q]].map(([x,v])=>`<div><span>${esc(sur(x))}</span><i style="width:${Math.max(v*100,.5)}%"></i><span>${pc(v)}</span></div>`).join('')}</div>${m.market1!=null?`<p style="font-size:14px">The bookies give ${esc(sur(n))} ${pc(m.p1===n?m.market1:1-m.market1)}, from a price of ${m.prices[m.p1===n?0:1]}.</p>`:''}`:D.rounds[7]?.includes(m)?'<p>World champion.</p>':`<p>Through to the ${RN[+Object.keys(D.rounds).find(r=>D.rounds[r].includes(m))+1].toLowerCase()}.</p>`}<div class="form">${setsWon(n)} sets won so far. ${p.results.map(x=>`${x.f>x.a?'Beat':'Lost to'} ${esc(x.opp)} ${x.f}-${x.a}, averaging ${x.avg.toFixed(2)}`).join('. ')}.${p.n<=5?` Only ${p.n} matches on record, so treat this one with care.`:''}</div>`;
   document.querySelectorAll('#board .pl').forEach(e=>{const on=e.dataset.n===n;e.querySelector('.rim').setAttribute('stroke',on?'#ffd23f':'#e9d9b0');e.querySelector('.rim').setAttribute('stroke-width',on?6:2.500)});
   document.querySelectorAll('.tree .m').forEach(e=>e.classList.toggle('sel',!!e.querySelector(`[data-n="${CSS.escape(n)}"]`)))};
  $('board').addEventListener('click',e=>{const t=e.target.closest('.pl');t&&show(t.dataset.n)});
@@ -132,9 +135,9 @@ fetch('data.json').then(r=>r.json()).then(D=>{
  const M=D.rounds[cur],fav=M.map(m=>m.prob1>=.5?[m.p1,m.prob1]:[m.p2,1-m.prob1]).sort((a,b)=>b[1]-a[1])[0][0],mk=new Date(D.made);
  $('title').textContent=`World Darts Championship: the ${RN[cur].toLowerCase()}, forecast`;
  $('lede').textContent=`My model gives every match a winner and a chance, one round at a time, then learns from the results before calling the next. Latest picks locked ${mk.toLocaleString('en-GB',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'})}, before play.`;
- $('treep').textContent=cur===7?`The final shows the model's chance for each player. Earlier rounds show the score, and whether the model called it.`:`${RN[cur].replace(/s$/,'')} matches show the model's chance for each player. Later rounds stay blank until the players are known, then get a fresh forecast. Times are UK, and later matches in a session can run late.`;
+ $('treep').textContent=cur===7?`The final shows the model's chance for each player. Earlier rounds show the score, and whether the model called it.`:`${RN[cur].replace(/s$/,'')} matches show the model's chance for each player next to the bookies'. Later rounds stay blank until the players are known, then get a fresh forecast. Times are UK, and later matches in a session can run late.`;
  $('trained').textContent=D.trained.toLocaleString('en-GB');
- $('rec').innerHTML=D.record.map(r=>`<div class="big">${r.right}<small> of ${r.n}</small></div><p style="margin:.1em 0 .9em">${RN[r.rd]}${r.live?', called before play':', worked out afterwards using only pre-match data'}</p>`).join('');
+ $('rec').innerHTML=D.record.map(r=>`<div class="big">${r.right}<small> of ${r.n}</small></div><p style="margin:.1em 0 .9em">${RN[r.rd]}${r.live?`, called before play${r.bookies!=null?`. Bookies' favourites: ${r.bookies}`:''}`:', worked out afterwards using only pre-match data'}</p>`).join('');
  const br=D.weights.map(w=>w.brier),hi=Math.max(...br),lo=Math.min(...br);
  $('w').innerHTML=D.weights.map(w=>`<div class="${w.w===4?'on':''}"><span>${w.w<.1?'Ignore them':w.w===1?'Same as others':w.w+' times'}</span><i style="width:${(w.brier/hi*100).toFixed(1)}%"></i><span>${w.brier.toFixed(3)}</span></div>`).join('')+'<p style="font-size:14px;margin:0">Brier score, last 32 onwards. Lower is better; a coin toss scores 0.250.</p>';
  const LU=l=>l==='CC0'?'https://creativecommons.org/publicdomain/zero/1.0/':`https://creativecommons.org/licenses/${l.includes('SA')?'by-sa':'by'}/${l.split(' ').pop()}/`;

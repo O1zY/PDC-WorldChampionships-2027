@@ -1,8 +1,8 @@
-"""Does finishing help? The main model plus a checkout rating, tested on past Worlds and run beside the main model.
+"""The main model from the last 16 on: three-dart average plus checkout percentage, and the test of what checkout % adds.
 
   python src/finishing.py test            compare average-only with average + checkout %
   python src/finishing.py add page.json   refresh the checkout table from a saved event page
-  python src/finishing.py lock 5          freeze a second set of forecasts -> data/forecasts_finishing/round5.json
+  python src/finishing.py lock 5          freeze the round, once forecast.py has paired it -> data/forecasts_finishing/round5.json
 
 Checkout percentages are from Darts Orakel (dartsorakel.com). Their table is not republished here: it is read from
 data/private/checkout_raw.csv (eid, title, n1, c1, s1, s2, n2, c2: one row per match), which git ignores.
@@ -90,7 +90,7 @@ def past(d, X):
 def test():
     d = round_numbers(load()); X = checkouts(d); F = past(d, X); y = (F.s1 > F.s2).values; rows = []
     print(f"{len(X) // 2} matches, about {X.att.sum():,.0f} darts at doubles")
-    for name, cols in (("Average only (main model)", ["dA"]), ("Average + checkout %", ["dA", "dC"]), ("Checkout % only", ["dC"])):
+    for name, cols in (("Average only", ["dA"]), ("Average + checkout %", ["dA", "dC"]), ("Checkout % only", ["dC"])):
         p = loyo(F, cols)
         for lab, m in (("all rounds", F.rd >= 1), ("last 32 on", F.rd >= 3), ("last 16 on", F.rd >= 4)):
             ll, br, _ = met(p[m], y[m]); rows.append((name, lab, int(((p > .5) == y)[m].sum()), int(m.sum()), round(ll, 4), round(br, 4)))
@@ -106,7 +106,7 @@ def build(rnd):
     for m in json.loads((ROOT / f"data/forecasts/round{rnd}.json").read_text())["matches"]:
         a, c = norm(m["p1"]), norm(m["p2"]); ps = 1 / (1 + np.exp(-(b[0] * (R.get(a)[0] - R.get(c)[0]) + b[1] * (q.get(a) - q.get(c))) / 5))
         out.append(dict(ix=m["ix"], p1=m["p1"], p2=m["p2"], prob1=round(float(p_match(ps, BO[rnd])), 4), checkout_rating1=round(float(38 + q.get(a)), 2), checkout_rating2=round(float(38 + q.get(c)), 2)))
-        print(f"{m['p1']:20s} main {m['prob1']:.1%}  with finishing {out[-1]['prob1']:.1%}  {m['p2']}")
+        print(f"{m['p1']:20s} average only {m['prob1']:.1%}  with finishing {out[-1]['prob1']:.1%}  {m['p2']}")
     return dict(round=rnd, model="three-dart average plus checkout %", made=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), weights=dict(average=round(float(b[0]), 4), checkout=round(float(b[1]), 4)), matches=out)
 
 if __name__ == "__main__":
@@ -115,4 +115,8 @@ if __name__ == "__main__":
     elif cmd == "add": add(sys.argv[2])
     else:
         rnd = int(sys.argv[2]); J = build(rnd); f = OUT / f"round{rnd}.json"
-        if cmd == "lock": assert not f.exists(), "already frozen"; f.write_text(json.dumps(J, indent=1)); print("frozen", f)
+        if cmd == "lock":
+            from update import sessions, RAW
+            assert not f.exists(), "already frozen"; assert len(J["matches"]) == 2 ** (7 - rnd), "round not complete"
+            assert min(s for s, _ in sessions(RAW.read_text())[rnd]) > dt.datetime.now(dt.timezone.utc), "round has already started"
+            f.write_text(json.dumps(J, indent=1)); print("frozen", f)

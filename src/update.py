@@ -66,5 +66,8 @@ def main():
         else: N["matches"] = add; N["made"] = stamp; J = N
         path.write_text(json.dumps(J, indent=1))
     import build_page; build_page.main()
+    for r in range(4, 8):  # the main model needs a fresh checkout table, which this script can't download
+        J = ROOT / f"data/forecasts/round{r}.json"
+        if J.exists() and not (ROOT / f"data/forecasts_finishing/round{r}.json").exists(): log.append(f"round {r}: only the average-only version is locked. Refresh the checkout table, then: python src/finishing.py lock {r}, and python src/build_page.py")
     print("\n".join(log) or "no new forecasts to lock"); sys.exit(3 if wait else 0)
 if __name__ == "__main__": main()
