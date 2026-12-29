@@ -1,0 +1,563 @@
+{
+ "round": 4,
+ "made": "2026-12-29T18:10:50+00:00",
+ "slope": 0.7385,
+ "slope_before": 0.7337,
+ "n_matches": 5117,
+ "config": {
+  "H": 600,
+  "W": 4,
+  "lamA": 3,
+  "lamM": 3
+ },
+ "matches": [
+  {
+   "ix": 0,
+   "p1": "Luke Littler",
+   "p2": "Cor Dekker",
+   "prob1": 0.9742,
+   "score": [
+    4,
+    0
+   ],
+   "market1": null,
+   "made": "2026-12-29T18:10:50+00:00"
+  },
+  {
+   "ix": 1,
+   "p1": "Beau Greaves",
+   "p2": "Rob Cross",
+   "prob1": 0.3757,
+   "score": [
+    2,
+    4
+   ],
+   "market1": null,
+   "made": "2026-12-29T18:10:50+00:00"
+  },
+  {
+   "ix": 2,
+   "p1": "Luke Humphries",
+   "p2": "Jermaine Wattimena",
+   "prob1": 0.8648,
+   "score": [
+    4,
+    1
+   ],
+   "market1": null,
+   "made": "2026-12-29T18:10:50+00:00"
+  },
+  {
+   "ix": 3,
+   "p1": "Andrew Gilding",
+   "p2": "Martin Schindler",
+   "prob1": 0.3327,
+   "score": [
+    2,
+    4
+   ],
+   "market1": null,
+   "made": "2026-12-29T18:10:50+00:00"
+  },
+  {
+   "ix": 4,
+   "p1": "Daryl Gurney",
+   "p2": "Gary Anderson",
+   "prob1": 0.1769,
+   "score": [
+    1,
+    4
+   ],
+   "market1": null,
+   "made": "2026-12-29T18:10:50+00:00"
+  },
+  {
+   "ix": 5,
+   "p1": "Ross Smith",
+   "p2": "Stephen Bunting",
+   "prob1": 0.542,
+   "score": [
+    4,
+    2
+   ],
+   "market1": null,
+   "made": "2026-12-29T18:10:50+00:00"
+  },
+  {
+   "ix": 6,
+   "p1": "Alan Soutar",
+   "p2": "Cam Crabtree",
+   "prob1": 0.632,
+   "score": [
+    4,
+    2
+   ],
+   "market1": null,
+   "made": "2026-12-29T18:10:50+00:00"
+  }
+ ],
+ "players": {
+  "Luke Littler": {
+   "seed": 1,
+   "rating": 6.51,
+   "before": 6.45,
+   "n": 204,
+   "n12": 82,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Christian Kist",
+     "f": 3,
+     "a": 0,
+     "avg": 102.1,
+     "oavg": 91.75
+    },
+    {
+     "rd": 2,
+     "opp": "Adam Sevada",
+     "f": 3,
+     "a": 0,
+     "avg": 96.09,
+     "oavg": 87.84
+    },
+    {
+     "rd": 3,
+     "opp": "Scott Williams",
+     "f": 4,
+     "a": 2,
+     "avg": 102.13,
+     "oavg": 99.2
+    }
+   ]
+  },
+  "Cor Dekker": {
+   "seed": null,
+   "rating": -3.49,
+   "before": -5.67,
+   "n": 17,
+   "n12": 6,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Chris Dobey",
+     "f": 3,
+     "a": 2,
+     "avg": 91.98,
+     "oavg": 96.58
+    },
+    {
+     "rd": 2,
+     "opp": "Ian White",
+     "f": 3,
+     "a": 1,
+     "avg": 88.08,
+     "oavg": 88.76
+    },
+    {
+     "rd": 3,
+     "opp": "Kevin Doets",
+     "f": 4,
+     "a": 1,
+     "avg": 97.34,
+     "oavg": 96.56
+    }
+   ]
+  },
+  "Beau Greaves": {
+   "seed": null,
+   "rating": 0.08,
+   "before": -1.76,
+   "n": 36,
+   "n12": 25,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "James Wade",
+     "f": 3,
+     "a": 0,
+     "avg": 94.81,
+     "oavg": 83.34
+    },
+    {
+     "rd": 2,
+     "opp": "Gabriel Clemens",
+     "f": 3,
+     "a": 2,
+     "avg": 97.88,
+     "oavg": 89.59
+    },
+    {
+     "rd": 3,
+     "opp": "Jack Drayton",
+     "f": 4,
+     "a": 2,
+     "avg": 98.97,
+     "oavg": 95.86
+    }
+   ]
+  },
+  "Rob Cross": {
+   "seed": 24,
+   "rating": 1.65,
+   "before": 1.01,
+   "n": 222,
+   "n12": 53,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Derek Coulson",
+     "f": 3,
+     "a": 0,
+     "avg": 97.11,
+     "oavg": 89.81
+    },
+    {
+     "rd": 2,
+     "opp": "Ricardo Pietreczko",
+     "f": 3,
+     "a": 0,
+     "avg": 98.36,
+     "oavg": 88.47
+    },
+    {
+     "rd": 3,
+     "opp": "Callan Rydz",
+     "f": 4,
+     "a": 0,
+     "avg": 102.18,
+     "oavg": 100.98
+    }
+   ]
+  },
+  "Luke Humphries": {
+   "seed": 4,
+   "rating": 4.35,
+   "before": 4.12,
+   "n": 321,
+   "n12": 93,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Owen Bates",
+     "f": 3,
+     "a": 0,
+     "avg": 96.76,
+     "oavg": 91.84
+    },
+    {
+     "rd": 2,
+     "opp": "Bradley Brooks",
+     "f": 3,
+     "a": 0,
+     "avg": 98.58,
+     "oavg": 90.79
+    },
+    {
+     "rd": 3,
+     "opp": "Ritchie Edhouse",
+     "f": 4,
+     "a": 0,
+     "avg": 102.32,
+     "oavg": 93.72
+    }
+   ]
+  },
+  "Jermaine Wattimena": {
+   "seed": 20,
+   "rating": -1.17,
+   "before": -1.14,
+   "n": 185,
+   "n12": 58,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Jes\u00fas S\u00e1late",
+     "f": 3,
+     "a": 0,
+     "avg": 91.94,
+     "oavg": 88.25
+    },
+    {
+     "rd": 2,
+     "opp": "Ricky Evans",
+     "f": 3,
+     "a": 0,
+     "avg": 89.56,
+     "oavg": 88.19
+    },
+    {
+     "rd": 3,
+     "opp": "Adam Gawlas",
+     "f": 4,
+     "a": 2,
+     "avg": 93.58,
+     "oavg": 88.79
+    }
+   ]
+  },
+  "Andrew Gilding": {
+   "seed": 28,
+   "rating": -2.22,
+   "before": -2.93,
+   "n": 170,
+   "n12": 54,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Lok Yin Lee",
+     "f": 3,
+     "a": 0,
+     "avg": 96.58,
+     "oavg": 84.91
+    },
+    {
+     "rd": 2,
+     "opp": "Haruki Muramatsu",
+     "f": 3,
+     "a": 1,
+     "avg": 92.6,
+     "oavg": 90.11
+    },
+    {
+     "rd": 3,
+     "opp": "Archie Self",
+     "f": 4,
+     "a": 2,
+     "avg": 96.64,
+     "oavg": 92.19
+    }
+   ]
+  },
+  "Martin Schindler": {
+   "seed": 12,
+   "rating": -0.08,
+   "before": -0.62,
+   "n": 214,
+   "n12": 47,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Mario Vandenbogaerde",
+     "f": 3,
+     "a": 1,
+     "avg": 95.98,
+     "oavg": 86.41
+    },
+    {
+     "rd": 2,
+     "opp": "Karel Sedl\u00e1\u010dek",
+     "f": 3,
+     "a": 0,
+     "avg": 94.88,
+     "oavg": 94.88
+    },
+    {
+     "rd": 3,
+     "opp": "Krzysztof Ratajski",
+     "f": 4,
+     "a": 2,
+     "avg": 98.98,
+     "oavg": 101.96
+    }
+   ]
+  },
+  "Daryl Gurney": {
+   "seed": 31,
+   "rating": -1.96,
+   "before": -2.47,
+   "n": 169,
+   "n12": 31,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Andras Borbely",
+     "f": 3,
+     "a": 0,
+     "avg": 88.41,
+     "oavg": 82.9
+    },
+    {
+     "rd": 2,
+     "opp": "Mensur Suljovi\u0107",
+     "f": 3,
+     "a": 2,
+     "avg": 96.4,
+     "oavg": 96.33
+    },
+    {
+     "rd": 3,
+     "opp": "Gian van Veen",
+     "f": 4,
+     "a": 3,
+     "avg": 96.36,
+     "oavg": 94.83
+    }
+   ]
+  },
+  "Gary Anderson": {
+   "seed": 18,
+   "rating": 2.66,
+   "before": 2.17,
+   "n": 149,
+   "n12": 31,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Jurjen van der Velde",
+     "f": 3,
+     "a": 0,
+     "avg": 93.94,
+     "oavg": 77.89
+    },
+    {
+     "rd": 2,
+     "opp": "Michael Smith",
+     "f": 3,
+     "a": 0,
+     "avg": 98.18,
+     "oavg": 89.25
+    },
+    {
+     "rd": 3,
+     "opp": "Justin Hood",
+     "f": 4,
+     "a": 1,
+     "avg": 103.23,
+     "oavg": 93.44
+    }
+   ]
+  },
+  "Ross Smith": {
+   "seed": 7,
+   "rating": 1.28,
+   "before": 0.39,
+   "n": 243,
+   "n12": 75,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Rusty-Jake Rodriguez",
+     "f": 3,
+     "a": 1,
+     "avg": 99.47,
+     "oavg": 90.57
+    },
+    {
+     "rd": 2,
+     "opp": "Robert Owen",
+     "f": 3,
+     "a": 1,
+     "avg": 102.0,
+     "oavg": 92.35
+    },
+    {
+     "rd": 3,
+     "opp": "Niels Zonneveld",
+     "f": 4,
+     "a": 1,
+     "avg": 102.92,
+     "oavg": 99.94
+    }
+   ]
+  },
+  "Stephen Bunting": {
+   "seed": 10,
+   "rating": 0.76,
+   "before": 0.85,
+   "n": 258,
+   "n12": 79,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Motomu Sakai",
+     "f": 3,
+     "a": 0,
+     "avg": 86.2,
+     "oavg": 82.87
+    },
+    {
+     "rd": 2,
+     "opp": "Lukas Wenig",
+     "f": 3,
+     "a": 0,
+     "avg": 93.19,
+     "oavg": 83.81
+    },
+    {
+     "rd": 3,
+     "opp": "Raymond van Barneveld",
+     "f": 4,
+     "a": 1,
+     "avg": 98.32,
+     "oavg": 92.79
+    }
+   ]
+  },
+  "Alan Soutar": {
+   "seed": null,
+   "rating": -2.74,
+   "before": -4.6,
+   "n": 67,
+   "n12": 19,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Alexander Merkx",
+     "f": 3,
+     "a": 0,
+     "avg": 96.69,
+     "oavg": 89.03
+    },
+    {
+     "rd": 2,
+     "opp": "Raymond Smith",
+     "f": 3,
+     "a": 2,
+     "avg": 89.35,
+     "oavg": 88.7
+    },
+    {
+     "rd": 3,
+     "opp": "Niko Springer",
+     "f": 4,
+     "a": 1,
+     "avg": 99.41,
+     "oavg": 87.54
+    }
+   ]
+  },
+  "Cam Crabtree": {
+   "seed": null,
+   "rating": -4.41,
+   "before": -5.09,
+   "n": 25,
+   "n12": 9,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Mickey Mansell",
+     "f": 3,
+     "a": 0,
+     "avg": 86.8,
+     "oavg": 84.27
+    },
+    {
+     "rd": 2,
+     "opp": "Ryan Searle",
+     "f": 3,
+     "a": 1,
+     "avg": 91.23,
+     "oavg": 93.88
+    },
+    {
+     "rd": 3,
+     "opp": "Man Lok Leung",
+     "f": 4,
+     "a": 2,
+     "avg": 93.58,
+     "oavg": 88.53
+    }
+   ]
+  }
+ }
+}
