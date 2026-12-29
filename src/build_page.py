@@ -5,7 +5,7 @@ out_rounds = lambda fr: {r: fr[r]["matches"] for r in fr}
 def when(m):
     import datetime as dt
     if "when" not in m: return ""
-    t = dt.datetime.strptime(m["when"], "%Y-%m-%dT%H:%MZ"); return f"{t:%a} {t.day} {t:%b}, {'after ' if m.get('after') else ''}{t:%H:%M}"
+    t = dt.datetime.strptime(m["when"], "%Y-%m-%dT%H:%MZ"); return f"{t:%a} {t.day} {t:%b}, {m.get('pre', '')}{t:%H:%M}"
 def main():
     d = round_numbers(load()); fr = {int(p.stem[5:]): json.loads(p.read_text()) for p in sorted((ROOT / "data/forecasts").glob("round*.json"))}
     meta = json.loads((ROOT / "data/photos/players.json").read_text()) if (ROOT / "data/photos/players.json").exists() else {}
@@ -36,15 +36,19 @@ def main():
     # start times (GMT): first match 15 minutes into the session, then every 90 minutes up to the last 16; longer matches after that only have an order
     from update import sessions, RAW
     import datetime as dt
-    dates = {}
+    dates, seen = {}, {}  # seen runs across rounds: on 29 December one session holds the end of the last 32 and the start of the last 16
     for r, L in sessions(RAW.read_text()).items():
-        dates[r] = [min(s for s, _ in L).date().isoformat(), max(s for s, _ in L).date().isoformat()]; seen = {}
+        dates[r] = [min(s for s, _ in L).date().isoformat(), max(s for s, _ in L).date().isoformat()]
         for s, n in L:
             i = seen[s] = seen.get(s, -1) + 1
             for m in out_rounds(fr).get(r, []):
                 if len(n) == 2 and set(n) == {norm(m["p1"]), norm(m["p2"])}:
                     m["when"] = (s + dt.timedelta(minutes=15 + (90 * i if r <= 4 else 0))).strftime("%Y-%m-%dT%H:%MZ")
-                    if i and r > 4: m["after"] = True
+                    if i and r > 4: m["pre"] = "after "
+        gaps = {s for s, n in L if len(n) < 2}
+        if len(gaps) == 1:  # line-up not published yet, but only one session is left it can be in
+            for m in out_rounds(fr).get(r, []):
+                if "when" not in m: m["when"] = (min(gaps) + dt.timedelta(minutes=15)).strftime("%Y-%m-%dT%H:%MZ"); m["pre"] = "from "
     T = pd.read_csv(ROOT / "data/processed/weights.csv") if (ROOT / "data/processed/weights.csv").exists() else pd.DataFrame()
     out = dict(dates=dates, current=cur, made=max(m.get("made", fr[cur]["made"]) for m in fr[cur]["matches"]), rounds={r: fr[r]["matches"] for r in fr}, players=players, record=rec, trained=fr[cur]["n_matches"], weights=T.to_dict("records"),
                credits=[dict(n=n, by=v["by"], lic=v["lic"], file=v["src"]) for n, v in meta.items()])

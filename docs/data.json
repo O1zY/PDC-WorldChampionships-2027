@@ -21,8 +21,8 @@
 "2027-01-03"
 ]
 },
-"current": 3,
-"made": "2026-12-27T11:09:32+00:00",
+"current": 4,
+"made": "2026-12-29T18:10:50+00:00",
 "rounds": {
 "3": [
 {
@@ -255,6 +255,14 @@
 1
 ],
 "market1": 0.7895,
+"result": [
+4,
+1
+],
+"avgs": [
+98.32,
+92.79
+],
 "when": "2026-12-29T15:45Z"
 },
 {
@@ -287,6 +295,14 @@
 4
 ],
 "market1": 0.5487,
+"result": [
+4,
+2
+],
+"avgs": [
+93.58,
+88.53
+],
 "when": "2026-12-29T12:45Z"
 },
 {
@@ -311,16 +327,119 @@
 2
 ],
 "market1": 0.5263,
+"result": [
+2,
+4
+],
+"avgs": [
+88.19,
+93.52
+],
 "when": "2026-12-29T14:15Z"
+}
+],
+"4": [
+{
+"ix": 0,
+"p1": "Luke Littler",
+"p2": "Cor Dekker",
+"prob1": 0.9742,
+"score": [
+4,
+0
+],
+"market1": null,
+"made": "2026-12-29T18:10:50+00:00",
+"when": "2026-12-29T22:15Z"
+},
+{
+"ix": 1,
+"p1": "Beau Greaves",
+"p2": "Rob Cross",
+"prob1": 0.3757,
+"score": [
+2,
+4
+],
+"market1": null,
+"made": "2026-12-29T18:10:50+00:00",
+"when": "2026-12-29T20:45Z"
+},
+{
+"ix": 2,
+"p1": "Luke Humphries",
+"p2": "Jermaine Wattimena",
+"prob1": 0.8648,
+"score": [
+4,
+1
+],
+"market1": null,
+"made": "2026-12-29T18:10:50+00:00",
+"when": "2026-12-30T19:15Z",
+"pre": "from "
+},
+{
+"ix": 3,
+"p1": "Andrew Gilding",
+"p2": "Martin Schindler",
+"prob1": 0.3327,
+"score": [
+2,
+4
+],
+"market1": null,
+"made": "2026-12-29T18:10:50+00:00",
+"when": "2026-12-30T14:15Z"
+},
+{
+"ix": 4,
+"p1": "Daryl Gurney",
+"p2": "Gary Anderson",
+"prob1": 0.1769,
+"score": [
+1,
+4
+],
+"market1": null,
+"made": "2026-12-29T18:10:50+00:00",
+"when": "2026-12-30T15:45Z"
+},
+{
+"ix": 5,
+"p1": "Ross Smith",
+"p2": "Stephen Bunting",
+"prob1": 0.542,
+"score": [
+4,
+2
+],
+"market1": null,
+"made": "2026-12-29T18:10:50+00:00",
+"when": "2026-12-30T19:15Z",
+"pre": "from "
+},
+{
+"ix": 6,
+"p1": "Alan Soutar",
+"p2": "Cam Crabtree",
+"prob1": 0.632,
+"score": [
+4,
+2
+],
+"market1": null,
+"made": "2026-12-29T18:10:50+00:00",
+"when": "2026-12-30T12:45Z"
 }
 ]
 },
 "players": {
 "Luke Littler": {
 "seed": 1,
-"rating": 8.11,
-"before": 8.13,
-"n": 203,
+"rating": 6.51,
+"before": 6.45,
+"n": 204,
 "n12": 82,
 "results": [
 {
@@ -384,10 +503,10 @@
 },
 "Cor Dekker": {
 "seed": null,
-"rating": -3.2,
-"before": -3.99,
-"n": 16,
-"n12": 5,
+"rating": -3.49,
+"before": -5.67,
+"n": 17,
+"n12": 6,
 "results": [
 {
 "rd": 1,
@@ -450,10 +569,10 @@
 },
 "Beau Greaves": {
 "seed": null,
-"rating": 1.15,
-"before": -0.08,
-"n": 35,
-"n12": 24,
+"rating": 0.08,
+"before": -1.76,
+"n": 36,
+"n12": 25,
 "results": [
 {
 "rd": 1,
@@ -549,9 +668,9 @@
 },
 "Rob Cross": {
 "seed": 24,
-"rating": 3.02,
-"before": 2.69,
-"n": 221,
+"rating": 1.65,
+"before": 1.01,
+"n": 222,
 "n12": 53,
 "results": [
 {
@@ -582,9 +701,9 @@
 },
 "Luke Humphries": {
 "seed": 4,
-"rating": 5.87,
-"before": 5.8,
-"n": 320,
+"rating": 4.35,
+"before": 4.12,
+"n": 321,
 "n12": 93,
 "results": [
 {
@@ -681,10 +800,10 @@
 },
 "Jermaine Wattimena": {
 "seed": 20,
-"rating": 0.48,
-"before": 0.54,
-"n": 184,
-"n12": 57,
+"rating": -1.17,
+"before": -1.14,
+"n": 185,
+"n12": 58,
 "results": [
 {
 "rd": 1,
@@ -747,10 +866,10 @@
 },
 "Andrew Gilding": {
 "seed": 28,
-"rating": -0.83,
-"before": -1.24,
-"n": 169,
-"n12": 53,
+"rating": -2.22,
+"before": -2.93,
+"n": 170,
+"n12": 54,
 "results": [
 {
 "rd": 1,
@@ -780,10 +899,10 @@
 },
 "Martin Schindler": {
 "seed": 12,
-"rating": 1.33,
-"before": 1.06,
-"n": 213,
-"n12": 46,
+"rating": -0.08,
+"before": -0.62,
+"n": 214,
+"n12": 47,
 "results": [
 {
 "rd": 1,
@@ -879,10 +998,10 @@
 },
 "Daryl Gurney": {
 "seed": 31,
-"rating": -0.57,
-"before": -0.79,
-"n": 168,
-"n12": 30,
+"rating": -1.96,
+"before": -2.47,
+"n": 169,
+"n12": 31,
 "results": [
 {
 "rd": 1,
@@ -945,9 +1064,9 @@
 },
 "Gary Anderson": {
 "seed": 18,
-"rating": 3.91,
-"before": 3.85,
-"n": 148,
+"rating": 2.66,
+"before": 2.17,
+"n": 149,
 "n12": 31,
 "results": [
 {
@@ -978,10 +1097,10 @@
 },
 "Ross Smith": {
 "seed": 7,
-"rating": 2.63,
-"before": 2.07,
-"n": 242,
-"n12": 74,
+"rating": 1.28,
+"before": 0.39,
+"n": 243,
+"n12": 75,
 "results": [
 {
 "rd": 1,
@@ -1044,10 +1163,10 @@
 },
 "Stephen Bunting": {
 "seed": 10,
-"rating": 2.28,
-"before": 2.53,
-"n": 257,
-"n12": 78,
+"rating": 0.76,
+"before": 0.85,
+"n": 258,
+"n12": 79,
 "results": [
 {
 "rd": 1,
@@ -1062,6 +1181,13 @@
 "f": 3,
 "a": 0,
 "avg": 93.19
+},
+{
+"rd": 3,
+"opp": "Raymond van Barneveld",
+"f": 4,
+"a": 1,
+"avg": 98.32
 }
 ],
 "nat": "England",
@@ -1088,18 +1214,25 @@
 "f": 3,
 "a": 1,
 "avg": 93.33
+},
+{
+"rd": 3,
+"opp": "Stephen Bunting",
+"f": 1,
+"a": 4,
+"avg": 92.79
 }
 ],
 "nat": "Netherlands",
 "photo": "photos/raymond-van-barneveld.jpg",
-"out": false
+"out": true
 },
 "Alan Soutar": {
 "seed": null,
-"rating": -2.12,
-"before": -2.91,
-"n": 66,
-"n12": 18,
+"rating": -2.74,
+"before": -4.6,
+"n": 67,
+"n12": 19,
 "results": [
 {
 "rd": 1,
@@ -1162,10 +1295,10 @@
 },
 "Cam Crabtree": {
 "seed": null,
-"rating": -3.37,
-"before": -3.41,
-"n": 24,
-"n12": 8,
+"rating": -4.41,
+"before": -5.09,
+"n": 25,
+"n12": 9,
 "results": [
 {
 "rd": 1,
@@ -1180,6 +1313,13 @@
 "f": 3,
 "a": 1,
 "avg": 91.23
+},
+{
+"rd": 3,
+"opp": "Man Lok Leung",
+"f": 4,
+"a": 2,
+"avg": 93.58
 }
 ],
 "nat": "England",
@@ -1206,11 +1346,18 @@
 "f": 3,
 "a": 2,
 "avg": 92.84
+},
+{
+"rd": 3,
+"opp": "Cam Crabtree",
+"f": 2,
+"a": 4,
+"avg": 88.53
 }
 ],
 "nat": "Hong Kong",
 "photo": "photos/man-lok-leung.jpg",
-"out": false
+"out": true
 },
 "Michael van Gerwen": {
 "seed": 6,
@@ -1284,11 +1431,18 @@
 "f": 3,
 "a": 0,
 "avg": 100.64
+},
+{
+"rd": 3,
+"opp": "Dave Chisnall",
+"f": 2,
+"a": 4,
+"avg": 88.19
 }
 ],
 "nat": "Germany",
 "photo": "photos/max-hopp.jpg",
-"out": false
+"out": true
 },
 "Dave Chisnall": {
 "seed": null,
@@ -1310,6 +1464,13 @@
 "f": 3,
 "a": 1,
 "avg": 94.96
+},
+{
+"rd": 3,
+"opp": "Max Hopp",
+"f": 4,
+"a": 2,
+"avg": 93.52
 }
 ],
 "nat": "England",
@@ -1333,11 +1494,11 @@
 {
 "rd": 3,
 "live": true,
-"n": 12,
-"right": 9
+"n": 15,
+"right": 10
 }
 ],
-"trained": 5105,
+"trained": 5117,
 "weights": [
 {
 "w": 0.01,

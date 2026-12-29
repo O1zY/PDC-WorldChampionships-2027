@@ -40,12 +40,22 @@ The model and the bookmakers pick different winners in two matches: Gilding v Se
 |---|---|---|
 | Round 1 | 48 of 64 | Worked out afterwards, using only pre-match data |
 | Round 2 | 20 of 32 | Worked out afterwards, using only pre-match data |
-| Last 32 | 9 of 12 | Called before play |
-| **All forecasts called before play** | **9 of 12** | |
+| Last 32 | 10 of 15 | Called before play |
+| **All forecasts called before play** | **10 of 15** | |
 <!-- /score -->
 
 <!-- picks -->
+### Last 16
 
+| When (GMT) | Pick | Chance | Opponent | Result |
+|---|---|---|---|---|
+| Tue 29 Dec, 22:15 | Luke Littler | 97% | Cor Dekker |  |
+| Tue 29 Dec, 20:45 | Rob Cross | 62% | Beau Greaves |  |
+| Wed 30 Dec, from 19:15 | Luke Humphries | 86% | Jermaine Wattimena |  |
+| Wed 30 Dec, 14:15 | Martin Schindler | 67% | Andrew Gilding |  |
+| Wed 30 Dec, 15:45 | Gary Anderson | 82% | Daryl Gurney |  |
+| Wed 30 Dec, from 19:15 | Ross Smith | 54% | Stephen Bunting |  |
+| Wed 30 Dec, 12:45 | Alan Soutar | 63% | Cam Crabtree |  |
 <!-- /picks -->
 
 ## How it works

@@ -84,7 +84,7 @@ const FL={England:'<path fill="#fff" d="M0 0h60v40H0z"/><path fill="#ce1124" d="
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),pc=v=>v<.005?'<1%':v>.995?'>99%':Math.round(v*100)+'%';
 const flag=n=>`<svg class="flag" viewBox="0 0 60 40" role="img" aria-label="${esc(n)}">${FL[n]||''}</svg>`;
 const RN={1:'Round 1',2:'Round 2',3:'Last 32',4:'Last 16',5:'Quarter-finals',6:'Semi-finals',7:'Final',8:'Champion'},SETS={3:4,4:4,5:5,6:6,7:7};
-const when=m=>{if(!m.when)return'';const o=x=>new Date(m.when).toLocaleString('en-GB',{timeZone:'Europe/London',...x});return`${o({weekday:'short'})} ${o({day:'numeric',month:'short'})}, ${m.after?'after ':''}${o({hour:'2-digit',minute:'2-digit'})}`};
+const when=m=>{if(!m.when)return'';const o=x=>new Date(m.when).toLocaleString('en-GB',{timeZone:'Europe/London',...x});return`${o({weekday:'short'})} ${o({day:'numeric',month:'short'})}, ${m.pre||''}${o({hour:'2-digit',minute:'2-digit'})}`};
 const days=d=>{const[a,b]=d.map(x=>new Date(x+'T12:00Z')),f=(x,o)=>x.toLocaleDateString('en-GB',{timeZone:'Europe/London',...o}),l={day:'numeric',month:'long'};return d[0]===d[1]?f(b,l):`${f(a,{day:'numeric'})} to ${f(b,l)}`};
 const sur=n=>n==='Man Lok Leung'?'Leung':n.replace(/^\S+ /,''),ini=n=>n.split(' ').map(x=>x[0]).slice(0,1)+sur(n)[0].toUpperCase();
 fetch('data.json').then(r=>r.json()).then(D=>{
