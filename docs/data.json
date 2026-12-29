@@ -115,6 +115,14 @@
 1
 ],
 "market1": 0.8955,
+"result": [
+4,
+0
+],
+"avgs": [
+102.32,
+93.72
+],
 "when": "2026-12-28T20:45Z"
 },
 {
@@ -147,6 +155,14 @@
 4
 ],
 "market1": 0.6018,
+"result": [
+2,
+4
+],
+"avgs": [
+92.19,
+96.64
+],
 "when": "2026-12-28T14:15Z"
 },
 {
@@ -179,6 +195,14 @@
 1
 ],
 "market1": 0.828,
+"result": [
+3,
+4
+],
+"avgs": [
+94.83,
+96.36
+],
 "when": "2026-12-28T22:15Z"
 },
 {
@@ -191,6 +215,14 @@
 4
 ],
 "market1": 0.3275,
+"result": [
+1,
+4
+],
+"avgs": [
+93.44,
+103.23
+],
 "when": "2026-12-28T15:45Z"
 },
 {
@@ -203,6 +235,14 @@
 2
 ],
 "market1": 0.6556,
+"result": [
+4,
+1
+],
+"avgs": [
+102.92,
+99.94
+],
 "when": "2026-12-28T19:15Z"
 },
 {
@@ -227,6 +267,14 @@
 4
 ],
 "market1": 0.4513,
+"result": [
+4,
+1
+],
+"avgs": [
+99.41,
+87.54
+],
 "when": "2026-12-28T12:45Z"
 },
 {
@@ -552,6 +600,13 @@
 "f": 3,
 "a": 0,
 "avg": 98.58
+},
+{
+"rd": 3,
+"opp": "Ritchie Edhouse",
+"f": 4,
+"a": 0,
+"avg": 102.32
 }
 ],
 "nat": "England",
@@ -578,11 +633,18 @@
 "f": 3,
 "a": 2,
 "avg": 95.48
+},
+{
+"rd": 3,
+"opp": "Luke Humphries",
+"f": 0,
+"a": 4,
+"avg": 93.72
 }
 ],
 "nat": "England",
 "photo": "photos/ritchie-edhouse.jpg",
-"out": false
+"out": true
 },
 "Adam Gawlas": {
 "seed": null,
@@ -670,11 +732,18 @@
 "f": 3,
 "a": 2,
 "avg": 96.0
+},
+{
+"rd": 3,
+"opp": "Andrew Gilding",
+"f": 2,
+"a": 4,
+"avg": 92.19
 }
 ],
 "nat": "England",
 "photo": "photos/archie-self.jpg",
-"out": false
+"out": true
 },
 "Andrew Gilding": {
 "seed": 28,
@@ -696,6 +765,13 @@
 "f": 3,
 "a": 1,
 "avg": 92.6
+},
+{
+"rd": 3,
+"opp": "Archie Self",
+"f": 4,
+"a": 2,
+"avg": 96.64
 }
 ],
 "nat": "England",
@@ -788,11 +864,18 @@
 "f": 3,
 "a": 0,
 "avg": 103.64
+},
+{
+"rd": 3,
+"opp": "Daryl Gurney",
+"f": 3,
+"a": 4,
+"avg": 94.83
 }
 ],
 "nat": "Netherlands",
 "photo": "photos/gian-van-veen.jpg",
-"out": false
+"out": true
 },
 "Daryl Gurney": {
 "seed": 31,
@@ -814,6 +897,13 @@
 "f": 3,
 "a": 2,
 "avg": 96.4
+},
+{
+"rd": 3,
+"opp": "Gian van Veen",
+"f": 4,
+"a": 3,
+"avg": 96.36
 }
 ],
 "nat": "Northern Ireland",
@@ -840,11 +930,18 @@
 "f": 3,
 "a": 1,
 "avg": 97.18
+},
+{
+"rd": 3,
+"opp": "Gary Anderson",
+"f": 1,
+"a": 4,
+"avg": 93.44
 }
 ],
 "nat": "England",
 "photo": "photos/justin-hood.jpg",
-"out": false
+"out": true
 },
 "Gary Anderson": {
 "seed": 18,
@@ -866,6 +963,13 @@
 "f": 3,
 "a": 0,
 "avg": 98.18
+},
+{
+"rd": 3,
+"opp": "Justin Hood",
+"f": 4,
+"a": 1,
+"avg": 103.23
 }
 ],
 "nat": "Scotland",
@@ -892,6 +996,13 @@
 "f": 3,
 "a": 1,
 "avg": 102.0
+},
+{
+"rd": 3,
+"opp": "Niels Zonneveld",
+"f": 4,
+"a": 1,
+"avg": 102.92
 }
 ],
 "nat": "England",
@@ -918,11 +1029,18 @@
 "f": 3,
 "a": 2,
 "avg": 88.24
+},
+{
+"rd": 3,
+"opp": "Ross Smith",
+"f": 1,
+"a": 4,
+"avg": 99.94
 }
 ],
 "nat": "Netherlands",
 "photo": "photos/niels-zonneveld.jpg",
-"out": false
+"out": true
 },
 "Stephen Bunting": {
 "seed": 10,
@@ -996,6 +1114,13 @@
 "f": 3,
 "a": 2,
 "avg": 89.35
+},
+{
+"rd": 3,
+"opp": "Niko Springer",
+"f": 4,
+"a": 1,
+"avg": 99.41
 }
 ],
 "nat": "Scotland",
@@ -1022,11 +1147,18 @@
 "f": 3,
 "a": 1,
 "avg": 92.99
+},
+{
+"rd": 3,
+"opp": "Alan Soutar",
+"f": 1,
+"a": 4,
+"avg": 87.54
 }
 ],
 "nat": "Germany",
 "photo": "photos/niko-springer.jpg",
-"out": false
+"out": true
 },
 "Cam Crabtree": {
 "seed": null,
@@ -1201,8 +1333,8 @@
 {
 "rd": 3,
 "live": true,
-"n": 6,
-"right": 5
+"n": 12,
+"right": 9
 }
 ],
 "trained": 5105,
