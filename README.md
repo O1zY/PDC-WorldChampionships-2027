@@ -96,11 +96,23 @@ The model's edge over seeding is in knowing how sure to be, not in picking more 
 
 They call one or two more winners, which is well within luck, but give less accurate chances. Trained only on past World Championships (502 matches), they did clearly worse. So the simpler model stays.
 
+**Does finishing help?** Added on 29 December, after the last 32 (`src/finishing.py`). I built a checkout rating for every player from about 4,900 matches and 150,000 darts at doubles, then added it to the model.
+
+| Winners called | All rounds (502) | Last 32 on (152) | Last 16 on (75) |
+|---|---|---|---|
+| **Average only (main model)** | 346 | 108 | 55 |
+| Average + checkout % | 347 | 108 | 55 |
+| Checkout % only | 285 | 90 | 48 |
+
+Log loss is level too: 0.561 without it and 0.561 with it from the last 32 on. Doubles do decide matches: at the last eight championships the better finisher on the day won 584 of 778. But a player's checkout rate is hard to know in advance. From 2025 to 2026 it carried over about half as well as their average did (correlation 0.34 against 0.68), and the average already drops with every missed double.
+
+So the headline forecast stays on averages, and a second set with finishing included is locked beside it from the last 16 on, in `data/forecasts_finishing/`. I'll score both.
+
 **What didn't help:** adding seeding and winning margins once scoring was known, and letting the model rewrite its own confidence after a round of upsets.
 
 ## Limits
 
-- Checkout percentage isn't in the data, so the model only sees scoring.
+- The headline model only sees three-dart averages. Checkout percentage runs beside it, and covers about 80 events rather than every match.
 - Some players have very few recorded matches. Jack Drayton and Archie Self came into the last 32 with two each.
 - The 2025 UK Open has only 10 matches in the data, and one 2023 Players Championship weekend is missing.
 - The extra weight and half-life were chosen on the same past championships the test scores come from, so those scores are slightly flattering. The locked forecasts are the fair test.
@@ -117,6 +129,7 @@ They call one or two more winners, which is well within luck, but give less accu
 | `src/build_page.py`, `src/share.js` | Page data and the share image |
 | `data/processed/matches.csv` | About 6,000 parsed matches with averages |
 | `data/forecasts/` | Frozen forecasts, one per round |
+| `src/finishing.py`, `data/forecasts_finishing/` | Checkout test, and the frozen second set with finishing included |
 
 ## Running a round
 
@@ -132,3 +145,4 @@ Each round waits for the one before to finish, with one exception: the last 16 s
 ## Sources
 
 Match scores and averages, including the page text in `data/raw/wiki/`: Wikipedia, CC BY-SA 4.0. Photos: Wikimedia Commons, credited one by one on the page and in `data/photos/players.json`. Bookmaker chances are Paddy Power prices with the margin removed, shown for comparison and never used by the model.
+- Checkout percentages: [Darts Orakel](https://dartsorakel.com). Their table isn't republished here, so `src/finishing.py` needs your own copy.
