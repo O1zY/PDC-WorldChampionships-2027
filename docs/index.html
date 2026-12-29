@@ -75,7 +75,7 @@ details{margin-top:16px;font-size:14px}summary{cursor:pointer;min-height:44px;di
 <li><b>Chance of a set.</b> The gap between two ratings gives the chance of winning a set, learned from 502 matches at past World Championships. That is then played out over the format: first to 4 sets in the last 32 and last 16, up to first to 7 in the final.</li>
 <li><b>Learning between rounds.</b> After each round, every new average goes into the ratings at four times normal weight, and the model is re-run. I also tested letting it rewrite its own confidence after a round of upsets. That made it worse, so it only shifts slowly.</li>
 <li><b>Left out because they didn't help.</b> Seeding and winning margins added nothing once scoring was known.</li>
-<li><b>What it can't see.</b> Checkout percentage isn't in the data. Some players have very few recorded matches (Jack Drayton and Archie Self came into the last 32 with two each, both from this tournament), so their numbers lean on those.</li></ul>
+<li><b>What it can't see.</b> These chances use three-dart averages, not finishing. I tested adding checkout percentage on 502 past matches and it didn't make the picks better, so it runs as a second set on GitHub. Some players have very few recorded matches (Jack Drayton and Archie Self came into the last 32 with two each, both from this tournament), so their numbers lean on those.</li></ul>
 <details><summary>Data and photo credits</summary><p>Match scores and averages from Wikipedia (CC BY-SA 4.0). Bookmaker chances are Paddy Power prices taken before the round, with the margin removed; they are shown for comparison and never used by the model. Analysis by Ollie Hanks.</p><p id="cred"></p></details></div></section>
 </main>
 <script>
