@@ -428,6 +428,14 @@
 "1/33",
 "18/1"
 ],
+"result": [
+4,
+1
+],
+"avgs": [
+103.46,
+90.79
+],
 "when": "2026-12-29T22:15Z"
 },
 {
@@ -601,6 +609,13 @@
 "f": 4,
 "a": 2,
 "avg": 102.13
+},
+{
+"rd": 4,
+"opp": "Cor Dekker",
+"f": 4,
+"a": 1,
+"avg": 103.46
 }
 ],
 "nat": "England",
@@ -667,11 +682,18 @@
 "f": 4,
 "a": 1,
 "avg": 97.34
+},
+{
+"rd": 4,
+"opp": "Luke Littler",
+"f": 1,
+"a": 4,
+"avg": 90.79
 }
 ],
 "nat": "Norway",
 "photo": null,
-"out": false
+"out": true
 },
 "Kevin Doets": {
 "seed": 17,
@@ -1668,9 +1690,9 @@
 {
 "rd": 4,
 "live": true,
-"n": 1,
-"right": 1,
-"bookies": 1
+"n": 2,
+"right": 2,
+"bookies": 2
 }
 ],
 "trained": 5117,
