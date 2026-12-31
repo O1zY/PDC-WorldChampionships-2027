@@ -21,8 +21,8 @@
 "2027-01-03"
 ]
 },
-"current": 4,
-"made": "2026-12-29T20:37:04+00:00",
+"current": 5,
+"made": "2026-12-31T08:22:08+00:00",
 "rounds": {
 "3": [
 {
@@ -482,6 +482,14 @@
 "2/9",
 "4/1"
 ],
+"result": [
+4,
+1
+],
+"avgs": [
+100.88,
+91.54
+],
 "when": "2026-12-30T20:45Z"
 },
 {
@@ -500,6 +508,14 @@
 "prices": [
 "9/4",
 "2/5"
+],
+"result": [
+4,
+3
+],
+"avgs": [
+92.92,
+94.82
 ],
 "when": "2026-12-30T14:15Z"
 },
@@ -520,6 +536,14 @@
 "4/1",
 "2/9"
 ],
+"result": [
+0,
+4
+],
+"avgs": [
+93.98,
+100.82
+],
 "when": "2026-12-30T15:45Z"
 },
 {
@@ -538,6 +562,14 @@
 "prices": [
 "4/7",
 "11/8"
+],
+"result": [
+4,
+2
+],
+"avgs": [
+95.08,
+95.38
 ],
 "when": "2026-12-30T19:15Z"
 },
@@ -558,6 +590,14 @@
 "8/13",
 "7/5"
 ],
+"result": [
+4,
+3
+],
+"avgs": [
+91.04,
+96.92
+],
 "when": "2026-12-30T12:45Z"
 },
 {
@@ -577,16 +617,102 @@
 "4/6",
 "13/10"
 ],
+"result": [
+4,
+3
+],
+"avgs": [
+94.66,
+92.2
+],
 "when": "2026-12-30T22:15Z"
+}
+],
+"5": [
+{
+"ix": 0,
+"p1": "Luke Littler",
+"p2": "Rob Cross",
+"prob1": 0.8389,
+"score": [
+5,
+2
+],
+"market1": 0.7901,
+"made": "2026-12-31T08:22:08+00:00",
+"avg1": 0.8479,
+"finishing": true,
+"prices": [
+"2/9",
+"18/5"
+],
+"when": "2027-01-01T21:00Z"
+},
+{
+"ix": 1,
+"p1": "Luke Humphries",
+"p2": "Andrew Gilding",
+"prob1": 0.9339,
+"score": [
+5,
+1
+],
+"market1": 0.9112,
+"made": "2026-12-31T08:22:08+00:00",
+"avg1": 0.9298,
+"finishing": true,
+"prices": [
+"1/14",
+"10/1"
+],
+"when": "2027-01-01T19:15Z"
+},
+{
+"ix": 2,
+"p1": "Gary Anderson",
+"p2": "Ross Smith",
+"prob1": 0.6402,
+"score": [
+5,
+3
+],
+"market1": 0.5657,
+"made": "2026-12-31T08:22:08+00:00",
+"avg1": 0.6427,
+"finishing": true,
+"prices": [
+"8/11",
+"5/4"
+],
+"when": "2027-01-01T14:30Z"
+},
+{
+"ix": 3,
+"p1": "Alan Soutar",
+"p2": "Ryan Joyce",
+"prob1": 0.4515,
+"score": [
+3,
+5
+],
+"market1": 0.4884,
+"made": "2026-12-31T08:22:08+00:00",
+"avg1": 0.4967,
+"finishing": true,
+"prices": [
+"1/1",
+"10/11"
+],
+"when": "2027-01-01T12:45Z"
 }
 ]
 },
 "players": {
 "Luke Littler": {
 "seed": 1,
-"rating": 6.51,
-"before": 6.45,
-"n": 204,
+"rating": 4.95,
+"before": 4.82,
+"n": 205,
 "n12": 82,
 "results": [
 {
@@ -836,10 +962,10 @@
 },
 "Rob Cross": {
 "seed": 24,
-"rating": 1.65,
-"before": 1.01,
-"n": 222,
-"n12": 53,
+"rating": 0.39,
+"before": -0.62,
+"n": 223,
+"n12": 54,
 "results": [
 {
 "rd": 1,
@@ -876,9 +1002,9 @@
 },
 "Luke Humphries": {
 "seed": 4,
-"rating": 4.35,
-"before": 4.12,
-"n": 321,
+"rating": 2.77,
+"before": 2.49,
+"n": 322,
 "n12": 93,
 "results": [
 {
@@ -901,6 +1027,13 @@
 "f": 4,
 "a": 0,
 "avg": 102.32
+},
+{
+"rd": 4,
+"opp": "Jermaine Wattimena",
+"f": 4,
+"a": 1,
+"avg": 100.88
 }
 ],
 "nat": "England",
@@ -1000,11 +1133,18 @@
 "f": 4,
 "a": 2,
 "avg": 93.58
+},
+{
+"rd": 4,
+"opp": "Luke Humphries",
+"f": 1,
+"a": 4,
+"avg": 91.54
 }
 ],
 "nat": "Netherlands",
 "photo": "photos/jermaine-wattimena.jpg",
-"out": false
+"out": true
 },
 "Archie Self": {
 "seed": null,
@@ -1041,10 +1181,10 @@
 },
 "Andrew Gilding": {
 "seed": 28,
-"rating": -2.22,
-"before": -2.93,
-"n": 170,
-"n12": 54,
+"rating": -3.84,
+"before": -4.55,
+"n": 171,
+"n12": 55,
 "results": [
 {
 "rd": 1,
@@ -1066,6 +1206,13 @@
 "f": 4,
 "a": 2,
 "avg": 96.64
+},
+{
+"rd": 4,
+"opp": "Martin Schindler",
+"f": 4,
+"a": 3,
+"avg": 92.92
 }
 ],
 "nat": "England",
@@ -1099,11 +1246,18 @@
 "f": 4,
 "a": 2,
 "avg": 98.98
+},
+{
+"rd": 4,
+"opp": "Andrew Gilding",
+"f": 3,
+"a": 4,
+"avg": 94.82
 }
 ],
 "nat": "Germany",
 "photo": "photos/martin-schindler.jpg",
-"out": false
+"out": true
 },
 "Krzysztof Ratajski": {
 "seed": 21,
@@ -1198,11 +1352,18 @@
 "f": 4,
 "a": 3,
 "avg": 96.36
+},
+{
+"rd": 4,
+"opp": "Gary Anderson",
+"f": 0,
+"a": 4,
+"avg": 93.98
 }
 ],
 "nat": "Northern Ireland",
 "photo": "photos/daryl-gurney.jpg",
-"out": false
+"out": true
 },
 "Justin Hood": {
 "seed": null,
@@ -1239,9 +1400,9 @@
 },
 "Gary Anderson": {
 "seed": 18,
-"rating": 2.66,
-"before": 2.17,
-"n": 149,
+"rating": 1.22,
+"before": 0.54,
+"n": 150,
 "n12": 31,
 "results": [
 {
@@ -1264,6 +1425,13 @@
 "f": 4,
 "a": 1,
 "avg": 103.23
+},
+{
+"rd": 4,
+"opp": "Daryl Gurney",
+"f": 4,
+"a": 0,
+"avg": 100.82
 }
 ],
 "nat": "Scotland",
@@ -1272,10 +1440,10 @@
 },
 "Ross Smith": {
 "seed": 7,
-"rating": 1.28,
-"before": 0.39,
-"n": 243,
-"n12": 75,
+"rating": -0.39,
+"before": -1.23,
+"n": 244,
+"n12": 76,
 "results": [
 {
 "rd": 1,
@@ -1297,6 +1465,13 @@
 "f": 4,
 "a": 1,
 "avg": 102.92
+},
+{
+"rd": 4,
+"opp": "Stephen Bunting",
+"f": 4,
+"a": 2,
+"avg": 95.08
 }
 ],
 "nat": "England",
@@ -1363,11 +1538,18 @@
 "f": 4,
 "a": 1,
 "avg": 98.32
+},
+{
+"rd": 4,
+"opp": "Ross Smith",
+"f": 2,
+"a": 4,
+"avg": 95.38
 }
 ],
 "nat": "England",
 "photo": "photos/stephen-bunting.jpg",
-"out": false
+"out": true
 },
 "Raymond van Barneveld": {
 "seed": null,
@@ -1404,10 +1586,10 @@
 },
 "Alan Soutar": {
 "seed": null,
-"rating": -2.74,
-"before": -4.6,
-"n": 67,
-"n12": 19,
+"rating": -4.54,
+"before": -6.22,
+"n": 68,
+"n12": 20,
 "results": [
 {
 "rd": 1,
@@ -1429,6 +1611,13 @@
 "f": 4,
 "a": 1,
 "avg": 99.41
+},
+{
+"rd": 4,
+"opp": "Cam Crabtree",
+"f": 4,
+"a": 3,
+"avg": 91.04
 }
 ],
 "nat": "Scotland",
@@ -1495,11 +1684,18 @@
 "f": 4,
 "a": 2,
 "avg": 93.58
+},
+{
+"rd": 4,
+"opp": "Alan Soutar",
+"f": 3,
+"a": 4,
+"avg": 96.92
 }
 ],
 "nat": "England",
 "photo": "photos/cam-crabtree.jpg",
-"out": false
+"out": true
 },
 "Man Lok Leung": {
 "seed": null,
@@ -1569,10 +1765,10 @@
 },
 "Ryan Joyce": {
 "seed": 27,
-"rating": -2.43,
-"before": -2.34,
-"n": 152,
-"n12": 48,
+"rating": -4.5,
+"before": -4.6,
+"n": 153,
+"n12": 49,
 "results": [
 {
 "rd": 1,
@@ -1594,6 +1790,13 @@
 "f": 4,
 "a": 2,
 "avg": 92.29
+},
+{
+"rd": 4,
+"opp": "Dave Chisnall",
+"f": 4,
+"a": 3,
+"avg": 94.66
 }
 ],
 "nat": "England",
@@ -1660,11 +1863,18 @@
 "f": 4,
 "a": 2,
 "avg": 93.52
+},
+{
+"rd": 4,
+"opp": "Ryan Joyce",
+"f": 3,
+"a": 4,
+"avg": 92.2
 }
 ],
 "nat": "England",
 "photo": "photos/dave-chisnall.jpg",
-"out": false
+"out": true
 }
 },
 "record": [
@@ -1690,12 +1900,12 @@
 {
 "rd": 4,
 "live": true,
-"n": 2,
-"right": 2,
-"bookies": 2
+"n": 8,
+"right": 6,
+"bookies": 7
 }
 ],
-"trained": 5117,
+"trained": 5126,
 "weights": [
 {
 "w": 0.01,

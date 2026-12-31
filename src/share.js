@@ -4,7 +4,7 @@ const [,,url,out]=process.argv,b=await chromium.launch(),p=await b.newPage({view
 await p.goto(url);await p.waitForSelector('#board .pl');await p.waitForTimeout(800);
 await p.evaluate(async()=>{
  const D=await (await fetch('data.json')).json(),M=D.rounds[D.current],sur=n=>n==='Man Lok Leung'?'Leung':n.replace(/^\S+ /,'');
- const RN={3:'last 32',4:'last 16',5:'quarter-finals',6:'semi-finals',7:'final'}[D.current];
+ const RN={3:'last 32',4:'last 16',5:'quarter-final',6:'semi-final',7:'final'}[D.current];
  const Z=Math.min(900,680+(8-Math.ceil(M.length/2))*37),lic={};D.credits.forEach(c=>(lic[c.lic]??=new Set()).add(c.by));
  document.querySelectorAll('#board .rim').forEach(e=>{e.setAttribute('stroke','#e9d9b0');e.setAttribute('stroke-width',2.5)});
  const svg=document.getElementById('board').outerHTML,css=[...document.querySelectorAll('style')].map(s=>s.outerHTML).join('');

@@ -1,0 +1,43 @@
+{
+ "round": 5,
+ "model": "three-dart average plus checkout %",
+ "made": "2026-12-31T08:22:08+00:00",
+ "weights": {
+  "average": 0.7166,
+  "checkout": 0.0857
+ },
+ "matches": [
+  {
+   "ix": 0,
+   "p1": "Luke Littler",
+   "p2": "Rob Cross",
+   "prob1": 0.8389,
+   "checkout_rating1": 42.18,
+   "checkout_rating2": 42.55
+  },
+  {
+   "ix": 1,
+   "p1": "Luke Humphries",
+   "p2": "Andrew Gilding",
+   "prob1": 0.9339,
+   "checkout_rating1": 40.49,
+   "checkout_rating2": 37.69
+  },
+  {
+   "ix": 2,
+   "p1": "Gary Anderson",
+   "p2": "Ross Smith",
+   "prob1": 0.6402,
+   "checkout_rating1": 40.84,
+   "checkout_rating2": 40.71
+  },
+  {
+   "ix": 3,
+   "p1": "Alan Soutar",
+   "p2": "Ryan Joyce",
+   "prob1": 0.4515,
+   "checkout_rating1": 36.96,
+   "checkout_rating2": 41.26
+  }
+ ]
+}
