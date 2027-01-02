@@ -6,7 +6,7 @@ From the last 32 onwards, the model gives every match a winner and a chance **be
 
 **Live page:** https://o1zy.github.io/PDC-WorldChampionships-2027/ (source: `docs/index.html`). To run it locally: `python -m http.server --directory docs`, then open http://localhost:8000.
 
-![Quarter-final picks, model against bookies](assets/images/quarter-finals.png)
+![Semi-final picks, model against bookies](assets/images/semi-finals.png)
 
 ## Last 32 forecast
 
@@ -42,18 +42,26 @@ The model and the bookmakers pick different winners in two matches: Gilding v Se
 | Round 2 | 20 of 32 |  | Worked out afterwards, using only pre-match data |
 | Last 32 | 10 of 16 | 10 | Called before play |
 | Last 16 | 6 of 8 | 7 | Called before play |
-| **All forecasts called before play** | **16 of 24** | 17 | |
+| Quarter-finals | 3 of 4 | 3 | Called before play |
+| **All forecasts called before play** | **19 of 28** | 20 | |
 <!-- /score -->
 
 <!-- picks -->
+### Semi-finals
+
+| When (GMT) | Model's pick | Opponent | Model | Bookies, same player | Average only | Result |
+|---|---|---|---|---|---|---|
+| Sat 2 Jan, 21:45 | Luke Littler | Luke Humphries | 73% | 70% | 72% |  |
+| Sat 2 Jan, 19:50 | Ross Smith | Ryan Joyce | 84% | 81% | 85% |  |
+
 ### Quarter-finals
 
 | When (GMT) | Model's pick | Opponent | Model | Bookies, same player | Average only | Result |
 |---|---|---|---|---|---|---|
-| Fri 1 Jan, 21:00 | Luke Littler | Rob Cross | 84% | 79% | 85% |  |
-| Fri 1 Jan, 19:15 | Luke Humphries | Andrew Gilding | 93% | 91% | 93% |  |
-| Fri 1 Jan, 14:30 | Gary Anderson | Ross Smith | 64% | 57% | 64% |  |
-| Fri 1 Jan, 12:45 | Ryan Joyce | Alan Soutar | 55% | 51% | 50% |  |
+| Fri 1 Jan, 21:00 | Luke Littler | Rob Cross | 84% | 79% | 85% | Right, 5-3 |
+| Fri 1 Jan, 19:15 | Luke Humphries | Andrew Gilding | 93% | 91% | 93% | Right, 5-1 |
+| Fri 1 Jan, 14:30 | Gary Anderson | Ross Smith | 64% | 57% | 64% | Wrong, 2-5 |
+| Fri 1 Jan, 12:45 | Ryan Joyce | Alan Soutar | 55% | 51% | 50% | Right, 5-1 |
 
 ### Last 16
 
@@ -73,7 +81,7 @@ The model and the bookmakers pick different winners in two matches: Gilding v Se
 
 1. **Scoring rating.** Every player is rated on three-dart average across about 5,100 matches since late 2022. A weighted ridge regression separates how good the player is from how high-scoring the event was. Older matches count less (600-day half-life).
 2. **Finishing rating (from the last 16).** Every player is also rated on checkout percentage, from about 4,900 matches, in a similar way, weighted by darts thrown at doubles. This tournament counts at normal weight here.
-3. **Chance of a set.** The gaps between two players on both ratings go into a logistic regression, fitted on set scores from the 2022 to 2026 World Championships and this one so far. It learns how much each rating should count: currently 0.72 for scoring and 0.09 for finishing.
+3. **Chance of a set.** The gaps between two players on both ratings go into a logistic regression, fitted on set scores from the 2022 to 2026 World Championships and this one so far. It learns how much each rating should count: currently 0.71 for scoring and 0.11 for finishing.
 4. **Chance of the match.** The set chance is played out over the round's format: first to 4 sets in the last 32 and last 16, then 5, 6 and 7.
 5. **Learning between rounds.** Every new average goes into the ratings at four times normal weight, the set model is refitted with the new results, and the next round is forecast.
 
@@ -142,7 +150,7 @@ So finishing neither helps nor hurts much. It went into the main model from the 
 | `data/processed/matches.csv` | About 6,000 parsed matches with averages |
 | `data/forecasts/` | Frozen average-only forecasts, one per round |
 | `src/finishing.py`, `data/forecasts_finishing/` | The main model from the last 16 (average + checkout %), its test and its frozen forecasts |
-| `data/odds_r3.csv` to `data/odds_r5.csv` | Bookmaker prices, for comparison only |
+| `data/odds_r3.csv` to `data/odds_r6.csv` | Bookmaker prices, for comparison only |
 
 ## Running a round
 
@@ -159,5 +167,5 @@ Each round waits for the one before to finish, with one exception: the last 16 s
 
 Match scores and averages, including the page text in `data/raw/wiki/`: Wikipedia, CC BY-SA 4.0. Photos: Wikimedia Commons, credited one by one on the page and in `data/photos/players.json`.
 
-- Bookmaker chances: Paddy Power prices for the last 32, best UK prices listed by [live-darts.com](https://www.live-darts.com/darts-odds/world-championship/) from the last 16 on, taken before each match with the margin removed. For comparison only; the model never uses them.
+- Bookmaker chances: Paddy Power prices for the last 32, best UK prices listed by [live-darts.com](https://www.live-darts.com/darts-odds/world-championship/) for the last 16 and quarter-finals, and by [Oddschecker](https://www.oddschecker.com/darts/pdc-world-championship) for the semi-finals, taken before each match with the margin removed. For comparison only; the model never uses them.
 - Checkout percentages: [Darts Orakel](https://dartsorakel.com). Their table isn't republished here, so `src/finishing.py` needs your own copy.

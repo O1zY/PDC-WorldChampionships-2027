@@ -21,8 +21,8 @@
 "2027-01-03"
 ]
 },
-"current": 5,
-"made": "2026-12-31T08:22:08+00:00",
+"current": 6,
+"made": "2027-01-02T08:22:06+00:00",
 "rounds": {
 "3": [
 {
@@ -646,6 +646,14 @@
 "2/9",
 "18/5"
 ],
+"result": [
+5,
+3
+],
+"avgs": [
+105.97,
+103.64
+],
 "when": "2027-01-01T21:00Z"
 },
 {
@@ -664,6 +672,14 @@
 "prices": [
 "1/14",
 "10/1"
+],
+"result": [
+5,
+1
+],
+"avgs": [
+101.84,
+93.79
 ],
 "when": "2027-01-01T19:15Z"
 },
@@ -684,6 +700,14 @@
 "8/11",
 "5/4"
 ],
+"result": [
+2,
+5
+],
+"avgs": [
+99.71,
+102.47
+],
 "when": "2027-01-01T14:30Z"
 },
 {
@@ -703,16 +727,64 @@
 "1/1",
 "10/11"
 ],
+"result": [
+1,
+5
+],
+"avgs": [
+91.67,
+95.55
+],
 "when": "2027-01-01T12:45Z"
+}
+],
+"6": [
+{
+"ix": 0,
+"p1": "Luke Littler",
+"p2": "Luke Humphries",
+"prob1": 0.7299,
+"score": [
+6,
+3
+],
+"market1": 0.6989,
+"made": "2027-01-02T08:22:06+00:00",
+"avg1": 0.7166,
+"finishing": true,
+"prices": [
+"2/5",
+"9/4"
+],
+"when": "2027-01-02T21:45Z"
+},
+{
+"ix": 1,
+"p1": "Ross Smith",
+"p2": "Ryan Joyce",
+"prob1": 0.8354,
+"score": [
+6,
+2
+],
+"market1": 0.8065,
+"made": "2027-01-02T08:22:06+00:00",
+"avg1": 0.8513,
+"finishing": true,
+"prices": [
+"1/5",
+"4/1"
+],
+"when": "2027-01-02T19:50Z"
 }
 ]
 },
 "players": {
 "Luke Littler": {
 "seed": 1,
-"rating": 4.95,
-"before": 4.82,
-"n": 205,
+"rating": 3.79,
+"before": 3.44,
+"n": 206,
 "n12": 82,
 "results": [
 {
@@ -742,6 +814,13 @@
 "f": 4,
 "a": 1,
 "avg": 103.46
+},
+{
+"rd": 5,
+"opp": "Rob Cross",
+"f": 5,
+"a": 3,
+"avg": 105.97
 }
 ],
 "nat": "England",
@@ -994,18 +1073,25 @@
 "f": 4,
 "a": 2,
 "avg": 103.48
+},
+{
+"rd": 5,
+"opp": "Luke Littler",
+"f": 3,
+"a": 5,
+"avg": 103.64
 }
 ],
 "nat": "England",
 "photo": "photos/rob-cross.jpg",
-"out": false
+"out": true
 },
 "Luke Humphries": {
 "seed": 4,
-"rating": 2.77,
-"before": 2.49,
-"n": 322,
-"n12": 93,
+"rating": 1.49,
+"before": 1.11,
+"n": 323,
+"n12": 94,
 "results": [
 {
 "rd": 1,
@@ -1034,6 +1120,13 @@
 "f": 4,
 "a": 1,
 "avg": 100.88
+},
+{
+"rd": 5,
+"opp": "Andrew Gilding",
+"f": 5,
+"a": 1,
+"avg": 101.84
 }
 ],
 "nat": "England",
@@ -1213,11 +1306,18 @@
 "f": 4,
 "a": 3,
 "avg": 92.92
+},
+{
+"rd": 5,
+"opp": "Luke Humphries",
+"f": 1,
+"a": 5,
+"avg": 93.79
 }
 ],
 "nat": "England",
 "photo": "photos/andrew-gilding.jpg",
-"out": false
+"out": true
 },
 "Martin Schindler": {
 "seed": 12,
@@ -1432,18 +1532,25 @@
 "f": 4,
 "a": 0,
 "avg": 100.82
+},
+{
+"rd": 5,
+"opp": "Ross Smith",
+"f": 2,
+"a": 5,
+"avg": 99.71
 }
 ],
 "nat": "Scotland",
 "photo": "photos/gary-anderson.jpg",
-"out": false
+"out": true
 },
 "Ross Smith": {
 "seed": 7,
-"rating": -0.39,
-"before": -1.23,
-"n": 244,
-"n12": 76,
+"rating": -1.49,
+"before": -2.62,
+"n": 245,
+"n12": 77,
 "results": [
 {
 "rd": 1,
@@ -1472,6 +1579,13 @@
 "f": 4,
 "a": 2,
 "avg": 95.08
+},
+{
+"rd": 5,
+"opp": "Gary Anderson",
+"f": 5,
+"a": 2,
+"avg": 102.47
 }
 ],
 "nat": "England",
@@ -1618,11 +1732,18 @@
 "f": 4,
 "a": 3,
 "avg": 91.04
+},
+{
+"rd": 5,
+"opp": "Ryan Joyce",
+"f": 1,
+"a": 5,
+"avg": 91.67
 }
 ],
 "nat": "Scotland",
 "photo": "photos/alan-soutar.jpg",
-"out": false
+"out": true
 },
 "Niko Springer": {
 "seed": 30,
@@ -1765,10 +1886,10 @@
 },
 "Ryan Joyce": {
 "seed": 27,
-"rating": -4.5,
-"before": -4.6,
-"n": 153,
-"n12": 49,
+"rating": -5.69,
+"before": -5.98,
+"n": 154,
+"n12": 50,
 "results": [
 {
 "rd": 1,
@@ -1797,6 +1918,13 @@
 "f": 4,
 "a": 3,
 "avg": 94.66
+},
+{
+"rd": 5,
+"opp": "Alan Soutar",
+"f": 5,
+"a": 1,
+"avg": 95.55
 }
 ],
 "nat": "England",
@@ -1903,9 +2031,16 @@
 "n": 8,
 "right": 6,
 "bookies": 7
+},
+{
+"rd": 5,
+"live": true,
+"n": 4,
+"right": 3,
+"bookies": 3
 }
 ],
-"trained": 5126,
+"trained": 5130,
 "weights": [
 {
 "w": 0.01,

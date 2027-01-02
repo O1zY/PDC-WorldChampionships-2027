@@ -73,7 +73,7 @@ def main():
     for ms in out_rounds(fr).values():  # the odds page lists the running order before Wikipedia does
         for m in ms:
             t = m.pop("start", "")
-            if t and (m.get("pre") or "when" not in m): m["when"] = t; m.pop("pre", None)
+            if t: m["when"] = t; m.pop("pre", None)  # a listed start time beats the worked-out one
     T = pd.read_csv(ROOT / "data/processed/weights.csv") if (ROOT / "data/processed/weights.csv").exists() else pd.DataFrame()
     out = dict(dates=dates, current=cur, made=max(m.get("made", fr[cur]["made"]) for m in fr[cur]["matches"]), rounds={r: fr[r]["matches"] for r in fr}, players=players, record=rec, trained=fr[cur]["n_matches"], weights=T.to_dict("records"),
                credits=[dict(n=n, by=v["by"], lic=v["lic"], file=v["src"]) for n, v in meta.items()])

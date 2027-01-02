@@ -1,0 +1,27 @@
+{
+ "round": 6,
+ "model": "three-dart average plus checkout %",
+ "made": "2027-01-02T08:22:06+00:00",
+ "weights": {
+  "average": 0.7108,
+  "checkout": 0.1105
+ },
+ "matches": [
+  {
+   "ix": 0,
+   "p1": "Luke Littler",
+   "p2": "Luke Humphries",
+   "prob1": 0.7299,
+   "checkout_rating1": 42.21,
+   "checkout_rating2": 40.6
+  },
+  {
+   "ix": 1,
+   "p1": "Ross Smith",
+   "p2": "Ryan Joyce",
+   "prob1": 0.8354,
+   "checkout_rating1": 40.93,
+   "checkout_rating2": 41.75
+  }
+ ]
+}

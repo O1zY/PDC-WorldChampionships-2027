@@ -1,0 +1,253 @@
+{
+ "round": 6,
+ "made": "2027-01-02T08:21:44+00:00",
+ "slope": 0.7366,
+ "slope_before": 0.7337,
+ "n_matches": 5130,
+ "config": {
+  "H": 600,
+  "W": 4,
+  "lamA": 3,
+  "lamM": 3
+ },
+ "matches": [
+  {
+   "ix": 0,
+   "p1": "Luke Littler",
+   "p2": "Luke Humphries",
+   "prob1": 0.7166,
+   "score": [
+    6,
+    3
+   ],
+   "market1": null,
+   "made": "2027-01-02T08:21:44+00:00"
+  },
+  {
+   "ix": 1,
+   "p1": "Ross Smith",
+   "p2": "Ryan Joyce",
+   "prob1": 0.8513,
+   "score": [
+    6,
+    2
+   ],
+   "market1": null,
+   "made": "2027-01-02T08:21:44+00:00"
+  }
+ ],
+ "players": {
+  "Luke Littler": {
+   "seed": 1,
+   "rating": 3.79,
+   "before": 3.44,
+   "n": 206,
+   "n12": 82,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Christian Kist",
+     "f": 3,
+     "a": 0,
+     "avg": 102.1,
+     "oavg": 91.75
+    },
+    {
+     "rd": 2,
+     "opp": "Adam Sevada",
+     "f": 3,
+     "a": 0,
+     "avg": 96.09,
+     "oavg": 87.84
+    },
+    {
+     "rd": 3,
+     "opp": "Scott Williams",
+     "f": 4,
+     "a": 2,
+     "avg": 102.13,
+     "oavg": 99.2
+    },
+    {
+     "rd": 4,
+     "opp": "Cor Dekker",
+     "f": 4,
+     "a": 1,
+     "avg": 103.46,
+     "oavg": 90.79
+    },
+    {
+     "rd": 5,
+     "opp": "Rob Cross",
+     "f": 5,
+     "a": 3,
+     "avg": 105.97,
+     "oavg": 103.64
+    }
+   ],
+   "reach": {
+    "7": 0.7166,
+    "8": 0.6676
+   }
+  },
+  "Luke Humphries": {
+   "seed": 4,
+   "rating": 1.49,
+   "before": 1.11,
+   "n": 323,
+   "n12": 94,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Owen Bates",
+     "f": 3,
+     "a": 0,
+     "avg": 96.76,
+     "oavg": 91.84
+    },
+    {
+     "rd": 2,
+     "opp": "Bradley Brooks",
+     "f": 3,
+     "a": 0,
+     "avg": 98.58,
+     "oavg": 90.79
+    },
+    {
+     "rd": 3,
+     "opp": "Ritchie Edhouse",
+     "f": 4,
+     "a": 0,
+     "avg": 102.32,
+     "oavg": 93.72
+    },
+    {
+     "rd": 4,
+     "opp": "Jermaine Wattimena",
+     "f": 4,
+     "a": 1,
+     "avg": 100.88,
+     "oavg": 91.54
+    },
+    {
+     "rd": 5,
+     "opp": "Andrew Gilding",
+     "f": 5,
+     "a": 1,
+     "avg": 101.84,
+     "oavg": 93.79
+    }
+   ],
+   "reach": {
+    "7": 0.2834,
+    "8": 0.2312
+   }
+  },
+  "Ross Smith": {
+   "seed": 7,
+   "rating": -1.49,
+   "before": -2.62,
+   "n": 245,
+   "n12": 77,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Rusty-Jake Rodriguez",
+     "f": 3,
+     "a": 1,
+     "avg": 99.47,
+     "oavg": 90.57
+    },
+    {
+     "rd": 2,
+     "opp": "Robert Owen",
+     "f": 3,
+     "a": 1,
+     "avg": 102.0,
+     "oavg": 92.35
+    },
+    {
+     "rd": 3,
+     "opp": "Niels Zonneveld",
+     "f": 4,
+     "a": 1,
+     "avg": 102.92,
+     "oavg": 99.94
+    },
+    {
+     "rd": 4,
+     "opp": "Stephen Bunting",
+     "f": 4,
+     "a": 2,
+     "avg": 95.08,
+     "oavg": 95.38
+    },
+    {
+     "rd": 5,
+     "opp": "Gary Anderson",
+     "f": 5,
+     "a": 2,
+     "avg": 102.47,
+     "oavg": 99.71
+    }
+   ],
+   "reach": {
+    "7": 0.8513,
+    "8": 0.0992
+   }
+  },
+  "Ryan Joyce": {
+   "seed": 27,
+   "rating": -5.69,
+   "before": -5.98,
+   "n": 154,
+   "n12": 50,
+   "results": [
+    {
+     "rd": 1,
+     "opp": "Leon Weber",
+     "f": 3,
+     "a": 2,
+     "avg": 89.49,
+     "oavg": 81.87
+    },
+    {
+     "rd": 2,
+     "opp": "Nitin Kumar",
+     "f": 3,
+     "a": 0,
+     "avg": 88.82,
+     "oavg": 78.84
+    },
+    {
+     "rd": 3,
+     "opp": "Michael van Gerwen",
+     "f": 4,
+     "a": 2,
+     "avg": 92.29,
+     "oavg": 89.99
+    },
+    {
+     "rd": 4,
+     "opp": "Dave Chisnall",
+     "f": 4,
+     "a": 3,
+     "avg": 94.66,
+     "oavg": 92.2
+    },
+    {
+     "rd": 5,
+     "opp": "Alan Soutar",
+     "f": 5,
+     "a": 1,
+     "avg": 95.55,
+     "oavg": 91.67
+    }
+   ],
+   "reach": {
+    "7": 0.1487,
+    "8": 0.0019
+   }
+  }
+ }
+}
